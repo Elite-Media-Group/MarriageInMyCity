@@ -1,0 +1,265 @@
+[
+  {
+    "slug": "county-florida-seminole",
+    "kind": "county",
+    "title": "Which Sanford office should we call about a Seminole County wedding?",
+    "answer": "Call 407-665-4300 before heading to a counter. In December 2026 the clerk’s locations page listed Casselberry as temporarily closed and ceremonies at the Criminal Justice Center as paused. Older return directions on the marriage page still include Casselberry.",
+    "related": [],
+    "sections": [
+      [
+        "Separate the license from the vows",
+        "Seminole allows both applicants to appear together virtually or in person for a license. Tell the clerk which visit you need. A confirmation for your license application alone gives you no assurance that somebody at 101 Eslinger Way can perform your ceremony that day."
+      ],
+      [
+        "If an earlier marriage ended recently",
+        "The clerk asks for the exact date it ended. If that happened within 30 days of applying, Seminole also calls for a certified divorce judgment or death certificate as applicable. Ask how to present it if you’ll be on video."
+      ],
+      [
+        "Give the officiant fresh instructions",
+        "Florida gives the officiant ten days after the ceremony to send the completed license back to the issuing office. Ask Seminole to confirm the current return route while you’re arranging the visit. Pass that answer along with the paperwork before everyone leaves Sanford."
+      ]
+    ],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.08",
+    "localSources": [
+      "https://www.seminoleclerk.org/marriage-ceremonies/",
+      "https://www.seminoleclerk.org/locations/"
+    ],
+    "sourceLabels": [
+      "Florida Senate · section 741.08, officiant and return",
+      "Seminole Clerk · license visits and application requirements",
+      "Seminole Clerk · temporary closures and service moves"
+    ],
+    "verified": "2026-12-12",
+    "city": "Seminole County, FL",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 81,
+      "base": "b506cc93c1de3306a5fd2d452b81545aa237dec0",
+      "status": "Five Florida and three Texas county guides. Seminole closure notice takes priority for trip planning, recheck before release. Held Lee, Montgomery TX and Galveston for current primary source access. Earlier template review still pending. XML and robots verified. Local build, originality checks and offline smoke tests passed. 798 pages; 712 new guides; 783 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "082 final eight traditions topics toward 50. Check latest 42 first and use community, cultural or museum sources. Then 083 remaining western jurisdictions, prioritize Wyoming. Retain prior holds, especially 080 repeated headings, 079, 078, 076, 074, 072, 071, 069 and 059 and 020."
+    }
+  },
+  {
+    "slug": "county-florida-volusia",
+    "kind": "county",
+    "title": "DeLand or Daytona for your Volusia County marriage license?",
+    "answer": "In DeLand, go to Room A121 at the Volusia County Courthouse. On the Daytona side, use Room 100 at the Steven C. Henderson Judicial Center. Both locations take marriage applications and handle requests for certified copies.",
+    "related": [],
+    "sections": [
+      [
+        "Which side of the county will you both be on?",
+        "For an in-person visit, plan to arrive together with identification. If your rehearsal brings you both to DeLand, use A121 even if the wedding party is staying near the beach. A Volusia license can be used anywhere in Florida during its 60-day window."
+      ],
+      [
+        "If you’d like the clerk to perform the wedding",
+        "Volusia offers ceremonies by request during regular office hours. Ask about the specific room and date when you call. Check the effective date on the paperwork before bringing guests to either building. An application visit and a ceremony may need different days."
+      ],
+      [
+        "When you need another copy quickly",
+        "Florida says getting a new record into the state system can take about 60 days. For earlier proof, start with the issuing clerk. Volusia asks for both names and lists an office copy charge of $1 per page plus $2 for certification."
+      ]
+    ],
+    "source": "https://www.floridahealth.gov/certificates-records/marriage-certificates/",
+    "localSources": [
+      "https://www.clerk.org/marriage.aspx"
+    ],
+    "sourceLabels": [
+      "Florida Department of Health · state and local marriage records",
+      "Volusia County Clerk · application rooms and certified copies"
+    ],
+    "verified": "2026-12-12",
+    "city": "Volusia County, FL"
+  },
+  {
+    "slug": "county-florida-osceola",
+    "kind": "county",
+    "title": "Which marriage appointment should you choose in Kissimmee?",
+    "answer": "Osceola County asks you to use its online kiosk before scheduling the visit to 2 Courthouse Square. Florida residents who haven’t completed the approved preparation course should skip the combined Marriage Package when booking.",
+    "related": [],
+    "sections": [
+      [
+        "Save the number before closing the kiosk",
+        "Both partners should read the family law handbook. Osceola links versions in English and Spanish. Complete both sets of information and save the confirmation number that appears after submission. Next, use the appointment link and look under Marriage for the service you need."
+      ],
+      [
+        "When you’re making two trips downtown",
+        "For Florida residents without qualifying course certificates, the usual delay is three days. Osceola tells those couples they can book a return visit in three business days. If a weekend falls in the middle, check the printed effective date against the actual ceremony appointment."
+      ],
+      [
+        "At the Recording Department",
+        "The office offers weekday appointments from 8:30 to 3:30. Go together with identification from its list, such as a US driver’s license or a passport showing name and birth date. If you were married before, know exactly when and how your last marriage ended."
+      ]
+    ],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.04",
+    "localSources": [
+      "https://osceolaclerk.com/how-to-apply-for-a-marriage-license/"
+    ],
+    "sourceLabels": [
+      "Florida Senate · section 741.04, handbook and effective date",
+      "Osceola Clerk · application kiosk and service selection"
+    ],
+    "verified": "2026-12-12",
+    "city": "Osceola County, FL"
+  },
+  {
+    "slug": "county-florida-sarasota",
+    "kind": "county",
+    "title": "Ten minutes for courthouse vows in Sarasota County",
+    "answer": "The Sarasota County clerk sets aside ten minutes for the exchange of vows. Look at the Historic Courthouse options in Sarasota and the garden courtyard with a trellis in Venice before deciding which location to request.",
+    "related": [
+      "florida-sarasota"
+    ],
+    "sections": [
+      [
+        "Read the location under the photograph",
+        "The clerk’s gallery shows the historic courtroom, a sunken garden and a vintage-style marriage parlor. Farther down, the Venice South County Courthouse has its own section. Save the setting with the city name so a relative looking for the trellis doesn’t head to Sarasota."
+      ],
+      [
+        "How early to arrive with an online application",
+        "Both partners still visit the clerk after completing eMarriage. If the office confirms you’re eligible to have the license processed on the ceremony day, it asks for another half hour beforehand. Bring an existing license with you if you obtained it earlier."
+      ],
+      [
+        "Choose what to do with the ten minutes",
+        "Read your vows aloud and see how much room that leaves for the clerk. The deputy ceremony costs $30. Ask about the $3 certified copies before leaving and confirm how the clerk will handle recording. Florida’s return deadline is ten days after the wedding."
+      ]
+    ],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.08",
+    "localSources": [
+      "https://www.sarasotaclerk.com/Marriage/Wedding-Ceremonies?lang_update=639274193089362361",
+      "https://www.sarasotaclerk.com/Marriage/Marriage-License-FAQs?OC_EA_EmergencyAnnouncementList_Dismiss=63c08f41-730b-4d78-8b08-f19c4550b456"
+    ],
+    "sourceLabels": [
+      "Florida Senate · section 741.08, officiant and return",
+      "Sarasota Clerk · courtroom, parlor and Venice trellis",
+      "Sarasota Clerk · eMarriage and recording process"
+    ],
+    "verified": "2026-12-12",
+    "city": "Sarasota County, FL"
+  },
+  {
+    "slug": "county-florida-collier",
+    "kind": "county",
+    "title": "Can we use a paper license for an online Collier County ceremony?",
+    "answer": "Collier limits its online ceremonies to licenses the county issued online. If you already picked up paperwork at a counter, ask about an in-person ceremony before reserving time for a video call.",
+    "related": [],
+    "sections": [
+      [
+        "Where will you be during the call?",
+        "You have to be in Florida for the online ceremony and confirm that during the video visit. If your trip ends with a flight out of the state, choose an earlier appointment. Keep the last valid date on the license in view too. Florida’s license period runs 60 days from issuance."
+      ],
+      [
+        "Check the same device twice",
+        "Collier uses Microsoft Teams and requires access to email on the device used for the call. Try opening a message while the camera and microphone are in use. Online appointments last half an hour, require advance booking and take payment by card."
+      ],
+      [
+        "What happens to the completed document?",
+        "Collier says it processes online ceremonies automatically. Ask where the certified copy will go if you’ll be back home by then. The clerk lists additional certified copies at $3 each. Save the county’s recording contact with your travel paperwork."
+      ]
+    ],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.041",
+    "localSources": [
+      "https://www.collierclerk.com/marriage-licenses/"
+    ],
+    "sourceLabels": [
+      "Florida Senate · section 741.041, last valid date",
+      "Collier County Clerk · video service requirements and recording"
+    ],
+    "verified": "2026-12-12",
+    "city": "Collier County, FL"
+  },
+  {
+    "slug": "county-texas-denton",
+    "kind": "county",
+    "title": "Which Denton County counter is closest to both of you?",
+    "answer": "Denton County offers marriage licenses at six clerk locations on weekdays from 8 to 4:30. You can meet in Carrollton, Cross Roads, Denton, Flower Mound, Frisco or Lewisville. Pick a building before either of you starts driving.",
+    "related": [],
+    "sections": [
+      [
+        "Two roads with almost the same number",
+        "For Frisco, the clerk lists 5533 FM 423, Suite 301. Cross Roads is at 1400 FM 424. Send the building name with the road number. If Lewisville works better for your commutes, the Precinct 3 Government Center counter is in Suite 2094 at 400 North Valley Parkway."
+      ],
+      [
+        "When to press submit",
+        "The electronic form stays in the county queue for three days. Wait until you can both get to the counter in that time or complete it there. Bring proof of age and identity and expect to take the oath in front of the clerk."
+      ],
+      [
+        "If you finished a state-approved class",
+        "Denton lists an $81 license and a $21 rate with the qualifying certificate. Staff need to verify it online with the state. Ask about verification before counting on the course waiver of the usual 72-hour wait."
+      ]
+    ],
+    "source": "https://www.dentoncounty.gov/330/Marriage-Licenses",
+    "localSources": [
+      "https://www.dentoncounty.gov/1848/Locations"
+    ],
+    "sourceLabels": [
+      "Denton County · fee and approved class certificate",
+      "Denton County Clerk · six service locations"
+    ],
+    "verified": "2026-12-12",
+    "city": "Denton County, TX"
+  },
+  {
+    "slug": "county-texas-williamson",
+    "kind": "county",
+    "title": "Georgetown for the license and Round Rock for a Precinct 1 wedding",
+    "answer": "The Williamson County Justice Center in Georgetown houses the clerk who issues licenses. For a Precinct 1 ceremony, the judge’s courtroom is at the Jester Annex in Round Rock. Save those as separate destinations.",
+    "related": [],
+    "sections": [
+      [
+        "Start at 405 Martin Luther King Boulevard",
+        "Call the county clerk at 512-943-1527 about license requirements in Georgetown. Justices of the peace don’t issue the paperwork. The ordinary Texas wait runs 72 hours from issuance. If you’re counting on an exception, check it with the clerk before committing to an early appointment."
+      ],
+      [
+        "Put Suite 100 in the guest message",
+        "Precinct 1 gives the ceremony address as 1801 East Old Settlers Boulevard, Suite 100. Arrange the time ahead at 512-244-8691. The court can take a same-day request only if the schedule allows, so get a confirmed slot before asking people to drive to Round Rock."
+      ],
+      [
+        "At the front window",
+        "Bring the marriage license and the court’s $200 cash fee to check in. The courtroom accommodates up to 30 guests. Precinct 1 says you don’t need witnesses, so the two of you can also keep the ceremony private."
+      ]
+    ],
+    "source": "https://www.wilcotx.gov/1800/Justice-Courts-Wedding-Information",
+    "localSources": [
+      "https://www.wilcotx.gov/593/Weddings-at-Williamson-County-Precinct-1"
+    ],
+    "sourceLabels": [
+      "Williamson County · county clerk and justice court roles",
+      "Williamson County Precinct 1 · Jester Annex weddings"
+    ],
+    "verified": "2026-12-12",
+    "city": "Williamson County, TX"
+  },
+  {
+    "slug": "county-texas-hidalgo",
+    "kind": "county",
+    "title": "Two clocks to watch on a Hidalgo County marriage application",
+    "answer": "Hidalgo County clears an online application if both applicants haven’t visited the clerk within three days. The ordinary 72-hour wait to marry starts later, when the license is issued. Days spent waiting to visit the clerk don’t count toward it.",
+    "related": [],
+    "sections": [
+      [
+        "If you’ve already filled it out somewhere else",
+        "Texas lets you choose a county clerk. If you started a form for a different county and now want to finish in Hidalgo, ask Hidalgo what to submit. You can fill out the local application in the office instead of racing to save an expiring entry."
+      ],
+      [
+        "Check the document itself",
+        "Hidalgo’s identification list includes a passport, border crossing card and matrícula consular. The clerk asks for originals or certified copies and excludes expired or damaged documents. Check the corners and date on the one you plan to bring. Review the separate Social Security number instructions too."
+      ],
+      [
+        "When a courtroom has an opening",
+        "Precinct 1, Place 1 lists both appointments and walk-ins for weddings. Have the clerk confirm your earliest ceremony time first. Bring the issued license with you. An email showing you completed the application won’t take its place."
+      ]
+    ],
+    "source": "https://guides.sll.texas.gov/marriage-in-texas/marriage-licenses",
+    "localSources": [
+      "https://www.hidalgocounty.us/1350/Marriage-Licenses",
+      "https://www.hidalgocounty.us/290/Weddings"
+    ],
+    "sourceLabels": [
+      "Texas State Law Library · county clerk applications",
+      "Hidalgo County Clerk · electronic queue and identification",
+      "Hidalgo County Precinct 1, Place 1 · wedding arrangements"
+    ],
+    "verified": "2026-12-12",
+    "city": "Hidalgo County, TX"
+  }
+]
