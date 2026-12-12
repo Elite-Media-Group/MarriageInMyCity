@@ -57,7 +57,7 @@ const document=Object.assign(el(),{createElement:el,querySelectorAll:()=>[box],'
 const cache=new Map([['mimcSavedVenues','[{"id":"ChIJtest000000","name":"Old entry","style":"Ballrooms"}]']])
 const localStorage={getItem:k=>cache.get(k)||null,setItem:(k,v)=>cache.set(k,v)}
 const js=read('assets/site.js')
-const start=()=>runInNewContext(js.slice(js.indexOf('(function activate'),js.indexOf('const chatForm=')),{document,localStorage,confirm:()=>true,fetch:async(url,options)=>{
+const start=()=>runInNewContext(js.slice(js.indexOf('(function activate'),js.indexOf('const chatForm=')).replace('})();','})(true);'),{document,localStorage,confirm:()=>true,fetch:async(url,options)=>{
  assert.equal(url,'/.netlify/functions/google-places')
  const res=await handler(request.body===options.body?request:{httpMethod:'POST',body:options.body})
  return {ok:res.statusCode===200,json:async()=>JSON.parse(res.body)}
@@ -81,3 +81,16 @@ assert.equal(folder.children.length,4);assert(summary.textContent.includes('1 of
 folder.children.at(-1).children.at(-1).onclick()
 assert.equal(folder.children.length,2)
 console.log('Mocked Places, legacy IDs, duplicate save, reload, removal, budget and progress passed')
+
+const manual=el(),nickname={value:'Option A'}
+manual.elements={nickname,category:{value:'Florists'}}
+manual.reset=()=>{}
+document['#manual-option']=manual;document['#manual-status']=el()
+let outbound=''
+runInNewContext(js.slice(js.indexOf('(function activate'),js.indexOf('const chatForm=')),{document,localStorage,crypto:{randomUUID:()=>'test'},window:{open:url=>{outbound=url}}})
+await button.onclick()
+assert(outbound.includes('google.com/maps/search/?api=1&query=Wedding%20photographers%20in%20Alexandria%2C%20VA'))
+manual.onsubmit({preventDefault(){}})
+manual.onsubmit({preventDefault(){}})
+assert.equal(JSON.parse(cache.get('mimcShortlist2')).filter(r=>r.manual).length,1)
+console.log('Default outbound Maps and manual shortlist tests passed')
