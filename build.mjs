@@ -64,15 +64,20 @@ for(const prefix of ['vendor','venue']){
  const pages=files.filter(p=>p.startsWith(prefix+'-')&&p.endsWith('.html'))
  append(prefix+'s.html','<section class="m-panel container"><h2>Compare by specialty</h2>'+pages.map(p=>'<p><a href="'+p+'">'+esc(html[p].match(/<title>([^|<]+)/)?.[1]||p)+'</a></p>').join('')+'</section>')
 }
-append('my-bridal-blueprint.html','<section class="container m-panel"><h2>Countdown and budget</h2><p id="summary" role="status"></p><div id="tasks"></div><h2 id="compare">Your shortlist</h2><p>Give each option a nickname. Quotes are alternatives and do not change your booked total. Saved on this browser only. Anyone using this browser can read these notes.</p><a href="vendors.html">Search vendors</a><div id="shortlist" class="m-grid"></div></section>')
+append('my-bridal-blueprint.html','<section class="container m-panel"><h2>Countdown and budget</h2><p id="summary" role="status"></p><div id="tasks"></div><h2 id="compare">Your shortlist</h2><p>Give each option a nickname. Quotes are alternatives and do not change your booked total. Saved on this browser only. Anyone using this browser can read these notes.</p><a href="vendors.html">Search vendors</a><form id="manual-option"><h3>Add a vendor you contacted</h3><label>Category<select name="category">'+categories.map(c=>'<option>'+c+'</option>').join('')+'</select></label><label>Your name for this option<input name="nickname" maxlength="100" required></label><button class="btn primary">Add to shortlist</button><p role="status" id="manual-status"></p></form><div id="shortlist" class="m-grid"></div></section>')
 html['account.html']=html['account.html'].replace(/<main[\s\S]*?<\/main>/,'<main id="main"><section class="container m-panel"><h1>Plan on this device</h1><p>Sign-in and syncing are unavailable. Clearing browser data removes your saved plan.</p><a href="my-bridal-blueprint.html">Open my planner</a></section></main>')
-append('privacy.html','<section class="container m-panel"><h2>Planning on this device</h2><p>Plans, saved place IDs, categories, quotes and personal notes stay in this browser until removed or site storage is cleared. Avoid shared devices. Search sends your chosen category and location through our server to Google Maps. Wendy receives the messages you submit separately. Do not send sensitive information.</p><a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://maps.google.com/help/terms_maps/">Google Maps terms</a></section>')
+append('privacy.html','<section class="container m-panel"><h2>Planning on this device</h2><p>Plans, saved place IDs, categories, quotes and personal notes stay in this browser until removed or site storage is cleared. Avoid shared devices. Opening a Maps search sends the location and category to Google in a new tab. Wendy receives the messages you submit separately. Do not send sensitive information.</p><a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://maps.google.com/help/terms_maps/">Google Maps terms</a></section>')
 append('terms.html','<section class="container m-panel"><h2>Local search</h2><p>Google Maps results are subject to the <a href="https://maps.google.com/help/terms_maps/">Google Maps terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. A listing does not imply endorsement or availability.</p></section>')
 for(let [p,s] of Object.entries(html)){
+ let shown=false
  s=s.replaceAll('https://marriagesinmycity.com','https://marriageinmycity.com').replace(/https:\/\/marriageinmycity\.com\/([\w-]+)\.html/g,(_,name)=>url(name+'.html'))
  .replace(/This V1 saves[^<]+/,'Your plan stays in this browser. Save changes before leaving.')
  .replace(/<div class="nav-dropdown">[\s\S]*?<\/div>\s*<\/div>/g,'<a href="before-i-do.html">Before I Do</a>')
  .replaceAll('Powered by Google','Google Maps')
+ .replace(/<p[^>]*>[^<]*(?:local tiles|tile search|clickable tiles|saved vendor tiles|save local tiles|save promising tiles|saved notes to build|save more than one option)[^<]*<\/p>/gi,()=>shown?'':(shown=true,'<p>Open Google Maps separately, then enter your own comparison notes in <a href="my-bridal-blueprint.html#compare">your planner</a>.</p>'))
+ .replaceAll('Use Wendy to compare saved vendor tiles','Compare your shortlist')
+ .replaceAll('Use My Location','Use saved city')
+ .replaceAll('Show Tiles','Open Google Maps ↗')
  .replace(/<link\b[^>]*rel="canonical"[^>]*>/gi,'')
  .replace('</head>','<link rel="canonical" href="'+url(p)+'"></head>')
  if(/^(vendor|venue)-/.test(p))s=s.replace(/<meta\b[^>]*name="robots"[^>]*>/gi,'').replace('</head>','<meta name="robots" content="noindex,follow"></head>')
@@ -101,7 +106,7 @@ const js=get('assets/site.js').replace('var GA_ID', "if(document.querySelector('
 assert(js.includes('const forms =')&&js.includes('const chatForm='))
 put('assets/site.js',js.slice(0,js.indexOf('const forms ='))+'('+activate.toString()+')();\n'+js.slice(js.indexOf('const chatForm=')))
 console.log(Object.keys(html).length,'pages;',articles.length,'new guides;',listed.length,'sitemap entries')
-function activate(){
+function activate(embedded=false){
  const one=(s,p=document)=>p.querySelector(s)
  function el(tag,label,parent,cls){
    const n=document.createElement(tag)
@@ -139,11 +144,19 @@ function activate(){
      locate.textContent='Use saved city'
      locate.onclick=()=>{input.value=read(plan,{}).city||'';if(!input.value)msg.textContent='Enter a city or ZIP to search.'}
    }
+   if(!embedded){
+     button.textContent='Open Google Maps ↗'
+     msg.textContent='Opens a separate tab. Return to your planner to enter a vendor you contacted.'
+   }
    input.maxLength=90
    input.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();button.click()}}
    button.onclick=async()=>{
      const city=input.value.trim(),category=style?.value||box.dataset.vendorStyle||box.dataset.venueStyle
      if(!city){msg.textContent='Enter a city or ZIP.';input.focus();return}
+     if(!embedded){
+       window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(category+' in '+city),'_blank','noopener,noreferrer')
+       return
+     }
      button.disabled=true;out.replaceChildren();msg.textContent='Looking for local options…'
      try{
        const response=await fetch('/.netlify/functions/google-places',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({city,style:category,kind:box.hasAttribute('data-google-venue-search')?'venue':'vendor'})})
@@ -181,6 +194,16 @@ function activate(){
      if(save(plan,{...data,...Object.fromEntries(new FormData(form))},notice))notice.textContent='Blueprint saved on this browser.'
    }
  }
+ const manual=one('#manual-option')
+ if(manual)manual.onsubmit=e=>{
+   e.preventDefault()
+   const name=manual.elements.nickname.value.trim(),style=manual.elements.category.value
+   if(!name)return
+   const rows=list(),status=one('#manual-status')
+   if(rows.some(r=>r.label?.toLowerCase()===name.toLowerCase()&&r.style===style)){status.textContent='Already on your list.';return}
+   rows.push({id:'own-'+crypto.randomUUID(),manual:true,style,label:name})
+   if(save(saved,rows,status)){manual.reset();render();status.textContent='Added to your shortlist.'}
+ }
  const folder=one('#shortlist')
  function render(){
    if(!folder)return
@@ -191,7 +214,7 @@ function activate(){
    rows.forEach((row,i)=>{
      if(last!==row.style){last=row.style;el('h3',last,folder,'m-group')}
      const card=el('article','',folder,'m-card')
-     el('strong','Option '+(i+1),card);profile(card,row.id,row.style)
+     el('strong','Option '+(i+1),card);if(!row.manual)profile(card,row.id,row.style)
      for(const [key,title] of [['label','Your nickname'],['quote','Quote in USD'],['notes','What’s included and what to ask']]){
        const field=el(key==='notes'?'textarea':'input','',el('label',title,card))
        if(key==='quote'){field.type='number';field.min=0;field.step='.01'}
