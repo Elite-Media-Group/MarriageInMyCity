@@ -1,0 +1,318 @@
+[
+  {
+    "slug": "oahu-garden-wedding-permits",
+    "kind": "travel",
+    "title": "Can we hold a Thursday wedding at Hoʻomaluhia Botanical Garden?",
+    "answer": "Honolulu closes Hoʻomaluhia on Thursdays. If that’s the one day everyone will be on Oʻahu, look at the guest limits for Foster and Liliʻuokalani before you change flights.",
+    "related": [
+      "hawaii-wedding-lei-giving",
+      "volcanoes-ceremony-road"
+    ],
+    "sections": [
+      [
+        "Take a pencil to the guest list",
+        "Foster and Hoʻomaluhia each list room for 50 guests. Liliʻuokalani stops at 25. Foster also charges admission for wedding guests. If you’re hosting the whole family, ask the cashier’s office on North Vineyard Boulevard how to take care of admission before anyone lines up."
+      ],
+      [
+        "Put the chairs in the request",
+        "Honolulu requires a permit for every wedding. File at least three weeks ahead with proof of liability insurance. Get explicit permission for chairs or instruments, and ask the photographer about the separate commercial photography permit. Take everyone elsewhere for the reception. Receptions are prohibited on the grounds."
+      ],
+      [
+        "If the other spot is a state park",
+        "Check who manages the patch of ground you like. The state parks office asks for a map with a special use application at least 45 days ahead. That changes your calendar considerably if a Thursday closure sends you looking elsewhere. Ask the district about any commercial component early."
+      ]
+    ],
+    "source": "https://www.honolulu.gov/dpr/honolulu-botanical-gardens/hbg-permit-information/",
+    "localSources": [
+      "https://dlnr.hawaii.gov/dsp/parks/state-parks-special-use-permit/"
+    ],
+    "sourceLabels": [
+      "Honolulu Parks · guest limits, permits and insurance",
+      "Hawaiʻi State Parks · map and special use application"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 84,
+      "base": "707d0a5a7cf821f3c632a649ac84b158803c2e1d",
+      "status": "Ten Hawaiʻi travel guides including two ceremony decisions, with agency sources. Hāʻena page carries conflicting older parking language. Used dedicated DLNR access bulletin and dated update requiring per-person entry, flagged to readers. Recheck island closures and park rules at release. Local build, originality checks and offline smoke tests passed. 826 pages; 740 new guides; 811 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "085 Southern counties. Check current slugs, then research Alabama, Kentucky and South Carolina county gaps on official sites. Next 086 relationships, household and anniversary gaps. Retain 084, 083 access notes, earlier source and editorial holds through 081–069, 059 and 020."
+    }
+  },
+  {
+    "slug": "volcanoes-ceremony-road",
+    "kind": "travel",
+    "title": "What a coastal ceremony adds to a Hawaiʻi Volcanoes wedding drive",
+    "answer": "Allow roughly an hour of driving just to go from Devastation Trailhead down Chain of Craters Road to Hōlei Sea Arch and back. That estimate leaves out the wedding and every photo stop.",
+    "related": [
+      "oahu-garden-wedding-permits"
+    ],
+    "sections": [
+      [
+        "Take the road trip out of the family portrait hour",
+        "The park measures that stretch at about 18.7 miles each way. If your parents want to join you for the vows but would rather skip the long ride, ask the park about Kīlauea Overlook. You could keep the drive to the coast for the two of you another morning."
+      ],
+      [
+        "Name the exact spot when you apply",
+        "The park considers small weddings at several locations, including the end of Chain of Craters Road. The application costs $150 even if it’s declined. Wait for approval before promising guests a location. Only the areas on your permit are covered."
+      ],
+      [
+        "Draw a way through the group",
+        "At the overlook, leave enough room for other visitors to come through and see the view. Check road conditions before setting out. If access changes, call the permit office before moving the gathering. Even a pop-up canopy needs written approval in advance."
+      ]
+    ],
+    "source": "https://www.nps.gov/havo/learn/management/special-use-permits.htm",
+    "localSources": [
+      "https://www.nps.gov/thingstodo/crd-coc.htm"
+    ],
+    "sourceLabels": [
+      "Hawaiʻi Volcanoes National Park · possible wedding sites and conditions",
+      "National Park Service · distances on both drives"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "haleakala-two-alarms",
+    "kind": "travel",
+    "title": "Which alarm matters first for a Haleakalā honeymoon sunrise?",
+    "answer": "Set the first one for 7 a.m. Hawaiʻi time, 60 days before the date you want. Haleakalā releases a second share of sunrise reservations two days out at that same hour.",
+    "related": [
+      "hana-black-sand-clock"
+    ],
+    "sections": [
+      [
+        "Whose name goes on the reservation?",
+        "Choose the person who will make the drive even if the other wants to sleep. For summit entry between 3 and 7 a.m., the named visitor needs photo ID and a printed reservation. Put the printout with the car keys. It also goes on the dashboard."
+      ],
+      [
+        "Agree on a second overlook",
+        "You might have your heart set on Red Hill. The reservation gets your vehicle through the entrance but a full lot can still close. Look at the visitor center viewpoint too. If you choose Leleiwi instead, leave another ten minutes for the walk from the lot."
+      ],
+      [
+        "If the clouds win",
+        "The sunrise reservation only works on its printed date. Keep one evening on Maui loose in case you’d like another look. Sunset currently works without a sunrise booking. Either way, allow for the separate park entrance charge or bring your park pass."
+      ]
+    ],
+    "source": "https://www.nps.gov/hale/planyourvisit/haleakala-sunrise-reservations-faq.htm",
+    "localSources": [],
+    "sourceLabels": [
+      "Haleakalā National Park · reservation release times and overlooks"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "hana-black-sand-clock",
+    "kind": "travel",
+    "title": "Will a late arrival shorten our time on Maui’s black sand beach?",
+    "answer": "Yes. At Waiʻānapanapa your reservation ends at the printed time even if you pull in late. A noon arrival on a slot ending at 12:30 leaves half an hour to visit and get out.",
+    "related": [
+      "haleakala-two-alarms"
+    ],
+    "sections": [
+      [
+        "Decide where the long stop belongs",
+        "Pailoa is near the Hāna end of the highway. If the two of you like pulling over for every view, save the unhurried stops for the return drive or choose a later beach visit. Put the time you need to be back at the car in both phones."
+      ],
+      [
+        "Three things to find on the order",
+        "For two out-of-state visitors in one rental car, look for one parking reservation and entry for each person. With just the two admission tickets there’s nowhere to leave that rental outside the park. The approach road is private."
+      ],
+      [
+        "Pick the day before you take the drive",
+        "The state opens day reservations 30 days ahead at midnight Hawaiʻi time. Book at least a day ahead. If you want lunch and a longer look around, see whether adjoining time slots are available before paying. The state doesn’t allow a date or time change after purchase."
+      ]
+    ],
+    "source": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/",
+    "localSources": [
+      "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/waianapanapa-information-frequently-asked-questions/"
+    ],
+    "sourceLabels": [
+      "Hawaiʻi State Parks · Pailoa and East Maui access",
+      "Waiʻānapanapa · entry tickets, parking and departure rules"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "haena-beach-or-trail",
+    "kind": "travel",
+    "title": "Can we spend a morning at Kēʻē Beach without doing the Kalalau Trail?",
+    "answer": "Yes. At the far end of Kūhiō Highway on Kauaʻi, Hāʻena State Park gives you a beach day and a trailhead in the same place. The hike is optional. Plan entry before driving out.",
+    "related": [
+      "hana-black-sand-clock"
+    ],
+    "sections": [
+      [
+        "Count the two of you and the car",
+        "If you’re both visiting from out of state and driving, follow the dedicated access bulletin. Reserve one vehicle space plus two admissions. Older wording on the park page suggests parking covers everyone. Check the itemized confirmation with the reservation provider before you set off."
+      ],
+      [
+        "A morning that stays near Kēʻē",
+        "Look for the restored taro plots on the way through the park. Leave time to walk back from the beach and get the car out by the end of the parking slot. Additional parking time needs its own reservation. Spaces open 30 days ahead."
+      ],
+      [
+        "When the walk becomes another trip",
+        "If one of you is reading up on the full Kalalau Trail, mark Hanakāpīʻai Valley on the map. Continuing past the valley requires a Nāpali Coast camping permit. A longer parking booking won’t cover that plan."
+      ]
+    ],
+    "source": "https://dlnr.hawaii.gov/dsp/home/haena-napali-access/",
+    "localSources": [
+      "https://dlnr.hawaii.gov/dsp/parks/Kauai/haena-state-park/"
+    ],
+    "sourceLabels": [
+      "Hawaiʻi State Parks · Hāʻena and Nāpali Coast access bulletin",
+      "Hāʻena State Park · Kēʻē Beach, trailhead and time slots"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "akaka-falls-first-fork",
+    "kind": "travel",
+    "title": "Which way at the fork for ʻAkaka Falls on a short honeymoon stop?",
+    "answer": "Take the left branch at the first junction if you came for ʻAkaka Falls alone. Allow for the whole four-tenths of a mile if you’d also like a look toward Kahuna Falls.",
+    "related": [
+      "honaunau-wall-walk"
+    ],
+    "sections": [
+      [
+        "Do the phone errand in Honomū",
+        "The park sits at the end of Highway 220, about 3.6 miles from Honomū. The state warns that cell reception can fade at the park and encourages advance payment. Save the receipt on the phone before you put the car back in gear."
+      ],
+      [
+        "The price for two in one car",
+        "For two nonresident adults driving yourselves, allow $10 for the car and $5 apiece to enter. That’s $20 for the stop. The park lists credit cards as the only payment method. A short visit to just one waterfall carries the same entry cost."
+      ],
+      [
+        "Pavement with a catch",
+        "You’ll find the footpath just off the lot. It’s paved but has multiple steps and the state lists it as inaccessible to wheelchairs. If stairs are a concern, ask about the exact stretch to the first view. A short walk on the map can still mean a slow trip back up."
+      ]
+    ],
+    "source": "https://dlnr.hawaii.gov/dsp/parks/Hawaii/akaka-falls-state-park/",
+    "localSources": [],
+    "sourceLabels": [
+      "Hawaiʻi State Parks · route, admission and trail surface"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "honaunau-wall-walk",
+    "kind": "travel",
+    "title": "An hour together at Puʻuhonua o Hōnaunau on the Kona coast",
+    "answer": "Give the half-mile self-guided walk 30 to 60 minutes. Take the brochure along so you can pause at the wall and understand how the purpose of this place changes as you cross it.",
+    "related": [
+      "honokohau-south-gate"
+    ],
+    "sections": [
+      [
+        "Start with the fishponds",
+        "The Royal Grounds were once reserved for Kona’s chiefs. Look for the royal fishponds and the reconstructed Hale o Keawe on the tour. If you’d prefer to listen along, find the walk under Tours in the National Park Service app before putting your phones away."
+      ],
+      [
+        "Stop together at the wall",
+        "On the far side lies the place of refuge. People came here for protection in wartime or after breaking a kapu, a religious law. Leave room for a quiet visit and save the long conversation about what you learned for lunch."
+      ],
+      [
+        "Where lunch fits",
+        "The walking surface changes from crushed coral sand to lava rock. There’s little shade on the route, so carry water with you. Take your meal to the park picnic area afterward. If you only have an hour before the drive back, spend it on the tour and eat later."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/selfguidedtour.htm",
+    "localSources": [
+      "https://www.nps.gov/puho/planyourvisit/outdooractivities.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Royal Grounds and Puʻuhonua walking tour",
+      "Puʻuhonua o Hōnaunau · public picnic area"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "honokohau-south-gate",
+    "kind": "travel",
+    "title": "The short way to ʻAiʻōpio Fishtrap after an afternoon in Kona",
+    "answer": "Use the south entrance at Honokōhau Harbor. It’s about five minutes on foot from the gate to the fishtrap. The visitor center parking lot has a separate 4 p.m. deadline.",
+    "related": [
+      "honaunau-wall-walk"
+    ],
+    "sections": [
+      [
+        "Make the first right at the harbor",
+        "From Queen Kaʻahumanu Highway turn into Honokōhau Harbor. Take the first right and pass the Kona Sailing Club. Look for designated spaces in the gravel area and then the park gate to your right. Leave the roadway and gate clear."
+      ],
+      [
+        "If you already pulled into Hale Hoʻokipa",
+        "Enjoy the visitor center first and take the car with you when you leave. It’s a short drive between the two lots. The park welcomes visitors at the harbor entrance after four, but vehicles at the visitor center have to be out by then."
+      ],
+      [
+        "One pin to share",
+        "If one of you is finishing up at the visitor center while the other heads for the shore, send the south entrance map. A search for Kaloko Road can lead you to a third gate with its own hours. Agree to meet on the harbor side before the short walk out."
+      ]
+    ],
+    "source": "https://www.nps.gov/kaho/planyourvisit/southentrance.htm",
+    "localSources": [
+      "https://www.nps.gov/kaho/planyourvisit/hours.htm"
+    ],
+    "sourceLabels": [
+      "Kaloko-Honokōhau · map and south entrance directions",
+      "National Park Service · the three access points and hours"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "makapuu-winter-lookout",
+    "kind": "travel",
+    "title": "A winter honeymoon morning above Makapuʻu Lighthouse",
+    "answer": "Take the paved climb for the lookouts above the lighthouse. January through March gives you the peak whale season on this stretch of Oʻahu, with a good coastal walk even if nothing breaks the surface.",
+    "related": [
+      "diamond-head-last-slot"
+    ],
+    "sections": [
+      [
+        "Give the binoculars some time",
+        "The old access road climbs to about 500 feet over a mile. Stop at a view along the way and take turns with the binoculars. It’s easy for the person holding them to miss the stretch of ocean the other person is pointing at. Pick a landmark first."
+      ],
+      [
+        "Fill your bottles at breakfast",
+        "The round trip is two miles. Pavement makes the route easy to follow, but the exposed climb can be hot, dry and windy. Take care of a restroom stop and fill both bottles before arriving. The trail has neither drinking water nor restrooms."
+      ],
+      [
+        "Keep the date up high",
+        "You’ll see the lighthouse from the path. The building itself is off limits. Leave tide pool pictures off the plan too. The state has closed that area because of loose ground and dangerous wave surges. Spend the extra time on another lookout stop on the way down."
+      ]
+    ],
+    "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaiwi-state-scenic-shoreline/",
+    "localSources": [],
+    "sourceLabels": [
+      "State Parks · Kaiwi shoreline trail, whale season and closed areas"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "diamond-head-last-slot",
+    "kind": "travel",
+    "title": "Is the last Diamond Head reservation a good fit before dinner?",
+    "answer": "A 4 p.m. booking allows entry until 4:30, and the gates close at 6. Arriving at the end of that window gives you just 90 minutes for everything inside, including the descent.",
+    "related": [
+      "makapuu-winter-lookout"
+    ],
+    "sections": [
+      [
+        "Read the elevation beside the distance",
+        "The summit is only eight-tenths of a mile from the trailhead, but that stretch gains 560 feet. The concrete gives way to natural rock about a fifth of a mile in. Leave room in your plans for a slower pace on the switchbacks and steep stairs."
+      ],
+      [
+        "Talk about the tunnel first",
+        "The route includes a lighted tunnel that runs 225 feet. If one of you dislikes enclosed spaces, look over the trail description together before booking. It’s a lot easier to choose a different morning walk over breakfast than to decide halfway up the crater."
+      ],
+      [
+        "Move one reservation",
+        "If dinner is the part of the honeymoon evening you’ve been looking forward to, choose an earlier climb. Nonresidents driving in need entry and parking reservations. Avoid building a holiday outing around Christmas or New Year’s Day, when the monument closes."
+      ]
+    ],
+    "source": "https://dlnr.hawaii.gov/dsp/parks/Oahu/diamond-head-state-monument/",
+    "localSources": [],
+    "sourceLabels": [
+      "Hawaiʻi State Parks · Lēʻahi entry, gates and summit route"
+    ],
+    "verified": "2026-12-12"
+  }
+]
