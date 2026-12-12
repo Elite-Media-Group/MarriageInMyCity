@@ -1,0 +1,129 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-indiana-hamilton",
+    "city": "Hamilton County, IN",
+    "title": "Booking a Hamilton County marriage license meeting",
+    "answer": "Hamilton County takes application meetings by appointment. Fill out the online application first. The clerk lists a joint half-hour visit in Noblesville and a shorter video option to confirm with staff.",
+    "source": "https://www.hamiltoncounty.in.gov/1643/Schedule-a-Marriage-Application-Meeting",
+    "localSources": [
+      "https://www.hamiltoncounty.in.gov/1653/Where-to-Apply",
+      "https://secure.in.gov/courts/services/marriage-license/"
+    ],
+    "sourceLabels": [
+      "Hamilton County · appointment formats and scheduling help",
+      "Hamilton County · residence and interpreter instructions",
+      "Indiana Judicial Branch · statewide appearance instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose the county before the meeting",
+        "If one of you lives in Hamilton County and the other lives in another Indiana county, the clerk says you can use either home county. If you both live outside Indiana, use the county where you’ll marry. Have an interpreter arranged if you need one."
+      ],
+      [
+        "Check what the video meeting covers",
+        "The county offers a roughly 15-minute Teams meeting for both applicants. Indiana’s general instructions still describe appearing in person. Ask the clerk whether your application can be completed by video and how you would receive the license before giving up a day you can both be in Noblesville."
+      ],
+      [
+        "Keep the payment email handy",
+        "For the virtual appointment, Hamilton sends a payment link that day. The office calls for a credit card and adds a convenience fee. Have proof of both birth dates ready. For scheduling problems, email clerkmail@hamiltoncounty.in.gov with “Marriage Application Meeting” in the subject line."
+      ]
+    ],
+    "related": [],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 43,
+      "base": "1a02015547bff498e2fde324f38d7809e2e1a008",
+      "status": "Four Indiana county guides. Compared the statewide appearance rule with Hamilton’s video option and flagged Lake’s older directory for confirmation. Direct sources for Fort Wayne and Bloomington venue details, Hendricks and Marion licensing remain unresolved. Local build and offline smoke tests passed. 457 pages; 371 new guides; 442 sitemap entries No release, indexing or paid activity.",
+      "next": "044 ceremony and tradition guides after inventory review. Then 045 retry official Indiana sources for Bloomington, Fort Wayne, Marion and Hendricks before moving into new Midwest counties. Recheck Lake contact and Hamilton virtual instructions before launch. Retain 039 Missouri and 031 holds, inherited editorial rewrites and 020 exclusions."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-indiana-lake",
+    "city": "Lake County, IN",
+    "title": "A Crown Point trip to the Lake County marriage office",
+    "answer": "Lake County’s directory puts the marriage office on the first floor of the Courts Building at 2293 North Main Street. Call 219-648-6996 to reconfirm counter hours before traveling.",
+    "source": "https://secure.in.gov/courts/services/marriage-license/",
+    "localSources": [
+      "https://legacy.lakecountyin.org/departments/clerk-marriage"
+    ],
+    "sourceLabels": [
+      "Indiana courts · residency and license duration",
+      "Lake County Clerk · Crown Point marriage office directory"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Check which side of the line gets the vows",
+        "If you both live in Illinois and plan to marry in Lake County, Indiana, apply here. If you’re crossing into Indiana for the party after a ceremony in Illinois, an Indiana license won’t cover that ceremony. Choose the county from the actual wedding address before opening the online form."
+      ],
+      [
+        "Ask the deputy to find your application",
+        "Both of you go to the clerk. Tell the deputy if you’ve already entered your information online so they can look up the record. Check that your driver’s licenses or state IDs show the details you’ll need to establish residence, identity and age."
+      ],
+      [
+        "Allow for two different schedules",
+        "The county’s older directory lists a weekday marriage counter from 8:30 to 3:30 but a much shorter midday period for judges. Confirm both and the current payment arrangements by phone. A license can be used the day it’s issued, which helps only if someone can perform the ceremony then."
+      ]
+    ],
+    "related": []
+  },
+  {
+    "kind": "county",
+    "slug": "county-indiana-clark",
+    "city": "Clark County, IN",
+    "title": "A Clark County courthouse wedding in Jeffersonville",
+    "answer": "For the clerk to marry you in Jeffersonville, reserve the ceremony by phone at 812-285-6244. Work the license visit around the office’s noon to one lunch break.",
+    "source": "https://www.in.gov/counties/clarkcountyclerkofcourts/marriage-licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Clark County Clerk · Jeffersonville hours, fees and ceremonies"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Take Room 137 off the lunch-hour list",
+        "The Clark County Judicial Center is at 501 East Court Avenue. The clerk lists weekday application hours from 8:30 to four with that hourlong closure and asks you to leave 30 minutes for the process. If you’re both getting away from work, a shared break at noon won’t do it."
+      ],
+      [
+        "Decide whether Jeffersonville handles the paperwork",
+        "For Indiana residents, at least one of you needs to live in Clark County and document residence. If both of you live across the river in Kentucky, Clark can issue the license for a ceremony here in the county. A Kentucky ceremony calls for a different plan."
+      ],
+      [
+        "Put the document charge in the total",
+        "Clark’s published totals include a $4 document fee. That brings the amount to $29 for county residents or $69 for out-of-state applicants. Even if you type everything online, come together with your documents. A valid state-issued ID with your birth date is one of the listed options."
+      ]
+    ],
+    "related": []
+  },
+  {
+    "kind": "county",
+    "slug": "county-indiana-wabash",
+    "city": "Wabash County, IN",
+    "title": "When to start a Wabash County marriage license online",
+    "answer": "Wabash County gives you 14 days after applying online to finish at the clerk’s office. Check both work schedules before you hit submit.",
+    "source": "https://www.in.gov/counties/wabash/departments/clerk/marriage-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "Wabash County Clerk · online completion deadline and copies"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Pick the afternoon first",
+        "The clerk processes licenses on weekdays from eight until 3:30. Both of you need to appear together. Find one day you can get there comfortably before the cutoff and a second within that same fortnight in case a shift changes. Then start the online form."
+      ],
+      [
+        "Count forward a second time",
+        "Once the license is issued, a different clock starts. You have 60 days to use it and there’s no waiting period. If both of you are coming from outside Indiana, make sure the ceremony itself will take place in Wabash County before arranging that weekday trip."
+      ],
+      [
+        "Keep the certified copy in the count",
+        "Plan for cash or a money order at the counter. The clerk quotes $29 for Indiana residents and $69 for nonresidents, including one certified copy. If you need another later, use Wabash’s request link only for records here. An earlier wedding recorded elsewhere goes back to that county for copies."
+      ]
+    ],
+    "related": []
+  }
+]
