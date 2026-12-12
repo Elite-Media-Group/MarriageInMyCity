@@ -1,0 +1,317 @@
+[
+  {
+    "slug": "county-pennsylvania-berks",
+    "kind": "county",
+    "title": "What goes on the screen and what goes to Reading for a Berks County license?",
+    "answer": "Berks County uses an electronic application and a separate Microsoft Teams appointment. The license can be picked up on the second floor of the Berks County Services Center in Reading. Allow for that stop when making wedding week plans.",
+    "related": [],
+    "sections": [
+      [
+        "Find the second booking link",
+        "Filing in the marriage portal is the first part. Use Virtual Booking for a weekday meeting between 9 and 3:30. If you need an interpreter, arrange for an adult who can translate both ways to join the call. Ask the office about its interpreter requirements before selecting a time."
+      ],
+      [
+        "The paper you might still need",
+        "Have both photo IDs ready, along with Social Security numbers. If an earlier marriage ended, the county asks for a printed decree or death certificate in English. Set aside a Visa or Mastercard for the $65 payment during the meeting."
+      ],
+      [
+        "Put Court Street on the right day",
+        "Berks starts the count at the virtual appointment. The license becomes valid on the third day afterward. Confirm when your document will be ready before sending anyone to 633 Court Street. The county lists pickup hours of 8:30 to 4 on weekdays."
+      ]
+    ],
+    "source": "https://www.berkspa.gov/departments/register-of-wills/marriage-license",
+    "localSources": [
+      "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.013.003.000..HTM"
+    ],
+    "sourceLabels": [
+      "Berks County Register of Wills · virtual visits and pickup",
+      "Pennsylvania General Assembly · section 1303, waiting period"
+    ],
+    "verified": "2026-12-12",
+    "city": "Berks County, PA",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 79,
+      "base": "8ce53fa798892915874790bdb3b63863a5bfef63",
+      "status": "Nine Pennsylvania counties and Erie. Franklin proof variations noted. Montgomery, Northampton and Lackawanna held until current official application instructions can be confirmed. Cumberland concentrates on record pathways and local civil contacts. XML and robots verified. Erie linked to county only since local renderer omits cross-category links. Local build, originality checks and offline smoke tests passed. 780 pages; 694 new guides; 765 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "080 planning. Reconcile 56 existing articles and inherited vendor and venue pages, then produce comparison exercises for entertainment, lodging, paper goods or other open decisions. 081 Florida and Texas county expansion beyond current guides. Retain 079, 078, 076, 074, 072, 071, 069 and earlier holds including 059 and 020 plus inherited review."
+    }
+  },
+  {
+    "slug": "county-pennsylvania-york",
+    "kind": "county",
+    "title": "Can we join a York County license appointment from two different places?",
+    "answer": "Yes. York County allows both applicants to join the same video meeting from separate locations. Each person needs to stay in one place for the call. Driving during the appointment is out.",
+    "related": [],
+    "sections": [
+      [
+        "Two inbox moments to watch for",
+        "You’ll receive confirmation when you submit the electronic application. The actual invitation to the conference comes on the appointment day. Work out where each of you can take a private call and how both will get the meeting details if the messages reach just one inbox."
+      ],
+      [
+        "A break at work can be enough",
+        "The office offers weekday video times between 8:15 and 4 outside county holidays. Check the camera on the computer or phone you’ll have with you. Upload the required documents beforehand. York lists a $70 fee plus the card processor’s charge."
+      ],
+      [
+        "Three pages for the person marrying you",
+        "The waiting period begins after your appointment, so leave at least three days before the ceremony. When the license arrives by email, open it on a larger screen. Check that your officiant gets all three pages and the instructions along with them."
+      ]
+    ],
+    "source": "https://www.yorkcountypa.gov/248/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "York County Clerk of Orphans’ Court · separate video locations and email delivery"
+    ],
+    "verified": "2026-12-12",
+    "city": "York County, PA"
+  },
+  {
+    "slug": "county-pennsylvania-luzerne",
+    "kind": "county",
+    "title": "Wilkes-Barre or Hazleton for a Luzerne County marriage license?",
+    "answer": "Choose Hazleton if you can get to City Hall on Tuesday or Thursday by 2 p.m. with a money order or cashier’s check. Wilkes-Barre takes cash too and gives couples who apply online an extra half hour to arrive.",
+    "related": [],
+    "sections": [
+      [
+        "Find the annex across from the courthouse",
+        "For Wilkes-Barre use 153 North River Street near Jackson Street. Look across from the main courthouse for the annex. Arrive by 3:30 if you need an office computer or by 4 with the application already submitted. Print the email with your six-digit number and barcode."
+      ],
+      [
+        "The smaller window on Church Street",
+        "The Hazleton Annex is at 40 North Church Street. Even though its posted closing time is three, the marriage cutoff comes an hour earlier. Prepare the $50 payment before leaving home. Cash won’t work at this counter."
+      ],
+      [
+        "After the visit",
+        "For an in-person application bring government photo ID and attend together. Keep the Luzerne paperwork even if your ceremony will take place in another Pennsylvania county. The state archives explain that the county offices retain these records. Contact the Register of Wills for a certified copy."
+      ]
+    ],
+    "source": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/vital-records/marriage-records",
+    "localSources": [
+      "https://www.luzernecounty.org/617/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Pennsylvania State Archives · county custody of marriage records",
+      "Luzerne County Register of Wills · Wilkes-Barre and Hazleton counters"
+    ],
+    "verified": "2026-12-12",
+    "city": "Luzerne County, PA"
+  },
+  {
+    "slug": "county-pennsylvania-erie",
+    "kind": "county",
+    "title": "Even an online Erie County marriage license application ends in Room 123",
+    "answer": "Erie County’s online process lets you upload documents and arrange a visit. After acceptance, watch for a scheduling link. You and your partner still have to review and sign the application in person.",
+    "related": [
+      "pennsylvania-erie"
+    ],
+    "sections": [
+      [
+        "Is there a scanner where you’re staying?",
+        "The bureau lists both printer and scanner access for online applicants. It wants the photo ID and any necessary divorce or death records in PDF format. If you’re already in a hotel in Erie, call 814-451-6347 about starting in person instead."
+      ],
+      [
+        "When you need an interpreter",
+        "The county directs people needing interpretation to call for an in-person appointment. Your partner can’t interpret for you. Mention any records in another language when you call. Translations of decrees and death certificates must be certified as accurate."
+      ],
+      [
+        "Put the courthouse stop in the right gap",
+        "The bureau lists weekday appointments from nine to noon and two to 3:30. Find Room 123 at 140 West Sixth Street. For an in-person application bring the completed form, identification, supporting papers and $65, which includes one certified copy."
+      ]
+    ],
+    "source": "https://courts.eriecountypa.gov/index.php/departments/clerk-of-records/marriage-licenses/",
+    "localSources": [
+      "https://courts.eriecountypa.gov/wp-content/uploads/2026/04/InformationObtainingMarriageLicense.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Erie County Courts · Marriage Bureau address and appointment number",
+      "Erie County · online and in-person application instructions"
+    ],
+    "verified": "2026-12-12",
+    "city": "Erie County, PA"
+  },
+  {
+    "slug": "pennsylvania-erie",
+    "kind": "city",
+    "title": "How to choose a Presque Isle wedding site in Erie",
+    "answer": "Ask Presque Isle State Park about the Beach 7 accessible deck, Rotary Pavilion or Perry Monument by name. Pennsylvania lists each for weddings of up to 100 people. All state park weddings need advance approval.",
+    "related": [],
+    "sections": [
+      [
+        "What does 100 look like on the deck?",
+        "Call 814-833-7424 to discuss the particular arrangement. Describe the number of chairs, any mobility devices and where the couple and officiant will stand. Ask the park to show you an approach to Beach 7 that works for everyone before deciding between the deck and a pavilion."
+      ],
+      [
+        "Drive the loop before the rehearsal",
+        "PA 832 north gets you to the park. The road inside forms a loop of about thirteen miles. Time the trip to your actual meeting place. A guest who reaches the entrance as the vows begin still has some driving to do."
+      ],
+      [
+        "Separate the permission from the picnic",
+        "The state lists rental charges for pavilions separately from wedding administration fees. Ask what your approval includes and when your chosen area closes for the season. Give the caterer the confirmed pavilion name and access time before choosing a meal hour."
+      ]
+    ],
+    "source": "https://www.pa.gov/agencies/dcnr/recreation/what-to-do/weddings-in-parks",
+    "localSources": [
+      "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park"
+    ],
+    "sourceLabels": [
+      "Pennsylvania State Parks · wedding approval and Presque Isle sites",
+      "Presque Isle State Park · access, directions and park office"
+    ],
+    "verified": "2026-12-12",
+    "city": "Erie, PA"
+  },
+  {
+    "slug": "county-pennsylvania-cumberland",
+    "kind": "county",
+    "title": "Three different marriage requests at Cumberland County’s Carlisle office",
+    "answer": "The clerk at 1 Courthouse Square, Suite 102, handles new marriage licenses and certified copies. For a civil wedding, Cumberland County directs couples to ask a local borough or magisterial district office about the person who will perform it.",
+    "related": [],
+    "sections": [
+      [
+        "If the wedding is still ahead",
+        "Choose the marriage license link on the Clerk of Orphans’ Court page. Call 717-240-6345 about completing the application and when you can pick it up. The Carlisle office lists weekday hours of 8 to 4:30. Pennsylvania’s ordinary wait runs to the third day after applying."
+      ],
+      [
+        "If you have the license and need a date",
+        "Use the county’s marriage information sheet to locate the borough or magisterial district you have in mind. Ask whether the mayor or district judge conducts weddings there and which building guests should use. Keep the Carlisle clerk’s number for the paperwork."
+      ],
+      [
+        "If the wedding happened years ago",
+        "Use the certified copy link for proof of a recorded marriage. Cumberland’s holdings go back to 1885. Its online records begin in 1988, so call before driving to Carlisle to check an older entry for an anniversary surprise."
+      ]
+    ],
+    "source": "https://www.cumberlandcountypa.gov/4144/Clerk-of-Orphans-Court",
+    "localSources": [
+      "https://www.cumberlandcountypa.gov/DocumentCenter/View/46937",
+      "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/23/00.013.003.000..HTM"
+    ],
+    "sourceLabels": [
+      "Cumberland County · applications, certified copies and records in Carlisle",
+      "Cumberland County · local civil ceremony contacts",
+      "Pennsylvania General Assembly · section 1303, waiting period"
+    ],
+    "verified": "2026-12-12",
+    "city": "Cumberland County, PA"
+  },
+  {
+    "slug": "county-pennsylvania-centre",
+    "kind": "county",
+    "title": "Booking a civil ceremony in State College or Bellefonte with a Centre County license",
+    "answer": "Centre County lists separate offices for civil ceremony appointments in State College, Bellefonte and Philipsburg. Call the one you want directly. The license application still involves an in-person visit to the Clerk of Orphans’ Court.",
+    "related": [],
+    "sections": [
+      [
+        "Which part of State College?",
+        "The county directory includes offices on South Pugh Street and West College Avenue. If your family is gathering downtown, ask where the judge actually performs the ceremony before arranging a ride. In Bellefonte the directory includes a Benner Pike office. Give relatives the confirmed address rather than a judge’s name alone."
+      ],
+      [
+        "Keep the visit to the clerk on the calendar",
+        "Both applicants appear with current government identification. Bring the $60 application fee. Centre accepts checks and money orders as well as cash and cards. A previous divorce means bringing a decree copy. For a late spouse the guidelines ask for the date of death."
+      ],
+      [
+        "Fit the two dates together",
+        "Allow for the county’s usual three-day wait after applying. If a civil appointment changes, check the replacement date against the 60 days that follow issuance before you move lunch and ask your family to travel again."
+      ]
+    ],
+    "source": "https://centrecountypa.gov/398/Marriage-License-Guidelines",
+    "localSources": [
+      "https://centrecountypa.gov/400/Officiants-for-Civil-Ceremonies"
+    ],
+    "sourceLabels": [
+      "Centre County · marriage application guidelines",
+      "Centre County · offices taking civil ceremony appointments"
+    ],
+    "verified": "2026-12-12",
+    "city": "Centre County, PA"
+  },
+  {
+    "slug": "county-pennsylvania-butler",
+    "kind": "county",
+    "title": "The Butler County license choice that changes who signs at your wedding",
+    "answer": "Butler County offers a traditional license for a ceremony with an officiant and a self-uniting license that needs two witness signatures. Decide which arrangement you want before opening the county’s filing system.",
+    "related": [],
+    "sections": [
+      [
+        "When a friend is guiding the gathering",
+        "Tell your friend whether you’re asking them to welcome guests and read something or to act as the officiant. The Butler clerk says it doesn’t determine who can solemnize a marriage. For a self-uniting ceremony ask two people ahead of time to stay for the paperwork."
+      ],
+      [
+        "One family question that can catch you out",
+        "The Butler checklist includes parents’ occupations as well as their birthplaces and current cities. If someone has retired or changed careers, ask the bureau how to enter that information. Check whether you live in a city, borough or township before answering the residence question."
+      ],
+      [
+        "What happens after the guest login",
+        "County Fusion lets you start as a guest and select the marriage filing option. Both of you still visit the bureau to complete the application. Its weekday hours run from 8:30 to 4 and the three-day wait begins with that appearance."
+      ]
+    ],
+    "source": "https://www.butlercountypa.gov/332/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Butler County Marriage Bureau · license choices and County Fusion filing"
+    ],
+    "verified": "2026-12-12",
+    "city": "Butler County, PA"
+  },
+  {
+    "slug": "county-pennsylvania-westmoreland",
+    "kind": "county",
+    "title": "Planning a Westmoreland County license visit after a recent divorce",
+    "answer": "Westmoreland County asks for a certified copy of the most recent divorce decree and says it must have been in effect for 30 days before you apply. Check that date before arranging time off for the register’s office.",
+    "related": [],
+    "sections": [
+      [
+        "Start where the divorce was granted",
+        "The county points you back to the jurisdiction that granted the divorce for a certified decree. If the paper you have is an ordinary copy, ask that office about ordering the right version. Confirm the effective date with the register if your paperwork shows several dates."
+      ],
+      [
+        "Line up the next two windows",
+        "Apply within 60 days of your planned wedding. Both people appear at the Register of Wills with their documents. Westmoreland lists $70 payable by cash or credit card. Its three-day waiting period runs from the visit, so reaching the decree milestone alone won’t put a license in your hands that day."
+      ],
+      [
+        "Give the officiant the issuing office",
+        "For a ceremony led by an officiant, Westmoreland directs that person to file the return with the issuing marriage department within ten days. Make sure they have the Westmoreland details if you marry in another Pennsylvania county."
+      ]
+    ],
+    "source": "https://www.westmorelandcountypa.gov/338/Marriage-License",
+    "localSources": [
+      "https://www.westmorelandcountypa.gov/1575/Marriage-License-Requirements"
+    ],
+    "sourceLabels": [
+      "Westmoreland County · application visit, payment and dates",
+      "Westmoreland County · prior marriages and officiant return"
+    ],
+    "verified": "2026-12-12",
+    "city": "Westmoreland County, PA"
+  },
+  {
+    "slug": "county-pennsylvania-franklin",
+    "kind": "county",
+    "title": "What to bring to 14 North Main for a Franklin County wedding license",
+    "answer": "Franklin County asks couples to reach the Clerk of Courts in Chambersburg by 4 p.m. on weekdays. If you started online, bring the application number. Plan for both of you to complete the visit together.",
+    "related": [],
+    "sections": [
+      [
+        "Keep the card with your identification",
+        "The printed checklist calls for a Social Security card. The clerk’s web instructions also mention a tax form as proof. Bring the card if you have it along with photo identification showing age. If you’re relying on a tax form, check with the clerk at 717-261-3805 before traveling."
+      ],
+      [
+        "If the names on your papers differ",
+        "The Chambersburg office asks for proof when someone has gone back to a prior name. Bring the most recent divorce decree or death certificate if applicable. For a decree from abroad the county calls for an English translation. Set aside $60 for filing and allow for a surcharge if you pay by credit card."
+      ],
+      [
+        "Where to find the record afterward",
+        "Franklin retains records for couples who applied here, including those who married elsewhere in Pennsylvania. The clerk lists certified duplicates at $10 each. Tell the office upfront if a copy is intended for an apostille so staff can arrange the appropriate signature."
+      ]
+    ],
+    "source": "https://www.franklincountypa.gov/clerk-of-orphans-court/",
+    "localSources": [
+      "https://www.franklincountypa.gov/wp-content/uploads/2024/12/Marriage-License-Requirements-2025.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Franklin County Clerk of Orphans’ Court · current license and copy instructions",
+      "Franklin County · Chambersburg application checklist"
+    ],
+    "verified": "2026-12-12",
+    "city": "Franklin County, PA"
+  }
+]
