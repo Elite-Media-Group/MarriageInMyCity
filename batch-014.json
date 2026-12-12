@@ -1,0 +1,512 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-washington",
+    "city": "Washington",
+    "title": "When can you use a Washington marriage license?",
+    "answer": "Washington requires a three-day wait. Complete the application and payment with the county, then check the first and last dates on the license before committing to a ceremony.",
+    "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?Cite=26.04.070",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.090",
+      "https://kingcounty.gov/depts/records-licensing/recorders-office/marriage-licensing.aspx",
+      "https://www.piercecountywa.gov/356/Marriage-Licensing",
+      "https://sanjuancountywa.gov/176/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "RCW 26.04.180 · timing of license use",
+      "RCW 26.04.070 · witnesses and declaration",
+      "RCW 26.04.090 · return to issuing county",
+      "King County Recorder · application and payment",
+      "Pierce County Auditor · marriage licensing",
+      "San Juan County Auditor · use around Washington"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Why the date you started online can mislead you",
+        "The state statute counts three days after application. King County explains that its online submission still needs payment and final processing. Pierce County also ties the wait to purchase. If you entered your details on Monday and finished at the counter on Thursday, don’t plan a Friday wedding based on Monday’s form."
+      ],
+      [
+        "If you’re close to the expiration date",
+        "RCW 26.04.180 says the marriage must take place within 60 days of issuance. Some county summaries describe 60 days after the wait. Don’t add three extra days yourself. Ask the issuing office to confirm your exact ceremony date in writing if the dates look tight."
+      ],
+      [
+        "What has to happen at the ceremony?",
+        "You each declare that you take the other as your spouse in front of the person officiating and at least two witnesses. Ask the person performing the wedding about any additional court or venue instructions for your witnesses."
+      ],
+      [
+        "A different county for the vows",
+        "You can use a Washington license across the state. The person officiating has 30 days after the wedding to deliver the required certificates to the county that issued the license. Put that county’s return information with the papers, especially if you’re getting married on an island or over the mountains."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 14,
+      "base": "14631151d5c7e78eca2e6d4c3e8e7e0c636a99bd",
+      "status": "Washington added one state, seven counties, five cities and one destination. Flagged differences between local summaries and statutory validity, Clark scheduling pages and Olympic permit instructions. Confirm those items again before public release. Local build and offline smoke tests passed. 230 pages; 144 new guides; 215 sitemap entries No release, indexing or paid activity.",
+      "next": "015 ceremony traditions, then fill missing state guides in sourced groups starting with South Carolina, Tennessee, Alabama, Mississippi, Louisiana, Kentucky and Arkansas. See build output for other states. Expand original county and municipal coverage after broad state coverage."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-washington-king",
+    "city": "King County, WA",
+    "title": "Finishing a King County marriage application in Pioneer Square or by mail",
+    "answer": "If you start online, save your transaction number and plan to visit the recorder together. King County starts the waiting period when you finish payment at the office.",
+    "source": "https://kingcounty.gov/depts/records-licensing/recorders-office/marriage-licensing.aspx",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "King County Recorder · application and payment",
+      "RCW 26.04.180 · timing of license use"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put the suite number on your calendar",
+        "Head to the second floor at 201 S. Jackson St., Suite 204, in Seattle’s Pioneer Square neighborhood. The posted hours are 8:30 a.m. to 4:30 p.m. weekdays except county holidays. For a paper application completed ahead of a visit, leave the signatures for the counter."
+      ],
+      [
+        "If your work schedules never line up",
+        "The county also describes a mail route. Fill out the paper form, sign in front of a notary and check for the notary’s seal. Use the county’s mailing instructions and include the $169 payment to King County Recorder by check, money order or cashier’s check."
+      ],
+      [
+        "When the fee and the date meet",
+        "The same $169 fee at the office can be paid by cash, card, check or money order. Before leaving, read the use dates. The county describes validity after the waiting period while the state statute counts the 60-day limit from issuance. Confirm with the recorder if your plans fall near the end."
+      ],
+      [
+        "Separate the two conversations",
+        "If you want a judge to marry you, use the ceremony directory as well. Write down which person has your license payment and which person has confirmed the wedding time. It’s possible to finish one without booking the other."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "washington-seattle",
+    "city": "Seattle, WA",
+    "title": "Getting married in Seattle with a King County District Court judge",
+    "answer": "Contact a judge on the District Court wedding list directly to arrange a Seattle ceremony. Appointments fall outside the court’s regular weekday hours, with weekend and holiday possibilities.",
+    "source": "https://kingcounty.gov/courts/district-court/weddings.aspx",
+    "localSources": [
+      "https://kingcounty.gov/depts/records-licensing/recorders-office/marriage-licensing.aspx"
+    ],
+    "sourceLabels": [
+      "King County District Court · judges who perform weddings",
+      "King County Recorder · application and payment"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Think about the trip home before picking a time",
+        "On weekdays the judges may marry couples before 8:30 a.m. or after 4:30 p.m. If a witness is coming into Seattle on a ferry or heading home to collect a child, ask which end of the day is easier before you call."
+      ],
+      [
+        "Leave a voicemail the judge can act on",
+        "Give your name, a callback number and a couple of possible times. Ask whether the judge can meet you in Seattle at the location you have in mind. Each judge sets the ceremony fee and payment method. Get those details along with the exact meeting place."
+      ],
+      [
+        "A license errand in Pioneer Square",
+        "If you’re using the King County recorder, the Jackson Street counter handles the license during business hours. Complete that step early enough to clear the wait and check your license dates. The recorder’s office address is a poor substitute for the meeting point you’ve agreed with the judge."
+      ],
+      [
+        "Bring the whole envelope",
+        "District Court asks for the full packet and two witnesses age 18 or older to sign. Give both witnesses the judge’s confirmed time. If it’s an early morning, agree on where you’ll meet for coffee afterward so there’s no rush to get to work."
+      ]
+    ],
+    "related": [
+      "county-washington-king"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-washington-pierce",
+    "city": "Pierce County, WA",
+    "title": "How to buy a Pierce County marriage license in Tacoma or by mail",
+    "answer": "Pierce County issues the license at your in-person purchase appointment. The three-day wait still applies. For mail applications both people need to sign in front of a notary.",
+    "source": "https://www.piercecountywa.gov/356/Marriage-Licensing",
+    "localSources": [
+      "https://www.piercecountywa.gov/2240/Marriage-License-Fees",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Pierce County Auditor · marriage licensing",
+      "Pierce County · marriage license and copy fees",
+      "RCW 26.04.180 · timing of license use"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When both of you can get to the office",
+        "Complete the online application and book a time. There’s no need to bring a printout for an in-person submission. Go together with government photo identification and payment. Pierce County lists the license at $172 and a certified copy separately at $3."
+      ],
+      [
+        "When mailing is easier",
+        "Print the application after completing it online. Hold off on both signatures until you’re with the notary. Mail the notarized form with a check or money order to Pierce County Auditor, Attn. Marriage License, 2401 S. 35th St., Room 200, Tacoma, WA 98409."
+      ],
+      [
+        "Moving before the ceremony?",
+        "The packet goes to the residence on your application by default. If your keys change hands while it’s in the mail, tell the office where you want it sent and get confirmation. A friend checking the old mailbox may have no way to retrieve it for you."
+      ],
+      [
+        "Read the dates before the rehearsal",
+        "Pierce County says the three-day wait can’t be waived and the license expires 60 days from issuance. Keep the original certificate together with the packet for the signing. Spare copies are handy for planning, but the original is the one you want in the room."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "washington-tacoma",
+    "city": "Tacoma, WA",
+    "title": "Booking a Tacoma wedding with a Pierce County District Court judge",
+    "answer": "Pick a judge from Pierce County’s wedding directory and contact that judge directly for a time and fee. The auditor handles the license in a separate appointment.",
+    "source": "https://www.piercecountywa.gov/858/Marriage-Ceremony-Providers",
+    "localSources": [
+      "https://www.piercecountywa.gov/356/Marriage-Licensing"
+    ],
+    "sourceLabels": [
+      "Pierce County District Court · wedding providers",
+      "Pierce County Auditor · marriage licensing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make the call with two options",
+        "Have a first choice and a backup date when you call. Give the judge the Tacoma location you have in mind and ask where they perform ceremonies. If you’ve already bought the license, read the dates off it. Ask how early to arrive and what forms of payment the judge accepts."
+      ],
+      [
+        "Who needs to come?",
+        "Pierce County’s instructions for these weddings call for two witnesses over 18. Choose people who can stay through signing and get to the meeting point on their own if you’re running late. For a couple coming from out of town, settle that question before reserving a room for dinner."
+      ],
+      [
+        "Don’t use the auditor’s address for the invitation",
+        "The South 35th Street address in the county’s license instructions is where the mail application goes. Ask the judge for the ceremony location and confirm it in writing. Send that address and entrance instructions to the witnesses."
+      ],
+      [
+        "If the wedding is next week",
+        "Call the auditor at 253-798-7435 with license questions. The judge’s page directs couples to wait three days after the license is issued. If the date is too soon, call the judge back while you still have a choice of other times."
+      ]
+    ],
+    "related": [
+      "county-washington-pierce"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-washington-snohomish",
+    "city": "Snohomish County, WA",
+    "title": "A Snohomish County marriage license when one person works in Everett",
+    "answer": "Snohomish County lets one applicant come in if the other has already signed the application before a notary. Ask Recording which printed form to bring before arranging the notarization.",
+    "source": "https://snohomishcountywa.gov/5841/Marriage-Licenses",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Snohomish County Recording · pickup and mail timing",
+      "RCW 26.04.180 · timing of license use"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "For the quickest pickup",
+        "Submit the online form, then go to Recording in the county Customer Service Center in Everett. There’s no appointment requirement. Ordinarily both people attend to sign and pay. The county lists $170 and accepts cash, card, check or money order."
+      ],
+      [
+        "For two people who can’t get there",
+        "The clerk estimates roughly two weeks to process mailed applications and recommends sending the completed paperwork and payment at least three weeks before the wedding. That’s a useful distinction if you’re looking at the calendar with only a couple of Fridays left."
+      ],
+      [
+        "Check the dates when the packet arrives",
+        "The county ties the three-day wait to purchase and lists expiration 60 days after issue. Don’t plan around the day you dropped an envelope at the post office. Ask Recording to confirm the first usable day if the wedding is coming up fast."
+      ],
+      [
+        "Put the certificate where you’ll find it",
+        "The office supplies a license, a Certificate of Marriage and information. Use one folder for all three. If someone else is delivering it to the officiant, have them check for the certificate as well as the license before they leave."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-washington-kitsap",
+    "city": "Kitsap County, WA",
+    "title": "Getting a Kitsap County marriage license without a second trip to Port Orchard",
+    "answer": "Start online and visit Port Orchard together if you want to leave with the license that day. A mail application needs the online number, a notarized affidavit and a check.",
+    "source": "https://kitsap.gov/auditor/Pages/kitsap-county-marriage-license.aspx",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Kitsap County Auditor · license, mail checklist and witnesses",
+      "RCW 26.04.180 · timing of license use"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Save the number before closing the page",
+        "Look for the OM number from the online application. Write it somewhere both of you can find. If you choose mail, include that number, your phone number, the return address and a $172 check payable to Kitsap County Auditor. Wait to sign the affidavit until you’re with the notary."
+      ],
+      [
+        "What the mailing timeline means",
+        "The county says it issues licenses within three days of receiving a complete notarized application and payment. That processing time is only part of the trip. Think about postage in both directions and check the license dates before you plan a ceremony around a ferry reservation."
+      ],
+      [
+        "For a trip to the counter",
+        "Bring the $172 fee. Cash, checks and cards are accepted, with a $2 charge for cards. Allow for the three-day wait after getting your license. Picking it up in person gives you the paperwork sooner than the mail route might."
+      ],
+      [
+        "When to ask the witnesses to come",
+        "Save their trip for the ceremony. The county says you don’t need the witnesses at the application. If you’d like a Kitsap judge to officiate, call 360-337-7033 or use the linked request form."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-washington-clark",
+    "city": "Clark County, WA",
+    "title": "Clark County marriage paperwork when only one of you can get downtown",
+    "answer": "Clark County gives couples who can’t finish the application together a notarized paper option. You can return it by mail or use the first-floor lobby drop box at the Public Service Center.",
+    "source": "https://clark.wa.gov/auditor/marriage-license",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180",
+      "https://clark.wa.gov/district-court/courthouse-wedding-ceremonies"
+    ],
+    "sourceLabels": [
+      "Clark County Auditor · application and payment",
+      "RCW 26.04.180 · license dates",
+      "Clark County District Court · courthouse weddings"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If you already typed everything online",
+        "Go back to the auditor’s instructions for applicants who can’t both come in. Download the paper form and follow the directions for signatures and the notary seal. Ask the office to confirm how the paper submission relates to your online one before paying."
+      ],
+      [
+        "Choose a payment method for the route",
+        "Clark County’s office lists $172 for the license. It accepts cash, card with a convenience charge, cashier’s check or money order. Personal checks aren’t accepted. Confirm the right form of payment for mail or drop-off, especially if you were planning to pay by card."
+      ],
+      [
+        "Post it to the license department",
+        "The mailing address is Clark County Auditor, Marriage License Department, P.O. Box 5000, Vancouver, WA 98666-5000. Check when the completed application and payment will be processed. The postmark won’t tell you when you can marry."
+      ],
+      [
+        "Hold onto the dates",
+        "Clark County describes a three-day wait and 60 days afterward, while the statute gives a 60-day deadline from issuance. If your wedding is near the end, confirm it directly with the auditor. The District Court schedules ceremonies only within your valid dates."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "washington-vancouver",
+    "city": "Vancouver, WA",
+    "title": "A Vancouver courthouse wedding at Clark County District Court",
+    "answer": "Plan to reach 210 E. 13th St. by 4:15 p.m. for the weekday wedding session. Clark County District Court begins ceremonies at 4:30 and the judge decides the order.",
+    "source": "https://clark.wa.gov/district-court/courthouse-wedding-ceremonies",
+    "localSources": [
+      "https://clark.wa.gov/auditor/marriage-license"
+    ],
+    "sourceLabels": [
+      "Clark County District Court · courthouse weddings",
+      "Clark County Auditor · application and payment"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Book with your license in hand",
+        "The auditor mentions asking about same-day availability, while the court’s own instructions require an appointment at least a day ahead. Use the court’s earlier deadline and confirm a time within the valid dates on your Washington license. Keep federal holidays out of the shortlist."
+      ],
+      [
+        "Invite two witnesses directly",
+        "The court won’t supply them. Ask both people to meet you before check-in and stay until the papers are signed. There’s a ten-guest limit. If you hope to fill every spot, ask how the court counts witnesses and children before you make invitations."
+      ],
+      [
+        "Bring the right envelope",
+        "The ceremony costs $100 in cash, due when you marry. That’s separate from what you paid for the license. Keep the money and your valid Washington license together. If you’re driving up from Oregon, double-check that the packet came from a Washington county."
+      ],
+      [
+        "Give your dinner reservation a little room",
+        "Even if everyone is on time, another couple might go first. Let the person meeting you at the restaurant know you’ll send a text as you leave, so they can manage the table while you take a photo outside."
+      ]
+    ],
+    "related": [
+      "county-washington-clark"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-washington-spokane",
+    "city": "Spokane County, WA",
+    "title": "Two forms, one envelope for a Spokane County marriage license",
+    "answer": "For a Spokane County application by mail, each partner fills in a separate form and signs before a notary. The two forms travel together with a single payment.",
+    "source": "https://www.spokanecounty.gov/323/Marriage-Information",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Spokane County Auditor · license and mail instructions",
+      "RCW 26.04.180 · license dates"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Find a computer before you start",
+        "The auditor says the fillable file works on a desktop computer rather than a phone. Type the information before printing. Leave the signature and notary fields blank. If you’re apart, choose who will collect both completed forms and send the packet."
+      ],
+      [
+        "How the county gets to $162",
+        "Spokane lists a $159 application and a $3 certified copy. For standard mail applications, send one check, cashier’s check or money order to Spokane County Auditor following the posted instructions. Check the military payment note if it applies. The office won’t take payment by phone."
+      ],
+      [
+        "For a weekday visit",
+        "The Recording and Marriage License office lists 8:30 a.m. to 4 p.m. Monday through Friday and asks you to arrive at least half an hour before closing. Aim for 3:30 at the latest. Allow extra time if you have a question about the paperwork."
+      ],
+      [
+        "Confirm the day you plan to marry",
+        "The local page describes the outer limit as 63 days from application. The state statute gives 60 days from issuance. Ask the county at 509-477-2271 to confirm the date on your license before counting on those final days."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "washington-spokane",
+    "city": "Spokane, WA",
+    "title": "A Spokane Municipal Court wedding with photos before check-in",
+    "answer": "Spokane Municipal Court lists 4:45 p.m. weekday check-in for its 5 p.m. ceremonies. You can take courthouse photos in the half hour before check-in and during the ceremony.",
+    "source": "https://www.spokanecounty.gov/323/Marriage-Information",
+    "localSources": [
+      "https://my.spokanecity.org/courts/municipal-court/marriage-ceremonies/",
+      "https://my.spokanecity.org/courts/municipal-court/marriage-ceremonies/faqs/"
+    ],
+    "sourceLabels": [
+      "Spokane County Auditor · license and mail instructions",
+      "Spokane Municipal Court · ceremony requests",
+      "Spokane Municipal Court · check-in and photos"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start the request at eight weeks",
+        "The court won’t take a request earlier than eight weeks ahead. Submit it through the ceremony page. Look for an email with confirmation instructions in one or two business days. A request alone leaves the date unsettled, so hold off on promising a particular time to family."
+      ],
+      [
+        "Plan the photographer’s arrival first",
+        "For the posted check-in, the courthouse photo window starts at 4:15. Choose a short list. A picture with both witnesses and one of each partner with family might matter more to you than a long sequence on the steps. The court doesn’t allow time there afterward."
+      ],
+      [
+        "Have the paperwork ready before photo time",
+        "The municipal court sends couples to the county for licensing. Assign one person to keep the whole packet while you’re having pictures taken. You don’t want someone walking back to the car for it just as your names are called."
+      ],
+      [
+        "What about a Saturday?",
+        "The courthouse closes for weekends and holidays. The court says judicial officers may be available elsewhere at flexible times. Ask about a specific address, travel and the fee before you commit to renting a room."
+      ]
+    ],
+    "related": [
+      "county-washington-spokane"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-washington-san-juan",
+    "city": "San Juan County, WA",
+    "title": "A San Juan County marriage license before your island weekend",
+    "answer": "San Juan County has no residency requirement. The auditor lists a $162 license fee with one certified copy included. Decide how you’ll apply before you build a ferry trip around the office.",
+    "source": "https://sanjuancountywa.gov/176/Marriage-Licenses",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.090"
+    ],
+    "sourceLabels": [
+      "San Juan County Auditor · application, addresses and copies",
+      "RCW 26.04.180 · license dates",
+      "RCW 26.04.090 · return to issuing county"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Ask what you can finish ahead of time",
+        "The auditor links an online application and can provide the form by phone, email or mail. Call 360-378-2161 with your travel dates. Ask exactly what still needs to happen after you fill out the form, including how to handle ID, payment and receipt of the packet."
+      ],
+      [
+        "Which Friday Harbor address?",
+        "The office is on the first floor at 350 Court St. The mailing address is P.O. Box 638, Friday Harbor, WA 98250. Put the street address on your map and the post office box on anything the auditor directs you to mail."
+      ],
+      [
+        "If a sailing changes",
+        "The three-day waiting period can’t be waived. Leave more time than a single ferry connection to collect your paperwork. A San Juan County license works elsewhere in Washington as well. Check the date and any venue change with your officiant before moving the ceremony."
+      ],
+      [
+        "When everyone heads home",
+        "The person performing the marriage has 30 days to return the required paperwork to the issuing county. Confirm the mailing address for your certified copy and keep the auditor’s contact information handy in case you need another one."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "washington-olympia",
+    "city": "Olympia, WA",
+    "title": "Booking a wedding in Olympia at Thurston County Superior Court",
+    "answer": "To arrange a Superior Court wedding, bring the auditor’s packet and exact cash to Court Administration in person. The office is in Building 2 at 2000 Lakeridge Drive SW.",
+    "source": "https://www.thurstoncountywa.gov/departments/superior-court/court-services/marriages",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?Cite=26.04.070"
+    ],
+    "sourceLabels": [
+      "Thurston County Superior Court · marriage appointments and gratuities",
+      "RCW 26.04.070 · witnesses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the county auditor",
+        "Get your Washington license packet before you make the scheduling trip. Keep the certificates inside. The court wants everything when you book. Scheduling hours are 9 a.m. to noon and 1 to 4 p.m. on weekdays outside county holidays."
+      ],
+      [
+        "What to put in the cash envelope",
+        "The court lists an $80 gratuity for a weekday courthouse ceremony at 5 p.m. Its weekend courthouse amount is $180, with separate rates for holidays and travel. Confirm the total before going to Building 2, since the court wants exact cash at booking."
+      ],
+      [
+        "When you need witnesses",
+        "The court asks couples to have two witnesses over 18. If you need the court to arrange them, request and pay for them when you schedule. For a regular weekday courthouse wedding the posted amount is $20 per witness. With two supplied witnesses, that brings the weekday courthouse total to $120 before the license."
+      ],
+      [
+        "If you prefer an outdoor ceremony",
+        "Ask the judge about a specific Olympia location and a place to move indoors if needed. Call Court Administration at 360-754-4108 before making the trip so you know what to bring."
+      ]
+    ]
+  },
+  {
+    "kind": "travel",
+    "slug": "olympic-national-park-wedding",
+    "title": "Choosing a wedding trail or overlook in Olympic National Park",
+    "answer": "Count everyone who will be there before choosing a site. Olympic limits wedding groups in designated wilderness to twelve people, including the couple and the people documenting the day.",
+    "sections": [
+      [
+        "The sixth person changes the question",
+        "Two partners, two witnesses and an officiant make five. A photographer makes six. The park’s group-size instructions call for an application above five people and describe an exception for five or fewer. Its introduction says all weddings need permits. Ask the permit office to confirm your exact plan in writing, even for a party of five."
+      ],
+      [
+        "When a trail rules someone out",
+        "Most trails fall under the wilderness limit. Larger parties should ask about front-country options such as roadside overlooks and beaches. Tell the coordinator how far guests can walk, which surfaces work and whether you need step-free access. At Hurricane Ridge snow can linger into June."
+      ],
+      [
+        "Leave the picnic for another stop",
+        "The park gives a two-hour ceremony window including photography in the same area. Wedding permits exclude an on-site reception and setups with food, tables or chairs. If a guest needs seating, speak with park staff about accommodations before settling on a site."
+      ],
+      [
+        "Send a specific request",
+        "Write to olym_permits@nps.gov with a named viewpoint, the total number of people and a backup location. The permit goes to the couple. Share the final conditions with your photographer and officiant before leaving home."
+      ]
+    ],
+    "related": [
+      "state-washington",
+      "county-washington-kitsap"
+    ],
+    "source": "https://www.nps.gov/olym/planyourvisit/special-use-permits-commercial-permits-overnight-reservations.htm",
+    "sourceLabels": [
+      "National Park Service · Olympic wedding group sizes, access and permits"
+    ],
+    "verified": "2026-12-12"
+  }
+]
