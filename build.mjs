@@ -20,6 +20,12 @@ const guide=html['guides.html']
 const shell=guide.slice(guide.indexOf('<body'),guide.indexOf('<main'))
 const end=guide.slice(guide.indexOf('<footer'))
 const url=p=>root+(p==='index.html'?'':p.replace(/\.html$/,''))
+const states='Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|District of Columbia|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming'.split('|')
+const jurisdictions=states.map(name=>name.toLowerCase().replaceAll(' ','-')).sort((a,b)=>b.length-a.length)
+function jurisdiction(slug){
+ const key=slug.replace(/^(state|county)-/,'')
+ return jurisdictions.find(s=>key===s||key.startsWith(s+'-'))
+}
 const titles=new Set(),descs=new Set()
 for(const a of articles){
  const {slug,title,answer,sections,city,source,verified,kind}=a
@@ -27,7 +33,7 @@ for(const a of articles){
  assert(/^[a-z0-9-]+$/.test(slug)&&!html[p]&&!titles.has(title)&&!descs.has(answer),slug)
  titles.add(title);descs.add(answer)
  assert(sections.length>=3&&sections.map(s=>s[1]).join(' ').split(/\s+/).length>=115,slug)
- if(['state','county','city'].includes(kind))assert(city&&/^https:\/\/[^/]+\.gov\//.test(source)&&/^\d{4}-\d\d-\d\d$/.test(verified),slug)
+ if(['state','county','city'].includes(kind))assert(city&&/^https:\/\/(?:[^/]+\.gov|www\.arlingtonva\.us)\//.test(source)&&/^\d{4}-\d\d-\d\d$/.test(verified),slug)
  const hub=city?'states.html':'guides.html', label=city?'Local guides':'Guides'
  const schema={'@context':'https://schema.org','@graph':[
  {'@type':'Article',headline:title,description:answer,url:url(p),...(source?{citation:source}:{})},
@@ -35,12 +41,21 @@ for(const a of articles){
  html[p]='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' | Marriage In My City</title><meta name="description" content="'+esc(answer)+'"><link rel="canonical" href="'+url(p)+'"><meta property="og:type" content="article"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(answer)+'"><meta property="og:url" content="'+url(p)+'"><meta property="og:image" content="'+root+'assets/logo.png"><link rel="stylesheet" href="assets/site.css"><script type="application/ld+json">'+JSON.stringify(schema).replaceAll('<','\\u003c')+'</script></head>'+shell+'<main id="main"><article class="container m-panel"><nav aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="'+hub+'">'+label+'</a> / '+esc(title)+'</nav><h1>'+esc(title)+'</h1><p class="notice">'+esc(answer)+'</p>'+sections.map(([h,b])=>'<h2>'+esc(h)+'</h2><p>'+esc(b)+'</p>').join('')+(source?'<p><a href="'+esc(source)+'">Official guidance for '+esc(city)+'</a> · Verified '+verified+'. Recheck before booking.</p>':'')+'<p><a href="my-bridal-blueprint.html">Open your Bridal Blueprint</a></p></article>'+(city?search(city):'')+'</main>'+end
 }
 function append(p,s){html[p]=html[p].replace('</main>',s+'</main>')}
+for(const p of Object.keys(html)){
+ const state=jurisdiction(p.slice(0,-5))
+ if(!state)continue
+ const parent='state-'+state+'.html'
+ assert(html[parent],p)
+ const related=Object.keys(html).filter(q=>q!==p&&jurisdiction(q.slice(0,-5))===state&&(p===parent||q===parent||q.startsWith('county-')))
+ if(related.length)append(p,'<section class="container m-panel"><h2>Plan nearby</h2><ul>'+related.map(q=>'<li><a href="'+q+'">'+esc(html[q].match(/<title>([^|<]+)/)?.[1]||q)+'</a></li>').join('')+'</ul></section>')
+}
+console.log('Missing states:',jurisdictions.filter(s=>!html['state-'+s+'.html']).join(', '))
 for(const [hub,geo] of [['states.html',true],['guides.html',false]]){
  const group=articles.filter(a=>!!a.city===geo)
  if(group.length)append(hub,'<section class="container m-panel"><h2>'+(geo?'More places to marry':'Planning together')+'</h2><ul>'+group.map(a=>'<li><a href="'+a.slug+'.html">'+esc(a.title)+'</a></li>').join('')+'</ul></section>')
 }
 for(const [p,s] of Object.entries(html)){
- if(p==='vendors.html'||p==='venues.html'||/^(state|new-york|pennsylvania|california|florida|texas)-/.test(p)){
+ if(!articles.some(a=>p===a.slug+'.html')&&(p==='vendors.html'||p==='venues.html'||/^(state|new-york|pennsylvania|california|florida|texas)-/.test(p))){
    const city=p.startsWith('state-')?p.slice(6,-5).replaceAll('-',' '):p.match(/^(new-york|pennsylvania|california|florida|texas)-(.+)\.html$/)?.slice(1).reverse().join(', ').replaceAll('-',' ')||''
    html[p]=s.replace('</section>','</section>'+search(city))
  }
@@ -81,7 +96,7 @@ put('assets/site.css',get('assets/site.css')+`
 .m-panel .primary,.m-card .primary{background:var(--plum);color:white}
 @media(max-width:1050px){.header .nav{height:auto;flex-wrap:wrap}.header .nav .links{display:flex;order:3;flex-basis:100%;overflow:auto;white-space:nowrap;padding:8px 0}.nav .links a{padding:6px}.header{position:static}.m-panel{width:94%}}
 `)
-const js=get('assets/site.js')
+const js=get('assets/site.js').replace('var GA_ID', "if(document.querySelector('[data-save-plan]')) return; var GA_ID")
 assert(js.includes('const forms =')&&js.includes('const chatForm='))
 put('assets/site.js',js.slice(0,js.indexOf('const forms ='))+'('+activate.toString()+')();\n'+js.slice(js.indexOf('const chatForm=')))
 console.log(Object.keys(html).length,'pages;',articles.length,'new guides;',listed.length,'sitemap entries')
