@@ -69,12 +69,13 @@ html['account.html']=html['account.html'].replace(/<main[\s\S]*?<\/main>/,'<main
 append('privacy.html','<section class="container m-panel"><h2>Planning on this device</h2><p>Plans, saved place IDs, categories, quotes and personal notes stay in this browser until removed or site storage is cleared. Avoid shared devices. Search sends your chosen category and location through our server to Google Maps. Wendy receives the messages you submit separately. Do not send sensitive information.</p><a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://maps.google.com/help/terms_maps/">Google Maps terms</a></section>')
 append('terms.html','<section class="container m-panel"><h2>Local search</h2><p>Google Maps results are subject to the <a href="https://maps.google.com/help/terms_maps/">Google Maps terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. A listing does not imply endorsement or availability.</p></section>')
 for(let [p,s] of Object.entries(html)){
- s=s.replaceAll('https://marriagesinmycity.com/',root).replace(/https:\/\/marriageinmycity\.com\/([\w-]+)\.html/g,(_,name)=>url(name+'.html'))
+ s=s.replaceAll('https://marriagesinmycity.com','https://marriageinmycity.com').replace(/https:\/\/marriageinmycity\.com\/([\w-]+)\.html/g,(_,name)=>url(name+'.html'))
  .replace(/This V1 saves[^<]+/,'Your plan stays in this browser. Save changes before leaving.')
  .replace(/<div class="nav-dropdown">[\s\S]*?<\/div>\s*<\/div>/g,'<a href="before-i-do.html">Before I Do</a>')
  .replaceAll('Powered by Google','Google Maps')
  .replace(/<link\b[^>]*rel="canonical"[^>]*>/gi,'')
  .replace('</head>','<link rel="canonical" href="'+url(p)+'"></head>')
+ if(/^(vendor|venue)-/.test(p))s=s.replace(/<meta\b[^>]*name="robots"[^>]*>/gi,'').replace('</head>','<meta name="robots" content="noindex,follow"></head>')
  if(privatePages.includes(p))s=s.replace(/<meta\b[^>]*name="robots"[^>]*>/gi,'').replace('</head>','<meta name="robots" content="noindex,nofollow"></head>')
  put(p,s)
 }
