@@ -1,0 +1,238 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-south-carolina",
+    "city": "South Carolina",
+    "title": "Getting married in South Carolina when the ceremony is on the coast",
+    "answer": "Leave at least 24 hours between filing the marriage application and picking up the license. Confirm when the probate court will actually be open for pickup, especially for a weekend wedding.",
+    "source": "https://saludacounty.sc.gov/departments/probate/marriage-license-information-and-fees",
+    "localSources": [
+      "https://www.williamsburgcounty.sc.gov/315/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Saluda County Probate Court · license application and ceremony location",
+      "Williamsburg County Probate Court · waiting period and weddings"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Can we handle paperwork before the drive?",
+        "If you live inland and plan to exchange vows on the coast, ask your local probate court about applying close to home. Saluda County confirms you can marry in another South Carolina county with its license. Keep the ceremony on the South Carolina side if you’re considering a backup venue across the state line."
+      ],
+      [
+        "A Thursday afternoon example",
+        "An application filed at three on Thursday won’t clear a full day until three on Friday. Ask when the court stops issuing licenses and who can pick yours up. A Friday morning rehearsal can easily be over before the paperwork is ready."
+      ],
+      [
+        "Check what your particular court does",
+        "Saluda asks applicants to appear together and pay when they apply. Williamsburg County also directs both people to come in and specifically says its probate office doesn’t perform weddings. Ask a separate authorized officiant to reserve your date and confirm how the papers get back to court."
+      ],
+      [
+        "Decide who gets the call if the venue changes",
+        "Give one person the officiant’s contact details and the indoor address. If you’re moving the ceremony to beat a storm, tell the officiant first so the paperwork reflects where you actually married."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 16,
+      "base": "0c79793731039be87d57d26a98ef3fd09566121f",
+      "status": "Seven state guides. Local fee, desk, paperwork and waiver examples attributed to the specific government offices reviewed. Do not infer common fees or rules across offices. Local build and offline smoke tests passed. 246 pages; 160 new guides; 231 sitemap entries No release, indexing or paid activity.",
+      "next": "017 northern and eastern states including Connecticut, Rhode Island, Maine, New Hampshire, Vermont, Delaware and West Virginia. Then Midwestern states and remaining western states. Continue original local and editorial work."
+    }
+  },
+  {
+    "kind": "state",
+    "slug": "state-tennessee",
+    "city": "Tennessee",
+    "title": "A Tennessee marriage license and the date to circle before a Nashville wedding",
+    "answer": "A Tennessee license lasts 30 days from issuance. The Davidson County clerk explains how weekends and holidays affect the calculation. Ask for the last usable date before planning close to the edge.",
+    "source": "https://www.nashville.gov/departments/county-clerk/marriage-license/thirty-day-license-validity",
+    "localSources": [
+      "https://www.nashville.gov/marriage-license"
+    ],
+    "sourceLabels": [
+      "Davidson County Clerk · Tennessee’s 30-day rule",
+      "Metropolitan Nashville and Davidson County · application checklist"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Count from the right day",
+        "The clerk’s explanation excludes the issue day and normally counts the final day, with an exception when that last day lands on a Saturday, Sunday or legal holiday. If you’re changing the wedding date, give the clerk both dates to check. An expired license means starting again."
+      ],
+      [
+        "For a visit in Nashville",
+        "Davidson County expects you to complete its application online before going in together. Bring a valid government photo ID such as a driver’s license or passport. If you have a Social Security number, the office wants proof showing the full number. Look at your W-2 before relying on it, since a masked number won’t show every digit."
+      ],
+      [
+        "What to ask before paying",
+        "The local clerk lists $99.50 in cash or $101.49 by card and doesn’t take checks. If you’ve completed premarital preparation, check the clerk’s certificate instructions before you go. The office lists a $60 saving with qualifying notarized paperwork presented at application."
+      ],
+      [
+        "Plan around the office calendar",
+        "Don’t count on fitting the visit into a holiday trip without checking closures. The clerk lists extra closing dates including Good Friday and January 2. Counties can have different visiting arrangements."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-alabama",
+    "city": "Alabama",
+    "title": "How Alabama’s marriage certificate works when you sign on different days",
+    "answer": "Alabama uses a notarized marriage certificate recorded by a probate court. If you sign on different dates, the later signature sets the marriage date when the paperwork is properly completed, delivered on time and recorded.",
+    "source": "https://www.alabamapublichealth.gov/vitalrecords/marriage-faqs.html",
+    "localSources": [],
+    "sourceLabels": [
+      "Alabama Department of Public Health · marriage certificate questions and forms"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the state form",
+        "Find the Alabama Marriage Certificate through the Department of Public Health. Use the version that applies to you and read the instructions before filling it in. If anyone offers to help you pick up a marriage license, let them know the state replaced that process in 2019."
+      ],
+      [
+        "Put both signing dates on the calendar",
+        "Suppose one of you signs on Monday and the other on Wednesday. Wednesday is the later date. The completed, signed and notarized certificate must reach the probate court within 30 days of that later signature. Give one person responsibility for delivery and ask the court how to confirm recording."
+      ],
+      [
+        "Where does the wedding fit?",
+        "Alabama makes a ceremony optional. You can still gather your family at church, write vows for the backyard or share a meal somewhere special. If it matters to you that the legal date and celebration match, talk through the signing plan well before that weekend."
+      ],
+      [
+        "Separate the two errands",
+        "Ask the notary about identification and charges. Ask the probate office about its recording fee, payment methods and hours. Put both answers on the same calendar entry so you don’t show up at one counter expecting it to handle both steps."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-mississippi",
+    "city": "Mississippi",
+    "title": "What to take to a Mississippi circuit clerk and what to give your officiant",
+    "answer": "Ask your circuit clerk about the documents for the first visit and the forms that go back after the wedding. Scott and Oktibbeha counties spell out different parts of that trip.",
+    "source": "https://scottcountyms.gov/services/get-a-marriage-license/",
+    "localSources": [
+      "https://www.oktibbeha.ms.gov/DocumentCenter/View/121/Marriage-License-Instructions-PDF?bidId=#page=1"
+    ],
+    "sourceLabels": [
+      "Scott County Circuit Clerk · applying in person",
+      "Oktibbeha County Circuit Court · marriage license packet and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If you’re applying in Scott County",
+        "Go together with a valid photo ID each. The clerk asks for the exact $37 fee. If either of you was married before, bring a copy of the divorce decree or death certificate as appropriate. The county says applications after 4 p.m. move to the next business day for issuance."
+      ],
+      [
+        "In Starkville, keep the short form",
+        "Oktibbeha County describes three documents in its instructions. The statistical record can look like an extra sheet after you’ve signed it at the counter. Keep it in the folder. Your officiant still needs to fill in the section about the ceremony."
+      ],
+      [
+        "When the two of you leave for the reception",
+        "For an Oktibbeha license, the signed bottom of the marriage certificate and the completed short form go together in the return envelope. The county directs that both go back within seven business days. Keep the top part of the certificate somewhere safe."
+      ],
+      [
+        "If you’re using another courthouse",
+        "Read the local instructions with your officiant before rehearsal. Ask which records the clerk needs after a previous marriage, how to pay and who returns each sheet. Use the checklist that came with your own license."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-louisiana",
+    "city": "Louisiana",
+    "title": "Timing a Louisiana wedding around the 24-hour wait in New Orleans",
+    "answer": "Louisiana’s ordinary wait is 24 hours from license issuance to the ceremony. An Orleans Parish license works throughout Louisiana and expires at midnight 30 days after the issue date.",
+    "source": "https://ldh.la.gov/page/how-to-obtain-an-orleans-parish-marriage-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "Louisiana Department of Health · Orleans Parish license, timing and waivers"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Check the time on the clock",
+        "Getting a license at two on Friday puts a noon Saturday ceremony inside the ordinary wait. Give yourselves another weekday if you can. The state’s Orleans Parish office in Benson Tower, 1450 Poydras St., Suite 407, lists weekday issuance from 8:15 a.m. to 3:15 p.m. outside state holidays."
+      ],
+      [
+        "Bring the right version of an old record",
+        "The Orleans office asks a divorced applicant for a certified final decree. If widowed, bring a certified death certificate identifying you as the surviving spouse. Check the full state list for birth and identity records before packing for the trip."
+      ],
+      [
+        "When both of you live elsewhere",
+        "The state describes a narrow waiver for two nonresidents marrying in Orleans Parish with a registered Orleans officiant. That officiant can waive the wait and the waiver needs to accompany the completed certificate. Confirm every condition before fixing your arrival time."
+      ],
+      [
+        "What if the ceremony moves outside Orleans?",
+        "The license can travel within the state, but the nonresident waiver described above depends on the ceremony parish. Call the office again before changing venues. Keep the original date and time of issue available when you ask."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-kentucky",
+    "city": "Kentucky",
+    "title": "Can you use a Kentucky marriage license the day you get it?",
+    "answer": "Yes. Kentucky’s county clerks describe a 30-day license with no waiting period. The ceremony needs to take place in Kentucky, a useful detail if you’re planning on either side of a river crossing.",
+    "source": "https://mccrackencountyclerk.ky.gov/marriage-and-notary-license/",
+    "localSources": [
+      "https://caseycountyclerk.ky.gov/additional-information/marriage-license/"
+    ],
+    "sourceLabels": [
+      "McCracken County Clerk · photo ID, terms and fees",
+      "Casey County Clerk · application and Kentucky use"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which side gets the vows?",
+        "Picture a couple having a ceremony in Kentucky and dinner across a state line. Put the Kentucky address and the indoor backup on the officiant’s copy of the schedule. If you switch the vows to the restaurant in another state, stop and check that state’s requirements before proceeding."
+      ],
+      [
+        "Arrange a visit for two",
+        "Casey County directs both applicants to appear together at the county clerk’s office. For a McCracken County visit the clerk lists a $60 license and photo identification such as a driver’s license, military ID or passport. Check the fee and counter hours for the office you choose."
+      ],
+      [
+        "A same-day ceremony still needs a time",
+        "Get a commitment from the officiant and ask when they need to see the license. Leave enough space for the office visit and travel. A license you can use immediately won’t help if your appointment ends after the officiant has to leave."
+      ],
+      [
+        "Keep the 30-day limit in view",
+        "If your venue offers to move the celebration to a later weekend, check the new date against your license first. McCracken County specifically says there’s no refund for expiration."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-arkansas",
+    "city": "Arkansas",
+    "title": "An Arkansas marriage license has a return trip to make",
+    "answer": "Pick up an Arkansas license in any county and marry anywhere in the state. The paperwork has to get back to the issuing county within 60 days of issue. Include the return trip when choosing an office.",
+    "source": "https://bentoncountyar.gov/county-clerk/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "Benton County Clerk · statewide use, fee and return deadline"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose the county you’ll see twice",
+        "A couple heading to the Ozarks may be tempted to collect the license near the cabin. Think about where you’ll be the week after the wedding. The county you pass on your usual trip to work might be much easier to reach once everyone has gone home."
+      ],
+      [
+        "Count backward from the return",
+        "Mark the issue date, ceremony and day you expect the clerk to receive the paperwork. A ceremony late in the 60-day period can leave very little time for travel or a correction. Ask the office about accepted return methods before you leave the counter."
+      ],
+      [
+        "If Benton County fits the drive",
+        "The clerk links an appointment calendar and a separate list of people who perform weddings. The published payment choices are $60 in exact cash or $62.80 by credit or debit card. Confirm the document list with the office while arranging the visit."
+      ],
+      [
+        "Before the photographer gathers everyone",
+        "Check that the officiant has finished the certificate and agree on who has the envelope. Write the issuing county on the outside. A family member driving back toward home may otherwise guess that it belongs where you held the ceremony."
+      ]
+    ]
+  }
+]
