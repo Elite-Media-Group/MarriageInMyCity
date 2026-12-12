@@ -1,0 +1,274 @@
+[
+  {
+    "kind": "travel",
+    "slug": "bar-harbor-carriage-roads",
+    "title": "A Bar Harbor honeymoon on two wheels, with a lift to Eagle Lake",
+    "answer": "If the two of you want a morning on Acadia’s carriage roads, check the Bicycle Express before choosing rental bikes. The seasonal ride from downtown Bar Harbor to Eagle Lake leaves several kinds of bikes behind.",
+    "sections": [
+      [
+        "Ask what fits on the trailer",
+        "Two ordinary bikes give you options. A tandem sounds romantic until it meets the trailer rules. The park also excludes electric bikes and fat-tire bikes from the Bicycle Express. If one partner wants pedal assistance, work out a round trip that doesn’t depend on loading that bike onto the van."
+      ],
+      [
+        "Give the morning one destination",
+        "Look for the Eagle Lake carriage road entrance on Route 233. Pick a turnaround time that lets you stop together whenever the view gets good. Save the current return schedule before setting out. The regular Island Explorer has limited rack space. Keep your park entrance pass with you even when there’s no fare for the bus."
+      ],
+      [
+        "What about sunrise on Cadillac?",
+        "The Island Explorer doesn’t climb to the summit. Give that outing its own morning if it matters to you. Check the summit road reservation calendar for your actual travel dates before arranging a car. The published reservation season changes, and a park pass alone won’t cover a required vehicle reservation."
+      ]
+    ],
+    "related": [
+      "cape-cod-eastham-beach-day",
+      "state-maine"
+    ],
+    "source": "https://www.nps.gov/acad/planyourvisit/island-explorer.htm",
+    "localSources": [
+      "https://www.nps.gov/acad/planyourvisit/vehicle_reservations.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Island Explorer and Bicycle Express",
+      "National Park Service · Cadillac Summit Road reservations"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 27,
+      "base": "d93f84aca6b65db9446b67839fc5d9f5060a02e3",
+      "status": "Eight honeymoon itineraries. Independently checked NPS guidance for transport, timing, accessibility and seasonal constraints. No projected 2027 service dates. Different activities and routes from previous destination wedding articles. Local build and offline smoke tests passed. 328 pages; 242 new guides; 313 sitemap entries No release, indexing or paid activity.",
+      "next": "028 Massachusetts municipal guides beyond Boston, Cambridge, Salem, Somerville, Worcester and Provincetown. Check Springfield, Lowell, Quincy, Newton, Plymouth, Barnstable, Northampton and New Bedford. Then 029 Nevada city and county pairs. Retain Montgomery PA source hold, inherited city template review and 020 index fixes for a separate pass."
+    }
+  },
+  {
+    "kind": "travel",
+    "slug": "cape-cod-eastham-beach-day",
+    "title": "A Cape Cod honeymoon beach day that starts on Nauset Road",
+    "answer": "For a summer day at Coast Guard Beach in Eastham, point the car toward Little Creek. If you’d rather ride together, the Nauset Bike Trail links Salt Pond Visitor Center to the beach.",
+    "sections": [
+      [
+        "For a cooler and two chairs",
+        "The park directs most drivers to Little Creek on Nauset Road from Memorial Day to mid-September. An open-air shuttle covers the last stretch. The small summer lot at the beach is reserved for local residents and vehicles displaying disability placards. Try carrying everything in one trip from the kitchen to the car before you commit to the big cooler."
+      ],
+      [
+        "For two towels and a picnic",
+        "The paved bike path measures 1.6 miles and passes the Doane Picnic Area. Start at Salt Pond if you want the whole ride. Doane has a two-hour parking limit, easy to run through once you’ve unpacked lunch and settled in on the sand. Check the seasonal beach fee whichever way you arrive."
+      ],
+      [
+        "A photograph you can repeat",
+        "Look up toward the old white Coast Guard building on the dune. Take a picture of the two of you with it in the distance, then save the date and spot. It’s a simple place to find again on an anniversary trip."
+      ]
+    ],
+    "related": [
+      "bar-harbor-carriage-roads",
+      "massachusetts-provincetown"
+    ],
+    "source": "https://www.nps.gov/places/coast-guard-beach.htm",
+    "localSources": [
+      "https://www.nps.gov/places/nauset-bike-trail.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Coast Guard Beach parking and shuttle",
+      "National Park Service · Nauset Bike Trail and access points"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "jenny-lake-honeymoon-boat",
+    "title": "Jenny Lake by boat when you want different hikes on your honeymoon",
+    "answer": "Take the shuttle across Jenny Lake and make Hidden Falls your first decision. With the boat both ways, the park puts that walk at a mile round trip. You can decide together whether you still want the climb toward Inspiration Point.",
+    "sections": [
+      [
+        "Settle one question on the east shore",
+        "How far would each of you happily walk on the way back? The boat takes you from the east dock to the west side. The west dock has no restrooms or other facilities. Check the last crossing and take care of errands before boarding. Summer lines can eat into a short morning."
+      ],
+      [
+        "Choose the view while you’re there",
+        "Hidden Falls involves about 300 feet of total climbing on the boat-assisted route. The park’s trail guide puts the route to Inspiration Point at 1.8 miles round trip using the boat, with about 550 feet of climbing. Those are separate trip descriptions. You don’t need to promise both to have a good morning."
+      ],
+      [
+        "The long way home is a real walk",
+        "The southern route from the west dock back to the east shore runs about 2½ miles. If one partner is already looking forward to sitting down, leave time for the return boat. A second crossing gives you another chance to put the camera away and watch the mountains together."
+      ]
+    ],
+    "related": [
+      "cades-cove-honeymoon",
+      "state-wyoming"
+    ],
+    "source": "https://www.nps.gov/places/jenny-lake-west-shore-boat-dock.htm",
+    "localSources": [
+      "https://www.nps.gov/places/000/jenny-lake-trailhead.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Jenny Lake west dock, facilities and return trail",
+      "National Park Service · Grand Teton trail distances from Jenny Lake"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "san-francisco-alcatraz-evening",
+    "title": "Alcatraz at dusk or dinner by the water on a San Francisco honeymoon?",
+    "answer": "Choose the night visit if the San Francisco skyline from the island is part of the attraction. For a long dinner together with a firm reservation, take a daytime boat and give yourselves a gap before dinner.",
+    "sections": [
+      [
+        "Compare what you’ll see",
+        "The evening program offers special presentations and a view back toward the city. Some daytime areas close for evening visits. If either of you came for a particular part of the island, check that first. The park warns that tickets can sell out weeks ahead around holidays and during summer."
+      ],
+      [
+        "Give the hill its own place in the day",
+        "The cellhouse sits roughly 130 feet above the landing. The walk is only about a quarter mile, which makes the climb easy to underestimate. For visitors unable to manage the grade, the island has an electric shuttle called SEAT. Allow for the wait in both directions. Ask at the Pier 33 booth before boarding if you need an assistive listening device for a ranger tour."
+      ],
+      [
+        "Have something to eat on the mainland",
+        "There’s no meal service on the island. If you take along a snack, the park asks you to eat at the dock to protect seabirds. For the evening trip, an early supper means you can linger over the view without checking the time against a table booking."
+      ]
+    ],
+    "related": [
+      "california-san-francisco",
+      "dry-tortugas-honeymoon"
+    ],
+    "source": "https://www.nps.gov/alca/faqs.htm",
+    "localSources": [
+      "https://www.nps.gov/alca/planyourvisit/accessibility.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Alcatraz day and night visits, food and hill transport",
+      "National Park Service · Pier 33 accessibility services"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "dry-tortugas-honeymoon",
+    "title": "A Dry Tortugas honeymoon day with room for a slow morning in Key West",
+    "answer": "If one of you wants to see Fort Jefferson and the other wants at least one morning without an alarm, compare the afternoon seaplane trip with a ferry day. Both arrive at Garden Key.",
+    "sections": [
+      [
+        "Choose your hours on shore",
+        "The park sits about 70 miles west of Key West, with no road in. Ask how much of each trip you’ll spend on the island once you subtract travel and boarding. Each of you gets to pick one thing you want time for. If taking in the fort at a leisurely pace fills the shorter visit, consider the longer outing."
+      ],
+      [
+        "Make a small grocery stop in Key West",
+        "Check the food and baggage details for your particular crossing. Bring the drinking water, meals and supplies you’ll need. There’s no water supply for visitors on the island. The ferry’s limited snack sales depend on the boat being there. Pack a bag for everything you’ll need to carry back out, including your trash."
+      ],
+      [
+        "Agree on a meeting place before you split up",
+        "The park lists no cell service, public phones or Wi-Fi. Save directions and booking details offline. Pick a landmark you can both point to when you arrive and agree on a time there well before boarding. Leave the wedding thank-you messages for another day."
+      ]
+    ],
+    "related": [
+      "san-francisco-alcatraz-evening",
+      "state-florida"
+    ],
+    "source": "https://www.nps.gov/drto/planyourvisit/directions.htm",
+    "localSources": [
+      "https://www.nps.gov/drto/planyourvisit/goodsandservices.htm",
+      "https://www.nps.gov/drto/planyourvisit/eatingsleeping.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Getting to Garden Key from Key West",
+      "National Park Service · Water, communications and waste at Dry Tortugas",
+      "National Park Service · Food at the park and aboard the ferry"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "zion-springdale-two-shuttles",
+    "title": "Two shuttle schedules for a Springdale honeymoon in Zion",
+    "answer": "Look up the orange Springdale line and the green Zion Canyon line separately. A place to stay near a town stop can be handy, but a ride out of the canyon still leaves you with the trip across town.",
+    "sections": [
+      [
+        "Mark the change of buses",
+        "On days both lines run, follow the orange signs in Springdale to reach Zion Canyon Village and the pedestrian entrance. On the park side, head to the Zion Canyon Visitor Center for the green line. Save both timetables for your date. There are winter stretches when the buses don’t run."
+      ],
+      [
+        "One long ride or a little walk?",
+        "The ride out to the Temple of Sinawava takes about 40 minutes from the visitor center. A shorter outing could pair the bus with the half-mile Grotto Trail between the Grotto and Zion Lodge. Put a little time between the ride and the walk to see how the two of you feel."
+      ],
+      [
+        "Read the timetable from right to left",
+        "Find the last departure from Zion Canyon Village toward your lodging. Work back through the change at the entrance to choose an earlier ride out of the canyon. Check the posted times when you arrive. The park warns that the last canyon bus can fill up, leaving a walk as long as nine miles."
+      ]
+    ],
+    "related": [
+      "jenny-lake-honeymoon-boat",
+      "state-utah"
+    ],
+    "source": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm",
+    "localSources": [],
+    "sourceLabels": [
+      "National Park Service · Springdale and Zion Canyon shuttle maps and seasonal timetables"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "san-antonio-mission-reach-for-two",
+    "title": "Two missions and a riverside ride on a San Antonio honeymoon",
+    "answer": "Try the stretch between Mission Concepción and Mission San José for a morning built around the paintings. Allow about five miles for a round trip between neighboring missions, plus whatever it takes to reach the trail.",
+    "sections": [
+      [
+        "Pick a detail to look for together",
+        "Start at Concepción, where the park has its largest concentration of original wall art. Look for a color or pattern you’d like to remember. Over at San José, look up the side of the bell tower for a reproduction. Compare what caught each of your eyes before you look at each other’s pictures."
+      ],
+      [
+        "Check the parish calendar",
+        "These churches still serve active parishes. Check with the churches for visiting hours if seeing the interiors matters to you. If you arrive during worship, give the congregation its space and spend that part of the morning along the river."
+      ],
+      [
+        "Count the ride back before adding another stop",
+        "The Mission Reach trail follows the San Antonio River. The park estimates about 2½ miles between missions. One more on an out-and-back ride can add roughly five miles. Look at the trail map for water and restrooms before heading out, bring water along and keep a hot afternoon free for lunch together."
+      ]
+    ],
+    "related": [
+      "texas-san-antonio",
+      "county-texas-bexar"
+    ],
+    "source": "https://www.nps.gov/saan/planyourvisit/hikebike.htm",
+    "localSources": [
+      "https://www.nps.gov/saan/planyourvisit/frescos.htm",
+      "https://www.nps.gov/saan/planyourvisit/churchinfo.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Mission Reach hike and bike route",
+      "National Park Service · Where to find mission wall paintings",
+      "National Park Service · Current parish contacts"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "cades-cove-honeymoon",
+    "title": "Should you drive or bike Cades Cove on a Smokies honeymoon?",
+    "answer": "The Cades Cove loop runs 11 miles one way around the valley. Pick a driving day for long stops at the churches and gristmill, or check the park’s calendar if you want to ride when the road is closed to motor vehicles.",
+    "sections": [
+      [
+        "For the couple who stops at every cabin",
+        "The park suggests at least two to four hours by car, more if you add a hike. Pick up the tour booklet and take turns choosing stops. If one of you likes old buildings and the other is watching the edge of the fields, leave time for both before you promise to be back for lunch."
+      ],
+      [
+        "For a quieter ride",
+        "The park has used selected seasonal Wednesdays for vehicle-free days. Check that your dates are included in the posted season before arranging bicycles. The terrain can stretch the ride. Bring food and water, and agree where to meet if you get separated. Cell reception is unreliable."
+      ],
+      [
+        "Let breakfast be the backup",
+        "Early parking can fill and drivers may be asked to return later. Have a second start time in mind. Even on a vehicle-free day, a car parked inside the park for longer than 15 minutes needs a valid parking tag. Leave it in a designated spot."
+      ]
+    ],
+    "related": [
+      "jenny-lake-honeymoon-boat",
+      "state-tennessee"
+    ],
+    "source": "https://www.nps.gov/grsm/planyourvisit/cadescove.htm",
+    "localSources": [
+      "https://www.nps.gov/grsm/planyourvisit/cades-cove-vehicle-free-days.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Cades Cove Loop Road and historic sites",
+      "National Park Service · Vehicle-free days, parking and seasonal notices"
+    ],
+    "verified": "2026-12-12"
+  }
+]
