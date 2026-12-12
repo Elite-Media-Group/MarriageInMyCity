@@ -1,0 +1,309 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-illinois",
+    "city": "Illinois",
+    "title": "Getting married in Illinois when the party crosses county lines",
+    "answer": "Start with the county where you’ll say your vows. An Illinois license ordinarily takes effect there the next day and expires 60 days after it takes effect.",
+    "source": "https://www.ilga.gov/documents/legislation/ilcs/documents/075000050K207.htm",
+    "localSources": [
+      "https://www.cookcountyil.gov/service/marriage-licenses",
+      "https://www.lakecountyil.gov/383/Marriage-Licenses",
+      "https://www.peoriacounty.gov/233/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Illinois General Assembly · 750 ILCS 5/207",
+      "Cook County marriage license application",
+      "Lake County clerk fees and pickup",
+      "Peoria County clerk fees and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which address goes on the calendar first?",
+        "Suppose you live in Chicago, you’re getting married in Waukegan and the family wants to have dinner back in Chicago. Circle Waukegan. That sends you to the Lake County clerk for the ceremony. Move just the dinner into Cook County and your plan still works. Move the vows there too and you need to talk to the clerk before you go any further."
+      ],
+      [
+        "The Friday question",
+        "A license issued Friday normally takes effect Saturday. That makes Friday a tight choice for a Saturday service. If a certified document is missing or the counter closes before you get there, the weekend gives you little room to fix it. Only count on same-day effectiveness if a court orders it. For an early summer wedding, mark the 60-day window on the calendar before setting aside time off in spring."
+      ],
+      [
+        "What should go in the budget?",
+        "For the license alone, Lake County lists $35, Cook County $60 and Peoria County $75. Use the fee for your ceremony county. A civil ceremony, card charges or certified copies can each add a separate cost. Put those on separate lines so you can compare a judge’s ceremony with the cost of bringing an officiant to your venue."
+      ],
+      [
+        "Give the rain plan an address",
+        "An outdoor ceremony on one side of a county line and a hotel ballroom across it deserve a call to the clerk while both plans are still flexible. Ask the coordinator to name an indoor spot on the same property first. A small change to the seating plan may be simpler than changing the ceremony location."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 5,
+      "base": "79556133f4909e16da47b2e4d2a1f8c15053168b",
+      "status": "Nine Illinois guides, with Cook County licensing separate from Chicago, Skokie and Rolling Meadows ceremony guides. Checked official offices and law. Sangamon’s FAQ and new-license telephone numbers for scheduling differ, so direct readers to the new-license page. Local build and offline smoke tests passed. 122 pages; 36 new guides; 109 sitemap entries No release, indexing or paid activity.",
+      "next": "006 Georgia. Distinguish resident and nonresident probate court applications. Then practical editorial, North Carolina, Ohio and Michigan."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-illinois-cook",
+    "city": "Cook County, IL",
+    "title": "Getting a Cook County license before a Chicago or suburban ceremony",
+    "answer": "Both partners go to a Cook County Clerk location with valid identification showing age. The license costs $60. Some suburban courthouses hold weddings without issuing licenses.",
+    "source": "https://www.cookcountyil.gov/service/marriage-licenses",
+    "localSources": [
+      "https://www.cookcountycourtil.gov/case-type/marriage-and-civil-union"
+    ],
+    "sourceLabels": [
+      "Cook County marriage license application",
+      "Circuit Court of Cook County ceremony locations and rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Decide which errand you’re running",
+        "If your confirmation says Rolling Meadows, you have a place to get married. You won’t find a county clerk’s license office in that courthouse. The court points couples to locations including Skokie, Maywood and downtown Chicago. Choose the office that works for the two of you before taking time off. Call that office for its application hours."
+      ],
+      [
+        "What the two of you need at the counter",
+        "Fill out and sign the application together. If you’ve been divorced, have the date the divorce became final. Cook County also asks for a certified copy of the decree if the divorce was within the last six months. Order it early if the court that issued it is in another state."
+      ],
+      [
+        "Don’t spend the ceremony fee twice",
+        "A Cook County court ceremony carries a separate $10 administrative charge. For a license and court ceremony, set aside $70 before copies or other costs. Some suburban courts require cash for the ceremony. Check your district’s instructions before picking which wallet to bring."
+      ],
+      [
+        "Write one line for the officiant",
+        "For a religious service or a wedding at a private venue, put the name of the person carrying the license on the rehearsal schedule. For a courthouse wedding, note your district, room and check-in time. Cook County’s court says to get the license at least one day and no more than 60 days before the service."
+      ]
+    ],
+    "related": [
+      "illinois-chicago",
+      "illinois-skokie",
+      "illinois-rolling-meadows"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "illinois-chicago",
+    "city": "Chicago, IL",
+    "title": "A Chicago marriage court wedding on West Randolph",
+    "answer": "For walk-in vows in the Loop, go to the lower level of 119 West Randolph Street Tuesday through Friday. Saturday requires an appointment. Monday is for scheduled virtual ceremonies.",
+    "source": "https://www.cookcountycourtil.gov/case-type/marriage-and-civil-union",
+    "localSources": [
+      "https://www.cookcountyil.gov/service/marriage-licenses"
+    ],
+    "sourceLabels": [
+      "Circuit Court of Cook County ceremony locations and rules",
+      "Cook County marriage license application"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "That gap in the middle of the day matters",
+        "Chicago lists walk-in sessions from 9 a.m. to noon and 2 to 4 p.m. The court asks couples to arrive at least half an hour before closing. If the plan is to get married and walk to a noon lunch, an 11:45 arrival leaves you on the wrong side of that cutoff. Pick an earlier train and tell the restaurant the table might need a little flexibility."
+      ],
+      [
+        "Put the street number in the group text",
+        "A message that just says “City Hall” can scatter everyone. Send the street number, West Randolph, the lower level and the name of the person meeting family outside. If you want a photo with your parents before going in, set that time separately from your court arrival."
+      ],
+      [
+        "Have the license before you leave home",
+        "Bring the Cook County license, valid identification and the $10 administrative fee. The county charges $60 for the license itself. Getting that license is an earlier errand for both partners. The court requires at least a day between issuance and the ceremony."
+      ],
+      [
+        "If Saturday is the only day everyone can travel",
+        "The court lists a Saturday morning session from 9 to noon by appointment. Confirm the slot before anyone books a nonrefundable room. For a virtual ceremony, the court gives 312-603-5660 as the scheduling number. Ask about participation requirements before assuming relatives can join the call."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "illinois-skokie",
+    "city": "Skokie, IL",
+    "title": "Skokie courthouse weddings with family in the room",
+    "answer": "Skokie allows up to 15 guests for a civil ceremony. Call 847-470-7200 for an appointment and check in at Room 219 by 2:30 p.m. on your wedding day.",
+    "source": "https://www.cookcountycourtil.gov/case-type/marriage-and-civil-union",
+    "localSources": [
+      "https://www.cookcountyil.gov/service/marriage-licenses"
+    ],
+    "sourceLabels": [
+      "Circuit Court of Cook County ceremony locations and rules",
+      "Cook County marriage license application"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Two rooms to put in your phone",
+        "Room 149 is where the county clerk can issue the license. Room 219 is where you report for the wedding before the court assigns a courtroom. Save the room numbers as separate calendar events. The license has to come first, at least one day before the ceremony."
+      ],
+      [
+        "Make the guest list before you hire the photographer",
+        "The court gives a guest limit of 15. If you already have 15 relatives coming, ask the presiding judge’s office whether your photographer counts before you book coverage. Give one person the family list and ask them to make sure the grandparents are ready for the first photograph."
+      ],
+      [
+        "Where to take pictures",
+        "Skokie allows pictures only in the room where the ceremony takes place. Ask how long you’ll have in that room afterward. If the answer is a couple of minutes, use them for the people who can’t stay for dinner. Save the larger combinations for a location where you’ve arranged permission."
+      ],
+      [
+        "Choose a weekday everyone can manage",
+        "The court schedules Monday through Friday outside court holidays. A 2:30 check-in deadline is easy to confuse with a 2:30 start. Ask for both times when you call and give your driver the earlier one."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "illinois-rolling-meadows",
+    "city": "Rolling Meadows, IL",
+    "title": "The three stops in a Rolling Meadows courthouse wedding",
+    "answer": "Get the Cook County license elsewhere first. Then call 847-818-2286 for the ceremony and plan how you’ll return the completed paperwork for recording.",
+    "source": "https://www.cookcountycourtil.gov/case-type/marriage-and-civil-union",
+    "localSources": [],
+    "sourceLabels": [
+      "Circuit Court of Cook County ceremony locations and rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "First stop, a clerk’s office",
+        "The Third Municipal District courthouse holds weddings but has no Cook County Clerk office. The court names Skokie, Maywood and downtown Chicago as options for the license. Choose one you can get back to after the wedding. You’ll need the license before the presiding judge’s office will schedule your appointment."
+      ],
+      [
+        "Second stop, Room 205L",
+        "Rolling Meadows lists weekday ceremonies at 3 p.m., with check-in by 2:30 in Room 205L. Bring the valid license and $10 in cash. If someone is coming straight from work, send them the check-in time as well as the ceremony time. There are no regular Saturday or Sunday sessions here."
+      ],
+      [
+        "Decide how to share the moment",
+        "The court permits photographs in the ceremony courtroom only and prohibits video cameras. If a family member can’t attend, arrange a call from the celebration afterward. Have the photographer prioritize one picture you can send that afternoon."
+      ],
+      [
+        "Third stop, recording",
+        "The court hands the completed license back to you. It says you can take it to the courthouse where you obtained it for recording. Before leaving Room 205L, confirm the return instructions and timing. Give the envelope to the partner who will actually make that trip."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-illinois-lake",
+    "city": "Lake County, IL",
+    "title": "Lake County wedding paperwork to bring to Waukegan",
+    "answer": "Print the completed application before you go. Both partners visit Room 101 at 18 North County Street in Waukegan. The clerk lists a $35 license fee.",
+    "source": "https://www.lakecountyil.gov/383/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Lake County Clerk · applications, IDs and fees"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make the last check at the printer",
+        "Lay the printed form next to both IDs. The names on the identification need to match the names you’re putting on the license. The county lists valid U.S. passports, driver’s licenses, state IDs and military IDs among the options. If neither your document nor your partner’s fits that list, turn to the identification section and check the two-document alternatives."
+      ],
+      [
+        "Who should come inside?",
+        "The office limits entry to the applicants and their interpreter when needed. If either partner does not understand English, the couple must provide a third-party interpreter. Ask that person to come to the application visit. Arrange another meeting place for family who want to celebrate with you afterward."
+      ],
+      [
+        "A chance to save a return errand",
+        "The clerk allows you to order certified copies during the application. One costs $10 and additional copies bought together are $4 each. Two copies plus the $35 license come to $49 before any card service fee. Confirm where the copies will be sent if you’ll move after the wedding."
+      ],
+      [
+        "Take the license home, then wait",
+        "The clerk lists weekday application hours from 8:30 a.m. to 4 p.m. Check the holiday notice before driving to Waukegan. You leave with the license, but the 60-day period starts the following day. After the wedding the officiant completes and returns it for recording."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-illinois-peoria",
+    "city": "Peoria County, IL",
+    "title": "Peoria County’s two wedding deadlines, 14 days and 60 days",
+    "answer": "Peoria County keeps your online application information for 14 days. The issued license has a separate 60-day window beginning the following day.",
+    "source": "https://www.peoriacounty.gov/233/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Peoria County Clerk · licenses and judicial ceremonies"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When to sit down at the computer",
+        "Choose the day you can get to the clerk’s office first. Then fill out the online application within two weeks of that trip. If you enter the information a month ahead and wait until the week of the wedding to appear, you’ll have to enter it again. The clerk also allows you to complete it at the office."
+      ],
+      [
+        "Ask for the Civil Division if you want a judge",
+        "Call 309-672-6984 to arrange the ceremony in advance. The court offers in-person and Zoom options and charges $10 for the judge’s ceremony. The license must be obtained at least one day before either version. Ask what you’ll need on camera and how the paperwork gets back to the clerk if you choose Zoom."
+      ],
+      [
+        "Work out what to bring for payment",
+        "The license costs $75. Using a credit or debit card for that payment adds $4. Paying by check or cash for the license and adding a judge’s ceremony brings the total to $85. A first certified copy after the wedding costs $20. If you need two, the second is $9 when purchased at the same time."
+      ],
+      [
+        "When an earlier marriage ended recently",
+        "Have the date, county and state where the prior relationship ended ready for the clerk. If it ended in the last six months, review the county’s certified-record requirements before you travel. A photocopy won’t do for that step."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-illinois-sangamon",
+    "city": "Sangamon County, IL",
+    "title": "A Springfield wedding in Rooms 101, 405 and 404",
+    "answer": "In Springfield, pick up your Sangamon County license in Room 101. If a judge is marrying you, pay the ceremony fee in Room 405 and take the receipt to Room 404.",
+    "source": "https://sangamonil.gov/departments/a-c/county-clerk/vital-records/marriage-or-a-civil-union-license-to-apply-for-a-new-license",
+    "localSources": [],
+    "sourceLabels": [
+      "Sangamon County Clerk · application, pickup and judge appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start online and wait for the call",
+        "Sangamon County’s application page takes you through the form and payment. The clerk lists a $75 license fee. Staff call after processing. Plan on both of you bringing identification to the County Complex at 200 South Ninth Street to collect the license. A payment confirmation by itself is too early to start booking the judge."
+      ],
+      [
+        "Decide who will handle the receipt",
+        "Once you have the license, arrange the appointment with the court. Pay $10 to the Circuit Clerk in Room 405 before the service. The judge needs to see the receipt. Slip it into the envelope with the license immediately, especially if you pay several days ahead."
+      ],
+      [
+        "Give guests just the last room number",
+        "Your own checklist has three rooms on it. Your wedding guests only need the ceremony instructions for Room 404. Tell a relative where you’ll meet after security and check with staff about seating before sending the invitation."
+      ],
+      [
+        "Who can untangle a booking question?",
+        "For the license, the county directs questions to 217-753-6700. Use the current appointment instructions on the new-license page to arrange a judge. Ask for the earliest usable date when you pick up the paperwork. The county specifies at least a day and no more than 60 days in advance."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "illinois-bloomington",
+    "city": "Bloomington, IL",
+    "title": "A Friday afternoon wedding at the Bloomington courthouse",
+    "answer": "McLean County schedules courthouse weddings for Fridays at 1 p.m. Arrive at 12:30 at the Law and Justice Center, 104 West Front Street, with your license.",
+    "source": "https://www.mcleancountyil.gov/179/Scheduling-a-Wedding",
+    "localSources": [],
+    "sourceLabels": [
+      "McLean County · scheduling a wedding in Bloomington"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put two numbers in the calendar",
+        "For license questions, call the County Clerk at 309-888-5190. To reserve a wedding, call 309-888-5260. The court says openings are limited and couples generally need to book two to three weeks out. Call before you invite both families to take Friday afternoon off."
+      ],
+      [
+        "At half past twelve, go upstairs",
+        "Head to the fourth floor to pay the Circuit Clerk the $10 fee. Keep the receipt and wait for the clerk to help you complete the license. You’ll get directions to your assigned courtroom. If one of you is carrying flowers, give the other the paperwork so it stays together."
+      ],
+      [
+        "Who do we need with us?",
+        "You can bring your own two witnesses or the court can supply them. The county also allows more than two guests. If you have a large group in mind, confirm seating before you send the final count to lunch. Rings are optional."
+      ],
+      [
+        "Leave the camera in the bag until you’ve asked",
+        "The judge decides whether pictures or video are allowed. Plan one portrait outside the ceremony so you have a photo either way. The county estimates about fifteen minutes for the service itself. The judge returns the completed document to the County Clerk, leaving you free to join your guests."
+      ]
+    ]
+  }
+]

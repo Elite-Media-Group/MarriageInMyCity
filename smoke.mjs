@@ -94,3 +94,33 @@ manual.onsubmit({preventDefault(){}})
 manual.onsubmit({preventDefault(){}})
 assert.equal(JSON.parse(cache.get('mimcShortlist2')).filter(r=>r.manual).length,1)
 console.log('Default outbound Maps and manual shortlist tests passed')
+
+const inputs=readdirSync('.').filter(p=>/^batch-[\w-]+\.json$/.test(p))
+const articles=inputs.flatMap(p=>JSON.parse(readFileSync(p,'utf8')))
+const locs=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1])
+const titleSet=new Set(),canonicalSet=new Set(),descSet=new Set()
+assert.equal(locs.length,new Set(locs).size,'duplicate sitemap URL')
+for(const p of pages){
+ const s=read(p)
+ const canonical=s.match(/rel="canonical" href="([^"]+)"/)?.[1]
+ const title=s.match(/<title>(.*?)<\/title>/)?.[1]
+ const desc=s.match(/<meta [^>]*name="description"[^>]*>/)?.[0].match(/content="([^"]+)"/)?.[1]
+ for(const [key,set] of [[canonical,canonicalSet],[title,titleSet],[desc,descSet]]){
+   assert(key&&!set.has(key),p+' missing or duplicated metadata')
+   set.add(key)
+ }
+ assert.equal(locs.includes(canonical),!/<meta [^>]*noindex/i.test(s),p+' robots/sitemap')
+ assert.equal((s.match(/<h1\b/g)||[]).length,1,p+' heading')
+}
+assert(locs.every(loc=>canonicalSet.has(loc)))
+const local=read('states.html'),guides=read('guides.html')
+for(const a of articles){
+ const p=a.slug+'.html',s=read(p),index=a.city?local:guides
+ assert(index.includes('href="'+p+'"'),p+' missing from index')
+ for(const source of [a.source,...a.localSources||[]].filter(Boolean)){
+  assert(s.includes('href="'+source.replaceAll('&','&amp;')+'"')&&s.includes(a.verified),p+' citation')
+ }
+ if(a.city)assert(s.includes('data-google-vendor-search'),p)
+ for(const related of a.related||[])assert(s.includes('href="'+related+'.html"'),p+' missing related entry '+related)
+}
+console.log({articles:articles.length,sitemap:locs.length,metadata:canonicalSet.size})
