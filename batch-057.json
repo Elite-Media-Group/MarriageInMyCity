@@ -1,0 +1,299 @@
+[
+  {
+    "slug": "county-kentucky-jefferson",
+    "kind": "county",
+    "title": "Which Jefferson County branch works for your Louisville marriage license?",
+    "answer": "Both of you can apply at a Jefferson County branch or at Metro Hall downtown. If you’re already on West Jefferson Street, look for Room 100A at number 527.",
+    "related": [
+      "kentucky-louisville"
+    ],
+    "sections": [
+      [
+        "Pick a place you can both reach",
+        "The clerk lists seven branch locations in addition to Professional License at Metro Hall. For two adults, current state photo IDs or passports work. Bring $60 and leave a little time together after the counter visit to read the license before heading back to work."
+      ],
+      [
+        "Choose the week, too",
+        "Kentucky counts the day of issue in the 30 days you have to marry. A license issued on the first of a 31-day month won’t carry you to a wedding on the last day. Jefferson lists no waiting period, so the second week of that month may suit you better."
+      ],
+      [
+        "What if the return happens after work?",
+        "Show the officiant the clerk’s return list. Dixie Highway and the East Branch at Middletown Plaza list extended hours on Monday until 6:30. Fairdale on Manslick Road lists that later finish on Tuesday. Confirm holiday changes before the drive."
+      ]
+    ],
+    "source": "https://www.chfs.ky.gov/agencies/dph/dehp/vsb/Pages/marriage-divorce.aspx",
+    "localSources": [
+      "https://www.jeffersoncountyclerk.org/Legal-Records/Marriage-License-Frequently-Asked-Questions"
+    ],
+    "sourceLabels": [
+      "Kentucky Office of Vital Statistics · county issuance and records",
+      "Jefferson County Clerk · applications and return locations"
+    ],
+    "verified": "2026-12-12",
+    "city": "Jefferson County, KY",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 57,
+      "base": "85a3b60457fa5563e5249bba3ca14049f13cd59a",
+      "status": "Four Kentucky clerk guides and five local ceremony guides. Hold Fayette County until its current clerk instructions can be read. Kenton links to differing external application systems, so direct couples to clerk appointments. Local build, originality checks and offline smoke tests passed. 578 pages; 492 new guides; 563 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "058 Iowa. Verify the recorder in Polk, Linn, Johnson, Scott and Black Hawk, plus local wedding spaces. Then 059 Nebraska or Kansas after checking prior inventory. Keep earlier review holds including 055–054, inherited audit and 020."
+    }
+  },
+  {
+    "slug": "kentucky-louisville",
+    "kind": "city",
+    "title": "A Louisville waterfront wedding with a boat arrival",
+    "answer": "Before promising an entrance by water, talk to Waterfront Park about the docks beside Towhead Island. Some slips are reserved and big events can close the docks.",
+    "related": [],
+    "sections": [
+      [
+        "Draw the landing and the walk",
+        "Use the park’s venue map to show where you’d come ashore at the Brown Forman Amphitheater docks and where your guests would wait. Mark a second meeting spot everyone can reach by land. Try the walk from there in the shoes you’ll wear for the ceremony."
+      ],
+      [
+        "What goes in the event request?",
+        "Include the layout, proof of insurance and a schedule for getting equipment in and out. The park lists river activities among the reasons for an additional Louisville Metro permit. Describe the boat trip when you ask which approvals apply."
+      ],
+      [
+        "Put the vows on the map",
+        "A Kentucky marriage license is for use in Kentucky. Make the Louisville gathering place on land the ceremony address and leave the boat ride as an entrance you can change. Wait for the park’s approval and follow its payment instructions to secure the date."
+      ]
+    ],
+    "source": "https://www.chfs.ky.gov/agencies/dph/dehp/vsb/Pages/marriage-divorce.aspx",
+    "localSources": [
+      "https://ourwaterfront.org/event-forms/",
+      "https://ourwaterfront.org/park-permits/"
+    ],
+    "sourceLabels": [
+      "Kentucky Office of Vital Statistics · county issuance and records",
+      "Waterfront Park · event application and additional city review",
+      "Waterfront Park · Brown Forman docks and commercial shoots"
+    ],
+    "verified": "2026-12-12",
+    "city": "Louisville, KY"
+  },
+  {
+    "slug": "county-kentucky-kenton",
+    "kind": "county",
+    "title": "A Kenton County marriage appointment for a weekend in Covington",
+    "answer": "The clerk posts Tuesday, Wednesday and Thursday appointments from 7:30 a.m. to 3 p.m. A Friday arrival leaves you without a regular Kenton County appointment before a Saturday wedding.",
+    "related": [
+      "kentucky-covington"
+    ],
+    "sections": [
+      [
+        "Look at both work calendars",
+        "Consider the first time of the morning on a shared weekday. The two of you need to finish in person at the Kenton County Government Center, 1840 Simon Kenton Way, Suite 1300. Call 859-392-1650 if you need to move a booked time."
+      ],
+      [
+        "Can we come down a few weeks earlier?",
+        "Count the appointment date as day one if the license is issued then. You have 30 days including that day, and the $60 fee is nonrefundable. The clerk accepts unexpired government ID from outside Kentucky. Check both expiration dates while you’re making the appointment."
+      ],
+      [
+        "Where do we say the vows?",
+        "The county clerk doesn’t perform ceremonies. Confirm the address with your officiant before you pay for a license, especially if the weekend includes stops across the river in Ohio. The wedding itself must take place in Kentucky."
+      ]
+    ],
+    "source": "https://www.chfs.ky.gov/agencies/dph/dehp/vsb/Pages/marriage-divorce.aspx",
+    "localSources": [
+      "https://kentoncountykyclerk.com/marriage-license/",
+      "https://kentoncountykyclerk.com/marriage-faq/"
+    ],
+    "sourceLabels": [
+      "Kentucky Office of Vital Statistics · county issuance and records",
+      "Kenton County Clerk · appointment, fee and Covington suite",
+      "Kenton County Clerk · identification and ceremony questions"
+    ],
+    "verified": "2026-12-12",
+    "city": "Kenton County, KY"
+  },
+  {
+    "slug": "kentucky-covington",
+    "kind": "city",
+    "title": "Sunset portraits and an evening wedding at Covington’s Devou Park",
+    "answer": "Devou Park’s public Overlook closes at dark. Plan the family picture there while there’s light and ask what access your Drees Pavilion rental includes afterward.",
+    "related": [],
+    "sections": [
+      [
+        "Send two different directions",
+        "The city lists the Overlook among the park shelters. Drees also has its own gazebo and terrace. If you’re meeting cousins for photos before joining everyone at the pavilion, label each stop on the invitation map and specify which spot a late arrival should skip."
+      ],
+      [
+        "Look for the asterisks",
+        "The pavilion ties full access to the gazebo and terrace to a rental of the entire facility. The dance floor and bridal suite carry the same qualification. Ask the coordinator to walk through the spaces on your particular agreement before you plan a sunset toast outside."
+      ],
+      [
+        "Who can stay after dark?",
+        "The city makes an exception for people attending evening events at Drees Pavilion or the Behringer-Crawford Museum. Give anyone joining for the daytime photos alone a good chance to get back to their car before the park closes."
+      ]
+    ],
+    "source": "https://www.covingtonky.gov/government/departments/community-development/neighborhood-services/parks-recreation/parks-playgrounds/devou-park",
+    "localSources": [
+      "https://dreespavilion.com/weddings/"
+    ],
+    "sourceLabels": [
+      "City of Covington · Devou Park hours and shelters",
+      "Drees Pavilion · wedding spaces and ballroom inclusions"
+    ],
+    "verified": "2026-12-12",
+    "city": "Covington, KY"
+  },
+  {
+    "slug": "county-kentucky-boone",
+    "kind": "county",
+    "title": "A Boone County marriage license means a stop in Burlington",
+    "answer": "Take the application to the Real Estate Department at 2950 Washington Square in Burlington. Boone County accepts walk-ins there during business hours.",
+    "related": [
+      "kentucky-florence"
+    ],
+    "sections": [
+      [
+        "Why that counter matters",
+        "If your wedding errands are all in Florence, put Burlington in the calendar as its own stop. The clerk directs marriage applicants to Real Estate. Both of you need to show up with valid identification. For adults, a current driver’s license from any state is among the choices listed."
+      ],
+      [
+        "Before paying the $60",
+        "Check that your ceremony is on the Kentucky side of the border and that it fits the 30-day window. Kentucky includes the day of issue. Boone’s charge is nonrefundable. Give a change in your wedding date as much attention as a change of venue."
+      ],
+      [
+        "For a very small gathering",
+        "Ask two people to come specifically as witnesses. The county says they’re in addition to you and the person conducting the marriage. They’ll print their names on the license. Tell them to stay for that part before heading out for portraits."
+      ]
+    ],
+    "source": "https://boonecountyclerk.ky.gov/home/additional-resources/marriage-licenses/",
+    "localSources": [
+      "https://apps.legislature.ky.gov/Law/statutes/statute.aspx?id=36476#page=1"
+    ],
+    "sourceLabels": [
+      "Boone County Clerk · Burlington office, ID and witnesses",
+      "Kentucky General Assembly · KRS 402.105"
+    ],
+    "verified": "2026-12-12",
+    "city": "Boone County, KY"
+  },
+  {
+    "slug": "kentucky-florence",
+    "kind": "city",
+    "title": "Two Florence Nature Park rooms for different parts of a wedding",
+    "answer": "The Gathering House seats 54 and has a deck and kitchen. For a wedding with dancing, look at the Nature Park Event Center and its separate calendar.",
+    "related": [],
+    "sections": [
+      [
+        "Where will the family meet first?",
+        "The Gathering House makes a good starting point for a shower or a welcome meal. Count everyone who’ll sit down together, including the relatives setting up. Florence describes this as its most used facility and accepts reservations up to a calendar year ahead."
+      ],
+      [
+        "What can we carry over to the wedding day?",
+        "The Event Center lists a full kitchen, a dance floor, a suite and the option to choose a caterer. Ask that caterer to walk from the kitchen to your farthest table. Keep the route clear of the couple’s first dance and any line for cake."
+      ],
+      [
+        "Read the word indoors carefully",
+        "The city lists tables and chairs for inside the Event Center. If you want to use its green space for the ceremony, ask who provides that seating and whether the same staff can move it after the vows. Put the building name on each day’s directions."
+      ]
+    ],
+    "source": "https://florence-ky.gov/residents/park-shelter-reservations/",
+    "localSources": [],
+    "sourceLabels": [
+      "City of Florence · Nature Park Event Center and Gathering House calendars"
+    ],
+    "verified": "2026-12-12",
+    "city": "Florence, KY"
+  },
+  {
+    "slug": "county-kentucky-warren",
+    "kind": "county",
+    "title": "What to look up before a Warren County marriage license visit",
+    "answer": "Check your parents’ full names, including middle names, and your birthplace against your birth record. Warren County warns that corrections after recording require an amendment and another $60.",
+    "related": [
+      "kentucky-bowling-green"
+    ],
+    "sections": [
+      [
+        "Have the family conversation at home",
+        "The clerk also asks for your mother’s maiden name. If you’ve always used initials or a nickname, look at the record before filling in the application. A passport or driver’s license is on the accepted ID list. Reviewing a birth certificate can help with the details even if you’re using other ID."
+      ],
+      [
+        "At the courthouse in Bowling Green",
+        "Go together to 429 East 10th Street, Suite 100. The license costs $60 and the clerk adds a charge for credit or debit. Read the new document line by line with your partner while you’re still at the counter."
+      ],
+      [
+        "If you’re keeping the ceremony small",
+        "Ask for the list of local officiants if you still need someone. The clerk has no staff officiant and the service costs extra. Invite two witnesses and leave them time to print their names clearly on the certificate."
+      ]
+    ],
+    "source": "https://warrencountyclerk.ky.gov/services/marriage-license-appointments/",
+    "localSources": [
+      "https://warrencountyclerk.ky.gov/locations-contacts/"
+    ],
+    "sourceLabels": [
+      "Warren County Clerk · identification, names and amendments",
+      "Warren County Clerk · courthouse address"
+    ],
+    "verified": "2026-12-12",
+    "city": "Warren County, KY"
+  },
+  {
+    "slug": "kentucky-bowling-green",
+    "kind": "city",
+    "title": "A Bowling Green wedding around Fountain Square’s event calendar",
+    "answer": "Start at least 45 days ahead for a ceremony in Fountain Square Park. Bowling Green asks for a special event application that far in advance for events on public property.",
+    "related": [],
+    "sections": [
+      [
+        "Walk the square at the right hour",
+        "Start at 445 East Main Street. Pick a bench where an older guest could wait and stand where you’d like the first row. Ask Parks about summer concerts or Downtown Lights Up! before settling on a time. The same lights that drew you to a holiday wedding may draw a crowd."
+      ],
+      [
+        "Who handles the square?",
+        "Call 270-393-3549 about the downtown park rental and pricing. Check with Citizen Information and Assistance about the city event application. Give both offices the same times for setup, vows and clearing the space so a short ceremony doesn’t hide a much longer reservation. The Warren County marriage license lasts only 30 days including issue day, so the park application comes first."
+      ],
+      [
+        "Photographs without a second gathering",
+        "Agree on one side of the park for the family picture. Have a friend walk anyone heading straight to dinner out of the square while the photographer gathers the remaining relatives by name."
+      ]
+    ],
+    "source": "https://warrencountyclerk.ky.gov/services/marriage-license-appointments/",
+    "localSources": [
+      "https://bgky.org/bgpr/parks/5",
+      "https://www.bgky.org/ncs/special-events"
+    ],
+    "sourceLabels": [
+      "Warren County Clerk · license window",
+      "Bowling Green Parks · Fountain Square Park events and reservations",
+      "City of Bowling Green · public property event permit"
+    ],
+    "verified": "2026-12-12",
+    "city": "Bowling Green, KY"
+  },
+  {
+    "slug": "kentucky-lexington",
+    "kind": "city",
+    "title": "A Lexington garden wedding when the garden itself is off limits",
+    "answer": "Ashland hosts outdoor weddings on its grounds, but excludes the Formal Garden and the Estate from events. Ask to see the exact lawn before designing a ceremony around a photograph.",
+    "related": [],
+    "sections": [
+      [
+        "Tour with an empty lawn in mind",
+        "Ashland lists a ceiling of 150 guests and supplies no event equipment or preparation suites. Bring your rental contact to the walk if you can. Ask where a chair truck can stop and how guests will get from arranged parking to their seats."
+      ],
+      [
+        "What will the neighbors hear?",
+        "Live music is limited in this residential setting. Describe the number of musicians, their instruments and how long they’ll play. Ask about a short unamplified processional separately from dancing after dinner. You may want to move the meal and the band together."
+      ],
+      [
+        "If a public park suits you better",
+        "Lexington lists Gratz Park and the Fifth Third Bank Pavilion at Tandy Park among its outdoor rentals. Call Parks at 859-288-2972 with the same guest count and ask what cover each location offers if it rains."
+      ]
+    ],
+    "source": "https://www.lexingtonky.gov/playing/rentals/outdoor-facilities",
+    "localSources": [
+      "https://henryclay.org/events/private-events-weddings/"
+    ],
+    "sourceLabels": [
+      "Lexington Parks and Recreation · outdoor ceremony sites",
+      "Ashland, the Henry Clay Estate · grounds and event limitations"
+    ],
+    "verified": "2026-12-12",
+    "city": "Lexington, KY"
+  }
+]
