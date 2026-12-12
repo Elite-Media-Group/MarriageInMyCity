@@ -1,0 +1,267 @@
+[
+  {
+    "slug": "cumberland-river-trail-for-two",
+    "kind": "travel",
+    "title": "A Cumberland Island honeymoon walk between two docks",
+    "answer": "Get off at Dungeness for the historic district and walk the River Trail toward Sea Camp. Confirm your return dock with the crew before you start.",
+    "related": [
+      "isle-au-haut-landing"
+    ],
+    "sections": [
+      [
+        "Start the morning in St. Marys",
+        "Set your alarm for the visitor center check-in an hour before departure. The Georgia crossing takes about 45 minutes. Talk about where you want to spend the morning while you’re still on the boat. The park directs beachgoers and anyone bringing or renting bikes to Sea Camp."
+      ],
+      [
+        "Stay near the river on foot",
+        "Between the docks, the 0.8-mile path leaves the water for a stretch of maritime forest and comes back out to marsh views. Expect a few roots and pockets of loose sand. Bikes have to stay off this trail. Give yourselves half an hour plus whatever time you spend at the water."
+      ],
+      [
+        "Read the fine print on the ride back",
+        "The early 10:15 return skips Dungeness, and the midafternoon sailing runs only on some days. Reserve seats and circle the dock and time on your confirmation before choosing a picnic spot."
+      ]
+    ],
+    "source": "https://www.nps.gov/places/ride-the-ferry.htm",
+    "localSources": [
+      "https://www.nps.gov/thingstodo/hike-the-river-trail.htm"
+    ],
+    "sourceLabels": [
+      "Cumberland Island National Seashore · ferry and docks",
+      "National Park Service · River Trail surface and access"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 56,
+      "base": "312e8199051fdd71e79b310ecedbcfb9be388edd",
+      "status": "Eight coastal honeymoon outings, with official park and ferry sources for each itinerary. Use NCDOT for Ocracoke season and recheck its 2027 schedule. No fixed passenger trip duration given because sources differ. Local build, originality checks and offline smoke tests passed. 569 pages; 483 new guides; 554 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "057 Kentucky. Check Jefferson, Fayette, Kenton, Boone, Warren and local ceremony venues. Then 058 expand Midwestern county and city coverage after checking slugs. Retain holds in 055, 054 and earlier records for review."
+    }
+  },
+  {
+    "slug": "ocracoke-hatteras-two-landings",
+    "kind": "travel",
+    "title": "Which Hatteras ferry puts you near an Ocracoke lunch date?",
+    "answer": "For lunch and a stroll around Silver Lake, the seasonal passenger ferry lands right in Ocracoke Village. The car ferry leaves you at the other end of the island.",
+    "related": [
+      "cumberland-river-trail-for-two"
+    ],
+    "sections": [
+      [
+        "Check your honeymoon month",
+        "North Carolina expects the Ocracoke Express back in May 2027. Check the actual dates and days of service before putting the trip on a spring itinerary. The state recommends reservations. Choose a trip home while there are still two seats together on the same departure."
+      ],
+      [
+        "Leave the car for a village day",
+        "From the passenger terminal you can walk along the waterfront or use Hyde County’s free shuttle. Ride the loop together first if you’d like to see what’s within reach, then pick a stop for lunch on the way back around."
+      ],
+      [
+        "When you want your own wheels",
+        "Allow about an hour on the water for the vehicle crossing, plus the wait in the lanes at Hatteras and the drive from the north landing. Give the restaurant a call from Ocracoke if you want a better idea of when you’ll reach the village."
+      ]
+    ],
+    "source": "https://www.ncdot.gov/travel-maps/ferry-tickets-services/Pages/passenger-ferry.aspx",
+    "localSources": [
+      "https://www.nps.gov/places/000/hatteras-inlet-north-ferry-terminal.htm"
+    ],
+    "sourceLabels": [
+      "NCDOT · Ocracoke Express season and village shuttle",
+      "Cape Hatteras National Seashore · vehicle and passenger landings"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "shackleford-banks-beaufort-day",
+    "kind": "travel",
+    "title": "A shelling morning for two on Shackleford Banks",
+    "answer": "Take a passenger boat from Beaufort, North Carolina. Bring the water you’ll drink for the entire outing. Shackleford Banks has no drinking water stations.",
+    "related": [
+      "ocracoke-hatteras-two-landings"
+    ],
+    "sections": [
+      [
+        "Make one landing your home base",
+        "The island runs eight miles end to end. Ask the crew to point out the pickup spot from the water and take a second look from the sand. Pick one direction for your shell walk. Trying to reach both ends makes for a very different date."
+      ],
+      [
+        "Leave the horses an open beach",
+        "Shackleford is the place in Cape Lookout National Seashore where wild horses live. If you see them, keep at least 50 feet away. Let the path of your walk bend around them and use the zoom on your camera. A day looking for shells can be lovely even if no horses come into view."
+      ],
+      [
+        "What belongs in the return bag?",
+        "The park asks you to take all your trash back. Pack a bag that closes for damp lunch wrappers. Restrooms are seasonal, so check what’s open before leaving Beaufort."
+      ]
+    ],
+    "source": "https://www.nps.gov/places/shackleford-banks.htm",
+    "localSources": [
+      "https://www.nps.gov/calo/planyourvisit/conditions.htm"
+    ],
+    "sourceLabels": [
+      "Cape Lookout National Seashore · Shackleford Banks wildlife and facilities",
+      "National Park Service · island water and Beaufort ferry conditions"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "ship-island-boardwalk-honeymoon",
+    "kind": "travel",
+    "title": "From Gulfport to a beach picnic on Ship Island",
+    "answer": "Start at Jones Park in Gulfport. The ferry brings you to Ship Island’s north shore, with a boardwalk across to the Gulf beach on the south side.",
+    "related": [
+      "shackleford-banks-beaufort-day"
+    ],
+    "sections": [
+      [
+        "Would this work in winter?",
+        "Save this Mississippi outing for the passenger boat season, generally mid-March through October. The park closes the buildings and Fort Massachusetts from November through February. For dates near either end of the season, check which trips and facilities will actually be running."
+      ],
+      [
+        "Take a look around the landing",
+        "The brick fort is on the arrival side. If one of you wants a little history and the other is ready for the water, ask about visiting times before crossing the boardwalk. You can then decide which half of the day belongs on the sand."
+      ],
+      [
+        "Meet at the pier if you split up",
+        "Service on the island is patchy. Choose a specific time to be back on the north side and agree on it before one person heads for the snack bar on the south shore. Keep your boat details available offline."
+      ]
+    ],
+    "source": "https://www.nps.gov/guis/planyourvisit/ship-island.htm",
+    "localSources": [
+      "https://www.nps.gov/places/000/ship-island-tour-boat-pier.htm"
+    ],
+    "sourceLabels": [
+      "Gulf Islands National Seashore · Ship Island season and Jones Park",
+      "National Park Service · north pier and south beach"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "fort-matanzas-morning-crossing",
+    "kind": "travel",
+    "title": "A St. Augustine honeymoon morning across the Matanzas River",
+    "answer": "Make Fort Matanzas a Thursday through Monday outing. Boarding passes for the free ferry are handed out in person on the day, and each boat takes just 30 people.",
+    "related": [
+      "dry-tortugas-honeymoon"
+    ],
+    "sections": [
+      [
+        "Start together at the visitor center",
+        "Take one car because parking is limited. Pick up both passes before you settle on a lunch time. Check the board for the next departure. The posted schedule has a gap between the late morning trip at 11:30 and the afternoon start at 1:30."
+      ],
+      [
+        "Keep an eye on boarding",
+        "Be at the dock ten minutes before the time on your passes. Seats can go to waiting visitors once boarding begins. Finish your breakfast on the visitor center side and bring water. Save the picnic for after the boat brings you back."
+      ],
+      [
+        "Give the river a second chance",
+        "Allow about an hour for the crossing, ranger introduction and a look around the watchtower. Wind or approaching lightning can stop service. Put the fort early in your stay if you’d love another try before heading home."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/ferry-to-fort-matanzas.htm",
+    "localSources": [
+      "https://www.nps.gov/foma/planyourvisit/hours.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Fort Matanzas boarding and tour",
+      "Fort Matanzas National Monument · ferry days and parking"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "canaveral-turtle-mound-boardwalk",
+    "kind": "travel",
+    "title": "A New Smyrna Beach honeymoon walk above Mosquito Lagoon",
+    "answer": "Approach Canaveral National Seashore from New Smyrna Beach for Turtle Mound. Look for parking on the right roughly half a mile past the Apollo entrance.",
+    "related": [
+      "fort-matanzas-morning-crossing"
+    ],
+    "sections": [
+      [
+        "Stay on the north approach",
+        "From I-95 use exit 249 and follow State Road 44 east over the Halifax River. As the road turns south onto A1A, put the beach gear aside for a bit. The first walk is up above the lagoon."
+      ],
+      [
+        "Take turns choosing a view",
+        "The boardwalk rises over an archaeological site built largely of oyster shells. Follow it all the way up. There are three places to pause, facing north, south and west. Take a photograph from each and look for the changes in the water between the ocean and the lagoon."
+      ],
+      [
+        "If you still feel like walking",
+        "Drive on to Apollo beach parking area three. The Castle Windy trailhead sits across the street from the lot and takes you back toward the lagoon. If one climb was plenty, make the beach ramp your next stop instead."
+      ]
+    ],
+    "source": "https://www.nps.gov/cana/planyourvisit/directions.htm",
+    "localSources": [
+      "https://www.nps.gov/cana/planyourvisit/accessibility.htm",
+      "https://www.nps.gov/places/turtle-mound.htm"
+    ],
+    "sourceLabels": [
+      "Canaveral National Seashore · route to Apollo Beach",
+      "National Park Service · parking and paths at Apollo",
+      "National Park Service · Turtle Mound overlooks and archaeology"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "convoy-point-jetty-date",
+    "kind": "travel",
+    "title": "A Biscayne Bay picnic for two without a boat reservation",
+    "answer": "At Convoy Point you can have lunch at an accessible picnic table and follow the Jetty Walk for views of Biscayne Bay. The walking surface changes along the way.",
+    "related": [
+      "canaveral-turtle-mound-boardwalk"
+    ],
+    "sections": [
+      [
+        "Save the map before the drive",
+        "Coverage can come and go near Biscayne National Park. Save the park page for offline use and find the Dante Fascell Visitor Center on the map. That’s where the accessible restrooms are. Look for a table on the grounds before hauling the lunch bag out to the jetty."
+      ],
+      [
+        "What happens after rain?",
+        "Most of the walk is on boards. Between points seven and ten on the park’s map, compacted natural ground can hold shallow puddles. Stop together on a bench overlooking the bay to decide how far you feel like going beyond the boards."
+      ],
+      [
+        "If you’d still love to get on the water",
+        "Ask at the park store about a guided outing later in your stay. The park recommends reserving ahead. If the times don’t work, you’ve already had a front-row seat on the bay."
+      ]
+    ],
+    "source": "https://www.nps.gov/bisc/planyourvisit/accessibility.htm",
+    "localSources": [
+      "https://www.nps.gov/bisc/planyourvisit/guidedtours.htm"
+    ],
+    "sourceLabels": [
+      "Biscayne National Park · Convoy Point and Jetty Walk surfaces",
+      "Biscayne National Park · guided outings and reservations"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "malaquite-beach-car-free-walk",
+    "kind": "travel",
+    "title": "A car-free stretch of sand for a Padre Island honeymoon",
+    "answer": "Park at the Malaquite Visitor Center for a Texas beach walk. The 4½ miles of shore between the North Beach and South Beach barriers are closed to public beach driving.",
+    "related": [
+      "ship-island-boardwalk-honeymoon"
+    ],
+    "sections": [
+      [
+        "Pick a way down together",
+        "You can reach the water by boardwalk from the visitor center or by the sand trail on its north side. If you’re carrying lunch, look over the covered picnic area at the north end of the parking lot before committing to a long walk with a cooler."
+      ],
+      [
+        "Give the walk a turning point",
+        "The park’s mileage measures the beach between the two barriers. Set a timer for twenty minutes from the bottom of the boardwalk. When it goes off, sit down facing the Gulf and decide whether you’d rather put in another mile or spend the rest of the afternoon watching the water."
+      ],
+      [
+        "Where can we get the sand off?",
+        "There are outdoor showers along the boardwalk and at the north end of the lot. They’re open to view. Bring a towel and keep dry shoes in the car if dinner is your next stop."
+      ]
+    ],
+    "source": "https://www.nps.gov/places/malaquite-beach.htm",
+    "localSources": [
+      "https://www.nps.gov/pais/planyourvisit/conditions.htm"
+    ],
+    "sourceLabels": [
+      "Padre Island National Seashore · Malaquite Beach access",
+      "National Park Service · visitor center and rinse stations"
+    ],
+    "verified": "2026-12-12"
+  }
+]
