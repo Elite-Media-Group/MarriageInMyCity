@@ -33,7 +33,7 @@ for(const a of articles){
  assert(/^[a-z0-9-]+$/.test(slug)&&!html[p]&&!titles.has(title)&&!descs.has(answer),slug)
  titles.add(title);descs.add(answer)
  assert(sections.length>=3&&sections.map(s=>s[1]).join(' ').split(/\s+/).length>=115,slug)
- if(['state','county','city'].includes(kind))assert(city&&/^https:\/\/(?:[^/]+\.gov|www\.arlingtonva\.us)\//.test(source)&&/^\d{4}-\d\d-\d\d$/.test(verified),slug)
+ if(['state','county','city'].includes(kind))assert(city&&/^https:\/\/(?:[^/]+\.gov|www\.arlingtonva\.us|www\.baltimorecitycourt\.org|circuitcourt\.org)\//.test(source)&&/^\d{4}-\d\d-\d\d$/.test(verified),slug)
  const hub=city?'states.html':'guides.html', label=city?'Local guides':'Guides'
  const schema={'@context':'https://schema.org','@graph':[
  {'@type':'Article',headline:title,description:answer,url:url(p),...(source?{citation:source}:{})},
