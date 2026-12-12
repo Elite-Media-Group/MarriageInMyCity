@@ -1,0 +1,205 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-massachusetts",
+    "city": "Massachusetts",
+    "title": "Where to file if you live in Boston and marry on the Cape",
+    "answer": "You can file with any Massachusetts city or town clerk for a Massachusetts wedding. Pick the office where you can most easily handle the paperwork together.",
+    "source": "https://www.mass.gov/guides/getting-married-in-massachusetts-before-the-wedding",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "One trip down the Cape can be enough",
+        "Say you live in Somerville and have a Saturday wedding in Provincetown. You can take care of the license near home before you head down Route 6. Ask your clerk when you can collect it and whether both of you need to come back. That answer can save you an extra round trip during the week of the wedding."
+      ],
+      [
+        "Put the dates on a real calendar",
+        "Start with the day both of you can appear in person to file your Notice of Intention. Allow for the ordinary three-day wait and check the expiration date with the clerk. Massachusetts gives you a 60-day window, so a February appointment is too early for a June wedding. Ask what the office accepts for proof of age, what to bring for identification and how to pay its local fee."
+      ],
+      [
+        "Do you want a friend to marry you?",
+        "Your friend can apply for a one-day designation even if they live out of state. The Commonwealth gives an application window from six months to one week before the wedding. If your childhood minister is traveling in from Rhode Island, look at the separate authorization process for visiting clergy. Send the person leading the ceremony the clerk’s instructions before rehearsal."
+      ],
+      [
+        "Write the return address on the envelope now",
+        "The license goes back to the clerk who issued it. In our Somerville example, the officiant sends the signed original back to Somerville, even though everyone spent the weekend in Provincetown. Put the issuing office and its mailing address on the envelope before the license goes in your overnight bag."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 4,
+      "base": "79d0720d164cee20f97502b5e37809fc8833c2a3",
+      "editorialStandard": "Research every location independently. Use the voice of a neighbor who knows which room, route, season or appointment changes the plan. Rewrite paragraphs that survive a city-name swap. Never imply firsthand experience or imitate an accent. Check earlier guides against this standard during editorial review.",
+      "status": "Seven Massachusetts guides verified December 12, 2026. Full build and offline tests passed with 113 HTML pages, 100 sitemap entries, 75 search forms, 2,987 relative HTML link checks and 244 parsed JSON-LD blocks. Twenty-seven new geographic guides across batches 001–004. No merge, deployment, paid service or indexing claim. Two supplemental city sources in localSources need visible links in the next renderer update.",
+      "next": "005 Illinois state, Cook County, Chicago and distinct downstate markets. Check the jurisdiction for each venue. Keep Chicago planning separate from Cook County licensing. Then Georgia. Pull all current records before assigning the next number."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-boston",
+    "city": "Boston, MA",
+    "title": "A Boston City Hall wedding in Room 213 or Room 601",
+    "answer": "Boston has two City Hall ceremony calendars. For Monday morning vows, start with the Registry in Room 213. The City Clerk in Room 601 lists Monday afternoons.",
+    "source": "https://content.boston.gov/how-to-get-married-at-city-hall",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "The first confirmation is for paperwork",
+        "If you are getting your license in Boston, make an appointment together and use the link in the confirmation email to start your marriage intention. Both of you go to City Hall with ID and the $50 fee. Boston lets you leave with the license that day. The standard three-day wait still applies before you can use it."
+      ],
+      [
+        "Now pick the room",
+        "At 1 City Hall Square the Registry and the City Clerk book ceremonies separately. The Registry lists morning and afternoon times on Mondays, Tuesdays, Thursdays and Fridays. The Clerk lists afternoons on Mondays and Tuesdays and both sessions on Thursdays and Fridays. Neither calendar lists Wednesday. Check actual openings before putting a lunch deposit down."
+      ],
+      [
+        "Send one short message to the family",
+        "Try “Meet us at 1 City Hall Square, Room 601. We’ll be inside already. Text Alex when you get upstairs.” Replace the room with the one on your ceremony confirmation. That last detail matters when one parent has saved the original license email and the other has the wedding invitation."
+      ],
+      [
+        "Budget for fifteen minutes of vows",
+        "Boston puts the ceremony at about fifteen minutes and charges $75 in cash. If you also got the license here, that brings the two city charges to $125. The city lists another $25 for arriving late. Bring the license and give your photographer the correct room number before anyone splits off for pictures on the plaza."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-cambridge",
+    "city": "Cambridge, MA",
+    "title": "Where you can take photos at Cambridge City Hall",
+    "answer": "Cambridge allows photos in the room where you marry, during and after the ceremony. The hallways and stairs are off limits for photography.",
+    "source": "https://www.cambridgema.gov/iwantto/iwanttogetmarried",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Move the family portrait up the list",
+        "It’s easy to picture yourselves coming down the stairs at 795 Mass. Ave. with everyone lined up on either side. Leave that shot off the list. Ask your photographer to do the family groups in the ceremony room immediately after the vows. Have somebody who knows both families call names while everyone is still together."
+      ],
+      [
+        "Leave the room name off the invitation",
+        "Cambridge uses the Sullivan Chamber and its other rooms for city business. The clerk cannot promise a particular room for a wedding. Give guests the City Hall address and a person to check in with. If a relative needs a step-free route, ask the clerk how to reach the room assigned that day."
+      ],
+      [
+        "Get the number that opens the booking calendar",
+        "Both applicants go in person with valid photo ID. The city lists a $50 license fee. You need a marriage intention number to book the clerk’s ceremony appointment. Save it as soon as you get it, then follow the scheduling link on the city page. Either applicant can collect the license three days after filing."
+      ],
+      [
+        "Watch the Friday cutoff",
+        "The marriage service lists an 11:30 a.m. Friday close. If you file Tuesday and plan to pick up Friday, make the trip before lunch. Ask the clerk for the exact pickup time that applies to your paperwork, especially around a holiday."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-salem",
+    "city": "Salem, MA",
+    "title": "An October wedding in Salem with a plan for Washington Street",
+    "answer": "For an October wedding in Salem, separate the City Hall trip from the day your guests arrive. The clerk lists a three-calendar-day wait, and downtown parking changes during October.",
+    "source": "https://salemma.gov/376/Marriage-Licenses-Records",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start at 93 Washington Street",
+        "Salem links to an online marriage intention form. Plan to go together to finish the paperwork at City Hall. Ask which day you can collect the license before leaving the counter. Three calendar days can land you on a Sunday. Find the actual pickup window before promising your officiant a handoff."
+      ],
+      [
+        "What to put on the wedding website",
+        "A rental address near downtown can be a poor parking recommendation for a cousin driving in for the afternoon. Salem uses temporary resident parking restrictions on some streets during October. Link guests to the city’s October Parking & Transportation page for the year of your wedding. Give them a meeting point on foot and a separate, confirmed drop-off point for anyone who needs it."
+      ],
+      [
+        "Walk the route with your photographer",
+        "If your plan runs from Washington Street to the waterfront, choose a place to regroup before the party starts moving. Ask the photographer to show you where everyone will stand if the sidewalk is busy. A quick family portrait inside the reception space may save grandparents a long wait outside."
+      ],
+      [
+        "Leave one item off the shopping list",
+        "The clerk lists a $40 application fee that includes one certified marriage certificate. Before ordering extras, check how many organizations actually need a copy and whether they return it. Salem lists additional copies at $10 each."
+      ]
+    ],
+    "localSources": [
+      "https://www.salemma.gov/363/October-Parking-Transportation"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-worcester",
+    "city": "Worcester, MA",
+    "title": "Worcester marriage appointments and a meeting spot on the Common",
+    "answer": "Worcester asks couples to complete an online intention application and book a time. You’ll both go to the City Clerk in Room 206 at 455 Main Street.",
+    "source": "https://www.worcesterma.gov/city-clerk/certificates-licenses/marriage-intentions",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Two things to do before the visit",
+        "Save the appointment confirmation and make a plan to pay the $40 fee. The clerk takes cash, checks and money orders for marriage intentions. Leave the card in your wallet for this one. Make a check payable to the City of Worcester. Review the clerk’s proof-of-age list together so you each bring an accepted document."
+      ],
+      [
+        "Ask early if you want an interpreter in the room",
+        "Worcester offers telephone interpretation and asks for at least 48 hours’ notice for an in-person interpreter. Email clerk@worcesterma.gov with the language and appointment time. Leave personal identification numbers out of the email. If you also need interpretation during the ceremony, arrange that with the person performing it."
+      ],
+      [
+        "“Meet us on the Common” still leaves a lot of ground",
+        "City Hall sits on the Main Street end of the Common. Someone waiting on the Franklin Street side can miss a group that heads toward Front Street. Choose a specific corner or doorway and share a photo of it with family. If you’re booking a car, give the driver a confirmed pickup address instead of the name of the park."
+      ],
+      [
+        "Who’s going back for the license?",
+        "Worcester requires in-person pickup after the three-day wait. Set a reminder for the return trip while you’re still in Room 206. Ask which pickup days work around your shifts and arrange to get the license to your officiant before the service."
+      ]
+    ],
+    "localSources": [
+      "https://www.worcesterma.gov/city-parks/city-hall-common"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-somerville",
+    "city": "Somerville, MA",
+    "title": "How to fit a Somerville marriage license into a workweek",
+    "answer": "Somerville takes marriage applications until 7 p.m. on Thursdays at 93 Highland Avenue. Friday applications end at noon. The city estimates about half an hour for the visit.",
+    "source": "https://www.somervillema.gov/marriage",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Try Thursday after work",
+        "If one of you is coming from Davis Square and the other from Boston, agree to meet at the Highland Avenue address with enough time to finish before seven. Both partners need to be there. Bring current government photo IDs and have Social Security numbers available if you have them. The city lists a $50 fee."
+      ],
+      [
+        "The weekend counts",
+        "Somerville counts weekends and holidays in the three-day wait. A Thursday application puts the third day on Sunday. Before you head home, ask when the clerk will have the license ready and check whether Monday is a holiday. You can send someone else to collect it."
+      ],
+      [
+        "Pick the person who will notice a missing letter",
+        "The clerk lets anyone pick up the license and warns that a later correction requires an affidavit and costs $50. Choose someone who will catch a missing second surname or an unexpected middle initial. Ask them to call you from the counter if a spelling looks wrong. You can spare them a copy of your ID by checking the names together over the phone."
+      ],
+      [
+        "When the ceremony is across the river",
+        "If you filed in Somerville and celebrated in Boston, keep the Somerville clerk’s contact details. That’s where you can request a certified copy after the marriage is recorded. The city lists $15 per copy."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-provincetown",
+    "city": "Provincetown, MA",
+    "title": "A Provincetown wedding when you’re arriving by ferry",
+    "answer": "The Provincetown Town Clerk at 260 Commercial Street closes at noon on Fridays. A Friday arrival for Saturday vows leaves too little time for the ordinary three-day wait.",
+    "source": "https://www.provincetown-ma.gov/102/Marriage-Licenses",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Decide where you want the paperwork to live",
+        "If you’re coming down for a weekend, the town lets you use a license from another Massachusetts city or town. File somewhere convenient earlier and bring the license with you. If you’ll already be in Provincetown for the week, the clerk gives a useful example. File Monday and the office can issue the license Thursday, subject to office hours."
+      ],
+      [
+        "Give yourselves room on Commercial Street",
+        "Town Hall takes appointments and walk-ins. Call 508-487-7013 for a time if you’re coordinating a ferry, a rental check-in and the clerk’s visit on the same day. Both of you should plan to appear together with proof of age and identity. The $50 filing fee is payable by cash or check. Pack the documents in a bag that stays with you."
+      ],
+      [
+        "When your officiant is coming from home",
+        "If a member of the clergy is traveling from outside Massachusetts, the town requires state authorization before the ceremony. Ask them to bring the certificate that needs to accompany the original license. Agree where the paperwork will go after the vows, especially if they’re catching the last boat back."
+      ],
+      [
+        "Check before ordering copies",
+        "The completed license returns to the office that issued it. If you filed in Provincetown, the town says it provides two certified copies once the completed original comes back. Ask how to receive them at home before ordering additional copies online."
+      ]
+    ]
+  }
+]
