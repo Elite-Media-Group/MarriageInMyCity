@@ -1,0 +1,288 @@
+[
+  {
+    "slug": "county-oregon-multnomah",
+    "kind": "county",
+    "title": "A marriage license pickup on Hawthorne in Multnomah County",
+    "answer": "Both of you need to be inside Room 175 at 501 SE Hawthorne Boulevard with a completed application by 4 p.m. for a same-day purchase. Multnomah doesn’t book appointments.",
+    "related": [
+      "oregon-portland"
+    ],
+    "sections": [
+      [
+        "Use the time you’d spend finding a printer",
+        "The county prints the online form when you arrive. At home, check the spelling on each photo ID against the application. Then make the call you might have been putting off to find out what’s actually on each parent’s birth record. Multnomah asks for the names recorded there."
+      ],
+      [
+        "Read the dates at the counter",
+        "You can visit on weekdays from 8:30 to four. Ask the clerk to point out the effective date on your license before you go. Oregon measures the usual three-day wait from signing the application. A purchase on Friday doesn’t by itself put a Saturday ceremony within reach."
+      ],
+      [
+        "Separate the two papers in the packet",
+        "The decorative certificate can stay with the invitations and announcements. Pass the official paperwork and return envelope to the officiant. If they’ll still be in Portland, the Multnomah Building has a drop box as well as counter service. The county gives the officiant five days after the ceremony to return the signed license."
+      ]
+    ],
+    "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html",
+    "localSources": [
+      "https://multco.us/services/get-marriage-license"
+    ],
+    "sourceLabels": [
+      "Oregon Legislature · ORS 106.077, effective dates and waivers",
+      "Multnomah County · Room 175 and return instructions"
+    ],
+    "verified": "2026-12-12",
+    "city": "Multnomah County, OR",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 47,
+      "base": "7aafce2cdd5af45b87b4ce61e60a4bb6514d9cce",
+      "status": "Six Oregon counties and three cities. Checked chapter 106 and local sources, used the announced 2027 Portland opening and avoided old fee tables. Confirm Washington fee language, Portland opening notice after January 5, Eugene key pickup and Salem municipal sources before launch. Local build, originality checks and offline smoke tests passed. 491 pages; 405 new guides; 476 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "048 Utah cities and counties. Check state-utah and any existing routes before Salt Lake, Utah, Davis, Weber, Washington and Summit research. Then 049 travel or special occasion guides. Preserve holds from 045, 043, 039, 031 and batch 020 exclusions and inherited editorial rewrites."
+    }
+  },
+  {
+    "slug": "oregon-portland",
+    "kind": "city",
+    "title": "Booking a Portland park wedding for 2027",
+    "answer": "Portland gives in-person wedding requests priority on Monday, January 4, 2027. The city starts processing phone, mail and online requests on Tuesday, January 5.",
+    "related": [],
+    "sections": [
+      [
+        "Put two Portland addresses in your notes",
+        "The first place to go on opening morning is the ground floor of the Portland Building at 1120 SW Fifth Avenue. The city plans to bring the line inside at eight. Save the actual park entrance for your walk-through. If you’re reading this later in the year, call Reservations and Payments at 503-823-2525 for remaining dates."
+      ],
+      [
+        "Choose what you’d give up first",
+        "Would you move a week to keep the St. Johns Bridge overhead at Cathedral Park? Or is your Saturday fixed because family already have flights? Write down two alternatives in the order you’d take them. Give that list to the person going downtown so they don’t have to call you from the front of the line."
+      ],
+      [
+        "For a Washington Park date, look beyond the bloom",
+        "The International Rose Test Garden usually flowers from late May through October, depending on weather. Visit the particular spot you’re considering and make the trip there from a shuttle stop or parking area. Ask the city which part can be reserved and how many chairs that site allows for 2027."
+      ]
+    ],
+    "source": "https://www.portland.gov/parks/news/2026/12/1/reserve-ppr-sites-wedding-dates-2027",
+    "localSources": [
+      "https://www.portland.gov/parks/washington-park-international-rose-test-garden"
+    ],
+    "sourceLabels": [
+      "Portland Parks & Recreation · 2027 wedding reservation opening",
+      "Portland Parks · International Rose Test Garden and visitor access"
+    ],
+    "verified": "2026-12-12",
+    "city": "Portland, OR"
+  },
+  {
+    "slug": "county-oregon-lane",
+    "kind": "county",
+    "title": "Can you book a Friday wedding with the Lane County clerk?",
+    "answer": "Buy the marriage license first. Lane County won’t schedule a civil ceremony until you have one. Most Fridays are ceremony days, and your license must be effective by the time you marry.",
+    "related": [
+      "oregon-eugene"
+    ],
+    "sections": [
+      [
+        "Find the gap in the license hours",
+        "At 125 East Eighth Avenue in Eugene, the weekday license windows run from 9 to 11:30 and 1 to 3:30. Both of you sign in person. Take birth certificates or photos of them to check the birth details on the form. Leave at least three days between signing and the ceremony under the usual waiting rule."
+      ],
+      [
+        "Make the second call with your witnesses in mind",
+        "Call 541-682-3654 to schedule. The clerk lists a nonrefundable $117 ceremony fee due at booking, separate from the license. You need two witnesses. If you’re inviting a full house, ask how they count toward the ten guests permitted before you promise seats."
+      ],
+      [
+        "Keep the first part of the appointment free",
+        "The 45 minutes include finishing paperwork. Bring the license if you bought it in another county. Lane can cancel if you’re more than 15 minutes late and can’t hold the ceremony for a guest. Give the witnesses the corner of Eighth and Pearl as a meeting point."
+      ]
+    ],
+    "source": "https://www.lanecountyor.gov/government/county_departments/county_administration/general_county_administration/operations/county_clerk/marriage_licenses",
+    "localSources": [
+      "https://www.lanecountyor.gov/cms/One.aspx?pageId=4183422&portalId=3585881"
+    ],
+    "sourceLabels": [
+      "Lane County · license documents and issuance hours",
+      "Lane County · Friday civil ceremonies, witnesses and fees"
+    ],
+    "verified": "2026-12-12",
+    "city": "Lane County, OR"
+  },
+  {
+    "slug": "oregon-eugene",
+    "kind": "city",
+    "title": "Two keys to ask about at Eugene’s Owen Rose Garden",
+    "answer": "At Owen Rose Garden the shed for rental chairs and the power outlets in the gazebo use different keys. If your setup needs both, put both on the pickup list.",
+    "related": [],
+    "sections": [
+      [
+        "Make the weekday trip before the wedding",
+        "The city’s garden flyer lists pickup at 1820 Roosevelt Boulevard on weekdays from eight to five. Confirm the current arrangements when reserving, especially around a holiday. Pick somebody who can also return the keys the first business day afterward while you’re away."
+      ],
+      [
+        "Start the chair crew at the shed",
+        "The flyer describes a cart and fifty green chairs for rent. Whoever is setting up needs to find the storage area and the shed on its east side. Ask them to practise the route back to the gazebo. Keep chairs on grass or hard surfaces, leaving the walks clear."
+      ],
+      [
+        "Give guests two ways to find you",
+        "Drivers can head for the north end of Jefferson Street. Anyone arriving along the river can use the South Bank Trail. Pick a meeting point along the paved pergola walk for guests coming from both directions. Have someone there to guide them on to the gazebo."
+      ]
+    ],
+    "source": "https://www.eugene-or.gov/facilities/facility/details/124",
+    "localSources": [
+      "https://www.eugene-or.gov/DocumentCenter/View/39621/Owen-Rose-Garden-Park-Flyer#page=1"
+    ],
+    "sourceLabels": [
+      "City of Eugene · Owen Rose Garden paths and amenities",
+      "Eugene Parks · chair and gazebo key instructions (PDF)"
+    ],
+    "verified": "2026-12-12",
+    "city": "Eugene, OR"
+  },
+  {
+    "slug": "county-oregon-deschutes",
+    "kind": "county",
+    "title": "A Deschutes County license and a separate plan for the vows",
+    "answer": "The Deschutes clerk says local public officials don’t perform weddings on a regular schedule. Find someone to conduct the ceremony before counting on a courthouse wedding in Bend.",
+    "related": [
+      "oregon-bend"
+    ],
+    "sections": [
+      [
+        "Keep Wall Street on the errand list",
+        "Go together to Suite 202 in the Deschutes Services Building at 1300 NW Wall Street. Both of you need to be there by four on a business day. Take photo IDs with names matching your application. Starting online still leaves a review and signing visit in Bend."
+      ],
+      [
+        "Count back from the ceremony",
+        "The clerk asks couples to visit at least three days before the wedding. If you’re arriving later than that, speak with the office about its waiver procedure before arranging a short stay. A license lasts 60 days from the effective date and can be used in Oregon."
+      ],
+      [
+        "Decide on copies before you pay",
+        "The county lists the license at $55 and preordered certified copies at $4 each. If you’re writing a cashier’s check or buying a money order, confirm the full amount first and use Deschutes County Clerk’s Office as the payee. Keep that receipt apart from any payment to your officiant."
+      ]
+    ],
+    "source": "https://www.deschutescounty.gov/clerk/page/marriage-licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Deschutes County Clerk · Wall Street checklist and civil ceremony guidance"
+    ],
+    "verified": "2026-12-12",
+    "city": "Deschutes County, OR"
+  },
+  {
+    "slug": "oregon-bend",
+    "kind": "city",
+    "title": "A wedding beside Shevlin Pond at Aspen Hall in Bend",
+    "answer": "Aspen Hall lists 150 people and 150 folding chairs. If you want a lawn ceremony followed by dinner indoors, decide who moves the chairs across the patio while everyone is greeting you.",
+    "related": [],
+    "sections": [
+      [
+        "Walk the route backward from dinner",
+        "Start at a table farthest from the patio doors. Carry a folded chair out to the ceremony spot facing Shevlin Pond. Now imagine that trip in reverse with people stopping for pictures and others heading inside to find a restroom. Decide whether a second set of seats would earn its keep."
+      ],
+      [
+        "Ask for the right table drawing",
+        "The district lists 25 eight-foot banquet tables and one four-foot table. Mark the place cards, cake and guest book on the sketch. If all three have been assigned to the same small table, decide which items you can move after people arrive."
+      ],
+      [
+        "Picture the room without the fire",
+        "The district lists the stone fireplace for November through March. For an October wedding, visit with the fireplace dark and see where you’d want to stand if the vows move indoors. Show both locations to your officiant. Deschutes asks couples to arrange their own."
+      ]
+    ],
+    "source": "https://www.deschutescounty.gov/clerk/page/marriage-licenses",
+    "localSources": [
+      "https://www.bendparksandrec.org/rental/aspen-hall-2/"
+    ],
+    "sourceLabels": [
+      "Deschutes County Clerk · arranging your own officiant",
+      "Bend Park and Recreation District · Aspen Hall inventory and seasons"
+    ],
+    "verified": "2026-12-12",
+    "city": "Bend, OR"
+  },
+  {
+    "slug": "county-oregon-marion",
+    "kind": "county",
+    "title": "Where to ask for a Marion County, Oregon, marriage license waiver",
+    "answer": "In Salem, ask for a waiting-period waiver before the clerk issues your license. Marion County lists no charge for requesting one. Confirm the decision before treating an early wedding date as settled.",
+    "related": [],
+    "sections": [
+      [
+        "Bring the worksheet to Court Street",
+        "Use the county’s online application or its paper Marriage Worksheet. You can also fill one out at the office. Both of you visit Suite 2130 at 555 Court Street NE. The posted weekday license hours run from 8:30 to five. Call 503-588-5225 with timing questions before heading in."
+      ],
+      [
+        "Show the clerk your date before you pay",
+        "If your plans are tight, explain the timing while the paperwork is still being prepared. Oregon provides for a written waiver for good cause. On the ordinary timeline you wait three days, then have 60 days from the effective date. Check the date on the license before you leave Salem."
+      ],
+      [
+        "Order the copies in the same visit",
+        "Marion lists a $60 license fee and a $2.50 card surcharge. You can prepay for certified copies at $4 each or buy them after the signed license comes back. Decide how many you need before choosing between cash, a check or a card."
+      ]
+    ],
+    "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html",
+    "localSources": [
+      "https://www.co.marion.or.us/CO/records/Pages/marriage.aspx"
+    ],
+    "sourceLabels": [
+      "Oregon Legislature · ORS 106.077, effective dates and waivers",
+      "Marion County Clerk and Recorder · Salem worksheet and certified copies"
+    ],
+    "verified": "2026-12-12",
+    "city": "Marion County, OR"
+  },
+  {
+    "slug": "county-oregon-washington",
+    "kind": "county",
+    "title": "Applying by mail for a Washington County, Oregon, marriage license",
+    "answer": "For a mailed application, call Recording at 503-846-8752 and allow at least three weeks before the ceremony. Starting on the online form takes you down a different path that includes a visit to Hillsboro.",
+    "related": [],
+    "sections": [
+      [
+        "Make the call before writing a check",
+        "Recording sends the application out to you. Both of you sign and date it, then send it back with payment. Confirm the current total and mailing instructions on that first call. The county page announces a July 2026 fee increase while still displaying the earlier price in the same paragraph."
+      ],
+      [
+        "If you already have a submission ID",
+        "Bring a copy of that confirmation page to Room 130 at 155 North First Avenue. You both go in to pay and complete the process. If you need a computer, the county also makes them available in the lobby."
+      ],
+      [
+        "Check the envelope destination twice",
+        "When you order a certified copy at issuance, the county uses the address from your application to mail it after the ceremony. If a move is coming up, ask how to handle that address. Call Recording as soon as you spot an error on the license, preferably before the wedding."
+      ]
+    ],
+    "source": "https://www.washingtoncountyor.gov/at/recording/marriage-licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Washington County, Oregon · mail, Hillsboro office and corrections"
+    ],
+    "verified": "2026-12-12",
+    "city": "Washington County, OR"
+  },
+  {
+    "slug": "county-oregon-clackamas",
+    "kind": "county",
+    "title": "Two separate appointments for a Clackamas County clerk wedding",
+    "answer": "A license appointment at Red Soils Court doesn’t reserve the clerk to marry you. Contact Recording at 503-655-8551 about the wedding itself and match that time to the license’s effective date.",
+    "related": [],
+    "sections": [
+      [
+        "Work around the gap at midday",
+        "For the license, look for weekday appointments between 9 and 11:30 in the morning or 2 and 4:30 in the afternoon. Both of you go to 1710 Red Soils Court in Oregon City. Bring government photo ID. The office also requests birth records to help you answer the application questions."
+      ],
+      [
+        "Take a second look at the checkbook",
+        "Clackamas accepts a certified check but turns down personal checks. You can also use cash, a money order or a debit or credit card. The county lists $60 for the license and an additional $15 to request a waiver of the usual three-day wait. Confirm approval before counting on it."
+      ],
+      [
+        "Pick the paper that goes to the ceremony",
+        "The office gives you an unofficial commemorative certificate alongside the physical license. Put the keepsake someplace flat for the trip home. Set the actual license aside for the officiant, with the ceremony time and location you confirmed separately."
+      ]
+    ],
+    "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html",
+    "localSources": [
+      "https://www.clackamas.us/how-to-get-a-marriage-license"
+    ],
+    "sourceLabels": [
+      "Oregon Legislature · marriage licenses, chapter 106",
+      "Clackamas County · Red Soils Court appointments and payment"
+    ],
+    "verified": "2026-12-12",
+    "city": "Clackamas County, OR"
+  }
+]
