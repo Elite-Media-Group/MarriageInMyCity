@@ -1,0 +1,301 @@
+[
+  {
+    "slug": "county-mississippi-hinds",
+    "kind": "county",
+    "title": "A Hinds County license visit in Jackson or Raymond",
+    "answer": "Call the district you plan to visit before you set aside cash. Hinds County publishes two different amounts for a marriage license on the same fee page.",
+    "related": [
+      "mississippi-jackson"
+    ],
+    "sections": [
+      [
+        "Which office are you calling?",
+        "Jackson is the First Judicial District, at 601-968-6628. For Raymond, call the Second Judicial District at 601-857-8038. Both list weekday hours of 8 to 5 outside legal holidays. Use the map link for your office when you plan the drive. The addresses printed above the maps are post office boxes."
+      ],
+      [
+        "What should we confirm?",
+        "Ask for the total due for a new license, the payment options and the last time the clerk can take two applicants. Go together with proof of age. If a divorce was within the last 30 days, the county asks for a copy of the decree."
+      ],
+      [
+        "If you’re going back for a record",
+        "Give the clerk the district where you applied. If you remember the Jackson reception but have lost track of which county issued the license, the state health department offers a county search."
+      ]
+    ],
+    "source": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/marriage-records",
+    "localSources": [
+      "https://www.hindscountyms.com/elected-offices/circuit-clerk",
+      "https://www.hindscountyms.com/elected-offices/circuit-clerk-fees"
+    ],
+    "sourceLabels": [
+      "Mississippi State Department of Health · finding the issuing county and ordering records",
+      "Hinds County Circuit Clerk · Jackson and Raymond districts",
+      "Hinds County · circuit clerk fee table and application instructions"
+    ],
+    "verified": "2026-12-12",
+    "city": "Hinds County, MS",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 68,
+      "base": "c9e354dd0a10c1ee6439f1f9eca9eb87cfb77c1d",
+      "status": "Six Mississippi county and three city guides. Direct conflicts held out of totals for Hinds fee and Jackson museum layout. Harrison limited to official district and record routes. Reconfirm 2024 Lafayette and 2025 Biloxi sheets before release. XML and robots tested. Local build, originality checks and offline smoke tests passed. 672 pages; 586 new guides; 657 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "069 Arkansas. Verify Pulaski, Benton, Washington, Garland and Sebastian County clerks and Little Rock, Bentonville, Fayetteville, Hot Springs settings. Then 070 planning budget. Retain holds in 066–061 and earlier records, especially 059, 020 and inherited review."
+    }
+  },
+  {
+    "slug": "mississippi-jackson",
+    "kind": "city",
+    "title": "A Jackson wedding with a balcony at the Old Capitol Museum",
+    "answer": "The Old Capitol’s House chamber has 156 main-floor places on the museum’s rental sheet. A guest list of 180 would put at least 24 people upstairs if everyone comes.",
+    "related": [],
+    "sections": [
+      [
+        "Listen from the balcony",
+        "Ask to see the folding chair arrangement and hear a reading from the farthest seat. Confirm what the current agreement includes for balcony seating and sound. The museum lists both the chairs and public address system among items available to rent."
+      ],
+      [
+        "Where does everyone go next?",
+        "The museum suggests Chancery Court for receptions and lists the rotunda as unavailable during regular hours. Its overall capacity figure and room breakdown don’t add up. Ask for a current floor plan for your specific time before counting on moving the whole group into those spaces."
+      ],
+      [
+        "Use the right Jackson contact",
+        "Send room questions to the museum’s event team. If you’re looking for the marriage desk in the city of Jackson, start with the Hinds County Circuit Clerk’s First Judicial District. Keep those directions off the guest card for the museum."
+      ]
+    ],
+    "source": "https://www.mdah.ms.gov/sites/default/files/2023-10/OCM-Event-Rental-Information-2023_0.pdf#page=2",
+    "localSources": [
+      "https://www.hindscountyms.com/elected-offices/circuit-clerk"
+    ],
+    "sourceLabels": [
+      "Mississippi Department of Archives and History · Old Capitol event rooms",
+      "Hinds County Circuit Clerk · Jackson and Raymond districts"
+    ],
+    "verified": "2026-12-12",
+    "city": "Jackson, MS"
+  },
+  {
+    "slug": "county-mississippi-rankin",
+    "kind": "county",
+    "title": "What to fill in before a Rankin County marriage license visit",
+    "answer": "Open Rankin County’s application while you can still check family records. You’ll need both parents’ full names, and a previous marriage calls for the exact date it ended.",
+    "related": [],
+    "sections": [
+      [
+        "Start with the last date you’d have to look up",
+        "The form asks about an earlier spouse’s death or a divorce. Look up the month, day and year together. Compare the names you’ve entered with each person’s proof of age. Catching a missing suffix is easier at the kitchen table than just before the counter closes."
+      ],
+      [
+        "When can we get there?",
+        "The clerk takes the two of you together without an appointment and asks you to arrive by 4:30. The posted cash fee is $37. For credit cards the clerk lists $38.50 and mentions processing fees. Confirm the total before paying."
+      ],
+      [
+        "When you need two copies",
+        "Rankin’s own schedule lists $17 for a certified copy and $6 for an additional one. Ask the clerk how to order them together after recording. There’s also a state ordering service if you’re arranging it from home."
+      ]
+    ],
+    "source": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/marriage-records",
+    "localSources": [
+      "https://www.rankincountyms.org/",
+      "https://www.rankincountyms.org/_files/ugd/560477_02761d4214854d8aaa304488870a2ae9.pdf",
+      "https://www.rankincountyms.org/_files/ugd/560477_78441dcaa8324a419ca7c18c579adbbf.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Mississippi State Department of Health · finding the issuing county and ordering records",
+      "Rankin County Circuit Clerk · marriage hours and payment",
+      "Rankin County · application worksheet",
+      "Rankin County · certified copy fee schedule"
+    ],
+    "verified": "2026-12-12",
+    "city": "Rankin County, MS"
+  },
+  {
+    "slug": "county-mississippi-jackson",
+    "kind": "county",
+    "title": "The Jackson County marriage counter is in Pascagoula",
+    "answer": "For Jackson County, put 3104 Magnolia Street in Pascagoula into your directions. If your plans say Jackson, Mississippi, check the county name before you arrange a visit. The circuit clerk serving the city of Jackson is in Hinds County.",
+    "related": [],
+    "sections": [
+      [
+        "Which detail on the ID matters here?",
+        "The Pascagoula clerk asks both applicants to come together with valid identification. The county gives a driver’s license or birth certificate as examples and says the birth date must appear in English. If you need to clarify a document, call 228-769-3040 with the document in hand."
+      ],
+      [
+        "After a recent divorce",
+        "Ask what the clerk will take as confirmation that the divorce is final. The county calls for confirmation without giving a cutoff for how recent is recent. Set aside the $37 filing fee and check the payment method. The office lists 8 to 5 on weekdays."
+      ],
+      [
+        "When a record search turns up empty",
+        "Check which Jackson is written on your old paperwork. Mississippi Vital Records can search for the issuing county if all you have is the name of the city where you celebrated."
+      ]
+    ],
+    "source": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/marriage-records",
+    "localSources": [
+      "https://co.jackson.ms.us/300/Marriage-Licenses",
+      "https://www.hindscountyms.com/elected-offices/circuit-clerk"
+    ],
+    "sourceLabels": [
+      "Mississippi State Department of Health · finding the issuing county and ordering records",
+      "Jackson County Circuit Clerk · Pascagoula license desk",
+      "Hinds County Circuit Clerk · Jackson and Raymond districts"
+    ],
+    "verified": "2026-12-12",
+    "city": "Jackson County, MS"
+  },
+  {
+    "slug": "county-mississippi-harrison",
+    "kind": "county",
+    "title": "Which Harrison County number handles a Gulf Coast marriage record?",
+    "answer": "Harrison County lists a dedicated marriage recording line at 228-865-4369 under Judicial District 1. If you’re staying in Biloxi, call before planning a trip along the coast to Gulfport.",
+    "related": [
+      "mississippi-biloxi"
+    ],
+    "sections": [
+      [
+        "Two courthouse addresses worth saving",
+        "The directory puts the Gulfport office at 1801 23rd Avenue. District 2 is at 730 Dr. Martin Luther King Jr. Boulevard in Biloxi. Its deputy clerks can be reached at 228-435-8233. Ask which desk handles the particular record or application you need."
+      ],
+      [
+        "Say what stage you’re at",
+        "For an upcoming wedding, ask where to appear together and what time staff finish new applications. For a past wedding, have the names used when you married and the date ready. Ask whether the signed document has reached the recording desk before ordering copies."
+      ],
+      [
+        "If you remember only the beach",
+        "A Biloxi photograph may identify the ceremony location without telling you where the license came from. Mississippi offers a search for the issuing county. It also warns that some records may be missing from the state file."
+      ]
+    ],
+    "source": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/marriage-records",
+    "localSources": [
+      "https://harrison2.co.harrison.ms.us/directory/?department=Circuit+Clerk"
+    ],
+    "sourceLabels": [
+      "Mississippi State Department of Health · finding the issuing county and ordering records",
+      "Harrison County Board of Supervisors · circuit clerk district directory"
+    ],
+    "verified": "2026-12-12",
+    "city": "Harrison County, MS"
+  },
+  {
+    "slug": "mississippi-biloxi",
+    "kind": "city",
+    "title": "A Biloxi wedding with the lighthouse across the street",
+    "answer": "Tell guests to meet at the pavilion on the south end of Lighthouse Park. Someone searching for the Biloxi Lighthouse will find the landmark on Highway 90 across the street from the pavilion.",
+    "related": [],
+    "sections": [
+      [
+        "Send the view in both directions",
+        "Walk from the parking area to the pavilion and take a picture of the approach. Turn around and take one looking back. Use the first for guests on their way to the ceremony and the second for anyone looking for the pickup after dark."
+      ],
+      [
+        "What stays open to the public?",
+        "The city keeps the walking trail, playground and parking lot in public use during a private rental. Ask a friend to meet relatives at the edge of the pavilion. Leave the quarter-mile nature trail free for other people while you’re gathering for the family photograph."
+      ],
+      [
+        "Before you promise a cookout",
+        "Biloxi’s sheet keeps cooking out from under the pavilion. Ask the city to mark the approved preparation area and clarify equipment restrictions. Call 228-374-3105 about the noise permit and any staffing your event requires."
+      ]
+    ],
+    "source": "https://mississippimarkers.mdah.ms.gov/marker/biloxi-lighthouse",
+    "localSources": [
+      "https://biloxi.ms.us/wp-content/uploads/2025/02/Lighthouse-Pavilion-Rental-Feb-2025.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Mississippi Department of Archives and History · lighthouse location",
+      "City of Biloxi · Lighthouse Park and Pavilion rentals"
+    ],
+    "verified": "2026-12-12",
+    "city": "Biloxi, MS"
+  },
+  {
+    "slug": "county-mississippi-desoto",
+    "kind": "county",
+    "title": "A DeSoto County license before a wedding weekend in Hernando",
+    "answer": "Walk in together to Room 200 on the second floor of the DeSoto County Courthouse at 2535 Highway 51 South. The county takes marriage applications on weekdays from 8 to 4.",
+    "related": [],
+    "sections": [
+      [
+        "Use an earlier visit to town",
+        "DeSoto lists no waiting period and says the license doesn’t expire once issued. If you’re coming to Hernando for a Friday fitting a month before the wedding, consider doing the paperwork on that trip. You won’t have to squeeze the courthouse in between rehearsal and dinner."
+      ],
+      [
+        "Which papers should travel with you?",
+        "Bring proof of age for each applicant. The clerk includes passports and driver’s licenses on the list. Have the date an earlier marriage ended. If a divorce was within the last six months, bring a copy of the decree."
+      ],
+      [
+        "Who’s performing the ceremony?",
+        "The counter issues the license, and the county says its judges don’t perform weddings. Book your officiant separately. The clerk accepts $37 in cash or payment by card, with a processing charge for credit cards."
+      ]
+    ],
+    "source": "https://www.desotocountyms.gov/639/Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "DeSoto County Circuit Clerk · Room 200 and license requirements"
+    ],
+    "verified": "2026-12-12",
+    "city": "DeSoto County, MS"
+  },
+  {
+    "slug": "county-mississippi-lafayette",
+    "kind": "county",
+    "title": "Two stops in Oxford for a Lafayette County civil wedding",
+    "answer": "Start at the big courthouse in the middle of the Square. A wedding with a Justice Court judge takes a separate appointment and a drive to 72 County Road 406.",
+    "related": [
+      "mississippi-oxford"
+    ],
+    "sections": [
+      [
+        "What happens on the Square?",
+        "Both of you go to Suite 101 at 1 Courthouse Square. The circuit clerk takes walk-ins through lunch and asks for $37 in exact cash. Bring government identification and check additional instructions before you go if either of you is under 21."
+      ],
+      [
+        "Leave a gap before the appointment",
+        "The clerk estimates 15 to 20 minutes for paperwork and another five to ten to drive to Justice Court on F.D. Buddy East Parkway. Add time for parking and a line. Call 662-234-0727 for the judge’s appointment and confirm the separate cash fee."
+      ],
+      [
+        "Two pieces to keep together",
+        "Ask the officiant to complete the statistical form and sign the bottom part of the license. The circuit clerk needs both to supply the certified record. If you lose track of the issuing county years later, the state offers a search service."
+      ]
+    ],
+    "source": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/marriage-records",
+    "localSources": [
+      "https://lafayettems.com/wp-content/uploads/2024/06/THINGS-YOU-NEED-TO-KNOW-BEFORE-APPLYING-FOR-A-MARRIAGE-LICENSE.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Mississippi State Department of Health · finding the issuing county and ordering records",
+      "Lafayette County Circuit Clerk · Square office and Justice Court directions"
+    ],
+    "verified": "2026-12-12",
+    "city": "Lafayette County, MS"
+  },
+  {
+    "slug": "mississippi-oxford",
+    "kind": "city",
+    "title": "How early can you reserve Paris-Yates Chapel in Oxford?",
+    "answer": "The chapel opens requests on the first day of your wedding month one year ahead. Start by ruling out home football Saturdays and university holidays.",
+    "related": [],
+    "sections": [
+      [
+        "Does our connection qualify?",
+        "The University of Mississippi limits wedding use to its community. Current students and alumni are among the groups named. If your connection is through a family member, describe it to the chapel office before paying the nonrefundable fee. Ask which person’s affiliation to put on the request."
+      ],
+      [
+        "Draw a line at nine",
+        "The chapel lists one wedding on an available Saturday, with setup and cleanup inside the 9 a.m. to 9 p.m. window. Give your florist the opening time before ordering arrangements that require a long installation. Confirm when the final pickup needs to start."
+      ],
+      [
+        "Separate the Square from the campus visit",
+        "For a Lafayette County license, the circuit clerk is in Suite 101 on the Square. Save the name of the issuing county with your chapel confirmation. Mississippi directs couples looking for their marriage record back to the issuing clerk or the state service."
+      ]
+    ],
+    "source": "https://msdh.ms.gov/programs-services/public-health-services/vital-records/marriage-records",
+    "localSources": [
+      "https://lafayettems.com/wp-content/uploads/2024/06/THINGS-YOU-NEED-TO-KNOW-BEFORE-APPLYING-FOR-A-MARRIAGE-LICENSE.pdf#page=1",
+      "https://www.outreach.olemiss.edu/chapel/weddings.html"
+    ],
+    "sourceLabels": [
+      "Mississippi State Department of Health · finding the issuing county and ordering records",
+      "Lafayette County Circuit Clerk · Square office and Justice Court directions",
+      "University of Mississippi · Paris-Yates Chapel wedding policy"
+    ],
+    "verified": "2026-12-12",
+    "city": "Oxford, MS"
+  }
+]
