@@ -1,0 +1,249 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-wisconsin-milwaukee",
+    "city": "Milwaukee County, WI",
+    "title": "What can you book in Room 105 at the Milwaukee County Courthouse?",
+    "answer": "Room 105 is for a marriage license appointment. Milwaukee County currently lists courthouse weddings as unavailable. If you want a small civil ceremony, settle the date and place with your officiant before you visit.",
+    "source": "https://county.milwaukee.gov/EN/County-Clerk/Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Milwaukee County Clerk · application calendar, Room 105 and fees"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When the calendar looks empty",
+        "Choose Marriage License on the county booking page. The online calendar lets you book up to 30 days before your wedding. The clerk asks that the application be completed at least four days before the ceremony. If you can’t find an opening in time, call 414-278-4067 for help."
+      ],
+      [
+        "Which appointment goes on the invitation?",
+        "Keep 901 North 9th Street on your own calendar. That’s where you’ll go between 8 a.m. and 4 p.m. on a weekday by appointment. The people coming to see you marry need the ceremony address, even if you’ve been calling the whole thing a courthouse wedding."
+      ],
+      [
+        "Paying at the counter",
+        "The license costs $120 and the fee is nonrefundable. Cards add three percent, bringing the payment to $123.60. Bring cash if you want to avoid that fee. Leave the personal checkbook at home. The license can travel with you to a ceremony elsewhere in Wisconsin."
+      ]
+    ],
+    "related": [
+      "wisconsin-milwaukee"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 36,
+      "base": "bb5b6bd16d7169ea8aa186d7d49832b890bcb2a2",
+      "status": "Five Wisconsin counties and three cities. Cross-checked Brown County against 2026 brochure, used seasonal rather than one-off Waukesha times, kept Dane document upload separate from the officiant booking. No invented venue availability. Compared with existing state and planning articles. Local build and offline smoke tests passed. 403 pages; 317 new guides; 388 sitemap entries No release, indexing or paid activity.",
+      "next": "037 Minnesota. Check Hennepin and Minneapolis, Ramsey and Saint Paul, St. Louis and Duluth, Olmsted and Rochester, plus south metro counties with official details. Then 038 Midwest or Northeast planning guides. Retain agency holds recorded in 031, inherited rewrite queue and code review for two 020 exclusions."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "wisconsin-milwaukee",
+    "city": "Milwaukee, WI",
+    "title": "A Milwaukee park wedding from the Grand Staircase to dinner",
+    "answer": "Walk the route between your gathering spot and the vows before choosing a Milwaukee park site. A photograph of the Grand Staircase tells you very little about what the ceremony will look like to someone who wants to stay on level ground.",
+    "source": "https://county.milwaukee.gov/EN/Parks/Plan/Plan-a-Wedding",
+    "localSources": [],
+    "sourceLabels": [
+      "Milwaukee County Parks · outdoor ceremony locations, pavilions and photography"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Try the walk in both directions",
+        "The county lists the Grand Staircase, Lion Bridges, Summer Stage and Waterfall Ravine among the choices for an outdoor ceremony. Bring someone who’ll tell you honestly how the approach feels. Try standing where your last guest would be. Ask parks staff to show you the accessible approach and the precise area covered by the reservation."
+      ],
+      [
+        "If the whole day should stay under cover",
+        "Ask about an indoor pavilion such as South Shore for both the ceremony and reception. The park system describes a standard table and chair setup. Bring a sketch of the aisle you want. Who moves those chairs for dinner, and where will your families go during the change?"
+      ],
+      [
+        "A separate morning for pictures",
+        "If you’d like to come back for professional portraits away from the wedding crowd, check the county’s photography permit link. Tell staff exactly which location and date you’re considering. A wedding booking on Saturday might leave a Friday photo session outside the reserved time."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-wisconsin-dane",
+    "city": "Dane County, WI",
+    "title": "What to have on your computer before booking a Dane County marriage license",
+    "answer": "Dane County handles marriage license applications by Zoom appointment. Gather the electronic documents before opening the scheduler, including a scan of each available certified birth record. The clerk asks for the uploads as you book.",
+    "source": "https://clerk.danecounty.gov/Marriage",
+    "localSources": [],
+    "sourceLabels": [
+      "Dane County Clerk · document uploads, civil officiants and Zoom appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Call the judge before you pick a video slot",
+        "For a civil wedding, reach out to the judge or court commissioner directly. Agree on the day, time and place. Ask for a mailing address, phone number and email for the person performing the ceremony. Check the municipality and county for the location while you have them on the line."
+      ],
+      [
+        "Read the scan at full size",
+        "The office suggests JPEG or PDF. Make the scan from the certified record, with the edges easy to read. A hospital certificate won’t work. If your driver’s license shows a former apartment, look for a lease, utility bill or bank statement showing where you live now."
+      ],
+      [
+        "What happens at the appointment?",
+        "Have a debit or credit card ready for the $150 license charge plus a service fee. After the license is in hand, let the civil officiant know and arrange who will bring it. When planning a very small ceremony, include the two witnesses in your count."
+      ]
+    ],
+    "related": [
+      "wisconsin-madison"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "wisconsin-madison",
+    "city": "Madison, WI",
+    "title": "Who picks up the key for a Gates of Heaven wedding in Madison?",
+    "answer": "If you’re marrying at Gates of Heaven in James Madison Park, give someone a weekday errand at 330 East Lakeside Street. The building needs a key, and the piano has its own access instructions.",
+    "source": "https://clerk.danecounty.gov/Marriage",
+    "localSources": [
+      "https://www.cityofmadison.com/parks/find-a-park/james-madison/gates-of-heaven",
+      "https://www.cityofmadison.com/parks/special-events/parks/open-space"
+    ],
+    "sourceLabels": [
+      "Dane County Clerk · arranging the civil ceremony",
+      "Madison Parks · Gates of Heaven keys, seating and access",
+      "Madison Parks · open space applications and seasonal facilities"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put the return trip on the calendar too",
+        "Madison Parks allows pickup as early as three business days before your reservation. The office lists weekday hours of 8 a.m. to 4:30 p.m. Keys are due back within two business days afterward. If you leave town on Sunday, ask the office how a relative can handle the return."
+      ],
+      [
+        "Check the stairs before mailing invitations",
+        "The historic former synagogue has about 98 chairs. Restrooms are down stairs in the basement. The city offers an accessible portable restroom by request ten days ahead. Confirm the arrangement early and tell guests where to find it. The parking lot has considerably fewer spaces than the room has chairs."
+      ],
+      [
+        "Where does the toast happen?",
+        "The city prohibits food and beverages inside. Reserve another place for refreshments. If you’re thinking about gathering in the park afterward, ask Madison Parks about its open space permit and check seasonal restroom availability before committing to an outdoor plan."
+      ],
+      [
+        "Keep the room and the ceremony together",
+        "If a judge or court commissioner is marrying you, confirm the place and time directly with them. Dane County asks for those details before the license application. Include your key pickup plan when you tell the officiant who can let them in."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-wisconsin-brown",
+    "city": "Brown County, WI",
+    "title": "A Friday morning at the Brown County marriage license desk",
+    "answer": "The Brown County Clerk’s Friday hours end at 11 a.m. The office asks couples to arrive at least 15 minutes before closing. Aim well before 10:45 at the Northern Building in Green Bay.",
+    "source": "https://www.browncountywi.gov/departments/county-clerk/general-information/services/marriage-license-apply-for-a-marriage-license/",
+    "localSources": [
+      "https://www.browncountywi.gov/i/f/files/County-Clerk/Forms/Web%20Version%20-%202026%20ENGLISH%20marriage%20brochure%2004132026%20-%20AC%20%281%29.pdf#page=2"
+    ],
+    "sourceLabels": [
+      "Brown County Clerk · application checklist, ID and fees",
+      "Brown County Clerk · 2026 brochure and Northern Building hours"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Look for the Walnut and Adams corner",
+        "The marriage desk is in Room 120 at 305 E. Walnut Street. Monday through Thursday the clerk lists 7:30 a.m. to 4:30 p.m. If one partner can’t leave work until lunchtime, try one of those days instead of trying to squeeze the errand into Friday."
+      ],
+      [
+        "Two kinds of proof for each person",
+        "Start with current photo ID. Then look for the seal and certification statement on the birth record. The county expects certified copies when obtainable and rules out the hospital souvenir. If a record is genuinely unavailable, call 920-448-4016 about what the clerk can accept in your situation."
+      ],
+      [
+        "When a few days change how you pay",
+        "The county lists $125 for applications four to 60 days before the wedding. For a shorter interval the posted price is $150 and personal checks are excluded. Check directly about waiver eligibility before planning around the higher fee. Paying more alone won’t tell you when you can marry."
+      ]
+    ],
+    "related": [
+      "wisconsin-green-bay"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "wisconsin-green-bay",
+    "city": "Green Bay, WI",
+    "title": "A Green Bay Wildlife Sanctuary wedding with room for dinner and a quiet table",
+    "answer": "The sanctuary’s Dick Resch and Family Learning and Conservation Center offers a Banquet Room and a Meeting Room. You can rent them separately or together. Ask to see both before deciding where the music and the conversations should go.",
+    "source": "https://www.greenbaywi.gov/1292/Facility-Rentals",
+    "localSources": [],
+    "sourceLabels": [
+      "City of Green Bay · Wildlife Sanctuary rooms, food and decorations"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Take someone along who likes a quiet corner",
+        "One of you can stand where the band would play while the other checks the walk to the second room. Could a guest there still see the first dance? Ask for a layout with dinner tables and the dance floor marked. The city’s range of 50 to 248 for the event spaces won’t tell you how many fit your setup."
+      ],
+      [
+        "Who can bring the meal?",
+        "The sanctuary offers a choice between its preferred caterers and bringing your own food. Ask the banquet coordinator what counts as bringing your own before asking an outside restaurant for a quote. With an approved caterer, find out whether linens and equipment are included or arranged separately."
+      ],
+      [
+        "Leave the balloons off the order",
+        "The sanctuary excludes balloons and open flame candles. Try a freestanding table decoration that can go home intact. For the Dick Resch spaces call 920-448-3308. The Nature Center’s Estuary Room has a different booking contact."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-wisconsin-waukesha",
+    "city": "Waukesha County, WI",
+    "title": "How early can you get to a Waukesha County marriage license appointment?",
+    "answer": "From the first Friday in May through the first Friday in October, Waukesha County lists a 7:45 a.m. first appointment on Fridays. That can make a difference if you both need to get to work afterward.",
+    "source": "https://www.waukeshacounty.gov/county-clerks-office/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "Waukesha County Clerk · Friday hours, parking and license timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which Friday to ask for",
+        "The clerk suggests applying two to three weeks before the wedding. Have the ceremony date and officiant settled before calling 262-548-7010. Ask for the early time as soon as you know your plans. For other weekdays, the usual appointment hours run from 8:30 a.m. to 3:30 p.m."
+      ],
+      [
+        "Meet across Moreland if necessary",
+        "The county flags limited parking in front of the courthouse during construction and suggests the lot across the street on the north side of Moreland Boulevard. Check the current notice and leave time to get inside together. The office asks you to allow half an hour for the application itself."
+      ],
+      [
+        "You leave with the paper",
+        "The clerk says you take the license home at the end of the appointment. There’s ordinarily still a three-day wait before you can use it. Read the dates together at the counter, especially if you fitted the errand in just before a trip."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-wisconsin-door",
+    "city": "Door County, WI",
+    "title": "Which town belongs on your Door County marriage license?",
+    "answer": "Ask the person managing the property for the actual town, village or city where you’ll stand for the vows. Door County specifically warns couples that the place on the mailing address may be different.",
+    "source": "https://www.co.door.wi.gov/434/Marriage-License-Information",
+    "localSources": [
+      "https://www.waukeshacounty.gov/county-clerks-office/marriage-licenses/"
+    ],
+    "sourceLabels": [
+      "Door County Clerk · Sturgeon Bay hours, ceremony location and issuance",
+      "Waukesha County Clerk · statewide Wisconsin license use"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Send the question to the person with the site map",
+        "If the booking office is in one village and the ceremony lawn is outside it, send a picture of the marked lawn. Ask for the municipality and county for that exact spot. Get your officiant’s name, address and phone number at the same time."
+      ],
+      [
+        "The short Friday in Sturgeon Bay",
+        "For a Door County application, call 920-746-2200 to book a visit together. Room A113 is on the lobby level at 421 Nebraska Street. Friday appointments run only from 7:30 to 10:30 a.m. Take $100 in cash or a check."
+      ],
+      [
+        "If the two of you arrive for the weekend",
+        "The clerk asks for at least four full days ahead and says ordinary issuance on the fourth day depends on it being a business day. If you live elsewhere in Wisconsin, you can apply through a different Wisconsin county before you travel. Keep the actual Door County ceremony location handy wherever you apply."
+      ]
+    ]
+  }
+]
