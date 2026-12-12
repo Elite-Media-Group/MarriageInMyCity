@@ -1,0 +1,289 @@
+[
+  {
+    "kind": "city",
+    "slug": "missouri-st-louis",
+    "city": "St. Louis, MO",
+    "title": "A Saturday trip to St. Louis City Hall for a marriage license",
+    "answer": "The city Marriage Department lists Saturday hours from 9 a.m. to 1 p.m. in Room 128 at 1200 Market Street. Confirm the Saturday you want before making a special trip.",
+    "source": "https://www.stlouis-mo.gov/government/departments/recorder/marriage/marriage-license.cfm",
+    "localSources": [
+      "https://www.stlouis-mo.gov/government/departments/public-service/special-events/permit/index.cfm",
+      "https://revisor.mo.gov/main/OneSection.aspx?section=451.080"
+    ],
+    "sourceLabels": [
+      "City of St. Louis · Marriage Department, Room 128",
+      "City of St. Louis · private events in city parks",
+      "Missouri Revisor · section 451.080, return language"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Take a printout to Market Street",
+        "If you start online, print the application for the two of you to bring to City Hall. You can also fill it out there. Take a driver’s license, state ID or passport showing each full legal name. Room 129 is Archives. For a new license, look for 128."
+      ],
+      [
+        "Two things to settle with the city",
+        "Call 314-613-3018 about the total. The preparation instructions say $62 and the fee section says $60. Both include a certificate copy. Ask for the return deadline in writing too. City instructions count from the ceremony while the statutory form provision refers to issuance. Pass the recorder’s answer directly to your officiant."
+      ],
+      [
+        "If you’re heading to a park afterward",
+        "A Saturday license visit won’t reserve a wedding site. St. Louis lists private city park weddings among the exceptions to its special event permit process. Follow the separate City park link to check the reservation rules for your site. Send your guests the ceremony entrance so nobody arrives at City Hall expecting the vows there."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 39,
+      "base": "d375c0e7b41bfe1a0fc73c305efcc0fe5a7166de",
+      "status": "Five Missouri county and four city guides. Rechecked both state sections, county counters and venue authorities. Separated St. Louis city from county. Timelines with conflicting instructions refer to the issuing office for confirmation. Local build and offline smoke tests passed. 432 pages; 346 new guides; 417 sitemap entries No release, indexing or paid activity.",
+      "next": "040 regional honeymoon travel. Check existing trips before researching new official Great Lakes routes. Then 041 Midwest counties and cities, starting with Indiana. Hold St. Louis County MO for an accessible direct license page. Recheck city fee discrepancy and statutory return language with Recorder before release. Keep 031 holds, inherited rewrites and 020 exclusions."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-missouri-jackson",
+    "city": "Jackson County, MO",
+    "title": "Jackson County marriage licenses at the Truman Courthouse",
+    "answer": "For a Jackson County marriage license, set your directions for the Historic Truman Courthouse in Independence. The Recorder sends online and walk-in applicants to Suite 30.",
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.040",
+    "localSources": [
+      "https://www.jacksongov.org/Government/Departments/Recorder-of-Deeds/Apply-for-a-Marriage-License"
+    ],
+    "sourceLabels": [
+      "Missouri Revisor · section 451.040, license term",
+      "Jackson County · Truman Courthouse, documents and certified copies"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put 112 West Lexington on both calendars",
+        "The county lists the same stop for both application routes. You can enter the details online before leaving Kansas City, but you’ll still need to go together to finish. If you’re visiting from overseas, Jackson explicitly lists an unexpired foreign passport among its accepted IDs. Each applicant needs valid identification."
+      ],
+      [
+        "What to take out of the wedding budget",
+        "Jackson lists a nonrefundable $52 fee. Take cash or allow for a 2.75 percent processing charge on a debit or credit card. Check which side of the state line your ceremony address falls on before paying. You’ll need to marry in Missouri within 30 days of issue."
+      ],
+      [
+        "Make room in the album for the keepsake",
+        "The certificate your officiant hands you is the souvenir version. If you’ll need certified copies, put 816-881-4483 in your contacts under Jackson County records. The Recorder can provide them once the signed license comes back. Ask your officiant when they expect to deliver it before you schedule an errand that depends on a certified copy."
+      ]
+    ],
+    "related": [
+      "missouri-kansas-city"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "missouri-kansas-city",
+    "city": "Kansas City, MO",
+    "title": "A Loose Park wedding in Kansas City, pond or Rose Garden?",
+    "answer": "Kansas City requires a permit for weddings throughout Loose Park. A pond booking doesn’t give you the Rose Garden for your ceremony, and even a garden booking leaves it open to visitors.",
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.040",
+    "localSources": [
+      "https://mail.kcparks.org/loose-park-weddings/"
+    ],
+    "sourceLabels": [
+      "Missouri Revisor · license before ceremony, section 451.040",
+      "Kansas City Parks and Recreation · Loose Park wedding rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Look at the fountain before choosing October",
+        "Parks lists May through October as the usual rose season. The fountain has a different calendar. It’s off October 15 through April 15, and operation isn’t guaranteed even in summer. Pick a spot you’d love with the fountain quiet. Ask the musician what they’d bring if there’s no usable outlet."
+      ],
+      [
+        "Time a walk with folding chairs",
+        "Everything has to be carried into the Rose Garden. Vehicles stay off the turf, and the same two hours cover getting the chairs in, saying your vows and getting them out. Walk that route once with your rental lead. Count how many trips their crew can manage before choosing a row count."
+      ],
+      [
+        "Where will everyone go if it pours?",
+        "A garden permit leaves the pavilion out, and tents and awnings aren’t allowed in the garden. Ask your reception venue about an early indoor ceremony before booking. Keep the Missouri license on a separate checklist. You need it before the wedding whichever site you end up using."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-missouri-clay",
+    "city": "Clay County, MO",
+    "title": "Can you apply early for a Clay County marriage license?",
+    "answer": "Clay County can keep an early application on file for up to six months. The license itself lasts 30 days once issued. Ask for your pickup date before leaving Liberty.",
+    "source": "https://claycountymo.gov/259/Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Clay County Recorder · applying early and ordering copies"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Bring the officiant’s phone number",
+        "Clay asks for a name and number so the office can clarify details. Giving that information doesn’t establish that the person is authorized to marry you. If either of you has been married before, look up the date the last marriage ended. Clay says you can supply that date without bringing the underlying papers."
+      ],
+      [
+        "Get to the Administrative Building before four",
+        "The Recorder takes applications from 8 a.m. through 4 p.m. on weekdays outside observed holidays. Both of you complete the process together even if you start online. Bring government photo ID and documents in English. The $53 fee is payable in cash or by credit card with a processing fee."
+      ],
+      [
+        "Keep track of the names you used in Liberty",
+        "For a copy by phone, call 816-407-3550 with both names as you gave them when applying. If you’d rather write, the county’s instructions list the Marriage License Desk at PO Box 238, Liberty, MO 64069. Include the wedding date, phone number, payment and a stamped envelope addressed back to you."
+      ]
+    ],
+    "related": [
+      "missouri-kansas-city"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-missouri-greene",
+    "city": "Greene County, MO",
+    "title": "Who can pick up a Greene County marriage license?",
+    "answer": "Greene County allows someone you’ve designated in advance to collect the license. That can save a second trip to Springfield if you apply before your wedding month.",
+    "source": "https://greenecountymo.gov/recorder/marriage_licenses.php",
+    "localSources": [
+      "https://revisor.mo.gov/main/OneSection.aspx?section=451.040"
+    ],
+    "sourceLabels": [
+      "Greene County Recorder · designated pickup and proof of age",
+      "Missouri Revisor · section 451.040, Social Security number provision"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose between one trip and two",
+        "You can apply up to three months ahead. If the wedding is within 30 days of application, the Recorder says you can take the license home that day. For an earlier visit, ask the clerk to record your pickup person and give you a date that leaves the ceremony inside the 30 days from issuance."
+      ],
+      [
+        "The part you do together",
+        "Both applicants go to the Recorder with identification. Greene lists a valid driver’s license for adults and says a birth certificate may be needed if age is in doubt. Have your Social Security numbers handy if you have them. Pay the $53 when you apply. Cash avoids the card surcharge."
+      ],
+      [
+        "Plan the last handoff",
+        "If a relative makes the return trip, arrange for them to give you the envelope before the rehearsal. You’re responsible for getting the license into the officiant’s hands before the ceremony. Keep a reminder for the pickup person separate from the directions to the venue, especially if they’re also collecting flowers or helping people check in."
+      ]
+    ],
+    "related": [
+      "missouri-springfield"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "missouri-springfield",
+    "city": "Springfield, MO",
+    "title": "Choosing a Springfield garden for a wedding of 120",
+    "answer": "For 120 guests, the Springfield park board lists room at the Mizumoto Moon Deck and Botanical Center Roof Plaza. The Hosta Garden tops out at 100.",
+    "source": "https://greenecountymo.gov/recorder/marriage_licenses.php",
+    "localSources": [
+      "https://www.parkboard.org/weddings",
+      "https://parkboard.org/mizumoto"
+    ],
+    "sourceLabels": [
+      "Greene County · Missouri license pickup",
+      "Springfield-Greene County Park Board · wedding sites and capacities",
+      "Park Board · Mizumoto Japanese Stroll Garden"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Take a walk from Scenic Avenue",
+        "Start at Springfield Botanical Gardens, 2400 South Scenic. At Mizumoto, look for the moon bridge and koi lake as you walk the paths. Ask staff to point out the Moon Deck itself. Have a friend follow the directions you’re thinking of printing and see whether the bridge name draws them away from the ceremony."
+      ],
+      [
+        "Ask what happens at the fountain",
+        "The park board lists Kachel Fountain as an extension of the Roof Plaza and Great Lawn. Call 417-891-1515 to find out which areas a Roof Plaza reservation would cover. If you picture everyone gathering at the fountain afterward, get that part of the visit into the agreement."
+      ],
+      [
+        "Make the pavilion a real option",
+        "The Gray-Campbell Farmstead Pavilion is listed for groups up to 200. Walk it with the same seating sketch you took to the garden. Once you’ve picked a site, put the Greene County pickup date on the timeline. Your officiant needs the license before anyone starts down the aisle."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-missouri-boone",
+    "city": "Boone County, MO",
+    "title": "A Boone County courthouse wedding starts with the judge",
+    "answer": "Boone County asks couples using a judge to get the courthouse ceremony on the calendar before applying for a marriage license. You’ll need the officiant’s name and phone number.",
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.080",
+    "localSources": [
+      "https://www.showmeboone.com/recorder/marriage-license.asp"
+    ],
+    "sourceLabels": [
+      "Missouri Revisor · section 451.080, license return",
+      "Boone County Recorder · judge appointments and copy desk"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start at the bottom of the Recorder’s page",
+        "Look under More Information for the courthouse contacts. After you get a date, start the online form. The two of you generally finish and sign at the Recorder’s office. For questions about an absent applicant, call 573-886-4350. If your ceremony is more than 30 days away you’ll need to wait to collect the license."
+      ],
+      [
+        "Ask about the return before you leave",
+        "Boone’s instructions and Missouri’s statutory return language start the 15-day count at different points. Give the Recorder your planned pickup and court dates and ask for the specific return date in writing. Confirm with the judge’s office how it will get the completed license back to Boone."
+      ],
+      [
+        "Use the copy number for the follow-up",
+        "For a certified copy, the county lists $9 and a different number, 573-886-4345. Copies are generally available the business day after recording. If you’d prefer to pick one up yourself, head for Room 132 of the Government Center at 801 East Walnut in Columbia."
+      ]
+    ],
+    "related": [
+      "missouri-columbia"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "missouri-columbia",
+    "city": "Columbia, MO",
+    "title": "A Columbia park reception after the restrooms close for fall",
+    "answer": "For a Columbia wedding picnic between October 15 and April 15, look at Albert-Oakland shelters 2 and 3 first. The city lists year-round restrooms nearby.",
+    "source": "https://www.como.gov/parks-and-recreation/picnic-shelter-reservations/",
+    "localSources": [],
+    "sourceLabels": [
+      "Columbia Parks and Recreation · shelter chart and seasonal facilities"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Walk from the table to the door",
+        "If you’re torn between Albert-Oakland and Stephens Lake, take the walk a guest with a little one would make during dinner. Columbia lists portable facilities for Stephens Lake during those colder months. Find out exactly where they’ll be and whether the route and facilities meet your guests’ access needs."
+      ],
+      [
+        "Work backward from the first coffee delivery",
+        "Stephens Lake and Cosmo Park offer half days as well as full days and can start as early as 8 a.m. Other reservable shelters generally start at nine. For a morning reception, ask when the person setting out coffee can get in and how long you have to clear away brunch."
+      ],
+      [
+        "Who will carry the permit?",
+        "Give it to the person arriving first. The city requires it on site, and a neighbor using the space beforehand may have no idea a wedding is coming. You can book up to 364 days ahead. Ask whether your setup needs a special use permit too. Weather won’t get you a refund."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-missouri-st-charles",
+    "city": "St. Charles County, MO",
+    "title": "St. Charles County marriage licenses for a court wedding",
+    "answer": "Call the 11th Judicial Circuit at 636-949-7380 to schedule your ceremony before applying. The St. Charles Recorder warns that St. Louis city and county courts won’t use its licenses.",
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.040",
+    "localSources": [
+      "https://www.sccmo.org/518/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Missouri Revisor · section 451.040, applications",
+      "St. Charles County Recorder · online eligibility and court appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Confirm the court on the calendar invite",
+        "Check the court name with whoever booked the appointment. If your plans moved from St. Charles to St. Louis, call that court now and ask which recorder to use. St. Charles doesn’t refund issued licenses. Its application window opens 30 days before the wedding."
+      ],
+      [
+        "When a laptop can save the trip",
+        "For the county’s online route, at least one of you must live in St. Charles County. Use a laptop or PC. Both applicants upload valid government ID, sign electronically and answer security questions. The county offers mailing to a St. Charles County address or pickup with valid government photo ID."
+      ],
+      [
+        "Leave time for the public computer",
+        "For the in-person route, go together to the Administration Building at 201 North Second Street. Even there the application runs through the online system. A public computer is available if you haven’t started. The Recorder takes people in order of arrival and stops issuing at 4:30 p.m., so leave room for both typing and waiting."
+      ]
+    ]
+  }
+]
