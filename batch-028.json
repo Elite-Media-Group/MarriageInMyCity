@@ -1,0 +1,266 @@
+[
+  {
+    "kind": "city",
+    "slug": "massachusetts-springfield",
+    "city": "Springfield, MA",
+    "title": "Which afternoon works for a Springfield marriage license?",
+    "answer": "Thursday has the longest filing window in Springfield. The city’s marriage application table runs to 5 p.m. that day and stops at 2 p.m. on Friday. Look for Room 122 on the first floor of City Hall.",
+    "source": "https://www.springfield-ma.gov/cos/clerk-marriage",
+    "localSources": [
+      "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleIII/Chapter207/Section57"
+    ],
+    "sourceLabels": [
+      "Springfield City Clerk · application schedule and proof of age",
+      "Massachusetts General Laws, Chapter 207 §57 · time from filing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Why a Friday lunch break can be tight",
+        "The general hours at the bottom of the city page run later on Friday than the application table above them. Use the earlier cutoff for planning. For a late arrival call 413-787-6096 first. You can walk in together, so the trick is finding time when both of you can step away."
+      ],
+      [
+        "If your birth record is still at home",
+        "Springfield accepts several kinds of proof of age. Look at the list before ordering another document. A passport or a driver’s license may already be in your bag. The city also lists original or certified birth and baptismal records. Have the $40 filing fee ready."
+      ],
+      [
+        "Mind the two ends of a long engagement",
+        "The normal wait is three days. At the other end, the ceremony has to fit within 60 days of filing your intentions. If your spring wedding gets pushed well into summer, check the new date with the clerk before carrying the old license to the rehearsal."
+      ]
+    ],
+    "related": [
+      "massachusetts-northampton"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 28,
+      "base": "c4a6c3b2e47f5075b5f6244a7a497624ba3eac9d",
+      "status": "Eight Massachusetts municipalities. Chose Amherst, Watertown, Brookline and Falmouth where clearer current sources were available. Springfield Friday discrepancy explained. Used statutory filing anchor for timing. Reviewed slugs and previous MA angles. Responsive CSS checked statically, local Chromium executable unavailable. Local build and offline smoke tests passed. 336 pages; 250 new guides; 321 sitemap entries No release, indexing or paid activity.",
+      "next": "029 Nevada. Distinguish Clark and Washoe issuance from Las Vegas and Reno ceremony options. Research Carson City, Douglas County and Lake Tahoe venues where specific official sources support them. Follow with 030 planning or relationships, then 031 Tennessee. Revisit Montgomery PA, Quincy, Newton, Barnstable and New Bedford with current agency pages only. Keep inherited template and 020 noindex work separate."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-lowell",
+    "city": "Lowell, MA",
+    "title": "An evening at Lowell City Hall and a Friday license pickup",
+    "answer": "Lowell takes marriage applications until 8 p.m. Tuesday. Three days later it’s Friday, when the licensing hours end at noon. Confirm the pickup time before you count on having the license for Saturday.",
+    "source": "https://lowellma.gov/468/Request-a-Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Lowell City Clerk · Room 31, pickup examples and signing instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Decide who can get back to Merrimack Street",
+        "Both partners go to Room 31 at 375 Merrimack Street to apply. If neither of you can take time off Friday morning, consider going the previous week. The clerk also gives a Friday filing and Monday pickup as an example. Check the calendar for holiday closings before choosing either combination."
+      ],
+      [
+        "What to put in the envelope",
+        "Pack a photo ID for each of you and have your Social Security numbers handy if issued. The cards themselves can stay home. Lowell takes $50 by cash, money order or check. Make the check out to the City of Lowell."
+      ],
+      [
+        "Add a black pen for the wedding",
+        "The signing instructions specify black ink. Slip the pen in with the license before handing it over. If your reception and ceremony are in another Massachusetts town, point out the return address to the officiant. The signed form comes back to Lowell when Lowell issued it."
+      ]
+    ],
+    "related": [
+      "massachusetts-worcester"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-plymouth",
+    "city": "Plymouth, MA",
+    "title": "Plymouth Town Hall weddings when the guest list reaches twenty",
+    "answer": "Ask about a ceremony while you’re at Plymouth Town Hall to sign your marriage intentions. A justice of the peace may be available during business hours. The town lists a $25 hourly venue charge for groups of 20 or more.",
+    "source": "https://plymouth-ma.gov/1192/Marriage-Intentions---Filing",
+    "localSources": [
+      "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleIII/Chapter207/Section57"
+    ],
+    "sourceLabels": [
+      "Plymouth Town Clerk · filing, Town Hall ceremony fees and recording",
+      "Massachusetts General Laws, Chapter 207 §57 · time from filing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Count everyone coming through the door",
+        "If your list is hovering near twenty, give staff the breakdown. Include the couple, children, a photographer and anyone standing with you. Ask whom the town counts toward the threshold and what time you can use the room. Wait for confirmation before sending a meeting place to family."
+      ],
+      [
+        "Your online start and your filing date",
+        "Complete the portal paperwork at home. Plymouth asks online applicants to arrive at least half an hour before closing. You both sign under oath at the counter and pay $50. The date of that visit starts the 60-day window. The normal three-day wait also follows the completed filing."
+      ],
+      [
+        "When a relative wants a copy right away",
+        "The officiant returns the license to the clerk who handled the filing. If that was Plymouth, allow the office 48 hours after receipt to record it. The town offers an online certified copy request for $20. A weekend wedding alone won’t tell you when that copy is ready."
+      ]
+    ],
+    "related": [
+      "massachusetts-falmouth",
+      "massachusetts-provincetown"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-northampton",
+    "city": "Northampton, MA",
+    "title": "Who will marry you after a Northampton City Hall appointment?",
+    "answer": "Northampton’s clerk handles the oath for your marriage intentions and has no officiant in the office to perform your wedding. Line up the person who will marry you before you go in.",
+    "source": "https://www.northamptonma.gov/782/Getting-Married",
+    "localSources": [],
+    "sourceLabels": [
+      "Northampton City Clerk · appointments, officiants and license return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "A different job for a friend",
+        "If a friend has offered to lead the ceremony, open the city’s link to the Massachusetts one-day designation together. Visiting clergy have a separate authorization route. Have the name of the person performing the service and the wedding date ready for the clerk."
+      ],
+      [
+        "Reserve a time you can both attend",
+        "Northampton takes appointments only. The city lists a $40 nonrefundable fee, payable by card or cash. Check the office’s age and identity document combinations when booking, especially if one of you needs to order a certified birth record. Call 413-587-1224 if you need to give up the slot."
+      ],
+      [
+        "Make the second visit count",
+        "After the three-day wait, the license needs to be collected in person. Your officiant needs the physical document at the ceremony. If you’ll see each other at rehearsal, make the handoff then. For a Northampton filing, write Room 4, 210 Main Street, Northampton, MA 01060 on the envelope for the signed license."
+      ]
+    ],
+    "related": [
+      "massachusetts-amherst",
+      "massachusetts-springfield"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-falmouth",
+    "city": "Falmouth, MA",
+    "title": "Does the weekend count toward a Falmouth marriage license?",
+    "answer": "Yes. Falmouth counts weekends and holidays in the three-day wait. A Friday filing can clear that interval on Monday. Check whether Town Hall will actually be open that Monday before making plans to leave the Cape.",
+    "source": "https://www.falmouthma.gov/377/Marriage-Licenses",
+    "localSources": [
+      "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleIII/Chapter207/Section57"
+    ],
+    "sourceLabels": [
+      "Falmouth Town Clerk · weekends, records and local officiants",
+      "Massachusetts General Laws, Chapter 207 §57 · filing date and ceremony"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Give the license its own weekday",
+        "The town lists filing hours of 8 a.m. to 4:30 p.m. Monday through Friday and a $20 fee. Most couples come in together with proof of age. If a long weekend is your only trip before the ceremony, find out how you’ll collect the document before you head back home."
+      ],
+      [
+        "If you have a place but nobody to marry you",
+        "Ask the clerk for the local list of justices of the peace while you’re there. If a relative has offered to lead the vows instead, Falmouth links to the state’s one-day designation. Give that person the ceremony date and location when you first discuss the idea."
+      ],
+      [
+        "When the venue changes",
+        "A Falmouth license can go with you to another ceremony site in Massachusetts. Keep the new date within 60 days of filing. Even if you end up marrying off Cape, remember Falmouth when you need the record later. The town where you filed keeps it after the completed license comes back."
+      ]
+    ],
+    "related": [
+      "massachusetts-plymouth",
+      "massachusetts-provincetown"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-amherst",
+    "city": "Amherst, MA",
+    "title": "The family names to have ready for a marriage filing in Amherst",
+    "answer": "Before walking over to Town Hall at 4 Boltwood Avenue, check how each parent’s name is spelled now and how it appeared at birth. Amherst asks for both when you file marriage intentions.",
+    "source": "https://www.amherstma.gov/224/Marriage-Intentions",
+    "localSources": [],
+    "sourceLabels": [
+      "Amherst Town Clerk · information to bring, payment and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Give each other five quiet minutes",
+        "Write down your own legal name, date and place of birth and the surname you intend to use after marriage. If a parent has gone by a nickname for decades, this is a good time to check the longer version. Call the clerk if you’re unsure how to describe your family on the form."
+      ],
+      [
+        "One lunch hour on Boltwood Avenue",
+        "Amherst welcomes walk-ins from 8 a.m. to 4 p.m. on weekdays. Bring ID that shows your age and have your Social Security number available if you have one. You’ll usually come together and sign under oath. Bring $40 in cash or a check for the filing."
+      ],
+      [
+        "Give the envelope to the right person",
+        "Arrange pickup after the usual three-day wait and give the license to the person marrying you. For a friend serving as a one-day officiant, walk through the last step together. Amherst asks the person who performs the ceremony to finish their section and return it to the office within ten days."
+      ]
+    ],
+    "related": [
+      "massachusetts-northampton"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-watertown",
+    "city": "Watertown, MA",
+    "title": "What to ask your officiant before filing in Watertown",
+    "answer": "Get the name and address of the person marrying you along with the date and location. Watertown asks for all four details. To schedule the filing itself, call the City Clerk’s Office at 617-715-8686.",
+    "source": "https://watertown-ma.gov/marriage-intentions-wedding-ceremonies",
+    "localSources": [],
+    "sourceLabels": [
+      "Watertown City Clerk · appointment line, officiant details and ceremony notice"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If the service is still taking shape",
+        "A booking with a place of worship may be all you have on paper. Ask who’s actually assigned to the service and which address to use. If a family friend is planning to officiate, tell the clerk when you make the appointment so you can check the authorization paperwork early."
+      ],
+      [
+        "If you had City Hall in mind",
+        "Watertown’s page currently says ceremonies at the clerk’s office are unavailable. It links to a list of local justices of the peace. Ask a prospective justice where they can meet you before you invite relatives to join you after the filing appointment."
+      ],
+      [
+        "How many copies will you want?",
+        "Both applicants normally attend the filing. The $25 intention fee is separate from the $10 charge for each certified copy of the marriage certificate. If you want two copies once the marriage is recorded, set aside $45 for the filing and those copies together. The clerk accepts copy requests in person or by mail."
+      ]
+    ],
+    "related": [
+      "massachusetts-cambridge",
+      "massachusetts-brookline"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "massachusetts-brookline",
+    "city": "Brookline, MA",
+    "title": "What to leave blank on Brookline’s marriage application",
+    "answer": "Leave the first page unsigned until you’re with a Town Clerk employee. Brookline also tells couples to leave unknown details blank, including a ceremony site or officiant they haven’t settled on yet.",
+    "source": "https://www.brooklinema.gov/3699/New-Marriage-Intentions-Domestic-Partner",
+    "localSources": [
+      "https://www.brooklinema.gov/300/Births-Deaths-Marriages"
+    ],
+    "sourceLabels": [
+      "Brookline Town Clerk · application PDF, appointment and proofreading",
+      "Brookline Town Clerk · filing hours and records"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Change the printer setting first",
+        "Brookline wants single-sided pages. Type into the PDF and print it, or print the blank form and use black ink. Have each partner read their own entries, then switch. Check the surname boxes in sections 3a and 11a while you still have the instructions open."
+      ],
+      [
+        "Get to the first floor together",
+        "Use the town’s scheduling link for the appointment at 333 Washington Street. Friday filing hours run only from 9 to 11 a.m. Bring proof of age for both people and $50 in cash or a credit card other than American Express. You’ll affirm the information under oath."
+      ],
+      [
+        "Can one person go back?",
+        "Brookline allows one of you to collect the license after the usual three-day wait. The clerk wants a careful proofread before releasing it. If only one partner can return, have the other available by phone for the spelling of a family name or to double-check a date."
+      ]
+    ],
+    "related": [
+      "massachusetts-watertown",
+      "massachusetts-boston"
+    ]
+  }
+]
