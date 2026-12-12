@@ -1,0 +1,263 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-nevada-clark",
+    "city": "Clark County, NV",
+    "title": "Which Clark County counter can issue your marriage license today?",
+    "answer": "The Las Vegas bureau at 201 E. Clark Avenue handles licenses daily from 8 a.m. to midnight. Henderson, Mesquite and Laughlin have shorter weeks. The county building on Grand Central Parkway handles certificate business and can’t issue your license.",
+    "source": "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/location-and-hours",
+    "localSources": [
+      "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/how-to-get-married-in-las-vegas"
+    ],
+    "sourceLabels": [
+      "Clark County Clerk · branch hours and available services",
+      "Clark County Clerk · application and pickup"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If you’re staying in Henderson",
+        "The office at 240 S. Water Street lists Monday through Thursday from 8 a.m. to 5 p.m. Circle noon to one as a time to avoid. All three outlying offices close for lunch and legal holidays and none takes cash. A Friday morning arrival in Henderson changes the route considerably."
+      ],
+      [
+        "The two shorter weeks",
+        "Mesquite lists Wednesday and Thursday at 10 E. Mesquite Boulevard, starting at 7:30 a.m. Laughlin opens at 8 a.m. Thursday and Friday at 101 Civic Way. Both finish at five. The county asks you to call 702-671-0600 on the day you plan to visit either branch to confirm service."
+      ],
+      [
+        "Before the two of you head over",
+        "Complete your own parts of the online application using the names on the identification you plan to show. Save the confirmation number where either of you can find it. Allow time to check every entry together at pickup, especially if you have a ceremony booked that afternoon."
+      ]
+    ],
+    "related": [
+      "nevada-las-vegas"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 29,
+      "base": "ed5949eb9c41783e681a4f202ec5ac74bc2dc479",
+      "status": "Five Nevada county guides, Las Vegas and Reno ceremony routes, one Sand Harbor destination wedding resource. Checked license branches separately from ceremony offices. Read park group and photography rules. Excluded Carson City pending successful direct access. State guide already covers basic Las Vegas license sequence. Local build and offline smoke tests passed. 344 pages; 258 new guides; 329 sitemap entries No release, indexing or paid activity.",
+      "next": "030 relationship resources on joint decisions and family boundaries, then 031 Tennessee city and county pairs. Carry the source review queue for Carson City NV (official pages visible in search but not directly accessible), Montgomery PA, Quincy, Newton, Barnstable and New Bedford MA. Keep inherited template work and 020 exclusions separate."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "nevada-las-vegas",
+    "city": "Las Vegas, NV",
+    "title": "The walk to a Las Vegas civil wedding in Suite 660",
+    "answer": "For a county civil ceremony, tell your witness to meet you at 330 S. 3rd Street, sixth floor, Suite 660. The license counter on East Clark Avenue is a separate stop for the two of you.",
+    "source": "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/civil-marriage",
+    "localSources": [
+      "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/location-and-hours",
+      "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/how-to-get-married-in-las-vegas"
+    ],
+    "sourceLabels": [
+      "Clark County · civil marriage appointments and walking directions",
+      "Clark County Clerk · branch hours and available services",
+      "Clark County · documents for the ceremony"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make the booking before you plan the walk",
+        "Use the county’s online calendar for the ceremony. Only available slots appear. The license bureau stays open late, but the ceremony office has its own schedule. If your date is missing, check back for an opening before you put a time on the invitation."
+      ],
+      [
+        "Cross Lewis Avenue",
+        "Leaving the bureau, turn left and use the stairs or ramp. Head north along South 3rd Street and cross Lewis. The entrance is on the corner. Allow time to get upstairs with all the paperwork and check in five minutes early. Late couples have to reschedule."
+      ],
+      [
+        "Who comes up with you?",
+        "Bring your witness. The county permits up to eight guests beyond that person. Have a credit or debit card ready for the $75 ceremony and $2.75 processing fee. If friends are joining you only for dinner, give them a separate meeting place so nobody is counting on an extra seat upstairs."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-nevada-washoe",
+    "city": "Washoe County, NV",
+    "title": "Getting a Washoe County marriage license on the way to Lake Tahoe",
+    "answer": "Take the Incline Village clerk stop off an old wedding itinerary. Washoe County ended direct license service there on May 29, 2026. If you’re using Washoe, plan to visit the Reno bureau together.",
+    "source": "https://washoecounty.gov/clerks/mlb/index.php",
+    "localSources": [
+      "https://washoecounty.gov/clerks/location.php"
+    ],
+    "sourceLabels": [
+      "Washoe County Clerk · marriage licenses and Incline Village notice",
+      "Washoe County Clerk · Reno entrance and holiday hours"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put Building A in the directions",
+        "Use 1001 E. 9th Street in Reno. After 5:30 p.m. on weekdays, the entrance on 9th Street is the way into Building A. That same restriction applies all day on weekends and holidays. If you arrive separately, send your partner the entrance detail along with the street address."
+      ],
+      [
+        "Leave time to finish at the counter",
+        "Regular hours are 8 a.m. to 8 p.m., with holiday service ending at 4 p.m. The bureau takes applicants without appointments. You can fill in details online ahead of time and the posted license fee is $85. A late holiday flight is a good reason to put this errand on the next morning’s calendar."
+      ],
+      [
+        "Before you head up to the lake",
+        "If a favorite family officiant is meeting you there, use the clerk’s authorization lookup before anyone makes the trip. Washoe says you can get the license up to a year before the ceremony. A separate trip to Reno can take the pressure off the wedding weekend."
+      ]
+    ],
+    "related": [
+      "nevada-reno"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "nevada-reno",
+    "city": "Reno, NV",
+    "title": "A small weekday wedding with Reno’s civil marriage commissioner",
+    "answer": "The Washoe County Civil Marriage Commissioner performs ceremonies by appointment on weekdays from 2 to 4 p.m., excluding holidays. Call 775-784-7272 to get a time and the ceremony address.",
+    "source": "https://www.washoecounty.gov/clerks/civil-marriage.php",
+    "localSources": [
+      "https://washoecounty.gov/clerks/mlb/index.php"
+    ],
+    "sourceLabels": [
+      "Washoe County Civil Marriage Commissioner · appointments and translation",
+      "Washoe County Clerk · marriage licenses and Incline Village notice"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What can you do on a weekend?",
+        "You can take care of the license at the Reno bureau on a weekend. If you want the county commissioner to marry you, plan your trip around a weekday afternoon as well. Ask your witness which afternoon they can get away before you book the return trip."
+      ],
+      [
+        "Give the commissioner a headcount",
+        "The office describes a simple ceremony in limited space. You need at least one witness. If you’d like to bring children or have a relative take pictures, name everyone who would come along and ask about room. For translation help, contact marcom@washoecounty.gov ahead of time."
+      ],
+      [
+        "Two separate payments",
+        "Washoe lists $85 for the license and $75 for the ceremony. Set aside $160 for those two items before extras. The commissioner lists cash and credit or debit cards. Keep the booking confirmation and address handy so you can go straight to the right place after lunch."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-nevada-douglas",
+    "city": "Douglas County, NV",
+    "title": "A Stateline or Minden appointment for a Douglas County marriage license",
+    "answer": "Douglas County requires a clerk appointment in both Stateline and Minden. Choose the office you can reach together. The county also says its justices of the peace don’t perform weddings, so arrange the ceremony separately.",
+    "source": "https://cltr.douglascountynv.gov/cms/One.aspx?pageId=19289981&portalId=18102122",
+    "localSources": [
+      "https://cltr.douglascountynv.gov/county-clerk-services/marriage/marriage-license-and-wedding-information",
+      "https://cltr.douglascountynv.gov/cms/one.aspx?pageId=19290008&portalId=18102122"
+    ],
+    "sourceLabels": [
+      "Douglas County Clerk · appointments in Minden and Stateline",
+      "Douglas County Clerk · wedding information and fees",
+      "Douglas County · finding an authorized officiant"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Decide where you can both stop",
+        "If you’re staying by the lake, look for the Tahoe General Services option when making the Stateline appointment. If you’ve already planned to be in Minden together, use that visit instead. Read the office name aloud when you get the confirmation so the two of you don’t head to different counters."
+      ],
+      [
+        "Is the certified copy included?",
+        "The license costs $85. A certified copy of the marriage certificate adds $15. If you want one copy, put $100 in the paperwork column of your budget and leave a separate line for whoever will perform the ceremony."
+      ],
+      [
+        "Bring a third person into the plan",
+        "Use the county’s link to the Nevada officiant search to verify the person you’re booking. The county also calls for a witness separate from the minister. For a small wedding at the lake, settle who that will be before you tell everyone they can meet you afterward."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-nevada-nye",
+    "city": "Nye County, NV",
+    "title": "The details to gather before a Nye County marriage license trip",
+    "answer": "If you’re planning a Friday wedding, do the clerk errand earlier. Nye County lists Monday through Thursday office hours. Confirm license service directly with Pahrump or Tonopah before setting out.",
+    "source": "https://www.nyecountynv.gov/247/Marriage-License",
+    "localSources": [
+      "https://www.nyecountynv.gov/232/Clerk"
+    ],
+    "sourceLabels": [
+      "Nye County Clerk · application checklist and corrections",
+      "Nye County Clerk · contact details and office schedule"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Call the office you intend to visit",
+        "For Pahrump, call 775-751-4720 and look for Suite 200 at 2100 E. Walt Williams Drive. For Tonopah, use 775-482-8127 and 101 Radar Road. Ask how late they’ll start a marriage application. The clerk lists a 7:30 a.m. to 5:30 p.m. workday with no lunch closure."
+      ],
+      [
+        "Which state was each parent born in?",
+        "That question can hold up a couple who already have their own records in order. Check the names and birth states of your parents, including your mother’s maiden name. The county also asks which marriage this is for each of you. If divorced, have the year and state ready."
+      ],
+      [
+        "If you spot an error",
+        "Normally you both appear with proof of identity. The listed license fee is $85. Look over the family information once more while you’re together. If an old spelling slips through, the county has a correction affidavit and asks you to contact the office before filing it."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-nevada-lyon",
+    "city": "Lyon County, NV",
+    "title": "What a weekday visit to Yerington covers for a Lyon County wedding",
+    "answer": "The Lyon County Clerk/Treasurer issues marriage licenses at 27 S. Main Street in Yerington. The county lists weekday hours from 8 a.m. to 5 p.m. and no waiting period after issuance.",
+    "source": "https://www.dpbh.nv.gov/programs/birth-death-marriage-divorce-records/marriage-and-divorce-records-home/",
+    "localSources": [
+      "https://lyon-county.org/157/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Nevada public health division · county record contacts",
+      "Lyon County Clerk/Treasurer · Yerington licensing hours and identification"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If the wedding is on Saturday",
+        "Build a weekday stop into your trip together. The county issues the license when you apply, so the important question for a Friday arrival is whether both of you can reach the office in time. If you’re in Yerington earlier, the license lasts a year and can be used anywhere in Nevada."
+      ],
+      [
+        "Look up the city on the decree",
+        "Bring photo identification showing each person’s age. For a prior divorce the clerk asks for the date, city and state. A year by itself won’t cover those questions. The posted fee is $105. Take cash or a credit card, or check with the office about its local check option."
+      ],
+      [
+        "Where to ask for the record",
+        "Save the issuing county alongside your ceremony town in the wedding file. If you get the license in Yerington and marry in another county, Nevada directs certified copy requests back to the recorder for Lyon County. Use the state directory for the recorder’s contact information."
+      ]
+    ]
+  },
+  {
+    "kind": "travel",
+    "slug": "sand-harbor-ramada-wedding",
+    "title": "Where you can say your vows at Sand Harbor on Lake Tahoe",
+    "answer": "At Sand Harbor, even a wedding for two belongs in the reserved group area called the Ramada. Reserving it doesn’t save a section of beach. Plan the ceremony and guest directions around the covered space.",
+    "sections": [
+      [
+        "Read the vows at speaking volume",
+        "The park describes twelve tables seating ten each and a standard group size up to 120. It prohibits amplified sound, including music and microphones. Before settling on a large guest list, imagine a relative in the farthest seat trying to hear a quiet reading. Ask park staff what seating arrangements they allow."
+      ],
+      [
+        "Draw a line around the photographs",
+        "The wedding reservation covers the officiant and photographer in the Ramada. Give the officiant the booking details. If your photographer wants portraits elsewhere in the park, ask them to arrange the additional permit with the park office. Send the proposed locations to staff early. The park asks for photography applications at least 30 days ahead."
+      ],
+      [
+        "One more stop before the lake",
+        "The park address is 2005 Highway 28 in Incline Village. If you plan to get a marriage license through Washoe County, allow for a visit to Reno. The county ended direct service at the Incline Village office in May 2026."
+      ]
+    ],
+    "related": [
+      "county-nevada-washoe",
+      "county-nevada-douglas",
+      "nevada-reno"
+    ],
+    "source": "https://parks.nv.gov/parks/lake-tahoe-Nevada-state-park",
+    "localSources": [
+      "https://washoecounty.gov/clerks/mlb/index.php"
+    ],
+    "sourceLabels": [
+      "Nevada State Parks · Sand Harbor weddings, Ramada and photography",
+      "Washoe County Clerk · Incline Village service change"
+    ],
+    "verified": "2026-12-12"
+  }
+]
