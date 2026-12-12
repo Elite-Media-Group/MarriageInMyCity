@@ -1,0 +1,303 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-minnesota-hennepin",
+    "city": "Hennepin County, MN",
+    "title": "Applying by mail for a Hennepin County marriage license",
+    "answer": "If neither of you can get to a Hennepin service center, the county offers a mail option. Each of you will need a separate notarized supplement.",
+    "source": "https://www.hennepincounty.gov/services/licenses-certificates/marriage/marriage-license",
+    "localSources": [],
+    "sourceLabels": [
+      "Hennepin County · service centers and remote applications"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What to put in front of the notary",
+        "Print the Hennepin checklist headed “If nobody goes in person.” Fill in both halves of the main application and complete the remote contact form. The application itself can go in the envelope without a notary stamp. It’s the two individual supplemental forms that need notarization. The county accepts electronic notarization for those."
+      ],
+      [
+        "Give the envelope its mail code",
+        "For each of you, include a copy of proof of age bearing the name on the application. A driver’s license or birth certificate can work. Enclose a check or money order. Address the packet to Director of Licensing – Remote Marriage, Hennepin County Government Center, 300 South 6th Street, MC 678-B, Minneapolis, MN 55487-0678."
+      ],
+      [
+        "Who will watch for the email?",
+        "Hennepin emails a copy for review after processing. Pull it up side by side with your documents. You have 48 hours to reply with spelling or date errors before the county requires a formal record correction. Settle the names you’ve chosen for married life before applying. That email doesn’t give you another chance to choose."
+      ]
+    ],
+    "related": [
+      "minnesota-minneapolis"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 37,
+      "base": "4fa1cecf3222988890033187430fe6d90864363e",
+      "status": "Six Minnesota county and four city guides. Checked the local forms, service routes, rental windows and official venue access instructions separately. Virginia Courthouse ceremony pause needs rechecking before release. Local build and offline smoke tests passed. 413 pages; 327 new guides; 398 sitemap entries No release, indexing or paid activity.",
+      "next": "038 practical planning guides on fittings, styling, paper and deliveries after checking current coverage. Then 039 Missouri jurisdictions with direct Recorder and city sources. Preserve 031 holds, inherited rewrite list and 020 exclusion review."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "minnesota-minneapolis",
+    "city": "Minneapolis, MN",
+    "title": "A Minneapolis wedding at the Lyndale Park Peace Garden",
+    "answer": "The Minneapolis Park Board lists four three-hour windows at the Peace Garden. A noon ceremony falls exactly where one rental ends and the next begins.",
+    "source": "https://www.hennepincounty.gov/services/licenses-certificates/marriage/marriage-license",
+    "localSources": [
+      "https://www.minneapolisparks.org/rentals-permits/wedding_sites/weddings_at_peace_garden/"
+    ],
+    "sourceLabels": [
+      "Hennepin County · Minnesota marriage licenses",
+      "Minneapolis Park and Recreation Board · Peace Garden rentals"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Decide which side of noon you need",
+        "The morning slot runs from 9 to noon. The next couple could be arriving just as everyone wants a picture with you. For a late morning ceremony, ask how long you’ll have to gather relatives afterward. For a noon rental, put the vows far enough into the afternoon for setup and seating."
+      ],
+      [
+        "Put Roseway Road on the invitation",
+        "Send the wedding party a pin for the Peace Garden at 4124 Roseway Road. Use that same pin when you walk the route with anyone helping guests find seats. The board lists capacity at 200. Before inviting that many people, ask the permits team at 612-230-6400 how your proposed seating would fit."
+      ],
+      [
+        "Pair an evening visit with the right slot",
+        "If you want portraits before dinner, visit during the 3 to 6 or 6 to 9 window you’re weighing. See where faces fall in shadow at the time you’d stand together. Keep the park date handy when you arrange the separate Minnesota license through Hennepin. It’s good for six months."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-minnesota-ramsey",
+    "city": "Ramsey County, MN",
+    "title": "How to fill out Ramsey County’s marriage license application",
+    "answer": "Use black ink on Ramsey County’s paper application. Leave both signatures until you’re in front of a notary or deputy, even if you’ve filled out everything else.",
+    "source": "https://assets.ramseycountymn.gov/files/2026-03/marriage_license_application_3_11_26.pdf#page=1",
+    "localSources": [
+      "https://www.revisor.mn.gov/statutes/cite/517.08"
+    ],
+    "sourceLabels": [
+      "Ramsey County · application and signature lines (PDF)",
+      "Minnesota Revisor · marriage application, section 517.08"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Read the bottom of each applicant block",
+        "The lines just below each birth date are easy to miss. If you’ve been married before, look up your last married name and how and when that marriage ended. For a dissolution or annulment have the county, state and court handy. If your spouse died, find the date and place of death."
+      ],
+      [
+        "Check the third address",
+        "You may have two leases in Saint Paul and a move penciled in between the ceremony and the honeymoon. Enter your individual addresses in the upper blocks. Farther down, below the two names you’ll use after marriage, Ramsey asks for one mailing address for the two of you. Decide together where mail should go."
+      ],
+      [
+        "Keep the river crossing in mind",
+        "The form flags a Minnesota ceremony and a six-month window starting on the license date. If the short list includes a ceremony across the St. Croix in Wisconsin and dinner back in Saint Paul, settle the side where you’ll exchange vows before you apply. Dinner in Ramsey County won’t make a Minnesota license work in Wisconsin."
+      ]
+    ],
+    "related": [
+      "minnesota-saint-paul"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "minnesota-saint-paul",
+    "city": "Saint Paul, MN",
+    "title": "Getting married at Irvine Park in Saint Paul",
+    "answer": "For 50 people at Irvine Park, plan around ten parking permits. The streets immediately around the park require them, and a permit still leaves you looking for an open spot.",
+    "source": "https://www.stpaul.gov/facilities/irvine-park",
+    "localSources": [],
+    "sourceLabels": [
+      "City of Saint Paul · Irvine Park permits and parking"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Who gets a ride right to the park?",
+        "Saint Paul issues parking permits equal to 20 percent of your attendance estimate after you reserve. Ask who would find the walk hardest before you hand them all to the wedding party. Give drivers an agreed pickup point for the ride back. A family member can then bring the car around while everyone waits together."
+      ],
+      [
+        "Count the people under the gazebo",
+        "The gazebo west of downtown holds roughly ten people and has electrical outlets. Start the count with the two of you, the officiant and anyone playing music. If the rest of your people won’t fit, give them a role in the walk from the fountain and work out a rainy-day location big enough for the whole group."
+      ],
+      [
+        "Put the permit call on the right calendar",
+        "City residents can apply 13 months ahead. Everyone else gets a 12-month window. The Park Permit Office takes reservations first come, first served at 651-266-6400. Save the champagne for the reception elsewhere. Even bringing alcohol into Irvine Park is prohibited."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-minnesota-st-louis",
+    "city": "St. Louis County, MN",
+    "title": "St. Louis County marriage licenses and courthouse ceremonies",
+    "answer": "The St. Louis County Recorder currently flags a pause on ceremonies at the Virginia Courthouse. Check the Range ceremony contacts before setting a time with family.",
+    "source": "https://www.stlouiscountymn.gov/departments-a-z/public-records/records/marriage-license",
+    "localSources": [],
+    "sourceLabels": [
+      "St. Louis County Recorder · license, payment and court ceremony contacts"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Where do you want the judge to meet you?",
+        "The county separates its ceremony information into Duluth and the Range. Start with the list for the location you want and ask the judge or court administrator about a specific place and time. If everyone is coming to Virginia, confirm what’s available there before asking them to make the drive."
+      ],
+      [
+        "Set aside a day you can both get away",
+        "Start the license application online, then go together to a county office with valid picture identification. Call 218-726-2559 if you need help choosing the office for that visit. You can use the license anywhere within Minnesota during the six months after issue, even if the court plans shift."
+      ],
+      [
+        "Bring a checkbook or cash",
+        "The Recorder lists those two payment methods. Write a check to St. Louis County Recorder. The regular application costs $125. For the $50 rate, take a qualifying premarital education statement with you when you apply. Send the county’s requirements to your educator well before your trip to the office."
+      ]
+    ],
+    "related": [
+      "minnesota-duluth"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "minnesota-duluth",
+    "city": "Duluth, MN",
+    "title": "Fitting a Duluth Rose Garden ceremony into two hours",
+    "answer": "Duluth rents the Rose Garden Gazebo in two-hour blocks for ceremonies or photos. Setup and clearing out both come out of those two hours. Plan the reception elsewhere.",
+    "source": "https://duluthmn.gov/parks/parks-trails/parks-listing/rose-garden/",
+    "localSources": [
+      "https://duluthmn.gov/media/d3pltdve/wedding-event-permit-guide-wo-fees.pdf#page=2"
+    ],
+    "sourceLabels": [
+      "Duluth Parks · Rose Garden and Lakewalk access",
+      "City of Duluth · wedding event permit guide (PDF)"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Meet at the Stone Memorial Fountain",
+        "The Rose Garden sits inside Leif Erikson Park at the foot of 13th Avenue East. Some of your people might come straight off the Lakewalk. Give them a landmark like the Stone Memorial Fountain where a friend can gather them for pictures and lead them over to the gazebo."
+      ],
+      [
+        "Try the 2 to 4 block on paper",
+        "A 2 p.m. permit means setup can begin at two. Try seating at 2:30, vows at 2:45 and family portraits at 3:10. Ask the setup crew what they need to be gone by four. If teardown takes 40 minutes, you just found out how few family groupings will fit with the full ceremony backdrop."
+      ],
+      [
+        "Decide what needs a second block",
+        "Slots start at 10, noon, 2, 4 and 6. If grandparents need more time between the fountain and the gazebo, look into an adjacent slot. Duluth lists weddings up to 150 people here. Even well under that count, moving three generations for one picture can easily eat up the last few minutes."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-minnesota-olmsted",
+    "city": "Olmsted County, MN",
+    "title": "When to visit Olmsted County for a marriage license",
+    "answer": "Olmsted County directs couples to sign together up to 90 days in advance. Make a Vital Records appointment at the Government Center in Rochester.",
+    "source": "https://www.olmstedcounty.gov/residents/licensing-permits-records/vital-records/marriage-license-marriage-certificate",
+    "localSources": [],
+    "sourceLabels": [
+      "Olmsted County · Vital Records appointments, license and certificate"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start at home and finish on Fourth Street",
+        "Follow the county’s link into the Minnesota Official Marriage System to enter your details. Pick a time you can both be at Vital Records and Licensing, 151 4th Street SE. Bring valid identification for each person. The office lists a driver’s license, state ID or passport."
+      ],
+      [
+        "Read the last line of the educator’s letter",
+        "If you’re counting on the $50 fee, check for the date as well as the signature and notarization on the qualifying educator statement. Otherwise put $125 in the budget. Olmsted adds 2.15 percent for a credit card at the counter. Bring a check payable to Olmsted County Vital Records if you’d prefer to skip that charge."
+      ],
+      [
+        "Who keeps the record if the wedding moves?",
+        "Suppose you finish the license appointment in Rochester and months later decide to marry in Duluth. Keep the Olmsted contact details. The office can supply certified marriage certificates for couples who applied there. If you did the paperwork elsewhere and only came to Rochester for the wedding, look back to the county where you applied."
+      ]
+    ],
+    "related": [
+      "minnesota-rochester"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "minnesota-rochester",
+    "city": "Rochester, MN",
+    "title": "Planning a wedding at Rochester’s Plummer House",
+    "answer": "A Plummer House information request leaves your date open. Call Rochester Parks and Recreation at 507-328-2311 and confirm the reservation in the main office’s book.",
+    "source": "https://www.rochestermn.gov/activities-parks-culture/plummer-house/",
+    "localSources": [],
+    "sourceLabels": [
+      "Rochester Parks and Recreation · Plummer House booking and access"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Spend a Wednesday walking the house",
+        "From February through November the city lists Wednesday self-guided open houses from noon to 6 p.m. Check the tour price and schedule before heading out. The house accommodates groups up to 100. Bring a rough seating chart and see where the last table would be when the toasts begin."
+      ],
+      [
+        "Try the route down to the lower garden",
+        "The city identifies the first floor and main grounds as accessible. Other floors are inaccessible, and access to the lower garden for guests who need assistance requires advance arrangements with the caretaker. Ask to see that route before choosing a portrait spot. Keep the guest book and dinner on a level everyone can reach."
+      ],
+      [
+        "How private do you want the grounds?",
+        "House rental includes use of the grounds. For exclusive use, ask about the separate option and what the city expects of you. The renter has to enforce it. Decide whether someone on your team is comfortable explaining the closure to visitors while you’re out in the formal gardens taking pictures."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-minnesota-dakota",
+    "city": "Dakota County, MN",
+    "title": "Where to get a marriage license in Dakota County",
+    "answer": "Hastings, Apple Valley and West St. Paul all have Dakota County license locations. Start the application online and save the package number to make the appointment.",
+    "source": "https://www.revisor.mn.gov/statutes/cite/517.08",
+    "localSources": [
+      "https://www.co.dakota.mn.us/Permits/MarriageLicensesCertificates/Licenses/Pages/default.aspx"
+    ],
+    "sourceLabels": [
+      "Minnesota Revisor · section 517.08, licensing",
+      "Dakota County · marriage appointments and service centers"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Compare the trip for both people",
+        "Look for the Administration Center in Hastings, Western Service Center in Apple Valley or Northern Service Center in West St. Paul. If one person works in the north end of the county and the other has an afternoon shift, check the county’s walk-in wait times together before leaving. Dakota recommends appointments but accepts walk-ins."
+      ],
+      [
+        "When only one of you can make the drive",
+        "Both signatures are required and the county generally expects both people in person. If your schedules make that impossible, call 651-554-6531 before booking to find out whether an exception applies and exactly what the person coming in would need to bring."
+      ],
+      [
+        "Leave the sample on the website",
+        "Dakota posts a sample premarital education statement. Ask your educator to use its format on their own letterhead. The county requires a signed statement and 12 hours of qualifying education for the $50 rate. The ordinary fee is $125. Factor in another 2.49 percent if you pay Dakota by credit or debit card."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-minnesota-scott",
+    "city": "Scott County, MN",
+    "title": "Scott County marriage licenses and the first certified copy",
+    "answer": "Compare the names on your educator statement with your Scott County application before you leave home. A mismatch can mean a return trip or paying the full fee.",
+    "source": "https://www.scottcountymn.gov/340/Marriage-Licenses-Certificates",
+    "localSources": [],
+    "sourceLabels": [
+      "Scott County · licenses, educator statements and filing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Read the two versions aloud",
+        "Check every middle name as you work through the online application. Scott requires the names on a statement for the reduced fee to match exactly. If a difference comes up at the counter, the county lets you come back with a corrected form or finish at the regular rate that day."
+      ],
+      [
+        "Go together to the Government Center",
+        "After you submit online, you can walk in without an appointment to sign, pay and pick up the license. Each of you should bring government-issued photo ID. If someone can’t attend, Scott directs that applicant to complete a notarized supplement for the other partner to bring along."
+      ],
+      [
+        "Follow the envelope home",
+        "Scott’s license works statewide for six months. Whether you stay close or head up north for the ceremony, your officiant is responsible for returning the completed certificate to Scott County within five days. Once it’s filed, the county mails one certified copy to the application address. Check that address now if you’re moving right after the wedding."
+      ]
+    ]
+  }
+]
