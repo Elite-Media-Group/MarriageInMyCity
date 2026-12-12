@@ -1,0 +1,238 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-connecticut",
+    "city": "Connecticut",
+    "title": "The Connecticut town to call before you plan the rehearsal weekend",
+    "answer": "Use the vital records office in the Connecticut town where you’ll marry. State guidance requires at least 48 hours after the second applicant signs before the town can issue your license.",
+    "source": "https://portal.ct.gov/dph/vital-records/license-to-get-married",
+    "localSources": [],
+    "sourceLabels": [
+      "Connecticut Department of Public Health · license to get married"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Ask the venue for the town name",
+        "A hotel logo or the mailing address on an invitation can be a poor guide to town lines. Ask the venue which town handles a wedding at the specific ceremony site. Check the indoor backup too, especially if dinner is at a separate property."
+      ],
+      [
+        "The second signature starts the wait",
+        "Both of you need to appear in person with identification and affirm that your application information is accurate. If the second signature goes on the form Thursday afternoon, the 48 hours run into Saturday. That doesn’t guarantee anyone will be at the counter to hand you the license."
+      ],
+      [
+        "Plan the pickup before you make the first trip",
+        "The state says both applications and pickup happen during the local office’s business hours. Ask which days it opens, whether you need an appointment and who can collect the finished license. Mark the pickup day separately from the rehearsal."
+      ],
+      [
+        "If you’re coming home to get married",
+        "A visit earlier in the season may work. The license lasts up to 65 days from issuance. Give the clerk your exact wedding date before fitting the errand into a trip to see family."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 17,
+      "base": "aa7296e5f1908878860dd66ef1d2295f4f83ec97",
+      "status": "Seven state guides with timing rules, municipality selection and office-specific examples. State, legislative and clerk sources checked. No unsupported uniform county processes. Local build and offline smoke tests passed. 253 pages; 167 new guides; 238 sitemap entries No release, indexing or paid activity.",
+      "next": "018 Midwest state guides. Include Minnesota, Wisconsin, Iowa, Indiana, Missouri, Kansas, Nebraska and the Dakotas. Then remaining western states."
+    }
+  },
+  {
+    "kind": "state",
+    "slug": "state-rhode-island",
+    "city": "Rhode Island",
+    "title": "A Rhode Island wedding when you live in two different towns",
+    "answer": "If both of you live in Rhode Island, apply in either home municipality. With one Rhode Island resident, use that person’s city or town. Two out-of-state applicants go to the ceremony town.",
+    "source": "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf",
+    "localSources": [],
+    "sourceLabels": [
+      "Rhode Island Department of Health · marriage requirements checklist"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Suppose the wedding is in Newport",
+        "Two Providence residents marrying in Newport would apply in Providence. A Providence resident marrying someone from Massachusetts would also use Providence. If both partners live in Massachusetts, Newport is the office to contact for a Newport ceremony."
+      ],
+      [
+        "Leave room for a visit together",
+        "The state checklist calls for both people to appear in person at the same time. Put that visit on both calendars before one of you books a trip that ends the night before the wedding. The license is good for 90 days."
+      ],
+      [
+        "Check the back of the ID too",
+        "Have photo identification and birth certificates ready. If your photo ID doesn’t give your current address, bring proof of where you live now. If a previous marriage ended, check the state’s certified document instructions. Ask the clerk about translations before ordering them."
+      ],
+      [
+        "After the license comes back",
+        "The state says you can request a certified marriage certificate from any Rhode Island city or town hall once the license has returned to the issuing office. That can save a trip across the bridges after you’re back home."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-maine",
+    "city": "Maine",
+    "title": "Where to file marriage intentions for a wedding in Maine",
+    "answer": "Maine residents can file intentions with the clerk where one of them lives. If neither lives in Maine, any Maine municipal office is an option. Maine also provides for filing with the state registrar.",
+    "source": "https://legislature.maine.gov/legis/statutes/19-A/title19-Asec651.html",
+    "localSources": [
+      "https://www3.maine.gov/dhhs/mecdc/vital-records/marriage-and-domestic-partnership"
+    ],
+    "sourceLabels": [
+      "Maine Legislature · Title 19-A § 651, filing intentions",
+      "Maine Vital Records · marriage, licenses and witnesses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When the coast is the destination",
+        "One partner lives in Bangor and the other in Boston. If you use a municipal clerk, Bangor is the stop for that couple even if the wedding is in a town on the coast. Two out-of-state visitors have a wider choice. Once the license is issued, you can marry anywhere in Maine."
+      ],
+      [
+        "Make the town office part of the trip",
+        "The license is good for 90 days. Check which days the clerk handles intentions and whether you can finish the visit on the same day. If you’re headed to an island, build the appointment around a sailing you can miss without losing your whole afternoon."
+      ],
+      [
+        "Can a younger relative be a witness?",
+        "Maine’s vital records guidance says witnesses need to understand what they’re witnessing and be able to sign their names. It doesn’t set 18 as the minimum. Talk it over with the officiant and the relative before making the invitation."
+      ],
+      [
+        "Count who needs to be there",
+        "Both of you, the officiant and two witnesses need to be physically present. Give the witnesses the same directions and weather backup as the person performing the ceremony."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-new-hampshire",
+    "city": "New Hampshire",
+    "title": "A New Hampshire marriage license on the way to a mountain wedding",
+    "answer": "You can use any New Hampshire city or town clerk regardless of residence. The state fee is $50 and a license can be used anywhere in New Hampshire for 90 days from issuance.",
+    "source": "https://www.concordnh.gov/997/Marriage-Licenses",
+    "localSources": [
+      "https://gc.nh.gov/rsa/html/I/5-C/5-C-42.htm"
+    ],
+    "sourceLabels": [
+      "Concord City Clerk · New Hampshire licenses, documents and hours",
+      "New Hampshire RSA 5-C:42 · marriage application"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose the stop by office hours",
+        "If you’re driving north through Concord, the city lists marriage licensing from 8 a.m. to 3:30 p.m. Check the dates and allow time for the appointment before setting a firm arrival time at the inn. A smaller town nearer the venue may have different hours."
+      ],
+      [
+        "Check the kind of birth certificate",
+        "Concord specifically asks for a certified long-form birth certificate and government photo identification. An abstract won’t do there. Check that the record includes parent information. If you’re missing a document, ask the clerk you plan to use about your situation before making the trip."
+      ],
+      [
+        "Bring the records that connect your names",
+        "Concord also requests certified documentation of a legal name change and of the end of the most recent previous marriage if applicable. Lay the records side by side and check whether the names match from one to the next."
+      ],
+      [
+        "What can you finish from home?",
+        "You can download Concord’s worksheet. The city wants both people together in person to sign it. Same-day issuance is possible if everything is in order, so leave a little room in the itinerary if anything needs checking."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-vermont",
+    "city": "Vermont",
+    "title": "A Vermont wedding for two, from the town office to the last signature",
+    "answer": "Vermont doesn’t require witnesses. You still need an authorized person to perform the ceremony and an $80 license from a Vermont city or town clerk. The license lasts 60 days.",
+    "source": "https://www.healthvermont.gov/sites/default/files/document/hsi-vr-getting-married-vt.pdf#page=1",
+    "localSources": [],
+    "sourceLabels": [
+      "Vermont Department of Health · Getting Married in Vermont"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If you’re booking a quiet weekend",
+        "You can use any Vermont city or town clerk. Start with the office that fits the route you’ll take into town. Ask what to bring, when the clerk will be there and how you’ll get the signed certificate back. Book the officiant separately."
+      ],
+      [
+        "When the ceremony is in a place of worship",
+        "A faith community may have its own witness expectations. Ask the person leading the service before you tell family it will be only the two of you. If witnesses are welcome but optional, agree on whether you want someone you know or would prefer privacy."
+      ],
+      [
+        "If a friend hopes to officiate",
+        "The state guide describes temporary officiant registration. Ask your friend to check the process and get the authorization before agreeing on their role. A temporary officiant has paperwork to return along with the signed certificate."
+      ],
+      [
+        "Ten days can go quickly",
+        "The officiant must return the certificate within ten days after the wedding to the clerk who issued the license. If your friend will be traveling with you, set aside a moment for the return before everyone goes their separate ways."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-delaware",
+    "city": "Delaware",
+    "title": "The Delaware wedding clock starts when you receive the license",
+    "answer": "Allow 24 hours after a Delaware marriage license is issued before the ceremony. The standard license lasts 30 days and must be used in Delaware.",
+    "source": "https://www.newcastlede.gov/126/Marriage-Licenses",
+    "localSources": [
+      "https://www.newcastlede.gov/2941/License-Ceremony-FAQs"
+    ],
+    "sourceLabels": [
+      "New Castle County Clerk of the Peace · license applications",
+      "New Castle County · license and ceremony questions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Finish the application together",
+        "In New Castle County you can start online, then schedule a visit to the Clerk of the Peace. Both people go to the appointment with their valid government photo IDs. A confirmation that you submitted the form won’t start the wait."
+      ],
+      [
+        "Give a Friday wedding a little space",
+        "For a Friday morning ceremony, a Thursday afternoon license appointment comes too late under the ordinary 24-hour rule. Ask the office about an earlier visit. If you’re staying across the line in Pennsylvania, give the officiant the exact Delaware ceremony address."
+      ],
+      [
+        "What to tell your witnesses",
+        "New Castle County’s ceremony instructions call for two witnesses who are 18 or older. Both witnesses and both partners need valid government-issued photo ID. Send that reminder before your relatives leave the hotel, especially if someone usually leaves a wallet with the driver."
+      ],
+      [
+        "What if you postpone?",
+        "The county describes paid extensions of 30, 60 or 90 days. Either partner can appear in person for an extension. Talk to the office about the timing before you let the original term run out or pay for another license."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-west-virginia",
+    "city": "West Virginia",
+    "title": "A West Virginia marriage license and the first week of the next month",
+    "answer": "You can apply with the county commission clerk in any West Virginia county regardless of where you live. Marry within 60 days of issuance and give the officiant the issuing clerk’s details.",
+    "source": "https://code.wvlegislature.gov/48-2-102/",
+    "localSources": [
+      "https://code.wvlegislature.gov/48-2-202/"
+    ],
+    "sourceLabels": [
+      "West Virginia Code § 48-2-102 · choice of county",
+      "West Virginia Code § 48-2-202 · validity and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose an office you can reach",
+        "If you’re coming into the mountains for a weekend, look at the towns you’ll pass on the way. Call a county clerk along the route about hours, documents, fees and when both applicants should arrive. You don’t have to wait until you reach the county where you’ve booked the ceremony to ask for a license."
+      ],
+      [
+        "Leave room for a date change",
+        "Count out the 60 days with your actual wedding date in front of you. If the weather forces you to move the ceremony, check the license before accepting a venue’s offer of the same weekend two months later."
+      ],
+      [
+        "Why a month-end wedding needs attention",
+        "The officiant has to send the endorsed original to the issuing clerk before the sixth day of the month following the wedding. For a ceremony on the last Saturday in June, that means before July 6. A long weekend can eat into the time available."
+      ],
+      [
+        "Help the officiant finish",
+        "Have the place and time of the ceremony ready for the endorsement. Give the officiant a return envelope for the office where you applied and ask them to let you know when the original is on its way."
+      ]
+    ]
+  }
+]
