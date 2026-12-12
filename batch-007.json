@@ -1,0 +1,289 @@
+[
+  {
+    "kind": "planning",
+    "slug": "compare-catering-minimums",
+    "title": "Will a smaller guest list actually lower the catering bill?",
+    "answer": "Ask for the cost at two head counts. A food and beverage minimum can leave the bill unchanged even after a whole table drops out.",
+    "sections": [
+      [
+        "Start with the part of the bill that can move",
+        "Ask the caterer to mark every item that counts toward the minimum. Entrées might count while servers, linen, delivery and equipment appear on separate lines. Find out whether the bar is part of the same calculation. Two quotes that use the word minimum can cover very different things."
+      ],
+      [
+        "Try this example with your own numbers",
+        "Imagine a $6,000 minimum and $75 of qualifying food per guest. At 90 guests you reach $6,750. At 80 you reach exactly $6,000. At 70 the meals add up to $5,250, but the minimum still leaves a $6,000 bill for that category. Cutting the first ten seats saved $750. Cutting another ten saved nothing on that line."
+      ],
+      [
+        "Ask about the gap while there’s still a choice",
+        "If your likely count is 70, ask whether the remaining $750 can go toward a late snack, better vegetarian options or extra time at the coffee station. Get confirmation of which changes count and what extra staffing they trigger. You may prefer to leave the gap alone if the additions bring a second round of charges."
+      ],
+      [
+        "Send a two-column request",
+        "“Could you price the same menu for 70 and 90 people, including any minimum adjustment, staff, equipment, fees and taxes? Please mark the last day we can move between those counts.” Save both totals beside the vendor in your planner and use only the selected option in your booked total."
+      ]
+    ],
+    "related": [
+      "wedding-final-count",
+      "guide-wedding-budget"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 7,
+      "base": "6f3055634bfd8dd1dca3c4fde7e2546a8683f716",
+      "status": "Ten original planning guides. Numerical exercises are explicitly hypothetical, with no vendor prices represented as actual quotes. Local build and offline smoke tests passed. 145 pages; 59 new guides; 130 sitemap entries No release, indexing or paid activity.",
+      "next": "008 North Carolina. Verify county licensing and city ceremony or site-specific rules. Next Ohio and Michigan."
+    }
+  },
+  {
+    "kind": "planning",
+    "slug": "wedding-final-count",
+    "title": "How to send a final wedding count the kitchen can use",
+    "answer": "Give the caterer a dated meal count by type, a separate list of people working the event and one person authorized to send changes.",
+    "sections": [
+      [
+        "Count chairs and meals separately",
+        "A toddler may need a high chair but eat from a parent’s plate. A person working the event might need dinner but no reception seat. A relative coming just for dessert may still need an accessible seat. Start with a row for each person and give the seating chart and kitchen their own columns."
+      ],
+      [
+        "Make the numbers prove each other",
+        "For example, 62 standard entrées, 14 vegetarian entrées and four children’s meals total 80 guest meals. If five vendors also need dinner, tell the caterer there are 80 guest meals plus five staff meals. A request for a meal without a particular ingredient belongs beside one of the existing meals. Counting it again would add an extra plate."
+      ],
+      [
+        "Keep sensitive details off the group email",
+        "Ask guests what the kitchen needs to know and how they want that information shared. Give the caterer a private way to confirm individual needs. Do not promise that the kitchen can accommodate a request until the people preparing and serving the food have confirmed it."
+      ],
+      [
+        "Agree on the last word",
+        "Put the event date, revision number and time sent at the top. Ask the caterer to acknowledge the new total and any change in price. If a relative texts a change afterward, route it through the same person. That prevents an old seating chart and a new kitchen count from arriving as equally current instructions."
+      ]
+    ],
+    "related": [
+      "compare-catering-minimums",
+      "vendor-meals-timing"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "vendor-meals-timing",
+    "title": "When should your wedding photographer and band eat?",
+    "answer": "Give each working team a meal window tied to what they must cover. Ask the kitchen when those plates can actually leave the pass.",
+    "sections": [
+      [
+        "Count the people who show up",
+        "Your photographer may arrive with a second shooter. A band may bring a sound engineer. Ask each lead for the number of people who need a meal, what their agreement says about timing and whether a substitute could change the count. Include the person coordinating the reception."
+      ],
+      [
+        "Work backward from the toast",
+        "Suppose dinner starts at six and your brother plans to speak at 6:35. A photography team served at 6:30 has five minutes before it needs to be back in position. Ask whether the kitchen can send their meals when yours go out. If dinner slips, give one person the authority to hold the introduction until the team is ready."
+      ],
+      [
+        "Give the band its own answer",
+        "Ask who keeps music playing while musicians take a break. For a solo DJ, check whether a prepared dinner set covers the time and who can reach them if the schedule changes. If a sound engineer must stay near the board, ask that person where they can take a break and who covers the equipment."
+      ],
+      [
+        "Put the location on the schedule",
+        "A plate in a kitchen halfway across the property can disappear before anyone collects it. Name the staff meal room, the person who announces service and the way back to the ballroom. Confirm these arrangements with the venue and each lead a few days before the wedding."
+      ]
+    ],
+    "related": [
+      "wedding-final-count",
+      "photography-coverage-hours"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "photography-coverage-hours",
+    "title": "How many hours of wedding photography do you need?",
+    "answer": "Measure from the first moment you would miss to the last, including the time spent moving between locations. Then test the schedule against one realistic delay.",
+    "sections": [
+      [
+        "Choose the two photographs you would frame",
+        "One partner may care most about getting ready with a grandparent. The other wants the last dance with college friends. Write down when those two moments happen. If the first happens at 1:30 and the second at 10, the gap is eight and a half hours even before you build in a cushion."
+      ],
+      [
+        "Ask what keeps the clock running",
+        "Give the photographer the actual hotel, ceremony and reception addresses. Ask whether coverage runs continuously through travel, a gap between services and dinner. Check when a second photographer starts and finishes. A second set of eyes at noon won’t preserve a moment at ten if both leave at eight."
+      ],
+      [
+        "Make a decision about the last half hour",
+        "If the quoted coverage ends at 9:30, you could move a private dance earlier, extend coverage or ask a friend to record the later moment casually. Ask how overtime is billed and who can authorize it on the night. Tell the DJ which event has to happen before the photographer leaves."
+      ],
+      [
+        "Compare like with like",
+        "Send both photographers the same timeline and ask them to circle the moment they would have to miss. Include delivery format, print permissions and travel in your comparison. The most useful answer may be the suggestion to start an hour later and use that hour after dinner."
+      ]
+    ],
+    "related": [
+      "second-photographer-decision",
+      "vendor-meals-timing"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "second-photographer-decision",
+    "title": "When a second photographer earns a place in the budget",
+    "answer": "Look for two moments in different places that you both want photographed. The clearest reason to add a second photographer is a conflict a single person cannot solve.",
+    "sections": [
+      [
+        "Draw two lines through the morning",
+        "Put each partner’s preparation time on a separate line. Mark anything you genuinely care about, such as a parent helping with a jacket or a quiet prayer with siblings. If those moments happen ten minutes apart in neighboring rooms, one photographer might manage. If they happen together in different hotels, ask who will be where."
+      ],
+      [
+        "Look at the first ten minutes after the ceremony",
+        "While one photographer gathers your immediate family, the other could catch your guests greeting one another. Decide whether you’ll value those pictures more than another hour of dancing. If the ceremony space limits movement or the number of photographers, find out whether there’s a second useful position before booking it."
+      ],
+      [
+        "Request a complete example",
+        "Ask to see a gallery from a wedding where the two photographers worked separately. Look for the parts you would have missed with a single viewpoint. Ask who selects and edits the second photographer’s work, whether those images arrive in the same gallery and which hours the second person actually covers."
+      ],
+      [
+        "Consider a shorter overlap",
+        "If all your conflicts end after cocktail hour, request a quote for a second photographer through that point. Compare the savings with the cost of splitting the morning across two addresses. Getting ready closer together may give you the pictures you want and a calmer start."
+      ]
+    ],
+    "related": [
+      "photography-coverage-hours",
+      "wedding-family-photo-list"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "wedding-family-photo-list",
+    "title": "A family photo list that works when everyone is talking",
+    "answer": "Give the photographer names, group order and one helper who recognizes the people in each picture. Release guests as soon as their last group is finished.",
+    "sections": [
+      [
+        "Build the list around the people who need to leave first",
+        "Ask who needs a seat, an early ride or a quiet break. If a grandparent should be in four pictures, place those four together. Set up the chair and background once. Bring relatives to that person and let them head inside when their part is done."
+      ],
+      [
+        "Use names the helper can call out",
+        "“Bride’s family” makes people guess. “Jordan and Lee with Rosa, Ben and May” gives your helper three people to find. Add a pronunciation note if it helps. A friend who knows one side can team up with a cousin who knows the other. Give each a short list and a meeting point."
+      ],
+      [
+        "Handle a difficult pairing in private",
+        "Ask each partner whether any grouping would make someone uncomfortable. Give the photographer the combinations you do want and a discreet cue to move on. Keep explanations about estrangement, bereavement or conflict out of a document that will circulate among relatives."
+      ],
+      [
+        "Use the same background for a quick practice run",
+        "Read the list out loud and point to who steps in and who steps out after every picture. Move any group that sends the same person back and forth. Ask the photographer which combinations to cut first if portraits begin late, then make a shorter list everyone can live with."
+      ]
+    ],
+    "related": [
+      "second-photographer-decision",
+      "guide-wedding-timeline"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "wedding-rental-return-plan",
+    "title": "Who returns the wedding rentals after the last dance?",
+    "answer": "Assign a person and a pickup time to every rented item. The hardest gap is often between the venue’s clear-out deadline and the rental company’s next collection.",
+    "sections": [
+      [
+        "Walk the empty room backward",
+        "Imagine the room after the guests leave. Plates are on tables, candles are still in rented holders and the florist’s vases are mixed in with gifts. Ask the venue who clears each surface. Ask the rental company what it expects to find packed, sorted or stacked when the driver arrives."
+      ],
+      [
+        "Put both deadlines in the same email",
+        "“The venue needs the room empty by midnight Saturday. Your quote shows pickup Monday morning. Where can the rentals stay in between, who will have access and what would a Saturday collection cost?” Ask both teams to confirm the answer. An available storage room means little if the loading door is locked when the driver comes."
+      ],
+      [
+        "Take one photo before the room fills",
+        "Photograph the empty racks, crates and labels when they arrive. Send that photo to the person overseeing breakdown. If the glassware goes back in a particular rack, the picture is easier to understand at midnight than a paragraph of instructions."
+      ],
+      [
+        "Finish the count before everyone leaves",
+        "Give one person the delivery count and the return contact. Ask how to document anything that arrived short or broke during service. Keep a copy of the signed collection record until the final invoice arrives. Put a reminder in the planner for the day the rental company expects to reconcile the order."
+      ]
+    ],
+    "related": [
+      "venue-rain-room",
+      "guide-venue-booking"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "venue-rain-room",
+    "title": "Can your rain room hold both the ceremony and dinner?",
+    "answer": "Ask the venue to show the room twice, first with the actual ceremony seating and then with your dinner layout. The missing detail is where guests go during the change.",
+    "sections": [
+      [
+        "Stand where the last row would sit",
+        "A room that looks generous when empty can feel tight once the band is set up, the aisle is clear and the tables have to go somewhere. Bring your intended guest count. Ask for a drawing with the actual chairs, space for mobility devices and a route to the restrooms that stays open in both layouts."
+      ],
+      [
+        "Give the transition a home",
+        "If staff need 45 minutes to move tables, picture those 45 minutes from a guest’s point of view. Where does a relative sit with a drink? Can someone get to the quieter room without crossing the work area? Walk the route in your dress shoes. A covered room at the far end of an uncovered path still needs a wet-weather arrival plan."
+      ],
+      [
+        "Set one decision time",
+        "Ask the florist, caterer, sound team and rental company for the latest time each can change locations. The earliest answer is the decision you have to plan around. Choose who will make that call and who will update guests. Have a backup contact if that person is already getting ready."
+      ],
+      [
+        "Price the second setup",
+        "Request one total for rain declared the night before and another for a change after outdoor setup. Ask about extra labor, a second microphone setup and any furniture that must stay reserved. Save the two scenarios as alternatives, then include the chosen one only once in the budget."
+      ]
+    ],
+    "related": [
+      "wedding-rental-return-plan",
+      "guide-venue-booking"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "hotel-block-release-dates",
+    "title": "Hotel room blocks when your guests arrive on different nights",
+    "answer": "Count rooms by night. A weekend total can hide a Friday shortage and a Saturday commitment you have little chance of filling.",
+    "sections": [
+      [
+        "Turn the guest list into nights",
+        "Suppose ten households want Friday and Saturday and six more need Saturday only. That’s ten rooms Friday and sixteen Saturday, or 26 room nights. Sending a hotel a request for 26 rooms would describe a different group. Separate anyone who needs an accessible room or connecting rooms and ask the hotel to confirm those requests directly."
+      ],
+      [
+        "Ask the hotel to explain a shortfall in numbers",
+        "Give the hotel an example where four households cancel Friday but still come Saturday. Ask what the couple would owe under the proposed terms, how the hotel counts rooms booked outside the link and when unused rooms return to public inventory. Get the answer in writing before you decide how many rooms to reserve."
+      ],
+      [
+        "Test the link as a guest",
+        "Try one Friday arrival and one Saturday arrival without submitting a reservation. Check whether both stays show the expected room type. Ask about parking, breakfast and late arrival. Put those answers beside the booking link so guests can compare the full cost of staying there."
+      ],
+      [
+        "Make a reminder ahead of the deadline",
+        "Choose a day before the release date to ask the hotel for reservations by night. If demand is uneven, ask about moving inventory while the hotel can still make changes. Send one reminder with the date, local cutoff time and a contact for anyone who needs help booking."
+      ]
+    ],
+    "related": [
+      "guest-shuttle-round-trips",
+      "guide-wedding-budget"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "guest-shuttle-round-trips",
+    "title": "Will one wedding shuttle make two trips in time?",
+    "answer": "Time a full loop, including unloading, returning and boarding again. A fifteen-minute drive can easily turn into an hour between the first pickup and the last arrival.",
+    "sections": [
+      [
+        "Start with the last person who needs a seat",
+        "For a made-up example, 36 guests want a ride and the shuttle seats 20. Ask the operator to confirm usable capacity for your group, including any mobility devices or child seats. You need at least two departures if all 36 ride. Choose a latest arrival that leaves time to reach the ceremony seats."
+      ],
+      [
+        "Walk the clock backward",
+        "Suppose boarding takes ten minutes, each drive takes fifteen and unloading takes five. Two outbound trips plus one empty return take 75 minutes from first boarding to final unloading. For a 4 p.m. arrival, start boarding at 2:45 before adding a traffic cushion. Give the operator the addresses and ask for a realistic estimate for that weekday and hour."
+      ],
+      [
+        "Ask what happens at the first stop",
+        "In this example the first group is off the bus at 3:15. Find out whether the doors will be open then. If guests would wait outside for 45 minutes, price a second vehicle or arrange a place where the early group can sit."
+      ],
+      [
+        "Plan the ride back separately",
+        "Some guests will leave before dessert. Others may stay for the last song. Publish return times, a precise pickup point and the name of someone who can call the operator. Ask how late the driver can stay and what an extra loop would cost."
+      ]
+    ],
+    "related": [
+      "hotel-block-release-dates",
+      "guide-wedding-timeline"
+    ]
+  }
+]
