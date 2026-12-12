@@ -1,0 +1,236 @@
+[
+  {
+    "kind": "planning",
+    "slug": "wedding-album-spread-count",
+    "title": "How many photographs fit in the wedding album you were quoted?",
+    "answer": "Ask the photographer to show you a full sample with the number of spreads included in your quote. One wide portrait can take the same space as a whole table of dinner photos.",
+    "sections": [
+      [
+        "Open the book in the middle",
+        "Point to the left and right pages together and ask how the studio counts them. Have the photographer mark the last included page with a slip of paper. Now flip through again. Where are you in the story when you reach that slip?"
+      ],
+      [
+        "Try a paper album at home",
+        "Suppose you have ten spreads to work with. Set out ten folded pieces of paper. Give two to getting ready, three to the ceremony, two to family, one to the two of you and two to dinner and dancing. Where does a long procession fit? If a grandparent needs a full page, decide together which picture moves."
+      ],
+      [
+        "Get a price for one specific change",
+        "Ask both studios what it would cost to add two spreads after seeing the proof. Then ask how many rounds of rearranging photos are included. If parents want their own copies, find out whether those books have to use the same pictures. A different selection might matter to them more than a bigger cover."
+      ]
+    ],
+    "related": [
+      "photography-coverage-hours",
+      "wedding-family-photo-list",
+      "vendors"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 26,
+      "base": "31c686333ac8123933869cf219b267fef06005b4",
+      "status": "Nine original proposal comparisons. Practical exercises and hypothetical quantities, no supplier claims or prices. Checked against the existing coverage hours, meals, rental returns, headcounts and minimums guides. No legal advice. Internal links include vendor discovery. Local build and offline smoke tests passed. 320 pages; 234 new guides; 305 sitemap entries No release, indexing or paid activity.",
+      "next": "027 honeymoon logistics. Cover specific regional trips using official transportation, access and seasonal information. Then 028 New England municipal expansion starting with Massachusetts, 029 more city/county coverage. Hold Montgomery PA for reliable agency access. Retain template review and two 020 exclusions."
+    }
+  },
+  {
+    "kind": "planning",
+    "slug": "wedding-film-full-vows",
+    "title": "Will your wedding film include the whole ceremony?",
+    "answer": "Ask to hear a complete reading in a finished wedding film. A beautiful short edit can leave out the only part of the day you wish you could play again from beginning to end.",
+    "sections": [
+      [
+        "Name the voice you want to keep",
+        "Maybe your aunt is reading the same poem she read at your parents’ wedding. Tell each filmmaker that you want to hear the introduction, the laugh halfway through and the last line in one uninterrupted recording. Ask which of their finished files would let you do that."
+      ],
+      [
+        "Listen from the back row",
+        "Request a sample the couple has agreed can be shown, ideally from a room like yours. Listen once on a phone without headphones. Can you make out the person at the lectern as clearly as the couple? Ask how the team will capture a reader who steps away from the microphone."
+      ],
+      [
+        "Walk through delivery",
+        "Have the filmmaker list each file you’ll receive. Separate the short film, full ceremony, edited speeches and unedited footage. Ask about captions and whether you can download a copy for family members who won’t use a gallery. Choose the proposal that lets you press play on the part you care about without searching through a day of footage."
+      ]
+    ],
+    "related": [
+      "wedding-album-spread-count",
+      "ceremony-audio-handoff",
+      "newlywed-photo-sharing",
+      "vendors"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "ceremony-audio-handoff",
+    "title": "Who brings the microphone when your DJ starts at dinner?",
+    "answer": "Give the DJ, ceremony musicians and filmmaker the same drawing of the ceremony space. Ask each to mark what they will set up, who will run it and where the sound will go.",
+    "sections": [
+      [
+        "Try the reading from both seats",
+        "Put a reader at the lectern and someone else in the last row. Then have the reader turn toward the couple. Agree on a sound check that covers both positions. Ask who will adjust the volume during the ceremony. A person playing the processional might have both hands full."
+      ],
+      [
+        "Follow the cable to the camera",
+        "A filmmaker may offer a recording you’ll hear at home. Guests in the room need a way to hear the words as they happen. Ask who supplies the speakers and who gives the filmmaker a connection to the sound system. Leave the two people responsible with each other’s contact details."
+      ],
+      [
+        "Price the move to cocktails",
+        "On the drawing, trace the walk from the last row to the drinks table. If music is supposed to start outside while the last guests are still leaving their seats, ask for two figures. What would it cost to set up twice in advance? How long would the quiet stretch last if one person moved the equipment?"
+      ]
+    ],
+    "related": [
+      "wedding-film-full-vows",
+      "wedding-band-breaks",
+      "vendors"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "wedding-band-breaks",
+    "title": "What happens to the dance floor when the wedding band takes a break?",
+    "answer": "Ask each bandleader to put the live sets, recorded music and announcements on the same evening schedule. A four-hour booking can contain quite different amounts of live music.",
+    "sections": [
+      [
+        "Draw the night you actually want",
+        "For example, suppose dinner ends at eight and the last dance has to finish at eleven. Three 45-minute sets would give you 135 minutes of live music. You still have 45 minutes to account for. Decide whether you’d enjoy a quiet dessert break or want a dance track to start the moment the band stops."
+      ],
+      [
+        "Find out who holds the microphone",
+        "Your cousin might be waiting all night for the anniversary dance you promised your grandparents. Put it on the sample schedule with a name beside it. Ask who can move it forward if they’re ready to leave early and the lead singer has stepped away."
+      ],
+      [
+        "Listen to the handoff",
+        "Give the bandleader one song you love and ask what they’d play after it during a break. Find out whether someone watches the room and changes course or starts a fixed playlist. If you’re comparing a band with a DJ, ask both how they’d bring people back after dessert. You’ll learn more than you will from two long song lists."
+      ]
+    ],
+    "related": [
+      "ceremony-audio-handoff",
+      "wedding-final-count",
+      "vendors"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "flowers-ceremony-to-dinner",
+    "title": "Is it worth moving the ceremony flowers to the reception?",
+    "answer": "Ask your florist to price one arrangement twice. Get the total for moving and resetting it during cocktails, then the total for leaving it in place and making a smaller piece for dinner.",
+    "sections": [
+      [
+        "Measure from a chair",
+        "An arrangement that frames a standing couple can hide the person opposite you at a table. Take a tape measure to the venue. Sit down with someone across from you and hold a piece of cardboard at the proposed width and height. Try the same shape at the bar or behind the guest book."
+      ],
+      [
+        "What travels with the flowers?",
+        "Have the florist point out which parts lift free of a stand or arch. Ask where the water goes, whose containers travel and who brings the empty stand back. A quote for moving two finished bowls covers a different afternoon from one for taking an arch apart and building new centerpieces."
+      ],
+      [
+        "Save time for the people still in the aisle",
+        "If your families will be photographed under the flowers, tell the florist when the last portrait ends. Compare that with the first moment guests can walk into dinner. If the two times touch, choose a destination that can stay empty for a while, like the table where dessert will appear later."
+      ]
+    ],
+    "related": [
+      "coordinator-room-handoff",
+      "rental-table-mockup",
+      "vendors"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "rental-table-mockup",
+    "title": "Build one dinner table before you approve the rental order",
+    "answer": "Give each rental company a place setting, a menu and the exact table dimensions. Ask for enough pieces to set one whole table on paper or in the showroom, including everything that lands during dinner.",
+    "sections": [
+      [
+        "Start with the biggest platter",
+        "For family-style service, ask the caterer how many serving dishes might sit on the table together. Cut out those shapes from scrap paper. Add the bread, water, flowers and table number. Try passing a platter to the next person without moving a candle or stacking someone’s glasses."
+      ],
+      [
+        "Let dessert make a mess of the count",
+        "Where is the fork for cake when the salad fork is already gone? Ask the caterer to walk you through clearing, washing and resetting. For eight tables of eight, one extra fork at every seat means 64 additional forks before any spares. Find out whether you can order that quantity or have to round up by the rack."
+      ],
+      [
+        "Mark what belongs to the room",
+        "Photograph the finished setting and label each piece with its source. If the venue supplies water glasses and a rental package includes them too, request a revised quote with that line removed. Keep the picture for the setup crew so the glasses you chose wind up in the right place."
+      ]
+    ],
+    "related": [
+      "flowers-ceremony-to-dinner",
+      "wedding-rental-return-plan",
+      "vendors"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "catering-service-pace",
+    "title": "Compare wedding caterers by the time the last table eats",
+    "answer": "Give both caterers the same room diagram. Ask when the first and last guest will get dinner and what else has to stop while the team serves the room.",
+    "sections": [
+      [
+        "A tasting for the last table",
+        "At the tasting, ask the chef which dish they would choose if they knew they’d be served last. Talk through where the plates will be finished, how far they travel and what happens if someone giving a toast goes ten minutes over. Taste the dish again after you’ve talked."
+      ],
+      [
+        "Check what two lines really means",
+        "On a buffet drawing, put a finger at each place a guest can start. Follow the paths until both people have a complete plate. Two sides of a table may lead back to the same carving station. Ask how a guest who would rather stay seated can order and who will bring their meal."
+      ],
+      [
+        "Put the speeches back in",
+        "Choose a table far from the kitchen and imagine your next speaker is sitting there. Can they eat before the microphone arrives? Ask for a version of the schedule with a pause for remarks. Compare the service staff and hours quoted for that version, including who will clear plates once the music starts."
+      ]
+    ],
+    "related": [
+      "compare-catering-minimums",
+      "wedding-final-count",
+      "rental-table-mockup",
+      "vendors"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "coordinator-room-handoff",
+    "title": "Do you need a wedding coordinator if the venue provides one?",
+    "answer": "Walk through the hour when guests leave the ceremony and dinner is being set. If two people are depending on the same person in different rooms, you’ve found a specific job to price.",
+    "sections": [
+      [
+        "Give both coordinators the same little emergency",
+        "Your grandfather is waiting for a family picture, the florist is ready to take the backdrop down and the caterer wants to open the dining room early. Ask the venue coordinator where they would be standing. Who can delay the flowers, find the photographer and give the kitchen a decision?"
+      ],
+      [
+        "Look at the week before",
+        "Pick one change that would affect several people, such as moving the speeches into the courtyard. Ask who revises the timeline and gets a reply from the DJ, lighting crew and photographer. Find out when an independent coordinator would start doing that work. You may want help sooner than the rehearsal."
+      ],
+      [
+        "Choose the smallest useful addition",
+        "Write a name next to every decision nobody claimed. If the gap is simply greeting a late shuttle, a willing relative might enjoy the job. If it means managing a room change through dinner, ask for a quote covering that stretch, including whoever will stay with your guests while the lead coordinator is away."
+      ]
+    ],
+    "related": [
+      "flowers-ceremony-to-dinner",
+      "wedding-rental-return-plan",
+      "vendors"
+    ]
+  },
+  {
+    "kind": "planning",
+    "slug": "cake-cutting-and-serving",
+    "title": "How much wedding cake will actually reach the tables?",
+    "answer": "Compare bakery quotes using the slices your catering team plans to cut. A cake measured in narrow tasting portions can look generous on paper and fall short when it’s the only dessert.",
+    "sections": [
+      [
+        "Ask for a slice at the tasting",
+        "Have the baker cut one serving at the size used in the estimate. Photograph it beside a fork and send the picture with the cutting chart to the person who will portion the cake. Ask how many plates they expect to get from each tier. Subtract any tier you plan to take home."
+      ],
+      [
+        "Count the people who will be offered cake",
+        "Cake placed at every setting calls for a different count from cake on a dessert table beside pies and fruit. If you plan to offer two flavors, ask whether each guest will choose one or receive a little of both. Make sure the serving team can identify each flavor once the pieces leave the kitchen."
+      ],
+      [
+        "Follow the cake stand home",
+        "Ask who receives the delivery, clears a spot for the boxes and removes flowers or supports before slicing. Price any cutting service and the return trip for a borrowed stand alongside the cake itself. Ask whether extra slices can be boxed for guests and which team will supply those boxes."
+      ]
+    ],
+    "related": [
+      "catering-service-pace",
+      "wedding-final-count",
+      "vendors"
+    ]
+  }
+]
