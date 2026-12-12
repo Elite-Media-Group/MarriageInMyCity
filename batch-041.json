@@ -1,0 +1,160 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-indiana-allen",
+    "city": "Allen County, IN",
+    "title": "Getting a marriage license in Fort Wayne without your phone",
+    "answer": "Leave phones and cameras outside the Allen County Courthouse. Write down Room 201 and any information you need from your phone before you go.",
+    "source": "https://allencountyclerk.in.gov/marriage-licenses/marriage-info/",
+    "localSources": [],
+    "sourceLabels": [
+      "Allen County Clerk · Central Services and court scheduling"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Take the Calhoun Street address",
+        "Central Services handles marriage licenses at 715 South Calhoun Street. The clerk’s general hours run later than the application window. For marriage paperwork, go between eight and four on a weekday outside legal holidays. The clerk asks you to allow at least half an hour."
+      ],
+      [
+        "Do the typing at home",
+        "You can start online or use a public computer at the courthouse. Both of you still go in person. For an Indiana resident application, at least one of you needs to live in Allen County and document that address. If you’re both coming from another state, the ceremony needs to be here in the county."
+      ],
+      [
+        "Ask the court about the vows",
+        "For a judicial ceremony call Circuit Court at 260-449-7602 to discuss scheduling. Keep 260-449-7370 for questions about the license itself. Ask where to meet a photographer afterward so nobody brings a camera into the courthouse."
+      ]
+    ],
+    "related": [],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 41,
+      "base": "278c9ff1e60d218d2f9d0ebcadfb26fe3f898ebf",
+      "status": "Three Indiana county license guides and two city wedding guides. Reviewed court, local clerk and city parks pages individually. Marion County license page did not yield readable instructions. Local build and offline smoke tests passed. 445 pages; 359 new guides; 430 sitemap entries No release, indexing or paid activity.",
+      "next": "042 newlywed resources after reviewing existing relationship coverage. Then finish Indiana including Bloomington and Fort Wayne city sources and seek accessible Marion County instructions. Retain 039 Missouri and 031 source holds, older geographic rewrites and 020 indexing exclusions."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-indiana-st-joseph",
+    "city": "St. Joseph County, IN",
+    "title": "South Bend or Mishawaka for a St. Joseph County marriage license?",
+    "answer": "St. Joseph County directs couples to pre-apply online and then come together to the clerk in South Bend or Mishawaka. Remember which counter you choose for later copies.",
+    "source": "https://secure.in.gov/courts/services/marriage-license/",
+    "localSources": [
+      "https://www.sjcparks.org/2396/Marriage-Divorce-Information"
+    ],
+    "sourceLabels": [
+      "Indiana Judicial Branch · which county to use",
+      "St. Joseph County Clerk · South Bend and Mishawaka"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Check the Indiana address first",
+        "If you live in Indiana, apply in a county where one of you lives. When both of you live outside Indiana, the ceremony county determines where you apply. Two Michigan residents getting married in South Bend would use St. Joseph County even if they’re going home for dinner."
+      ],
+      [
+        "Choose the easier return trip",
+        "Both offices can finish the online application. Take valid photo identification for each person. If you want a judge to marry you, contact the judge’s office directly for a time. That gives you a second destination to keep in mind when choosing the clerk’s counter."
+      ],
+      [
+        "Order the copy on the first visit",
+        "You can pay for a certified copy when you apply and have it mailed to the address you give then. For another copy in person, return to the office where you applied. The county lists a dollar for the copy and three for certification."
+      ]
+    ],
+    "related": [
+      "indiana-south-bend"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "indiana-south-bend",
+    "city": "South Bend, IN",
+    "title": "Meeting the family at Leeper Park for a South Bend wedding",
+    "answer": "For a family gathering around wedding photos, give relatives Michigan Street at Park Lane and a clear landmark. Leeper Park has both a rose garden and the restored Studebaker Fountain.",
+    "source": "https://secure.in.gov/courts/services/marriage-license/",
+    "localSources": [
+      "https://sbvpa.org/places/leeper-park/"
+    ],
+    "sourceLabels": [
+      "Indiana courts · license window",
+      "South Bend Venues Parks & Arts · Leeper Park"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Clear up the Howard Park connection",
+        "Someone who knows the fountain’s story may associate it with Howard Park, where it originally stood. It’s at Leeper now. Send a picture of the fountain with the meeting note and ask the park about photography arrangements before committing to the spot."
+      ],
+      [
+        "Keep one group by the fountain",
+        "Try the accessible paths between the formal garden and the river overlook on your scouting visit. The park lists two accessible restrooms. Locate them before you decide where grandparents will wait, and take the large family picture before splitting up for a walk through the roses."
+      ],
+      [
+        "If you’re coming across the state line",
+        "When both partners live outside Indiana, the ceremony location determines the county for the license. A portrait stop at Leeper doesn’t decide it. Indiana allows 60 days from issuance, so work back from the vows when arranging a trip for paperwork."
+      ]
+    ],
+    "related": []
+  },
+  {
+    "kind": "county",
+    "slug": "county-indiana-monroe",
+    "city": "Monroe County, IN",
+    "title": "A Monroe County clerk wedding on a short calendar",
+    "answer": "Bloomington couples can call 812-349-2614 about a clerk ceremony. Monroe County schedules only within a two-week window from the call, depending on staff availability.",
+    "source": "https://www.in.gov/counties/monroe/Departments/clerk-of-court/marriage-licenses/",
+    "localSources": [
+      "https://secure.in.gov/courts/services/marriage-license/"
+    ],
+    "sourceLabels": [
+      "Monroe County Clerk · ceremony requests and certified copies",
+      "Indiana courts · residency rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Why an early call may leave the date open",
+        "The clerk describes the signing as a courtesy without a dedicated staff person. If relatives need to book travel months ahead, decide whether you’re comfortable waiting for that short window or would prefer to arrange a separate officiant first."
+      ],
+      [
+        "Give the license its own date",
+        "Both applicants bring valid government ID in person. Monroe can issue the license that day and it lasts 60 days in Indiana. If neither of you lives in the state, use Monroe only for a Monroe County ceremony. Tell the clerk where the vows will take place when you call."
+      ],
+      [
+        "What the quoted amount includes",
+        "Monroe lists $29 for Indiana residents and $69 for out-of-state residents. Both figures already include a copy and certification. The clerk measures its two-week mailing window from the return of the official license by your officiant. Check that handoff before counting days from the wedding."
+      ]
+    ],
+    "related": []
+  },
+  {
+    "kind": "city",
+    "slug": "indiana-indianapolis",
+    "city": "Indianapolis, IN",
+    "title": "Scouting Garfield Park for Indianapolis wedding portraits",
+    "answer": "Visit Garfield Park on the day of the week you hope to take pictures. The Sunken Garden closes Mondays and its posted Sunday opening is 1 p.m.",
+    "source": "https://parks.indy.gov/facilities/garfield-park-conservatory-sunken-garden/",
+    "localSources": [],
+    "sourceLabels": [
+      "Indy Parks · Garfield Park Conservatory and Sunken Garden"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Picture a spring wedding on the south side",
+        "Indy Parks describes a spring tulip display followed by summer annuals across the formal garden. Walk the fountain route with your photographer and choose a second angle you’d like even between plantings. Ask the park what permission you need for professional photos."
+      ],
+      [
+        "Check the indoor calendar separately",
+        "The conservatory’s tropical plants and waterfalls give you a very different backdrop. Horticultural shows also use that space. Check with staff about admission, group access and the show calendar before suggesting everyone simply move indoors if it rains. The outdoor garden closes in bad weather."
+      ],
+      [
+        "Decide where Sunday lunch fits",
+        "A morning ceremony and a noon lunch could leave you waiting for the gates. Try lunch first and portraits afterward. If you’re counting on seeing the conservatory too, allow for its posted last admission at 4:45 and confirm that day’s hours with Indy Parks."
+      ]
+    ],
+    "related": []
+  }
+]
