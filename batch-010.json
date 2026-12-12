@@ -1,0 +1,479 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-michigan",
+    "city": "Michigan",
+    "title": "How to time a Michigan marriage license for a wedding up north",
+    "answer": "Michigan’s 33 days run from the application date. Plan for a three-day wait as well. Put both dates on your calendar before scheduling a long drive to pick up the license.",
+    "source": "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2",
+    "localSources": [
+      "https://www.kalcounty.gov/436/Apply-for-a-Marriage-License",
+      "https://www.washtenaw.org/marriage-licenses",
+      "https://miottawa.org/clerk/vital-records/marriage-license/"
+    ],
+    "sourceLabels": [
+      "Michigan Judicial Institute · county and license rules",
+      "Kalamazoo County Clerk · residency and waiting period",
+      "Washtenaw County Vital Records · marriage licenses",
+      "Ottawa County Clerk · paper copies and pickup"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Who has to go up north for paperwork?",
+        "Suppose one of you lives in Ann Arbor and the other in Chicago. You can use the Michigan resident’s home county and marry elsewhere in Michigan. If you live in different Michigan counties you can choose either home county. Two Chicago residents need the Michigan county where they’ll exchange vows. That license works only in that county."
+      ],
+      [
+        "Allow time on both sides of the weekend",
+        "A license can become valid on a Saturday when the counter where you need to pick it up is closed. Ask the clerk when you can actually collect it. If the wedding has moved a week, recalculate from the day you applied before keeping the new date."
+      ],
+      [
+        "Compare the document lists if you have a choice",
+        "Washtenaw County accepts phone images for listed documents. Ottawa County wants paper at pickup. A couple with one resident in each county could reasonably pick the office that works with the records they have on hand. Read that office’s rules all the way through."
+      ],
+      [
+        "Check the backup venue now",
+        "If neither of you lives in Michigan, get the county for the backup indoor address as well. A pretty room down the road could put you under a different clerk. Ask before paying to hold both spaces."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 10,
+      "base": "f6dee5e1e9853c02eb09d2669205625edef21604",
+      "status": "Michigan added one state, seven counties, four cities and one destination wedding guide. Checked official public offices and park permit rules separately. Excluded older age guidance on a local page. Local build and offline smoke tests passed. 181 pages; 95 new guides; 166 sitemap entries No release, indexing or paid activity.",
+      "next": "011 original relationship and preparation resources. Then Colorado, Arizona and Washington with verified state and local guidance."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-michigan-wayne",
+    "city": "Wayne County, MI",
+    "title": "When Wayne County’s next license appointment is after your wedding",
+    "answer": "Wayne County directs couples who can’t find an appointment before their wedding to call 313-967-6938. Complete the eVitals application and check the scheduler before calling.",
+    "source": "https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/General-Office/Marriage-Licenses/",
+    "localSources": [
+      "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2"
+    ],
+    "sourceLabels": [
+      "Wayne County Clerk · marriage licenses",
+      "Michigan Judicial Institute · county and license rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Have the date and place in front of you",
+        "Tell the clerk your ceremony date, the municipality where you’ll marry and the first appointment you could find. Ask what to bring for an earlier visit and when the license would be usable. Keep your hotel and officiant plans flexible until you hear back."
+      ],
+      [
+        "Who needs to be downtown?",
+        "The county says the Wayne County resident must attend when applying. If both of you live outside Michigan and will marry in Wayne County, at least one applicant must appear with the required documents. Check the original document list carefully, especially if a record needs translation."
+      ],
+      [
+        "The lunch hour matters on Monroe Street",
+        "The downtown office is in Suite 610 at 400 Monroe St. Vital Records closes from noon to 1 p.m. on weekdays. The clerk lists a $30 application fee for a Wayne County resident couple, including when just one of you lives here, or $40 for two out-of-state applicants."
+      ],
+      [
+        "Leave a stamped envelope with the officiant",
+        "The county needs copies two and three back. Review the actual city, village or township of the ceremony with the officiant before signing. The office wants a complete address for the officiant and won’t take an email address or post office box in that field."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "michigan-detroit",
+    "city": "Detroit, MI",
+    "title": "Getting married on Belle Isle in Detroit with a photographer in tow",
+    "answer": "Send Belle Isle staff your ceremony and portrait plans together. The state lists separate arrangements for event permits, photography and vendors, and asks couples to coordinate directly with park staff.",
+    "source": "https://www.michigan.gov/dnr/managing-resources/public-land/permission/belle-isle",
+    "localSources": [
+      "https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/General-Office/Marriage-Licenses/"
+    ],
+    "sourceLabels": [
+      "Michigan DNR · Belle Isle Park permits and photography",
+      "Wayne County Clerk · marriage licenses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Describe the whole afternoon",
+        "Email DNR-BelleIsleParkEvents@Michigan.gov with the date, number of people, exact spot and whether you’re bringing chairs, music or a caterer. Say if you’ll be on the island only for portraits. Ask which applications apply to your plans and arrange a time before visiting staff."
+      ],
+      [
+        "Look at the photographer’s estimate",
+        "Michigan’s DNR lists a $75 commercial photography fee for wedding photos. Ask the photographer who applies and whether it’s already in your estimate. If you plan to leave the island for dinner, ask when the photography coverage ends and allow for getting everyone back to their cars."
+      ],
+      [
+        "Before hiring a favorite food vendor",
+        "The park describes two options after event approval. You can use an approved vendor or request a one-day vendor permit. Ask the caterer which route they’ll use and what happens to your deposit if approval doesn’t come through."
+      ],
+      [
+        "Give the family a picture of the meeting point",
+        "Send a photo of the exact spot, a map pin and a time for portraits. A message that just says Belle Isle leaves plenty of room for people to wander. Keep the clerk’s paperwork and park approval together for the person handling check-in."
+      ]
+    ],
+    "related": [
+      "county-michigan-wayne"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-michigan-washtenaw",
+    "city": "Washtenaw County, MI",
+    "title": "Washtenaw County marriage documents when only one of you can go",
+    "answer": "One person can bring both applicants’ paperwork to Washtenaw County Vital Records. An applicant without a Social Security number must appear in person.",
+    "source": "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2",
+    "localSources": [
+      "https://www.washtenaw.org/marriage-licenses"
+    ],
+    "sourceLabels": [
+      "Michigan Judicial Institute · county and license rules",
+      "Washtenaw County Vital Records · marriage licenses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which birth record is in the drawer?",
+        "For a U.S. birth, look for a government-issued birth certificate. The hospital keepsake won’t work and the county won’t substitute a passport for the birth certificate in that case. Check the separate list for applicants born outside the United States."
+      ],
+      [
+        "Try the phone screen test",
+        "The county accepts photocopies or phone pictures of the listed documents. Open each image and enlarge the corners to check the date, name and address. Have an unexpired accepted ID showing the correct address for each person and the Social Security information the office requests. Avoid texting documents to a group chat."
+      ],
+      [
+        "Pick a way to apply",
+        "The county lists video appointments and weekday walk-ins at 200 N. Main St., Suite 100, in Ann Arbor. Ask the office how attendance works for your situation before relying on video. The in-person application hours run from 8:30 a.m. to 4 p.m."
+      ],
+      [
+        "When can the wedding happen?",
+        "The county’s example puts a Tuesday application into effect on Friday. Ask about the $50 waiver if the three-day wait poses a problem. The regular license costs $20 for Michigan residents or $30 for two out-of-state applicants marrying in the county. Vital Records doesn’t schedule ceremonies."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "michigan-ann-arbor",
+    "city": "Ann Arbor, MI",
+    "title": "A Friday courthouse wedding in Ann Arbor starts with an email",
+    "answer": "The 15th District Court recommends contacting it at least six weeks ahead for a Friday ceremony. Email D15weddings@a2gov.org to request an appointment with the magistrate.",
+    "source": "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2",
+    "localSources": [
+      "https://www.a2gov.org/15th-judicial-district-court/marriage-ceremonies/",
+      "https://www.washtenaw.org/marriage-licenses"
+    ],
+    "sourceLabels": [
+      "Michigan Judicial Institute · 33-day application window",
+      "Ann Arbor 15th District Court · marriage ceremonies",
+      "Washtenaw County Vital Records · marriage licenses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Reserve a Friday before applying for the license",
+        "Six weeks is already longer than Michigan’s 33-day license window. Ask the court about the date while it’s still too early to apply. Include your name, phone number and a clear request to schedule a wedding. Offer two Fridays if your guests can make either."
+      ],
+      [
+        "Give your witnesses a job they can say yes to",
+        "The court asks you to bring two witnesses. Ask them well before they’ve filled the day with work calls. Once the appointment comes through, give them the time and Courtroom 1 as the meeting point. Have one of them keep the rings while you check in."
+      ],
+      [
+        "What goes in the envelope",
+        "Bring a valid Michigan license and the court’s $10 ceremony fee. That’s separate from the license fee. If you’re applying through Washtenaw, check its table for the first usable day. A Tuesday application for a Friday wedding leaves little room for an unexpected document request."
+      ],
+      [
+        "Make the most of the afternoon",
+        "Pick a stretch of downtown you’d still enjoy walking if it starts to drizzle. Ask one witness to take a photo just as you come outside. Save the longer family portraits for a spot where everyone can meet you without rushing."
+      ]
+    ],
+    "related": [
+      "county-michigan-washtenaw"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-michigan-kent",
+    "city": "Kent County, MI",
+    "title": "Kent County’s late-afternoon cutoffs for a marriage license",
+    "answer": "Kent County stops processing in-person applications at 4:30 p.m. Online applications arriving after 4:45 p.m. wait until the next business day for processing.",
+    "source": "https://www.kentcountymi.gov/804/Get-a-Marriage-License",
+    "localSources": [
+      "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2"
+    ],
+    "sourceLabels": [
+      "Kent County Clerk · license and return",
+      "Michigan Judicial Institute · county and license rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Think twice about a Friday evening application",
+        "Submitting from the couch after work may move processing past the weekend. With a wedding coming up, ask which day the clerk will have the license ready before planning a trip. Kent tells applicants to wait three days before pickup and to have a ceremony date and authorized officiant lined up."
+      ],
+      [
+        "What goes to Monroe Avenue",
+        "Pickup is on the first floor at 300 Monroe Ave. NW in Grand Rapids. Pack a driver’s license or state ID and a government-issued birth certificate for each of you. The clerk needs the Social Security numbers and says you can leave the cards at home."
+      ],
+      [
+        "Budget for the right county",
+        "Kent lists $20 if at least one of you lives in the county and the wedding is in Michigan. If both live outside the state and are marrying in Kent County, the posted amount is $30."
+      ],
+      [
+        "Give someone a deadline for the return",
+        "The clerk asks for the signed license back within ten days of the ceremony, by mail or in person. Agree with your officiant on the return plan before you leave the room. If you’re taking a long honeymoon, ask for a quick message once it’s on the way."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "michigan-grand-rapids",
+    "city": "Grand Rapids, MI",
+    "title": "Which Grand Rapids court should you ask for a wedding date?",
+    "answer": "Grand Rapids city residents should check the 61st District Court. Its wedding appointments usually fall on Fridays at 3:30 p.m. in Courtroom 1A at the Kent County Courthouse.",
+    "source": "https://www.kentcountymi.gov/1023/Marriage",
+    "localSources": [
+      "https://grcourt.org/divisions/marriages/",
+      "https://www.kentcountymi.gov/804/Get-a-Marriage-License"
+    ],
+    "sourceLabels": [
+      "Kent County courts · municipal wedding jurisdictions",
+      "Grand Rapids 61st District Court · scheduling a marriage",
+      "Kent County Clerk · license and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the municipality",
+        "A mailing address can be a poor shortcut for choosing a court. Kent’s directory separates Grand Rapids from places such as Walker, Grandville and Kentwood. If you live in different cities, check eligibility with the clerk before sending documents or making a dinner reservation."
+      ],
+      [
+        "Make the request privately",
+        "The 61st District Court asks for both people’s photo IDs, phone numbers and email addresses before it gives available dates. Follow the instructions on the court’s own site. Call 616-632-5525 to verify the address and ask about secure delivery if you have questions about sharing ID."
+      ],
+      [
+        "Give the witnesses a little notice",
+        "You need two witnesses who are at least 18. Ask whether each can leave work early enough to meet on the first floor. Bring your valid Michigan license and $10 for the ceremony. Keep the fee with your papers so no one has to leave the group to find it."
+      ],
+      [
+        "What will the room feel like?",
+        "The court provides instrumental music and simple decorations. If a particular song matters to the two of you, ask ahead. A nice fallback is to play it on the drive to your first dinner as newlyweds."
+      ]
+    ],
+    "related": [
+      "county-michigan-kent"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-michigan-macomb",
+    "city": "Macomb County, MI",
+    "title": "Macomb County’s two-week online application window in Mount Clemens",
+    "answer": "Macomb County keeps your online application available for two weeks. Schedule the visit to Vital Records after you submit it, and plan to pay at the office.",
+    "source": "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2",
+    "localSources": [
+      "https://www.macombgov.org/departments/clerk-register-deeds/marriage-licenses"
+    ],
+    "sourceLabels": [
+      "Michigan Judicial Institute · license timing and jurisdiction",
+      "Macomb County Clerk · marriage applications and appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose a day you can get to Main Street",
+        "The clerk advises applying with 30 days or less to go before the wedding. Look for an appointment at 120 N. Main in Mount Clemens soon after entering your information. The clerk handles the affidavit notarization, payment and handoff of the license there."
+      ],
+      [
+        "Ask about your parents’ birthplaces now",
+        "If you don’t have both birth certificates, the clerk asks for both applicants’ birthplaces and the names and birthplaces of their parents as shown on the birth records. A parent may remember the town where they grew up more readily than where they were born. Check the record if you can."
+      ],
+      [
+        "Read the dates on the license",
+        "Leaving the counter with the license can make it feel like you’re ready to marry. Macomb explains that the ordinary three-day wait excludes the application day. Ask which day the clerk counts as your application date and confirm the effective date before arranging a short-notice ceremony."
+      ],
+      [
+        "Pay at the appointment",
+        "The posted application fee is $20 for Michigan residents and $30 for nonresidents. If you both live out of state and will marry here, confirm how to apply with the clerk since the online directions begin with local proof of residence."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-michigan-ottawa",
+    "city": "Ottawa County, MI",
+    "title": "The paper folder to take to Ottawa County for a marriage license",
+    "answer": "Ottawa County asks for paper documents when you collect your license. Print the copies you need before leaving home, even if you already have everything saved on your phone.",
+    "source": "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2",
+    "localSources": [
+      "https://miottawa.org/clerk/vital-records/marriage-license/",
+      "https://miottawa.org/courts/58th-district/weddings/"
+    ],
+    "sourceLabels": [
+      "Michigan Judicial Institute · license timing and jurisdiction",
+      "Ottawa County Clerk · license and document requirements",
+      "Ottawa County 58th District Court · weddings"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with both photo IDs",
+        "The clerk allows paper copies of government photo IDs. A passport needs separate proof of residence. Add both Social Security cards to the folder if applicable. The clerk has specific documentation and affidavit instructions for people who are exempt or ineligible."
+      ],
+      [
+        "If you’ve been married before",
+        "For a marriage that ended through divorce or death, the office asks for a paper copy of the certified divorce judgment or death certificate. Check the document for certification before you head out. It can take longer to obtain the right record than to print it."
+      ],
+      [
+        "Why the invitation format might matter",
+        "If you’re asking for a waiver of the three-day wait, the county lists several ways to support the request. Its invitation option excludes computer-generated invitations. Ask about another accepted item, such as a notarized statement from clergy, before counting on a digital invitation."
+      ],
+      [
+        "What you pay at pickup",
+        "The clerk lists $20 for Michigan residents and $30 for out-of-state applicants. A separate $10 charge applies on the day of a wedding with the 58th District Court. Pick the court location and confirm its day of the week before planning the rest of your trip."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "michigan-holland",
+    "city": "Holland, MI",
+    "title": "How to arrange a Holland courthouse wedding in English or Spanish",
+    "answer": "The 58th District Court in Holland schedules ceremonies in English and Spanish. For English call 616-392-6991. Para programar una boda en español, llama al 616-355-4314.",
+    "source": "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2",
+    "localSources": [
+      "https://miottawa.org/courts/58th-district/weddings/",
+      "https://miottawa.org/clerk/vital-records/marriage-license/"
+    ],
+    "sourceLabels": [
+      "Michigan Judicial Institute · license timing and jurisdiction",
+      "Ottawa County 58th District Court · weddings",
+      "Ottawa County Clerk · license and document requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Name the location when you call",
+        "Ottawa County’s court also holds weddings in Grand Haven and Hudsonville. Holland lists Monday mornings and Tuesday through Friday. Ask which openings work in your chosen language, then repeat back the location and time before you hang up."
+      ],
+      [
+        "Give each family the same details",
+        "If some guests speak English and others speak Spanish, ask how the ceremony will run and whether a short welcome in the other language is possible. Write the time and meeting spot in both languages. Pick someone who can answer last-minute calls while the two of you are inside."
+      ],
+      [
+        "Pick two witnesses",
+        "This court asks for two witnesses over 18, a marriage license and $10 on the wedding day. Invite the witnesses by name and make sure they’re free for the appointment itself. Someone planning to meet you at dinner could miss the signing."
+      ],
+      [
+        "Traveling from another state?",
+        "If neither partner lives in Michigan, the county of the ceremony controls where you apply. Give the clerk the actual court address and confirm your pickup plan. The hotel or the spot where you’ll take pictures won’t answer the licensing question."
+      ]
+    ],
+    "related": [
+      "county-michigan-ottawa"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-michigan-kalamazoo",
+    "city": "Kalamazoo County, MI",
+    "title": "Can you make one trip to the Kalamazoo County clerk for a license?",
+    "answer": "Kalamazoo County says the ordinary three-day wait is satisfied if you finish the online application more than three days before coming in to pay and complete the process.",
+    "source": "https://www.kalcounty.gov/436/Apply-for-a-Marriage-License",
+    "localSources": [
+      "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2"
+    ],
+    "sourceLabels": [
+      "Kalamazoo County Clerk · license application and proof of residence",
+      "Michigan Judicial Institute · license timing and jurisdiction"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Work backward from the pickup trip",
+        "Take the day you can reach the clerk and mark a reminder far enough ahead to clear those three days. Then check the ceremony date. The wedding needs to be within 33 days of applying. Save your application confirmation and ask about holiday hours if a long weekend falls in between."
+      ],
+      [
+        "When you have two homes",
+        "If you both live in Michigan in different counties, you may apply in either home county. Kalamazoo accepts a current utility bill, lease or mortgage statement among its residency options. Look at the dates and addresses before deciding which office is easiest to reach."
+      ],
+      [
+        "What if the waiting period won’t fit?",
+        "The county describes a waiver for sufficient cause and lists a $35 waiver fee. Ask about eligibility before changing travel plans. Keep the regular pickup fee in the budget as well. It’s $20 for Michigan residents or $30 for two out-of-state applicants marrying here."
+      ],
+      [
+        "Bring the right payment",
+        "The clerk takes cash, money orders, cards and checks. Make a check payable to the Kalamazoo County Clerk. If someone else is helping with wedding expenses, agree in advance who will actually have the payment at pickup."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-michigan-grand-traverse",
+    "city": "Grand Traverse County, MI",
+    "title": "Grand Traverse County marriage licenses for a weekend up north",
+    "answer": "On the Grand Traverse County pickup chart, a Wednesday application means Monday pickup. Couples coming for a Saturday wedding should plan that errand before the drive north.",
+    "source": "https://www.gtcountymi.gov/257/Marriage-Licenses",
+    "localSources": [
+      "https://www.gtcountymi.gov/1897/Out-of-State-Applicants",
+      "https://www.courts.michigan.gov/4acd84/siteassets/publications/benchbooks/dcmm/dcmmresponsivehtml5.zip/DCMM/Ch_8_Marriage/License_Requirements.htm?rhtocid=_1_12_2"
+    ],
+    "sourceLabels": [
+      "Grand Traverse County Clerk · license and pickup schedule",
+      "Grand Traverse County Clerk · documents for out-of-state couples",
+      "Michigan Judicial Institute · license timing and jurisdiction"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Call with the exact ceremony spot",
+        "If neither of you lives in Michigan, the clerk specifically asks you to verify that the site is in Grand Traverse County. Call 231-922-4760 with the actual address. Ask about your indoor backup as well. The license for two out-of-state applicants is good only in the issuing county."
+      ],
+      [
+        "Read across the chart",
+        "Under the county’s ordinary schedule, Monday applications lead to Thursday pickup and Tuesday applications to Friday. Wednesday through Friday point to the following Monday. Check holidays and leave slack for a missing document. Stay inside 33 days from application to wedding."
+      ],
+      [
+        "For two out-of-state applicants",
+        "The county’s checklist calls for current address identification and birth records with parents’ full names. A hospital certificate with footprints belongs in the memory box. Read the separate document choices for a person born outside the U.S. The office posts a $30 nonresident fee."
+      ],
+      [
+        "Build a stop into the trip",
+        "Put 400 Boardman Ave., Suite 101, Traverse City on the itinerary before you head to the place you’re staying. Confirm the pickup hours directly with the clerk. You need the license in hand before the ceremony."
+      ]
+    ]
+  },
+  {
+    "kind": "travel",
+    "slug": "sleeping-bear-dunes-wedding",
+    "title": "A small wedding at Sleeping Bear Dunes, down to the last head count",
+    "answer": "At Sleeping Bear Dunes, the photographer and officiant count toward the site limit. The National Park Service permits ceremonies only, so plan to have the reception elsewhere.",
+    "sections": [
+      [
+        "Try the Empire Bluff math",
+        "Take the two of you, an officiant and a photographer. At Empire Bluff, the limit of ten leaves room for six more people, including anyone standing up with you. The overlook involves a 1.5-mile round trip on foot. The park lists the site from after Labor Day weekend through June."
+      ],
+      [
+        "Take a second look at the beach",
+        "No Name Beach has a 25-person limit and year-round listing, but it has no restrooms and parking along the county road is limited. Before you make the choice, describe the walk and facilities to the people you most want beside you. Every site is outdoors. Have an off-site weather plan."
+      ],
+      [
+        "Budget for the permit in two parts",
+        "The park lists a $50 nonrefundable application fee and a further $50 cost recovery fee when you return the signed permit for final approval. Federal holiday weekends from Friday through Monday are excluded. Confirm the exact date with the park before paying anyone else."
+      ],
+      [
+        "Leave the petals and directional signs at home",
+        "The park bars live vegetation, decorations and event signs and suggests silk bouquets. Send a map in advance. You’ll be sharing the landscape with other visitors and a permit doesn’t reserve the view for you alone. Carry a copy of the permit and leave plenty of time to walk back."
+      ]
+    ],
+    "related": [
+      "state-michigan"
+    ],
+    "source": "https://www.nps.gov/slbe/planyourvisit/weddings.htm",
+    "localSources": [
+      "https://www.nps.gov/slbe/planyourvisit/wedding-locations.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · Sleeping Bear Dunes wedding permits",
+      "National Park Service · wedding site limits and seasons"
+    ],
+    "verified": "2026-12-12"
+  }
+]
