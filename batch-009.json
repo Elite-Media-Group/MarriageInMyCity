@@ -1,0 +1,412 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-ohio",
+    "city": "Ohio",
+    "title": "Where to get an Ohio marriage license when home and venue differ",
+    "answer": "If either of you lives in Ohio, apply in an Ohio county where one of you lives. If both live out of state, apply and marry in the same Ohio county.",
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.07",
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.08",
+      "https://probate.franklincountyohio.gov/Marriage-License-Requirements/"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code § 3101.05 · where to apply",
+      "Ohio Revised Code § 3101.07 · license expiration",
+      "Ohio Revised Code § 3101.08 · who can marry you",
+      "Franklin County Probate Court · marriage license requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Use the address where you’ll say your vows",
+        "Say you both live in Kentucky, plan to marry in Cincinnati and have dinner back across the river. The Ohio ceremony determines where to apply. Ask the venue for the county of the exact ceremony address. Now ask the same question about the rain location. A change of county matters for two out-of-state applicants."
+      ],
+      [
+        "Find two dates on your calendar",
+        "Start with the ceremony and work back. The license expires after 60 days from issuance. Each probate court sets out its own steps for applying. If you see an online registration deadline, mark that separately so you know when to go in together."
+      ],
+      [
+        "Ask your officiant for a name before you apply",
+        "Ohio asks for the name of the person expected to perform the marriage. If a visiting minister is coming, discuss Ohio authorization with them early. If a friend wants to lead a reading, decide who will perform the legal ceremony and who will introduce each speaker."
+      ],
+      [
+        "Take a minute with the paperwork",
+        "If you’ve been divorced, locate the jurisdiction, date and case number in advance. Check your issuing court’s instructions about certified records. Even if you already have a copy at home, look at the certification before setting aside an afternoon to apply."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 9,
+      "base": "c5bb7504fd5eead24f7f36b1691d6e1c94db67af",
+      "status": "Ohio added one state, five counties and five cities. Checked state residency, license duration and officiant statutes alongside official probate, municipal and parks instructions. Ceremony fees and eligibility are attributed to their own offices. Local build and offline smoke tests passed. 168 pages; 82 new guides; 153 sitemap entries No release, indexing or paid activity.",
+      "next": "010 Michigan. Prioritize Wayne, Washtenaw, Kent and Grand Traverse, then 011 relationship resources and 012 Colorado."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-ohio-cuyahoga",
+    "city": "Cuyahoga County, OH",
+    "title": "Cuyahoga County marriage licenses and the two clocks to watch",
+    "answer": "Cuyahoga County requires online preregistration before your in-person visit. There’s no appointment for that visit, but the court stops processing payments at 4:15 p.m.",
+    "source": "https://probate.cuyahogacounty.gov/marriage.aspx",
+    "localSources": [
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.05"
+    ],
+    "sourceLabels": [
+      "Cuyahoga County Probate Court · marriage department",
+      "Ohio Revised Code § 3101.05 · where to apply"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When you’re still a few months out",
+        "The court keeps preregistration information for 90 days. Pick a day you can both be downtown before you start typing. Save the instructions you get after submitting the form. If your plans slip beyond those 90 days, check with the court before heading in."
+      ],
+      [
+        "A late lunch can turn into a second trip",
+        "The department lists weekday hours until 4:30 p.m. The quarter hour at the end matters. You can be in line and still be asked to return if your payment won’t go through the counter by 4:15. Give yourselves the earlier part of the day if you can."
+      ],
+      [
+        "What to bring for payment",
+        "The license costs $60. If you pay by credit or debit card, the court lists a $2.95 convenience fee. Cash is also accepted. Leave any separate ceremony fee out of that calculation."
+      ],
+      [
+        "After you have the license",
+        "The 60-day period starts when the court issues your license. Before you leave, agree on who will give it to the officiant. The court asks the officiant to return the signed certificate promptly and within 30 days after the wedding."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "ohio-cleveland",
+    "city": "Cleveland, OH",
+    "title": "Getting married in Cleveland Municipal Court on a Monday or Friday",
+    "answer": "Cleveland Municipal Court limits its wedding service to residents of Cleveland and Bratenahl. The court schedules ceremonies in person after you have the county license.",
+    "source": "https://probate.cuyahogacounty.gov/marriage.aspx",
+    "localSources": [
+      "https://clevelandmunicipalcourt.org/clerk-of-courts/civil-division/marriages"
+    ],
+    "sourceLabels": [
+      "Cuyahoga County Probate Court · marriage department",
+      "Cleveland Municipal Court · marriage appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Check the city on your address",
+        "Having a Cuyahoga County license alone won’t tell you whether you qualify for a wedding in this courtroom. If only one of you lives in Cleveland or Bratenahl, ask the clerk how the residency rule applies before arranging time off."
+      ],
+      [
+        "Make the scheduling trip together",
+        "The court directs couples to bring their marriage license to the Clerk of Courts and pay $20 in cash when they schedule. The published cutoff is 3:50 p.m. the day before the wedding. For a Monday ceremony, ask which business day to use and aim earlier."
+      ],
+      [
+        "Give your family the right meeting spot",
+        "Nonholiday Monday and Friday ceremonies fall between 9 and 11 a.m. Use the judge’s courtroom on your confirmation for the wedding morning. The Lakeside courthouse address your family saved when you went for the license might be the only address they have."
+      ],
+      [
+        "Keep a little space before brunch",
+        "Ask how many guests can join you, what the camera policy is and where a relative who needs step-free access should enter. Choose a breakfast spot that can hold the table if court runs a few minutes over."
+      ]
+    ],
+    "related": [
+      "county-ohio-cuyahoga"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-ohio-franklin",
+    "city": "Franklin County, OH",
+    "title": "A Franklin County marriage license after a move or prior marriage",
+    "answer": "For an Ohio resident applying in Franklin County, check the addresses on both IDs. If both show another county or state, bring recent proof that at least one of you lives here.",
+    "source": "https://probate.franklincountyohio.gov/Marriage-License-Requirements/",
+    "localSources": [
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.05"
+    ],
+    "sourceLabels": [
+      "Franklin County Probate Court · marriage license requirements",
+      "Ohio Revised Code § 3101.05 · where to apply"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Unpack one document before the boxes",
+        "Look for a lease, utility bill or bank statement with your name and current address dated within the last 30 days. That’s the court’s window for residency evidence. If neither of you lives in Ohio, use the county of the ceremony instead."
+      ],
+      [
+        "Read the whole previous-marriage checklist",
+        "For a prior divorce or annulment the court asks for a certified copy of the most recent decree. Gather names, dates, case numbers and locations for earlier marriages too. A widowed applicant should bring a certified death certificate for each deceased spouse. Include documentation of any legal name change."
+      ],
+      [
+        "A plan for a weekday visit",
+        "Both applicants need to appear with valid photo ID and provide Social Security numbers if they have them. The court gives 4 p.m. as its arrival target for same-day issuance with complete documents. A guardianship requires additional review, so speak with the court early if that applies."
+      ],
+      [
+        "Separate the license from the ceremony",
+        "Budget $65 for the license and an additional 3% if you use a credit or debit card. For a civil wedding, Franklin County directs couples to Municipal Court at 614-645-3889. Get the ceremony details before inviting guests."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "ohio-columbus",
+    "city": "Columbus, OH",
+    "title": "Choosing a wedding spot in the Columbus Park of Roses",
+    "answer": "In Whetstone Park, the garden wedding sites come as an add-on to a shelterhouse rental. Start by checking the shelterhouse date before falling in love with a particular view.",
+    "source": "https://probate.franklincountyohio.gov/Marriage-License-Requirements/",
+    "localSources": [
+      "https://columbusrecparks.com/facilities/rentals/event-venues/whetstone-shelterhouse/wedding-site/"
+    ],
+    "sourceLabels": [
+      "Franklin County Probate Court · marriage license requirements",
+      "Columbus Recreation and Parks · Whetstone Park wedding sites"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Stand where the last row will be",
+        "At the fountain, the city supplies 50 white chairs and lists no electricity. Have someone read a line of the vows while you stand well back. If you lose the words, get a quote for a battery-powered sound system and ask where it can go."
+      ],
+      [
+        "Count more than the chairs in the photo",
+        "The trellis has power and comes with 50 chairs. Columbus says it can take up to 150 chairs with an outside rental. At the brick gazebo, the city lists 20 white chairs plus bleacher seating. Ask anyone who needs a chair with a back what would make them comfortable before you decide."
+      ],
+      [
+        "Plan a small walk-through",
+        "The gardens stay open to the public. A small group can rehearse under ordinary park rules. Larger rehearsals and those using the shelterhouse need a separate rental. Try walking the route with just the people who will cue entrances."
+      ],
+      [
+        "When the ceremony moves indoors",
+        "Put a second seating sketch in the shelterhouse folder. Mark where the two of you will stand and how the chairs get cleared for dinner. Keep your license errand on a different calendar entry. Franklin County’s probate office handles that part for eligible couples."
+      ]
+    ],
+    "related": [
+      "county-ohio-franklin"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-ohio-hamilton",
+    "city": "Hamilton County, OH",
+    "title": "The Hamilton County marriage license packet, from Ninth Street to your officiant",
+    "answer": "Go to the ninth floor at 230 E. Ninth St. in Cincinnati for the Hamilton County license office. The tenth floor listed on the court’s page is the mailing address.",
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://www.probatect.org/marriage-license"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code § 3101.05 · applications and residency",
+      "Hamilton County Probate Court · license office"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Take the paperwork out before you head downtown",
+        "The court offers an online pre-application or you can use a kiosk there. If a previous marriage ended in divorce, have the date, jurisdiction and case number handy. Hamilton County says a copy of that decree can help you fill in the details even though documentary proof of the prior marriage ending isn’t required here."
+      ],
+      [
+        "Spend an extra minute at the counter",
+        "The court lists $75 for the license and $90 for a correction. Read each other’s names aloud from the form, middle names included, before you sign. Bring cash or a credit or debit card. Leave the checkbook at home."
+      ],
+      [
+        "Put the souvenir somewhere safe",
+        "There are two forms for the officiant in your packet alongside the keepsake. Hand over both official forms ahead of the service. Ask who will send the completed certificate back within 30 days, especially if the person marrying you is leaving town the next morning."
+      ],
+      [
+        "Know what to expect in the mail",
+        "The court sends the first certified copy once it has the returned confirmation and completes the record. That first copy is included in the license fee. Check the mailing address if you’re moving immediately after the wedding."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "ohio-cincinnati",
+    "city": "Cincinnati, OH",
+    "title": "Planning a Cincinnati civil wedding with guests on both sides of the river",
+    "answer": "Hamilton County’s municipal duty judge handles civil weddings. Call the court to arrange the ceremony separately from the probate office visit for your license.",
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://hamiltoncountycourts.org/index.php/muni-officiants/",
+      "https://www.probatect.org/marriage-license"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code § 3101.05 · applications and residency",
+      "Hamilton County Municipal Court · civil weddings",
+      "Hamilton County Probate Court · license office"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Write down the address on the Ohio side",
+        "For a couple who both live across the river in Kentucky and want to marry in Hamilton County, the license and ceremony belong in Hamilton County. Check that the address is indeed in the county. A reception across the bridge can stay on the itinerary. Moving the vows there would change the licensing question."
+      ],
+      [
+        "Ask who is on duty",
+        "Call Municipal Court at 513-946-5200. Ask who is taking weddings for your preferred date, how to reserve a time and what to bring. Its civil marriage page points to the current duty assignment. Resist the temptation to use the judge’s name from a friend’s wedding last spring."
+      ],
+      [
+        "Build a short itinerary for the family",
+        "Hamilton County says you can marry immediately after approval, but the probate lobby is off limits for ceremonies. Send guests just the confirmed courtroom meeting point. Agree on a second place for hugs and pictures in case you have to leave the room promptly."
+      ],
+      [
+        "If plans change",
+        "Choose one person on each side of the river to relay a time change. Put the restaurant name and exact address in the same text so people running late can go straight to lunch."
+      ]
+    ],
+    "related": [
+      "county-ohio-hamilton"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-ohio-summit",
+    "city": "Summit County, OH",
+    "title": "Summit County’s online marriage application and the 30-day visit",
+    "answer": "Complete a single application together. Both of you must go to Summit County Probate Court within 30 days to finish the online process and collect your license.",
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://summitohioprobate.com/emarriage-application/",
+      "https://summitohioprobate.com/marriage-license-faqs/",
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.07"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code § 3101.05 · applications and residency",
+      "Summit County Probate Court · electronic applications",
+      "Summit County Probate Court · ceremony and access questions",
+      "Ohio Revised Code § 3101.07 · license expiration"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Work backward from two different deadlines",
+        "Pick a weekday when you can get to 209 S. High St. in Akron together. The department lists 8 a.m. to 3:30 p.m. except holidays. File online within the 30 days before that visit. The Ohio license itself has a separate 60-day life once issued."
+      ],
+      [
+        "Start with the latest marriage",
+        "The application asks you to add previous marriages most recent first. Put a certified copy of the latest divorce or dissolution decree on top of your papers if that applies. For a deceased former spouse the court lists a copy of the death certificate."
+      ],
+      [
+        "Read the parent fields before submitting",
+        "If one parent’s name is missing, Summit County calls for a certified birth certificate. Phone the license desk at 330-643-2346 if you aren’t sure how your record fits that instruction. That’s also the court’s contact for couples dealing with hospitalization or a homebound partner."
+      ],
+      [
+        "For a ceremony with a judge",
+        "The county points couples to municipal courts in Akron, Barberton and Stow. Call the court you’d like to use about timing before taking a day off for the license. A trip downtown for paperwork might leave a few weeks until your ceremony."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "ohio-akron",
+    "city": "Akron, OH",
+    "title": "How to reserve an Akron Municipal Court wedding date",
+    "answer": "Akron Municipal Court asks you to pay the wedding fee in cash before you schedule with the Service Bailiff’s Office. The court says weddings generally fall two to three weeks after payment.",
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.08",
+    "localSources": [
+      "https://www.akronmunicipalcourt.org/general-info/how-do-i/",
+      "https://summitohioprobate.com/emarriage-application/",
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.07"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code § 3101.08 · officiants",
+      "Akron Municipal Court · how to arrange a wedding",
+      "Summit County Probate Court · electronic applications",
+      "Ohio Revised Code § 3101.07 · license expiration"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Can we get married the week we visit?",
+        "Don’t plan on walking in on Friday morning and walking out married by lunch. Contact the court with your travel dates. Ask when you can pay and whether you’ll need to make a separate trip to secure the date before either family books a hotel."
+      ],
+      [
+        "Check which fee applies at your address",
+        "The court posts $35 for residents of its jurisdiction and $50 for people outside it. If your mailing address says Akron but you’re unsure which court serves your neighborhood, ask the Civil Division. Bring the cash for that fee separately from what you’ve set aside for the license."
+      ],
+      [
+        "Put the appointment on the same calendar as the license",
+        "Summit County’s license office and the municipal wedding scheduler have separate jobs. Check when the court needs to see the license and work around the 60 days it stays valid after issue. If you’re scheduling well ahead, ask what happens to the payment if the date changes."
+      ],
+      [
+        "Keep one promise to yourselves",
+        "A quick ceremony can still have a moment that belongs to you. Trade handwritten notes before you walk in or go back to the place you met for lunch. Tell the family when to join you so you get that time together."
+      ]
+    ],
+    "related": [
+      "county-ohio-summit"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-ohio-montgomery",
+    "city": "Montgomery County, OH",
+    "title": "Applying in Montgomery County when your ID still has the old address",
+    "answer": "Montgomery County accepts documents such as a lease, pay stub, utility bill or auto registration as proof of local residence if your ID hasn’t caught up with your move.",
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://www.mcohio.org/552/Marriage-License"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code § 3101.05 · applications and residency",
+      "Montgomery County Probate Court · marriage license checklist"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Decide if Perry Street is your stop",
+        "If one of you lives in Montgomery County, you can apply here for an Ohio ceremony. Two people who both live outside Ohio can apply here for a ceremony in this county. If you live in another Ohio county and your partner lives out of state, start in your Ohio home county."
+      ],
+      [
+        "Allow for the last fifteen minutes",
+        "Go together to the second floor of the Courts Building at 41 N. Perry St. in Dayton. The department lists weekday hours of 8:30 a.m. to 4:15 p.m. and asks people to arrive by 4. Bring accepted photo ID. If you know your Social Security number, the county says you can leave the card at home."
+      ],
+      [
+        "Decide what to take out of your wallet",
+        "The court lists a $75 fee. Cash is accepted. The posted debit surcharge is $2.95 and credit adds 2.3% with a $2 minimum. Check the court’s separate list if either of you has been married before."
+      ],
+      [
+        "Give the license a fixed spot",
+        "The county warns that lost or damaged licenses can’t be replaced. Use a stiff envelope and give it to one person to carry. Keep it well away from flowers traveling in open buckets of water."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "ohio-dayton",
+    "city": "Dayton, OH",
+    "title": "A lunchtime wedding in Dayton City Commission Chambers",
+    "answer": "Dayton’s Mayor’s Office offers weddings from noon to 1 p.m. on the second and fourth Fridays. The city requests a backup date and a $50 payment a week in advance to secure your reservation.",
+    "source": "https://daytonohio.gov/FormCenter/City-Commission-Office-8/Request-a-Wedding-180",
+    "localSources": [
+      "https://www.mcohio.org/552/Marriage-License"
+    ],
+    "sourceLabels": [
+      "City of Dayton · Mayor’s Office wedding request",
+      "Montgomery County Probate Court · marriage license checklist"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Count Fridays on the actual calendar",
+        "Start at the first Friday of your month and mark the second and fourth. In a month with five Fridays, the last one isn’t on this schedule. Ask which dates the city can confirm before setting lunch plans for the people who’ll be there."
+      ],
+      [
+        "Two witnesses, even for the smallest wedding",
+        "Bring the original license and plan for two witnesses. The city says it can provide witnesses if you need them. Make that arrangement when you confirm your date, particularly if you’re hoping to surprise your family with the news afterward."
+      ],
+      [
+        "You even get to pick an entrance song",
+        "The request form has space for a song title and artist and asks whether you’ll exchange rings. If the acoustic version is the one you danced to in the kitchen, spell that out. Decide who will carry the rings in with you."
+      ],
+      [
+        "Which building should the guests look for?",
+        "Tell them City Hall, 101 W. Third St., for the ceremony in Commission Chambers. The county’s license department is on North Perry. Send just the Third Street address to your witnesses so they don’t spend the lunch hour looking for you at the courthouse."
+      ]
+    ],
+    "related": [
+      "county-ohio-montgomery"
+    ]
+  }
+]
