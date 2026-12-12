@@ -1,0 +1,438 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-georgia",
+    "city": "Georgia",
+    "title": "Which Georgia probate court should issue your marriage license?",
+    "answer": "If either partner lives in Georgia, you can apply in any Georgia county. When both live out of state, use the probate court in the county where you’ll marry.",
+    "source": "https://georgia.gov/apply-marriage-license",
+    "localSources": [
+      "https://www.cobbcounty.gov/magistrate-court/wedding-ceremonies",
+      "https://courts.chathamcountyga.gov/probate/marriageLicenses"
+    ],
+    "sourceLabels": [
+      "Georgia marriage licenses and return instructions",
+      "Cobb County Magistrate Court group weddings",
+      "Chatham County Probate Court license appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the ceremony you actually want",
+        "A couple living in Atlanta could choose a convenient probate court near work. Before doing that, check the service you’re booking. Cobb County’s Magistrate Court asks for a Cobb-issued license for its free group weddings. That one line can change where you spend your lunch break."
+      ],
+      [
+        "Coming down for a Savannah weekend?",
+        "If you both live in South Carolina and you’re saying your vows in a Savannah square, plan your license visit in Chatham County. The hotel where you sleep and the place you hold dinner don’t decide which office to visit. Ask where the vows move if it rains, especially if your backup is a family home outside the county."
+      ],
+      [
+        "What should we do together?",
+        "Georgia requires both applicants to be present to obtain the license. Check the court’s list for acceptable proof of age and any divorce records you need. Choose the visit before arranging a hair trial or venue walkthrough that takes one of you across town. County procedures and payment options vary."
+      ],
+      [
+        "An errand for after the vows",
+        "Decide who will get the signed license back to the issuing probate court within 30 days. Have that person confirm when it went back. If you’re moving, give the court a mailing address you can still use after the wedding and ask whether you need to request the certificate separately."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 6,
+      "base": "9dc6e470865165a3ae3daed4b795ee594fefeb02",
+      "status": "Thirteen Georgia guides. Official county court domains verified individually. Recheck Fulton’s content-host link and Atlanta’s city parks link in a production browser before launch. Local build and offline smoke tests passed. 135 pages; 49 new guides; 122 sitemap entries No release, indexing or paid activity.",
+      "next": "007 practical planning and budgeting guides. Then North Carolina, Ohio, Michigan and Colorado."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-georgia-fulton",
+    "city": "Fulton County, GA",
+    "title": "Applying for a Fulton County license downtown or at an annex",
+    "answer": "Fulton County lists a $68.50 fee including a mailed certified marriage certificate. The annexes are cashless. For a cash payment, plan a visit to a central location.",
+    "source": "https://cm.fultoncountyga.gov/Inside-Fulton-County/Fulton-County-Departments/Probate-Court/Marriage-Licenses",
+    "localSources": [
+      "https://georgia.gov/apply-marriage-license"
+    ],
+    "sourceLabels": [
+      "Fulton County Probate Court fees and return address",
+      "Georgia marriage licenses and return instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Pick the office before you pick the payment",
+        "If you’re going to an annex near work, take a credit or debit card and check the current service charge. Ask the court for its latest intake hours before deciding when to leave. The county describes admission by arrival order. Don’t give a photographer a fixed start time based on a guess about the line."
+      ],
+      [
+        "Ask your course provider for the certificate",
+        "Fulton lists $28.50 with a qualifying premarital education certificate. That’s a $40 difference. If you’ve already taken a course through your congregation or a counselor, send the provider the county’s requirements before the last meeting. Ask for the completion certificate while you’re both there."
+      ],
+      [
+        "What family can do while you’re inside",
+        "The licensing office limits entry to applicants. Pick a nearby meeting place for family and send a message as you leave. If you need language or accessibility assistance, ask the office in advance what arrangements are available."
+      ],
+      [
+        "Address the return envelope before the rehearsal",
+        "Fulton directs completed licenses to the License Division of Fulton County Probate Court, 136 Pryor Street SW, second floor, Atlanta, GA 30303. Check the mailing directions on your own paperwork. If you applied at an annex, giving your officiant the return address now saves them from having to guess later."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "georgia-atlanta",
+    "city": "Atlanta, GA",
+    "title": "Choosing a Piedmont Park pavilion for a small Atlanta wedding",
+    "answer": "Piedmont Park’s wedding-only pavilion is listed for ten people standing. The city lists restrooms but no power or water for that space. Other pavilions in the park have different amenities.",
+    "source": "https://www.atlantaga.gov/government/departments/department-parks-recreation/office-of-parks/gazebos-pavilions",
+    "localSources": [
+      "https://georgia.gov/apply-marriage-license"
+    ],
+    "sourceLabels": [
+      "City of Atlanta pavilion directory",
+      "Georgia marriage licenses and return instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Count the people who are working, too",
+        "Try counting a couple, four parents, two siblings, the officiant and a photographer. That’s ten people before a musician or coordinator arrives. Ask Parks how it counts vendors and whether your setup is permitted. A standing capacity won’t tell you how much space a chair or mobility aid needs."
+      ],
+      [
+        "The address alone won’t get everyone there",
+        "The city lists the park at 400 Park Drive NE and describes several pavilions. Ask for the name or number on the reservation and a marked map. Walk the route from the entrance you plan to use. Send a picture of the last turn to anyone meeting you there, especially the person bringing flowers."
+      ],
+      [
+        "Choose the right question for the musician",
+        "For the ten-person space, ask how the musician handles an entirely unplugged ceremony. The larger 30- and 200-person pavilions are listed with power and water. Confirm outlet access, sound rules and permitted use directly before choosing equipment. If someone needs a seat in the shade, settle that question on the site visit."
+      ],
+      [
+        "Two addresses, two decisions",
+        "Keep your exact ceremony spot with the park booking. Couples visiting from outside Georgia also need its county to select the probate court. A pavilion reservation covers the space. Assign a separate trip for the license and a separate conversation with your officiant."
+      ]
+    ],
+    "related": [
+      "county-georgia-fulton",
+      "county-georgia-dekalb"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-georgia-dekalb",
+    "city": "DeKalb County, GA",
+    "title": "DeKalb County’s two marriage confirmations and which one to bring",
+    "answer": "Save your online order number first. Then return to the probate court page to schedule your visit. You need proof of that second appointment to enter for marriage licensing.",
+    "source": "https://dekalbprobatega.com/services/marriage-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "DeKalb County Probate Court · application and appointment calendar"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "The receipt gets you to the calendar",
+        "After you submit the application, find the order number on the receipt confirmation. Write it down somewhere private before closing that tab. Go back to the court’s marriage license page and choose the booking step. If the calendar looks full, use the drop-down to check the second window. The two windows have their own schedules."
+      ],
+      [
+        "What to have ready at the door",
+        "Look for a second message showing your appointment day and time. Check the junk folder if it hasn’t arrived. The court accepts a printout or the email displayed on your phone. Save a copy you can reach without a signal. The court lists a midday closure from 11:30 to 12:30, so check the actual slot before arranging your ride."
+      ],
+      [
+        "Read the last two lines of the fee schedule",
+        "The regular fee is $66 with one certified certificate, plus $2 for shipping and handling. The qualifying premarital education rate is $26 plus the same $2. DeKalb also lists a 3.5% transaction charge with a $1.50 minimum for card and ACH payments. Work from the total shown when you pay, especially if you order additional records."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-georgia-cobb",
+    "city": "Cobb County, GA",
+    "title": "Getting the right license for a Cobb County group wedding",
+    "answer": "Cobb’s Magistrate Court requires a license issued by Cobb County Probate Court. Get that paperwork before your group ceremony, including when the wedding is on a weekend.",
+    "source": "https://www.cobbcounty.gov/probate-court/marriage-license",
+    "localSources": [
+      "https://www.cobbcounty.gov/magistrate-court/wedding-ceremonies",
+      "https://georgia.gov/apply-marriage-license"
+    ],
+    "sourceLabels": [
+      "Cobb County Probate Court licensing hours",
+      "Cobb County Magistrate Court group weddings",
+      "Georgia marriage licenses and return instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Doesn’t Georgia let us apply anywhere?",
+        "The statewide rule gives couples with at least one Georgia resident a choice of issuing counties. The group service here has its own participation rule. If you already have a license from another county, call the Magistrate Court at 770-528-8900 and explain what you hold before making plans for Waddell Street."
+      ],
+      [
+        "For a Thursday evening wedding",
+        "The licensing division asks weekday applicants to arrive by 4:30 p.m. at the latest. The Thursday ceremony starts at six and couples are asked to report half an hour early. Arriving at the licensing cutoff would leave just an hour to finish and get to the other office. Taking care of it earlier gives you time to change clothes and meet family."
+      ],
+      [
+        "For a Saturday at noon",
+        "Friday is the last ordinary weekday license opportunity before the weekend. A Saturday ceremony on the court calendar does not mean the licensing desk will be open that morning. Have the Cobb license in hand before the weekend starts. The Magistrate Court describes the group wedding as free. Ask Probate Court about the separate cost of the license."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "georgia-marietta",
+    "city": "Marietta, GA",
+    "title": "What a group wedding on Waddell Street looks like",
+    "answer": "In Marietta, report to Building D, third floor, at 32 Waddell Street. The Magistrate Court asks couples to arrive half an hour ahead with their Cobb County marriage license.",
+    "source": "https://www.cobbcounty.gov/magistrate-court/wedding-ceremonies",
+    "localSources": [
+      "https://www.cobbcounty.gov/probate-court/marriage-license"
+    ],
+    "sourceLabels": [
+      "Cobb County Magistrate Court group weddings",
+      "Cobb County Probate Court licensing hours"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which time works for your families?",
+        "Monday through Thursday the court lists a 6 p.m. group ceremony. Friday through Sunday it lists noon and 6 p.m. Tell the person driving you that noon means reporting at 11:30 and six means 5:30. Check for any change to the court schedule before printing a holiday invitation."
+      ],
+      [
+        "Set expectations before you invite everyone",
+        "The court describes a group wedding. If sharing the room with other couples is part of the appeal, tell your families what to expect. If exchanging personal vows matters to you, consider reading them to each other over breakfast or at dinner afterward. Confirm guest and photography rules with the court before hiring someone to document the service."
+      ],
+      [
+        "Give the photographer a meeting point of their own",
+        "If you want portraits around Marietta Square, agree on an exact spot and who will message the photographer when you’re out. Don’t treat the reporting time as a promise about when you’ll be finished. For a family member who can’t stand for long, pick a place to sit and let the group come to them."
+      ]
+    ],
+    "related": [
+      "county-georgia-cobb"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-georgia-chatham",
+    "city": "Chatham County, GA",
+    "title": "Chatham County marriage appointments for a Savannah wedding",
+    "answer": "Submit the online application, gather your documents and then book a visit for both of you. Chatham County Probate Court handles licenses by appointment and does not conduct ceremonies.",
+    "source": "https://courts.chathamcountyga.gov/probate/marriageLicenses",
+    "localSources": [
+      "https://georgia.gov/apply-marriage-license"
+    ],
+    "sourceLabels": [
+      "Chatham County Probate Court license appointments",
+      "Georgia marriage licenses and return instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Room 509 is for paperwork",
+        "The courthouse address is 133 Montgomery Street in Savannah. Save Room 509 with the appointment. If you walk in without one, the court directs you back to the online booking process. For a destination wedding, settle this visit before reserving a trip where you arrive after the last available appointment."
+      ],
+      [
+        "What to pull from the file drawer",
+        "Check that each driver’s license or passport is current. If a previous marriage ended, review the court’s requirements for a signed or sealed divorce judgment or a former spouse’s death certificate. The court asks you to have supporting documents ready before choosing your appointment. Allow time to get records from another state."
+      ],
+      [
+        "Compare two totals instead of two fees",
+        "Chatham lists $76 with one certified copy, or $36 with a qualifying signed and dated premarital education certificate documenting at least six hours of instruction. With the listed 5% card fee, those totals become $79.80 and $37.80. Have exact payment ready if using one of the alternatives in the court instructions."
+      ],
+      [
+        "Make a separate ceremony plan",
+        "For a square or park wedding, arrange the officiant and confirm the site with the city. For a religious service, give the ceremony coordinator the appointment date so they know when you expect to have the license."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "georgia-savannah",
+    "city": "Savannah, GA",
+    "title": "A Savannah square wedding and the case for reserving your spot",
+    "answer": "For fewer than 50 people with no setup, Savannah says you may use a square without a permit on a first-come basis. If the exact spot matters, look at reserving it.",
+    "source": "https://savannahga.gov/3607/Weddings",
+    "localSources": [
+      "https://courts.chathamcountyga.gov/probate/marriageLicenses"
+    ],
+    "sourceLabels": [
+      "City of Savannah · squares, event permits and fees",
+      "Chatham County Probate Court license appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Can we just turn up with our officiant?",
+        "For a handful of people standing together, start with the city’s special events calendar. A permitted event may already have your square. If you need chairs, an arch or a table, explain the setup to the city before assuming the small-wedding option fits. A permit secures your area, but it won’t quiet an entire park."
+      ],
+      [
+        "What March looks like at Forsyth Fountain",
+        "Savannah dyes the water green for St. Patrick’s Day and leaves it that way until after the celebration. There are also annual dates held back around the festivities. Ask about the current year before you plan portraits around white flowers and a particular fountain backdrop. For audio, have your videographer plan for a nearby tour or street performer."
+      ],
+      [
+        "Compare May with June",
+        "For a nonresident, the posted four-hour permit is $725 in May and $575 in June. Adding the $30 application gives $755 and $605 before extras. City residents with proof have a separate rate. Ask whether setup and cleanup fit your reservation. The florist needs a pickup time as much as a delivery time."
+      ],
+      [
+        "The earliest day to apply",
+        "Savannah opens applications by month. For a July wedding, the city’s example starts on July 1 of the preceding year. Put that date on your calendar separately from the Chatham County marriage appointment. One reserves space and the other handles your license."
+      ]
+    ],
+    "related": [
+      "county-georgia-chatham"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-georgia-gwinnett",
+    "city": "Gwinnett County, GA",
+    "title": "Finding the right counter for a Gwinnett wedding in Lawrenceville",
+    "answer": "At 75 Langley Drive, go to the judicial side of the Gwinnett Justice and Administration Center. Vital Records, just past the elevators on the first floor, takes marriage applications.",
+    "source": "https://gwinnettcourts.com/probate/marriage-licenses-and-certificates",
+    "localSources": [],
+    "sourceLabels": [
+      "Gwinnett County Probate Court licenses and wedding reservations"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which of the two offices?",
+        "The probate court has two first-floor offices. Tell anyone meeting you to look for Vital Records. The court lists weekday application hours from 8 a.m. to 4:30 p.m. outside holidays. Both partners appear together. Check the proof-of-age list and bring any required records from a previous marriage."
+      ],
+      [
+        "Arrange translations before the visit",
+        "The court asks for a complete translation of a legal document written in another language. A certified translator must sign it and someone other than that translator must notarize it. Ask the translation service how it handles the second signature before agreeing on a pickup date."
+      ],
+      [
+        "Is Friday afternoon an option?",
+        "The court offers free ceremonies on most Friday afternoons with reservations. It lists English and Spanish services at 1, 1:30, 2 and 2:30. Request the language you want when reserving and wait for confirmation before inviting relatives to Lawrenceville. Application hours alone won’t tell you which Fridays are open."
+      ],
+      [
+        "What’s included in “free”?",
+        "The service itself is free. The court lists $56 for the license or $16 with qualifying premarital education proof. Use the court’s certificate instructions if you are already taking a class. Ask about ordering the certificate after the signed original is recorded."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-georgia-clayton",
+    "city": "Clayton County, GA",
+    "title": "What to bring to Clayton County if you need a translator",
+    "answer": "Clayton County asks applicants to arrange their own translator when needed. That person must be at least 18, carry valid photo ID and sign an affidavit.",
+    "source": "https://www.claytoncountyga.gov/government/courts/probate-court/marriage-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "Clayton County Probate Court application and interpreter instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make it a three-person appointment on your calendar",
+        "Start the application online and save the confirmation number. Both partners go in person to finish. The court lists weekday intake from 8 a.m. to 4:30 p.m. and estimates 20 to 30 minutes for the application. Let the translator know the visit may take longer if there’s a line. Arrange a meeting time early enough to finish before closing."
+      ],
+      [
+        "Make copies before you leave",
+        "Bring each partner’s identification and the requested photocopies. Clayton County calls for certified divorce decrees from all earlier marriages that ended in divorce. An ordinary copy won’t do. For a spouse who died, review the certified death certificate requirement. Call 770-477-3301 if you need guidance about a particular record."
+      ],
+      [
+        "Take the right form to class",
+        "A qualifying course can take the posted license total from $66 to $26. Download the court’s completion form before the last meeting. It needs a signature, a date, notarization and documentation of at least six hours of qualifying instruction. Ask the provider who will arrange the notarization."
+      ],
+      [
+        "Book the ceremony elsewhere",
+        "Clayton County Probate Court does not perform weddings. Ask your officiant separately about interpretation during the vows. Someone comfortable translating a form may want to be a guest when you exchange rings."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "georgia-athens",
+    "city": "Athens, GA",
+    "title": "Getting married in Athens when the clerk and officiant have different hours",
+    "answer": "Athens-Clarke County takes marriage applications on weekdays from 9 a.m. to 3 p.m. Picking up a blank packet has a wider window. The probate court does not currently perform weddings.",
+    "source": "https://www.accgov.com/229/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Athens-Clarke County Probate Court marriage packet and fees"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "The four o’clock trap",
+        "You can collect a packet at four on a normal weekday, but you’ve already missed the application window. If one partner has an afternoon class or a shift downtown, use the downloadable packet first and plan a morning when both of you can get to court. Fill in both forms legibly. The clerk accepts typed forms or neat printing in black ink."
+      ],
+      [
+        "Call home for two details",
+        "Check each parent’s full name and birthplace. The court specifies the mother’s birth surname and asks for a city or county and state for each birthplace. If you’ve been divorced, check that you have the final dated decree signed by the judge. A settlement agreement alone won’t cover that requirement."
+      ],
+      [
+        "Use the gap between appointments",
+        "The court lists no waiting period once the license is issued. That can make a weekday ceremony with an independently arranged officiant workable. If your plans involve campus or downtown Athens, check the university calendar before counting on a quiet restaurant for a family meal. Ask the officiant what happens if you’re delayed at the counter."
+      ],
+      [
+        "Where will you be living?",
+        "The court asks you to address a return envelope for the certificate. If your lease ends around the wedding, choose a permanent mailing address. The listed fee includes a certified copy and is $66 without a qualifying course or $26 with certification."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "georgia-augusta",
+    "city": "Augusta, GA",
+    "title": "Finishing an Augusta marriage application after you start online",
+    "answer": "Augusta lets you begin the application online and finish on a different business day at Probate Court. Bring your identification and supporting records even if you have already entered every answer.",
+    "source": "https://www.augustaga.gov/2171/Online-Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Augusta Probate Court · online application and local charges"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Check the family details before you hit submit",
+        "The application asks where your parents were born and the date and location of the wedding. If the hotel is in Augusta and the vows are across the river in South Carolina, settle the ceremony state before using the Georgia application. For two out-of-state partners marrying in Georgia, the ceremony county determines which probate court handles the license."
+      ],
+      [
+        "Bring the whole record of previous marriages",
+        "Augusta asks for certified decrees for all marriages that ended by divorce or annulment. If the last marriage ended with a spouse’s death, bring the certified death certificate. Sorting this out before a trip to the counter is especially helpful when several courts hold the records."
+      ],
+      [
+        "Leave the phone in your pocket at checkout",
+        "The office lists $76 for a standard license and accepts cash, money orders or credit cards with a convenience charge. It says tap payments aren’t accepted. A qualifying six-hour course completed together within the last 12 months can bring the price to $36 with the required certificate. Review the provider requirements before paying for a class."
+      ],
+      [
+        "Read it together before you leave",
+        "The court lists a $120 amendment charge. Spend a minute reading each name letter by letter and checking birth information. Give the license to the person conducting the ceremony and confirm who will follow up on the certified documents."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "georgia-columbus",
+    "city": "Columbus, GA",
+    "title": "Columbus courthouse weddings and the order number worth saving",
+    "answer": "Muscogee County says you won’t receive an email after the online application. Save the order number on screen and take it with you when you both visit Probate Court.",
+    "source": "https://columbusga.gov/probate/Marriage-Licenses",
+    "localSources": [
+      "https://georgia.gov/apply-marriage-license"
+    ],
+    "sourceLabels": [
+      "Muscogee County Probate Court in Columbus · licenses and courthouse weddings",
+      "Georgia residency and county selection"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose a ceremony day first",
+        "The license counter handles walk-ins and stops processing at 4 p.m. The wedding calendar ends earlier. Judges perform ceremonies on Monday and Wednesday from 1 to 3 p.m. and Friday from 9:30 to 11:30 a.m. and 1 to 3 p.m. The court lists no Tuesday or Thursday ceremonies and a firm 3 p.m. cutoff."
+      ],
+      [
+        "Coming over from Phenix City?",
+        "When you send relatives the time, put “Columbus, Georgia time” beside it and share a calendar invitation set to the venue. If both of you live outside Georgia, check the county and state of the exact ceremony location before you apply. Ask the court about timing at 706-225-4750 if you’re trying to do both errands on one trip."
+      ],
+      [
+        "Have the license in hand before seeing the judge",
+        "Bring valid identification for each partner. The county lists a $56 fee, reduced to $16 with the required physical proof of at least six hours of premarital counseling. Print it before you arrive. Showing the document on a phone is a poor bet when the court specifically asks for paper."
+      ],
+      [
+        "After a private ceremony",
+        "If you have your own officiant, arrange to bring the original back to Probate Court or return it by U.S. mail. Certified copies cost $10 each after the wedding and return of the original. They are separate from the application price."
+      ]
+    ]
+  }
+]

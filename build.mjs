@@ -36,7 +36,7 @@ function linksFor(paths){
 }
 function official(value){
  const u=new URL(value)
- return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&(u.hostname.endsWith('.gov')||['www.arlingtonva.us','www.baltimorecitycourt.org','circuitcourt.org'].includes(u.hostname))
+ return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&(u.hostname.endsWith('.gov')||['www.arlingtonva.us','www.baltimorecitycourt.org','circuitcourt.org','www.accgov.com','dekalbprobatega.com','gwinnettcourts.com'].includes(u.hostname))
 }
 function sourceBlock(a,sources){
  if(!sources.length)return ''
