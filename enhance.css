@@ -153,8 +153,8 @@
 .category-groups .local-choice span{min-width:0;overflow-wrap:anywhere}
 .category-groups .local-choice img.focus-right{object-position:87% center}
 .category-groups .local-choice[href$="=hair"] img{object-position:right center}
-/* Two original swatches include the right gutter of the asset sheet.
-   Keep the left five sixths in view without changing the layout box. */
+/* Keep sheet gutters out of the visible artwork. Pair scale and clip so
+   each picture still fills its original box, including before lazy load. */
 .m-panel picture.swatch,.city-answer figure{display:block;min-width:0;overflow:clip}
 main img:is([src$="/brand-wedding-rings.webp"],[src$="/brand-floral-arrangement.webp"]){
  transform-origin:left center;transform:scale(1.2);
@@ -162,6 +162,23 @@ main img:is([src$="/brand-wedding-rings.webp"],[src$="/brand-floral-arrangement.
 }
 main .guide-answer:not(.city-answer) img[src$="/brand-wedding-rings.webp"]{
  clip-path:inset(8.33334% 16.66667% 8.33334% 0 round 10px)
+}
+main img:is([src$="/home-outdoor-reception.webp"],[src$="/home-beach-wedding.webp"]){
+ transform-origin:right top;transform:scale(1.16);
+ clip-path:inset(0 0 13.79311% 13.79311%)
+}
+main img:is([src$="/home-bride-bouquet.webp"],[src$="/home-elegant-table.webp"],[src$="/home-couple-on-coast.webp"]){
+ transform-origin:center top;transform:scale(1.16);
+ clip-path:inset(0 6.89656% 13.79311%)
+}
+main img:is([src$="/guide-timeline.png"],[src$="/guide-timeline.webp"],[src$="/brand-bridal-blueprint.webp"]),
+main img[data-location-cover][src*="/venue-"],main img[src*="/cards/venue-"]{
+ transform-origin:left center;transform:scale(1.1);
+ clip-path:inset(4.54546% 9.09091% 4.54546% 0)
+}
+main img[src$="/wendy-consultation.webp"]{
+ transform-origin:right center;transform:scale(1.065);
+ clip-path:inset(3.05165% 0 3.05165% 6.10329%)
 }
 main .local-choice img[src$="/vendor-photographer.webp"],
 main img[data-location-cover][src*="/vendor-photographer."]{object-position:center 30%}
