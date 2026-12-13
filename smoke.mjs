@@ -239,9 +239,12 @@ for(const state of states)checkCard(directory,state,atlas.locations[state])
 const cityRoutes=new Set()
 for(const state of states){
  const choices=read(state+'.html').split('class="city-choices"')[1].split('</section>')[0]
+ const cityImages=new Set()
  for(const [,slug] of choices.matchAll(/class="local-choice" href="\/([\w-]+)"/g)){
    assert(cities.includes(slug)&&!cityRoutes.has(slug),slug)
    checkCard(choices,slug,atlas.locations[slug])
+   assert(!cityImages.has(atlas.locations[slug]),'Review repeated city thumbnail on '+state+': '+slug)
+   cityImages.add(atlas.locations[slug])
    cityRoutes.add(slug)
  }
 }

@@ -16,7 +16,9 @@ function location(slug){
   return key
 }
 export function locationCard(slug){
-  return picture('cards/'+location(slug)+'.webp','',' loading="lazy"')
+  const key=location(slug)
+  const img=picture('cards/'+key+'.webp','',' loading="lazy"')
+  return key.startsWith('brand-')?'<picture class="swatch">'+img+'</picture>':img
 }
 export function categoryCard(key){
   const name=categories[key]

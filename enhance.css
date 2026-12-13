@@ -152,6 +152,19 @@
 .category-groups .local-choice img{display:block;width:clamp(62px,6vw,78px);height:80px}
 .category-groups .local-choice span{min-width:0;overflow-wrap:anywhere}
 .category-groups .local-choice img.focus-right{object-position:87% center}
+.category-groups .local-choice[href$="=hair"] img{object-position:right center}
+/* Two original swatches include the right gutter of the asset sheet.
+   Keep the left five sixths in view without changing the layout box. */
+.m-panel picture.swatch,.city-answer figure{display:block;min-width:0;overflow:clip}
+main img:is([src$="/brand-wedding-rings.webp"],[src$="/brand-floral-arrangement.webp"]){
+ transform-origin:left center;transform:scale(1.2);
+ clip-path:inset(8.33334% 16.66667% 8.33334% 0)
+}
+main .guide-answer:not(.city-answer) img[src$="/brand-wedding-rings.webp"]{
+ clip-path:inset(8.33334% 16.66667% 8.33334% 0 round 10px)
+}
+main .local-choice img[src$="/vendor-photographer.webp"],
+main img[data-location-cover][src*="/vendor-photographer."]{object-position:center 30%}
 .local-title:has(img){
  display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,32%);gap:20px;
  align-items:center;padding:0;overflow:hidden;border-radius:18px;
