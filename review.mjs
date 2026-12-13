@@ -163,6 +163,9 @@ export function metadata(p,s,a,url){
 }
 
 export function interfaceCopy(p,s){
+  const symbol={'account.html':'notes','privacy.html':'privacy','terms.html':'terms','ai-disclosure.html':'assistant'}[p]
+  if(symbol)s=s.replace('<h1>', '<img class="section-symbol" src="assets/symbol-'+symbol+'.png" alt=""><h1>')
+  if(p==='about.html')s=s.replace('<p class="eyebrow">About this site', '<img class="about-art" src="assets/wendy-consultation.webp" alt="Wendy reviewing wedding plans with a couple"><p class="eyebrow">About this site')
   if(p==='privacy.html'){
     s=s.replace('</main>','<section class="container m-panel" id="analytics"><h2>Optional analytics</h2><p>Allow Google Analytics to measure page visits on this browser. Analytics stays off by default. Change this choice here at any time. Clear site data to remove existing cookies and local plans.</p><label><input type="checkbox" id="analytics-choice"> Allow audience measurement</label><p role="status" id="analytics-status"></p></section></main>')
   }

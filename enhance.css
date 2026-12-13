@@ -117,18 +117,6 @@
 .related-reading ul{margin-bottom:0}
 .category-reading{border-top:1px solid var(--line)}
 .category-reading h3{margin:12px 0}
-.national-banner{min-height:410px}
-.national-banner h1{font-size:clamp(2.3rem,5vw,4.2rem);margin-top:10px}
-.national-banner:before{background:linear-gradient(90deg,var(--cream),rgba(255,250,247,.9) 35%,transparent 89%)}
-@media(max-width:760px){
- .national-banner:before{background:linear-gradient(0deg,#fffaf7 4%,rgba(255,250,247,.94) 49%,transparent 99%)}
- .national-banner{align-items:end;padding-top:145px}
- .city-choices .local-choice:has(img){display:grid;grid-template-columns:1fr;padding:0;align-content:start;gap:0}
- .city-choices .local-choice img{width:100%;height:82px}
- .city-choices .local-choice:has(img) span{padding:10px}
- .city-choices .local-choice:has(img):after{display:none}
-}
-
 /* Original art sits alongside the direct answer, ahead of discovery controls. */
 .guide-answer{display:flex;align-items:center;gap:clamp(14px,2vw,22px);border-left:4px solid var(--plum);border-radius:16px;background:var(--blush);padding:16px 18px;margin:18px 0 24px}
 .guide-answer img{width:28%;max-width:185px;height:auto;max-height:172px;border-radius:12px;object-fit:cover;flex-shrink:0}
@@ -142,3 +130,65 @@
  .m-panel .guide-answer .notice{font-size:1.02rem}
  .guide-answer img,.guide-answer img[height="374"],.guide-answer img[src*="/vendor-"]{height:auto;width:auto;max-width:100%;max-height:122px;margin:14px auto 0}
 }
+
+/* Use the original card palette with a full-width photo above each place name.
+   Keep filtered links hidden and reserve their image area before loading. */
+.m-panel .state-jump[hidden]{display:none}
+.m-panel .state-jump a,.m-panel .city-choices .local-choice:has(img){
+ display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;
+ align-items:stretch;min-width:0;overflow:hidden;gap:0;padding:0
+}
+.m-panel .city-choices .local-choice:after{display:none}
+.m-panel .state-jump a img,.m-panel .city-choices .local-choice img{
+ display:block;width:100%;height:auto;aspect-ratio:1.95;object-fit:cover
+}
+.m-panel .state-jump a span,.m-panel .city-choices .local-choice span{
+ display:flex;align-items:center;justify-content:space-between;
+ gap:6px;padding:10px 12px;overflow-wrap:anywhere;line-height:1.32
+}
+.m-panel .state-jump a span:after,.m-panel .city-choices .local-choice span:after{
+ content:"›";color:var(--plum);font-size:1.18rem
+}
+.category-groups .local-choice img{display:block;width:clamp(62px,6vw,78px);height:80px}
+.category-groups .local-choice span{min-width:0;overflow-wrap:anywhere}
+.category-groups .local-choice img.focus-right{object-position:87% center}
+.local-title:has(img){
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,32%);gap:20px;
+ align-items:center;padding:0;overflow:hidden;border-radius:18px;
+ border:1px solid var(--line);background:var(--blush)
+}
+.local-title:has(img) h1{padding:8px 0 8px clamp(14px,3vw,28px);overflow-wrap:anywhere}
+.local-title img{width:100%;height:100%;min-height:150px;max-height:220px;object-fit:cover;display:block}
+.guide-answer.city-answer{align-items:stretch;gap:0;overflow:hidden;padding:0}
+.m-panel .city-answer .notice{padding:20px;align-self:center}
+.city-answer figure{width:36%;position:relative;min-height:165px;margin:0}
+.guide-answer.city-answer figure img{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border-radius:0;object-fit:cover}
+.city-answer figcaption{position:absolute;bottom:0;padding:20px 12px 7px;color:white;width:100%;background:linear-gradient(transparent,rgba(38,12,29,.92));font-size:.81rem;font-weight:600}
+.national-banner{background:var(--blush);min-height:360px}
+.national-banner img{width:53%;inset:0 0 0 auto;object-fit:cover}
+.national-banner:before{background:linear-gradient(90deg,var(--blush) 47%,transparent 63%)}
+.national-banner .banner-copy{max-width:48%}
+.national-banner h1{font-size:clamp(2rem,4vw,3.8rem);overflow-wrap:anywhere}
+@media(max-width:760px){
+ .banner.national-banner{align-items:center;padding-top:0;min-height:0;grid-template-columns:100%}
+ .banner.national-banner img{display:block;position:static;width:100%;height:clamp(165px,53vw,270px);object-position:center}
+ .banner.national-banner:before{display:none}
+ .banner.national-banner .container{width:100%;padding:22px}
+ .national-banner .banner-copy{max-width:none}
+ .m-panel .state-jump a span,.m-panel .city-choices .local-choice span{padding:9px;gap:3px}
+}
+@media(max-width:610px){
+ .local-title:has(img){display:flex;flex-direction:column-reverse;gap:0;align-items:stretch}
+ .local-title:has(img) h1{margin:0;padding:17px}
+ .local-title:has(img) img{height:clamp(135px,40vw,190px);min-height:0}
+ .guide-answer.city-answer{display:flex;flex-direction:column-reverse}
+ .city-answer figure{width:100%;min-height:clamp(144px,45vw,220px)}
+ .m-panel .city-answer .notice{padding:15px}
+}
+@media(max-width:345px){
+ .m-panel .city-choices .local-choice span:after,.m-panel .state-jump a span:after{display:none}
+ .category-groups .local-choice:after{display:none}
+}
+
+main .section-symbol{display:block;object-fit:contain;width:auto;height:44px;margin:0 0 12px}
+.about-art{display:block;width:100%;height:auto;border-radius:20px;margin:0 0 24px}

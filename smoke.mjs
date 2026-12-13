@@ -17,6 +17,7 @@ for(const p of pages){
  const s=read(p)
  assert(!/src="\/?assets\/(?:engagement-(?:hero|family|intro)|wendy-home-hero)\.png"/.test(s),p)
  const main=s.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]||''
+ assert(/<img\b[^>]*src="\/assets\//.test(main),'No main content artwork on '+p)
  const social=s.match(/property="og:image" content="([^"]+)"/)?.[1]
  assert(social && s.includes('name="twitter:image" content="'+social+'"'),p)
  assert.equal((s.match(/rel="canonical"/g)||[]).length,1,p)
@@ -217,3 +218,42 @@ assert(JSON.parse((await handler(request)).body).note)
 assert(JSON.parse((await handler({httpMethod:'POST',body:'{"id":"ChIJtest123456"}'})).body).note)
 assert.equal(calls,countBefore)
 console.log('Budget hold blocks both search and refresh with a configured mock key')
+
+// The previous completeness test counted footer art, or any one illustration.
+// Verify every card in context and require the same choice on both city routes.
+const atlas=JSON.parse(readFileSync('directory-art.json','utf8'))
+const places=Object.keys(atlas.locations)
+const states=places.filter(s=>s.startsWith('state-'))
+const cities=places.filter(s=>!s.startsWith('state-'))
+const keys=Object.keys(atlas.categories)
+assert.equal(states.length,51)
+assert(cities.length>=313&&keys.length>=31)
+const cards=new Set()
+function checkCard(html,href,name){
+ const card=html.split('href="/'+href+'">').slice(1).map(x=>x.split('</a>')[0]).find(x=>x.includes('src="/assets/cards/'+name+'.webp"'))
+ assert(card && card.includes('loading="lazy"') && card.includes('alt=""') && /width="\d+" height="\d+"/.test(card),'Missing card art for '+href)
+ cards.add(name)
+}
+const directory=read('states.html').split('class="state-jump"')[1].split('</nav>')[0]
+for(const state of states)checkCard(directory,state,atlas.locations[state])
+const cityRoutes=new Set()
+for(const state of states){
+ const choices=read(state+'.html').split('class="city-choices"')[1].split('</section>')[0]
+ for(const [,slug] of choices.matchAll(/class="local-choice" href="\/([\w-]+)"/g)){
+   assert(cities.includes(slug)&&!cityRoutes.has(slug),slug)
+   checkCard(choices,slug,atlas.locations[slug])
+   cityRoutes.add(slug)
+ }
+}
+assert.equal(cityRoutes.size,cities.length)
+for(const slug of cityRoutes){
+ for(const id of [slug,slug+'-vendors']){
+   const html=read(id+'.html').split('<main')[1]
+   const lead=html.split('class="container m-panel category-panel"')[0]
+   assert(lead.includes('/'+atlas.locations[slug]+'.webp"')||lead.includes('/'+atlas.locations[slug]+'.png"'),'Missing cover '+id)
+   const grid=html.split('class="category-groups"')[1].split('</section>')[0]
+   for(const key of keys)checkCard(grid,slug+'-vendors?category='+key,atlas.categories[key])
+ }
+}
+for(const file of cards)assert(existsSync('dist/assets/cards/'+file+'.webp'),file)
+console.log({stateCards:states.length,cityCards:cityRoutes.size,categoryCards:2*keys.length*cityRoutes.size,cardFiles:cards.size})

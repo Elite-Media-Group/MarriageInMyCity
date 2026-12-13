@@ -166,7 +166,7 @@ if(process.env.CONTEXT && process.env.CONTEXT!=='production')put('_headers','/*\
 else rmSync('dist/_headers',{force:true})
 // Inspect the actual static routes at two widths on Netlify PR previews only.
 if(process.env.CONTEXT==='deploy-preview'){
- const examples=['/','/california-napa','/county-oklahoma-grady','/engagement-planner','/states','/new-york-staten-island','/new-york-staten-island-vendors?category=photographers','/before-i-do#proposal','/guides','/state-new-mexico','/vendor-florists','/my-bridal-blueprint']
+ const examples=['/','/state-massachusetts','/massachusetts-cambridge','/hawaii-honolulu','/hawaii-honolulu-vendors','/california-napa','/county-oklahoma-grady','/engagement-planner','/states','/new-york-staten-island','/new-york-staten-island-vendors?category=photographers','/before-i-do#proposal','/guides','/state-new-mexico','/vendor-florists','/my-bridal-blueprint']
  const frame=(width,height)=>'<section><h2>'+width+' px</h2><nav>'+examples.map(href=>'<a target="view'+width+'" href="'+href+'">'+(href.slice(1)||'Home')+'</a>').join(' · ')+'</nav><iframe title="Preview at '+width+' pixels" name="view'+width+'" width="'+width+'" height="'+height+'" src="/new-york-staten-island"></iframe></section>'
  put('responsive-review.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Layout review</title><meta name="robots" content="noindex,nofollow"><style>body{display:flex;gap:16px;font:14px system-ui;margin:8px;background:#eee}nav{max-width:350px;min-height:78px}h2{margin:2px}iframe{border:0}</style></head><body>'+frame(360,800)+frame(768,1024)+'</body></html>')
 }else rmSync('dist/responsive-review.html',{force:true})

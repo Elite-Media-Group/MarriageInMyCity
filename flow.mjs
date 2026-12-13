@@ -1,8 +1,9 @@
+import {locationCard,categoryCard,locationCover,checkDirectoryArt} from './directory-art.mjs'
 import {readFileSync} from 'node:fs'
 const data=file=>JSON.parse(readFileSync(file+'.json','utf8'))
 const notes=data('vendor-notes'), workspaces=data('city-workspaces'), legacy=data('local-review')
 // Keep the directory, the city pages, the query and the folder on one taxonomy.
-// key, label, search text, optional editorial guide, optional existing artwork
+// key, label, search text, optional editorial guide, legacy homepage tile name
 export const groups=[
  ['Places to celebrate',[
   ['venues','Venues & reception halls','Wedding venues and reception halls','guide-venue-booking'],
@@ -54,8 +55,8 @@ export function search(city='',hub=false){
 }
 export function cards(slug){
  return '<div class="category-groups" id="categories">'+groups.map(([label,rows])=>
-  '<h3>'+esc(label)+'</h3><div class="choice-grid">'+rows.map(([key,title,,,art])=>
-    '<a class="local-choice" href="'+slug+'-vendors.html?category='+key+'">'+(art?'<img src="assets/'+art+'.png" alt="" loading="lazy">':'')+'<span>'+esc(title)+'</span></a>').join('')+'</div>').join('')+'</div>'
+  '<h3>'+esc(label)+'</h3><div class="choice-grid">'+rows.map(([key,title])=>
+    '<a class="local-choice" href="'+slug+'-vendors.html?category='+key+'">'+categoryCard(key)+'<span>'+esc(title)+'</span></a>').join('')+'</div>').join('')+'</div>'
 }
 // These places have a planning workspace, but no standalone researched article.
 // They stay out of the editorial count and sitemap.
@@ -69,15 +70,16 @@ const workspaceCities={
 const codes={'new-york':'NY',florida:'FL',california:'CA',texas:'TX',pennsylvania:'PA'}
 export function buildFlow({html,byPath,states,jurisdiction,held,shell,end,url}){
  const cityNames=new Map(), inserts=new Map(), utilities=new Map(), stateMenu=[]
- const pages=Object.keys(html)
+ const pages=Object.keys(html), visualRoutes=new Set()
  function page(slug,ancestors,headline,answer,body){
    const p=slug+'.html'
+   const art=locationCover(slug.replace(/-vendors$/,''),'utility')
    if(html[p])throw Error('Duplicate city route '+p)
    const trail=[['Home','index'],['States','states'],...ancestors]
    const nav='<nav class="m-trail" aria-label="Breadcrumb">'+trail.map(([label,path])=>'<a href="'+path+'.html">'+esc(label)+'</a>').join(' / ')+' / '+esc(headline)+'</nav>'
    const graph=[{'@type':'WebPage',url:url(p),name:headline,description:answer},
    {'@type':'BreadcrumbList',itemListElement:[...trail,[headline,slug]].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:url(path+'.html')}))}]
-   html[p]='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(headline)+' | Marriage In My City</title><meta name="description" content="'+esc(answer)+'"><link rel="stylesheet" href="assets/site.css"><script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')+'</script></head>'+shell+'<main id="main">'+nav+'<div class="local-title container"><h1>'+esc(headline)+'</h1></div>'+body+'</main>'+end
+   html[p]='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(headline)+' | Marriage In My City</title><meta name="description" content="'+esc(answer)+'"><link rel="stylesheet" href="assets/site.css"><script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')+'</script></head>'+shell+'<main id="main">'+nav+'<div class="local-title container"><h1>'+esc(headline)+'</h1>'+art+'</div>'+body+'</main>'+end
    held.add(p)
    utilities.set(p,{answer})
  }
@@ -96,9 +98,14 @@ export function buildFlow({html,byPath,states,jurisdiction,held,shell,end,url}){
    }
    if(!places.length)throw Error('Empty state '+parent)
    places.sort((a,b)=>cityNames.get(a).localeCompare(cityNames.get(b)))
-   const links=places.map(p=>'<a class="local-choice" href="'+p+'">'+((legacy[p.slice(0,-5)]||p==='california-napa.html')?'<img loading="lazy" src="assets/'+p.slice(0,-5)+'-hero.webp" alt="">':'')+'<span>'+esc(cityNames.get(p).split(',')[0])+'</span></a>').join('')
+   visualRoutes.add(parent)
+   const links=places.map(p=>{
+     const id=p.slice(0,-5)
+     visualRoutes.add(id)
+     return '<a class="local-choice" href="'+p+'">'+locationCard(id)+'<span>'+esc(cityNames.get(p).split(',')[0])+'</span></a>'
+   }).join('')
    inserts.set(parent+'.html','<section class="city-choices" id="cities"><h2>Choose your city in '+esc(state)+'</h2><div class="choice-grid">'+links+'</div><a href="#local-search">Search another city or ZIP</a></section>')
-   stateMenu.push('<a href="'+parent+'.html">'+esc(state)+'</a>')
+   stateMenu.push('<a href="'+parent+'.html">'+locationCard(parent)+'<span>'+esc(state)+'</span></a>')
    for(const p of places){
      const city=cityNames.get(p), slug=p.slice(0,-5), short=esc(city.split(',')[0])
      const hub=slug+'-vendors'
@@ -124,6 +131,7 @@ export function buildFlow({html,byPath,states,jurisdiction,held,shell,end,url}){
        '<section class="container m-panel category-panel"><h2>All categories in '+short+'</h2>'+cards(slug)+'<p><a href="'+slug+'.html">Back to '+short+'</a> · <a href="before-after-i-do.html">Before &amp; After I Do</a></p></section>')
    }
  }
+ checkDirectoryArt(visualRoutes,categories.map(([key])=>key))
  return {cityNames,utilities,stateMenu:stateMenu.join(''),decorate(p,s){
    const part=inserts.get(p)
    if(!part)return s
@@ -134,11 +142,7 @@ export function buildFlow({html,byPath,states,jurisdiction,held,shell,end,url}){
    if(!legacy&&state){
      const key=p.slice(6,-5)
      const name=states.find(x=>x.toLowerCase().replaceAll(' ','-')===key)
-     const art=/^(alaska|hawaii|maine|maryland|michigan|minnesota|new-jersey|rhode-island|south-carolina|delaware|north-carolina)$/.test(key)?'beach':
-       /^(vermont|montana|kentucky|wyoming|iowa|kansas|nebraska|wisconsin|tennessee|new-hampshire)$/.test(key)?'barn':
-       /^(district-of-columbia|illinois|nevada|massachusetts|connecticut|louisiana|georgia|missouri)$/.test(key)?'ballroom':
-       /^(virginia|oregon|washington|colorado|idaho|new-mexico)$/.test(key)?'vineyard':'estate'
-     const hero='<section class="banner national-banner"><img src="assets/venue-'+art+'.png" alt=""><div class="container"><div class="banner-copy"><div class="eyebrow">State wedding planning</div><h1>Getting married in '+esc(name)+'</h1><div class="actions"><a class="btn primary" href="#cities">Explore cities</a><a class="btn secondary" href="#state-guide">Read the guide</a></div></div></div></section>'
+     const hero='<section class="banner national-banner">'+locationCover('state-'+key,'state')+'<div class="container"><div class="banner-copy"><div class="eyebrow">State wedding planning</div><h1>Getting married in '+esc(name)+'</h1><div class="actions"><a class="btn primary" href="#cities">Explore cities</a><a class="btn secondary" href="#state-guide">Read the guide</a></div></div></div></section>'
      s=s.replace(/<h1>([\s\S]*?)<\/h1>/,'<h2 id="state-guide">$1</h2>').replace('<main id="main">','<main id="main">'+hero)
    }
    if(!s.includes(part))throw Error('Missing entry point '+p)

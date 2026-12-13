@@ -1,6 +1,7 @@
 // Choose editorial art before adding social or Article metadata. Never borrow an
 // illustration from a related link, search control, category tile or the footer.
 import assert from 'node:assert/strict'
+import {locationCover} from './directory-art.mjs'
 const art={
   'engagement-photo':'A camera ready to photograph a couple by the water',
   'engagement-family':'Family and friends celebrating an engagement',
@@ -33,22 +34,15 @@ const art={
   'vendor-florist.png':'A wedding flower arrangement',
   'california-napa-hero':'An illustrated Napa vineyard set for a wedding'
 }
-function selectArt({kind,slug,title,answer}){
-  const question=title+' '+answer
+function selectArt({kind,slug,title}){
   if(slug==='california-napa')return 'california-napa-hero'
-  if(kind==='county'||kind==='city'){
+  if(kind==='county'){
     if(/photograph|portrait|family picture/i.test(title))return 'vendor-photographer.png'
     if(/waiting period|wait time|how long|how soon|how early|expires?|holiday|monday|friday|saturday|weekend|hours?|calendar|ahead|how late|which day|what day/i.test(title))return 'engagement-timeline'
     if(/fees?|cost|payment|paying|how much|cash/i.test(title))return 'guide-budget.png'
     if(/civil ceremony|civil wedding|courthouse wedding|judge|vows|justice of the peace/i.test(title))return 'brand-wedding-rings'
     if(/appointment|book a time|interview|walk-in|visit together/i.test(title))return 'wendy-consultation'
-    if(kind==='county'||/license|marriage application|marriage intentions|clerk|court|signing|registrar/i.test(question))return 'guide-marriage-license.png'
-    if(/beach|ocean|seaside/i.test(question))return 'home-beach-wedding'
-    if(/meal|buffet|banquet|restaurant|food|dinner|tables/i.test(question))return 'home-elegant-table'
-    if(/garden|roses|flower/i.test(question))return 'home-bride-bouquet'
-    if(/park|shelter|pavilion|picnic|gazebo|outdoor/i.test(question))return 'home-outdoor-reception'
-    if(/venue|museum|room|capacity|guests|hall|seated/i.test(question))return 'guide-venue-booking.png'
-    return 'brand-bridal-blueprint'
+    return 'guide-marriage-license.png'
   }
   if(kind==='travel'){
     if(/beach|coastal|shore|ocean|island|cape cod|seashore|cliff walk/i.test(title))return 'home-couple-on-coast'
@@ -98,6 +92,10 @@ export function restoreArt(html,record){
     .replace(/assets\/engagement-(?:intro|family)\.png" alt="Planning guides for couples"/g,'assets/engagement-timeline.webp" alt="A planning calendar with a date marked"')
     .replace(/assets\/(engagement-(?:hero|intro|family))\.png/g,'assets/$1.webp')
   if(!record?.kind||record.kind==='state')return s
+  if(record.kind==='city'&&record.slug!=='california-napa'){
+    const img=locationCover(record.slug,'article')
+    return s.replace(/<p class="notice">[\s\S]*?<\/p>/,x=>'<div class="guide-answer city-answer">'+x+'<figure>'+img+'<figcaption>Wedding inspiration</figcaption></figure></div>')
+  }
   const key=selectArt(record)
   assert(art[key],record.slug)
   const path='assets/'+key+(key.includes('.')?'':'.webp')
