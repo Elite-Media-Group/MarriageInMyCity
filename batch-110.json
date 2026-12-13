@@ -1,0 +1,259 @@
+[
+  {
+    "slug": "county-florida-brevard",
+    "kind": "county",
+    "city": "Brevard County, FL",
+    "title": "What happens after the congratulations screen on Brevard’s marriage kiosk?",
+    "answer": "Write down the application number before selecting Finish. The screen marks the end of data entry for Brevard residents. You still have a visit together to one of the clerk’s six branches.",
+    "sections": [
+      [
+        "Leave the information on the right screen",
+        "The clerk receives the entries electronically. Save the number where both of you can find it without putting a screenshot of the form in the family text. While you’re on the clerk’s site, look below the kiosk for the English and Spanish handbook links."
+      ],
+      [
+        "One branch for two people",
+        "Agree on the branch before leaving work. Each of you needs valid government photo identification. Take the application number and payment with you. If you’re planning a ceremony afterward, wait until you’ve seen the actual license dates to settle the time."
+      ],
+      [
+        "If the wedding moves",
+        "Brevard’s page describes validity from the effective date. Florida’s statute counts sixty days after issuance and requires the final valid date on the license. Read that printed date and take any discrepancy back to the issuing clerk before booking a new weekend."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.041",
+    "localSources": [
+      "https://www.brevardclerk.us/services/clerk-services/marriage-licenses/"
+    ],
+    "sourceLabels": [
+      "Florida Legislature · section 741.041, last valid day",
+      "Brevard Clerk · resident kiosk and branch visit"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 110,
+      "base": "e3317b0b226bcf05274a96c3e7c1d48e506d26cf",
+      "status": "Eight Florida counties. Rechecked local service hours, child affidavits and capacities. Brevard timing discrepancy attributed to the clerk and statute. Confirm final printed dates in Brevard, Leon and Monroe. Lee and Manatee inaccessible. Local build, metadata, originality, links, XML and offline smoke passed. 1053 pages; 967 new guides; 1038 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "111 Georgia county gaps beyond first six, then 112 North Carolina and 113 Illinois. Keep avoiding duplicate geography. Continue county coverage to 500 where authority and substance support it. Recheck Munsinger group of 12 with city. Recheck Florida printed expiry vs issuance/effective language (110), Lee and Manatee access. Hold Brazoria, Galveston, Nueces, Bell, Lubbock, Carver MN, Racine, Marathon, Sheboygan and Outagamie for accessible final documents.  Keep San Jose, Contra Costa, Sonoma, Blair, Lackawanna, La Paz and Yuma on source hold. Preserve editorial, release and source checks in 096–104, 093–091, 089, 087–083, 081–069, 059 and 020 including WA expiry, NM fee and two XML omissions."
+    }
+  },
+  {
+    "slug": "county-florida-polk",
+    "kind": "county",
+    "city": "Polk County, FL",
+    "title": "Which Polk County marriage copy should we expect after the wedding?",
+    "answer": "Polk includes one certified copy once the clerk records the returned license. You can also download a copy from the online records viewer, but that download is uncertified. Ask which version the person requesting proof needs.",
+    "sections": [
+      [
+        "Check who took the paper",
+        "If your officiant rode to the reception with you, check that the paperwork didn’t stay in the car. Florida gives the officiant ten days to complete the certificate and send it to the issuing office. Polk accepts the whole document by mail or in person."
+      ],
+      [
+        "When the copy shows a mistake",
+        "Call 863-534-4000 about corrections before driving to a branch. Describe the entry and ask about the amendment fee. For a parent’s older record, have the issue date handy. Polk asks for 24 hours before an amendment visit for licenses issued before January 31, 2007."
+      ],
+      [
+        "If you’re still picking the courthouse",
+        "The clerk lists Bartow, Lakeland and Lake Alfred locations. Ask the office you plan to use about that day’s ceremony service. Polk lists a $30 ceremony and takes no courthouse wedding appointments."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.polkclerkfl.gov/175/Marriage-Services",
+    "localSources": [
+      "https://flsenate.gov/Laws/Statutes/2026/741.08"
+    ],
+    "sourceLabels": [
+      "Polk Clerk · courthouse ceremonies, recording and corrections",
+      "Florida Legislature · section 741.08, officiant return"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-florida-pasco",
+    "kind": "county",
+    "city": "Pasco County, FL",
+    "title": "Can we exchange vows at the Pasco County clerk’s counter?",
+    "answer": "Pasco’s clerk issues licenses and keeps a list of officiants. The office doesn’t perform weddings. Arrange the ceremony separately and leave time to finish the printed forms before the four o’clock application cutoff.",
+    "sections": [
+      [
+        "Two printouts to look for",
+        "Find the Marriage License Information Sheet and the Premarital Course and Handbook Statement. Complete and print both. The information sheet asks for the number of this marriage. For a previous marriage, check the full date it ended instead of relying on the year."
+      ],
+      [
+        "A third form for some families",
+        "Pasco asks applicants with children together born in Florida to complete an additional affirmation with the children’s birth information. The clerk lists $3.50 for administering the oath and attesting to that document. Ask about it before arriving with just the two standard sheets."
+      ],
+      [
+        "Give the officiant a usable date",
+        "Apply together in person. Florida generally delays effectiveness three days without course certificates, with exceptions including nonresidents. Check the effective date with the clerk before confirming when someone from Pasco’s list should meet you."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/0741.04",
+    "localSources": [
+      "https://pascoclerk.com/169/Marriage-Licenses",
+      "https://pascoclerk.com/DocumentCenter/View/7623/Marriage-License-Information-Sheet"
+    ],
+    "sourceLabels": [
+      "Florida Legislature · section 741.04, effective date",
+      "Pasco Clerk · application checklist and officiant list",
+      "Pasco County · printable information sheet"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-florida-escambia",
+    "kind": "county",
+    "city": "Escambia County, FL",
+    "title": "Which Escambia County appointment should we book if we want to marry on Friday?",
+    "answer": "The clerk lists Friday appointments only through three Central time. A couple eligible to marry immediately can request the ceremony with the license in one time slot. For a later ceremony, get the license before scheduling the separate visit.",
+    "sections": [
+      [
+        "Check eligibility before choosing a slot",
+        "Escambia tells couples with either partner living in Florida to plan for a three-day delay. If you’re relying on premarital preparation, bring the qualifying certificates for both of you. Confirm any exception with the clerk before using the combined option."
+      ],
+      [
+        "A signature to save for the desk",
+        "Bring the completed, signed marriage application. If you have minor children together born in Florida, the clerk asks you to complete the common children affirmation but leave it unsigned. Put a removable note on that page so you stop at the right line."
+      ],
+      [
+        "When relatives are crossing a time zone",
+        "Write Central time beside the confirmed hour in the family message. Monday through Thursday appointments extend to four. That extra hour disappears on Friday. The clerk lists $30 for the ceremony, separate from the license."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/0741.04",
+    "localSources": [
+      "https://www.escambiaclerk.com/212/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Florida Legislature · section 741.04, course and timing exceptions",
+      "Escambia Clerk · combined visits, forms and Friday hours"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-florida-leon",
+    "kind": "county",
+    "city": "Leon County, FL",
+    "title": "Can we get a Tallahassee marriage license without reserving a ceremony?",
+    "answer": "Yes. Leon County issues licenses during normal office hours without appointments. A clerk wedding requires a reservation. In Tallahassee, you can arrange that through the courthouse or Northeast Branch.",
+    "sections": [
+      [
+        "A suite number that’s easy to misread",
+        "The Northeast Branch is Suite 101 at 1276 Metropolitan Boulevard. The county courthouse is Room 100 at 301 South Monroe Street. Save the street and room together, then check which building the ceremony confirmation names before passing it on to guests."
+      ],
+      [
+        "When to expect the first copy",
+        "Florida gives the officiant ten days after the wedding to complete and transmit the license. Leon says couples normally receive a certified copy within ten days after the paperwork comes back for recording. Those two periods start on different days."
+      ],
+      [
+        "An older anniversary request",
+        "One certified copy comes with a new license. Leon lists extra certified copies at $3 each, with a $7 rate for records before 1972. Call 850-606-4060 with the year handy if you’re helping family find an older record."
+      ]
+    ],
+    "related": [],
+    "source": "https://flsenate.gov/Laws/Statutes/2026/741.08",
+    "localSources": [
+      "https://leonclerk.com/divisions/marriages/"
+    ],
+    "sourceLabels": [
+      "Florida Legislature · section 741.08, recording handoff",
+      "Leon Clerk · Tallahassee appointments and copies"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-florida-alachua",
+    "kind": "county",
+    "city": "Alachua County, FL",
+    "title": "Can we ask for an outdoor wedding at the Alachua County courthouse?",
+    "answer": "The clerk offers ceremonies in front of the courthouse on request. Call 352-374-3623 after completing your online application. Ask about the outdoor location and the ceremony room while you have the calendar open.",
+    "sections": [
+      [
+        "Take a look from the front",
+        "Open the ceremony room page with the people helping plan the day. If you prefer the front of the courthouse, ask where everyone should gather and what happens if it rains. Find out whether a switch indoors would change your guest plans."
+      ],
+      [
+        "Two times on the same page",
+        "The Family and Civil Courthouse lists weekday application service from 8:15 to 4:30. Walk-ins fit between appointments only until four. Arriving at 4:10 without a reservation could leave both of you coming back another day."
+      ],
+      [
+        "Finish the online questions before calling",
+        "Read the Family Law Handbook and look up the date of any applicable divorce decree or former spouse’s death. Those entries can hold up the online application. You’ll still go in together with photo ID to pay, take the oath and sign."
+      ]
+    ],
+    "related": [],
+    "source": "https://origin.alachuacounty.gov/government/clerk/marriage-license-steps.stml",
+    "localSources": [
+      "https://origin.alachuacounty.gov/government/clerk/marriage-room.stml"
+    ],
+    "sourceLabels": [
+      "Alachua County Clerk · online form and walk-in cutoff",
+      "Clerk · ceremony room and courthouse exterior"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-florida-st-johns",
+    "kind": "county",
+    "city": "St. Johns County, FL",
+    "title": "Which St. Johns County ceremony room fits seven guests?",
+    "answer": "Use the Public Service Center at 4040 Lewis Speedway in St. Augustine. Ten people total means seven guests after counting both of you and the clerk. If you invite a photographer too, ask who needs to come off that list.",
+    "sections": [
+      [
+        "If the eighth person is holding the camera",
+        "The clerk offers photos for $15 at Lewis Speedway. Ask what’s included and whether that service works for the group picture you want. It could save you a difficult conversation with the last relative on your invitation list."
+      ],
+      [
+        "When only two people are joining you",
+        "Julington Creek Annex at 725 Flora Branch Boulevard allows one or two additional guests by appointment on weekdays. The Ponte Vedra Beach Annex at 151 Sawgrass Corners Drive takes appointments on Mondays and Wednesdays and can’t accommodate guests. Save the Sawgrass address for a ceremony with just the two of you."
+      ],
+      [
+        "If the smaller room means a different day",
+        "Read the final date printed on your license before switching to a Monday at the beach annex. Florida prohibits a ceremony after that date. Recheck the new address with anyone who’s meeting you for lunch afterward."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.041",
+    "localSources": [
+      "https://stjohnsclerk.com/marriage-licenses-ceremonies/"
+    ],
+    "sourceLabels": [
+      "Florida Legislature · final date on the license",
+      "St. Johns Clerk · capacity at each ceremony site and appointment days"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-florida-monroe",
+    "kind": "county",
+    "city": "Monroe County, FL",
+    "title": "Which Florida Keys marriage office is on the way to our wedding?",
+    "answer": "Match your route to the clerk’s mile markers. Plantation Key is at 88½ on the Gulf side. Marathon is at 48½ on the ocean side. For Key West, look for the Lester Building at Whitehead and Southard.",
+    "sections": [
+      [
+        "Forty mile markers apart",
+        "Someone staying near Plantation Key could save a long return trip by choosing Suite 2 at 88770 Overseas Highway. The Marathon address is 3117 Overseas Highway. Make sure your partner has the same town in the calendar before either of you starts driving."
+      ],
+      [
+        "When you’re already in Key West",
+        "Use 530 Whitehead Street and call 305-292-3458 about an appointment. Monroe welcomes walk-ins but prefers bookings. Check that the photo ID you plan to use shows your birth date before leaving your lodging."
+      ],
+      [
+        "A call after you leave the Keys",
+        "Florida says state processing can take about sixty days. If you need proof sooner and Monroe issued the license, start with the local clerk. A Florida Keys ceremony alone won’t tell you which county holds the paperwork if you applied before driving south."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.floridahealth.gov/certificates-records/marriage-certificates/",
+    "localSources": [
+      "https://www.monroe-clerk.com/marriage-license/"
+    ],
+    "sourceLabels": [
+      "Florida Department of Health · recent marriages and state records",
+      "Monroe County Clerk · Keys offices, identification and appointments"
+    ],
+    "verified": "2026-12-12"
+  }
+]
