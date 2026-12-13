@@ -34,9 +34,43 @@
 <div class="eyebrow">Before I Do</div>
 <h1>Before I Do</h1>
 <p>A new planning lane for couples before the wedding planning even starts. Plan a proposal around who your partner is, not around a template.</p>
-<div class="actions"><a class="btn primary" href="engagement-planner.html">Continue to the Engagement Planner</a><a class="btn secondary" href="guides.html">Browse guides</a></div>
+<div class="actions"><a class="btn primary" href="#proposal">Start the Proposal Planner</a><a class="btn secondary" href="guides.html">Browse guides</a></div>
 </div></div>
 </section>
+<section id="proposal" class="container m-panel">
+<div class="eyebrow">Before I Do</div>
+<h2>Build your proposal plan</h2>
+<p>Think of a moment when your partner felt completely at ease. Use it to choose a setting, words and a backup plan. This tool runs in your browser. Nothing gets sent to Wendy or a vendor.</p>
+<noscript>Turn on JavaScript to create a plan, or use the questions in the guide below.</noscript>
+<div class="local-actions"><button type="button" class="btn secondary" hidden id="proposal-load">Open saved proposal</button><button type="button" class="btn secondary" hidden id="proposal-delete">Delete saved proposal</button></div>
+<form id="proposal-form" autocomplete="off" hidden>
+<div class="finder-fields">
+<label>Who would they want there?
+<select name="audience"><option value="private">Just us</option><option value="after">Loved ones waiting nearby</option><option value="together">A small group with us</option><option value="unsure">I’m unsure</option></select></label>
+<label>Where do they relax?
+<select name="setting"><option value="home">At home</option><option value="walk">On a favorite walk</option><option value="dinner">Over a meal out</option><option value="trip">On a trip together</option></select></label>
+<label>What makes them feel loved?
+<select name="gesture"><option value="words">A handwritten note</option><option value="time">Unhurried time together</option><option value="care">A thoughtful act of care</option><option value="keepsake">A personal keepsake</option></select></label>
+<label>Spending limit in dollars, before a ring (optional)<input type="number" min="0" max="10000000" step=".01" name="limit" placeholder="Even $0 works"></label>
+</div>
+<label>A memory or detail only you two share<input name="memory" maxlength="220" placeholder="The burnt pancakes on our first Sunday"></label>
+<div class="finder-fields">
+<label>Place or neighborhood (optional)<input maxlength="100" name="place" placeholder="Our old block"></label>
+<label>Day or time (optional)<input maxlength="90" name="when" placeholder="Saturday after breakfast"></label>
+</div>
+<label>Comfort, accessibility or privacy needs (optional)<input name="access" maxlength="180" placeholder="A quiet seat, no pictures"></label>
+<button class="btn primary" type="submit">Build my proposal plan</button>
+</form>
+<div id="proposal-result" hidden>
+<h3 tabindex="-1" id="proposal-heading">Your proposal plan</h3>
+<div class="ep-steps" id="proposal-steps"></div>
+<p>Only save on a private device. Anyone using this browser can open your saved proposal. It stays separate from your wedding notes.</p>
+<div class="local-actions"><button type="button" class="btn primary" id="proposal-save">Save on this browser</button><button type="button" class="btn secondary" id="proposal-edit">Edit answers</button><button type="button" class="btn secondary" id="proposal-clear">Clear screen</button></div>
+<p>Ready for wedding planning? <a href="my-bridal-blueprint.html">Open your Bridal Blueprint</a> or <a href="states.html">choose a wedding city</a>.</p>
+</div>
+<p role="status" id="proposal-status"></p>
+</section>
+
 
 <section class="editorial"><div class="editorial-grid">
 <article class="article">
@@ -83,9 +117,9 @@
 </div>
 </div>
 <div class="card">
-<h3>Ask Wendy</h3>
-<p class="muted">Tell Wendy about your partner and your city, and she will help shape a proposal that fits.</p>
-<a class="btn primary" href="my-bridal-blueprint.html">Plan with Wendy</a>
+<h3>Make a plan</h3>
+<p class="muted">Choose who will be there and what feels right. You can edit the plan as you go.</p>
+<a class="btn primary" href="#proposal">Plan a proposal</a>
 </div>
 </aside>
 </div></section>
@@ -133,5 +167,5 @@
 <footer class="footer"><div class="inner"><div><img src="assets/logo.png" alt="Marriages In My City"><p>Your city. Your guide. Your love story. Wendy helps couples plan with confidence, clarity, and local context.</p><p style="margin-top:10px;font-size:13px;color:var(--muted)">Questions? <a href="mailto:hello@marriageinmycity.com" style="color:var(--plum)">hello@marriageinmycity.com</a></p></div><div><strong>Plan</strong><a href="states.html">State Directory</a><a href="guides.html">Guides</a><a href="venues.html">Venues</a><a href="vendors.html">Vendors</a><a href="my-bridal-blueprint.html">My Planner</a></div><div><strong>Trust</strong><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="ai-disclosure.html">AI Disclosure</a><a href="account.html">Account</a></div></div></footer>
 <div class="wendy-live-launcher"><input type="checkbox" id="wendy-live-toggle"><label class="wendy-live-button" for="wendy-live-toggle"><span class="wendy-live-avatar"><img src="assets/avatar-1.png" alt="Wendy"></span><span>Ask Wendy</span></label><div class="wendy-live-popover" role="dialog" aria-label="Ask Wendy"><div class="wendy-live-head"><strong>Hi, I am Wendy</strong><br><span>Your personal wedding planner and local guide.</span></div><div class="wendy-live-body" data-wendy-body><div class="bubble">Tell me your city, date, guest count, or what feels overwhelming. I will help you sort the next step.</div></div><form class="wendy-live-form" data-wendy-form><label class="skip" for="wendy-question">Ask Wendy a question</label><input id="wendy-question" name="message" placeholder="Ask Wendy anything..." autocomplete="off"><button type="submit">Send</button></form></div></div>
 <script src="assets/site.js" defer></script>
-</body>
+<script src="assets/proposal.js" defer></script></body>
 </html>

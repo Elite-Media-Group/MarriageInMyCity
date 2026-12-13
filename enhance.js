@@ -14,6 +14,8 @@
     input.closest('[hidden]').hidden=false
     input.addEventListener('input',()=>{
       const text=normalize(input.value)
+      const jump=document.querySelector('.state-jump')
+      if(jump)jump.hidden=Boolean(text)
       const words=text.split(' ')
       let count=0
       for(const {node,heading,items} of groups){
