@@ -42,3 +42,12 @@ Run `node build.mjs`, `node smoke.mjs`, `node release-tests.mjs` and `python3 au
 ## Hosted preview follow-up
 
 Netlify PR 3 verified the build of 8fb60fadf4cfb3f90ab21aaff8313f034842f788 on December 13. In Chrome the state filter led to Staten Island and the topic filter to the rain room guide. New Mexico showed the corrected amount and date. A synthetic plan retained a sample city, personal notes, vendor, quote, keyboard-entered comparison notes, budget remainder and checklist progress after reload. The sample was removed. Low contrast against some inherited hero images prompted the follow-up CSS. Comparison fields now save on input as well as on change. The preview-only responsive-review path presents the hosted pages at 360 and 768 CSS pixels. It is absent from the production build and sitemap. Use the current PR status for the latest candidate.
+
+## December 13 artwork update
+
+This supersedes the common-card rule above. The build now chooses the visible lead image in the article or banner. It must never use a logo, an unrelated tile or the first image after the closing main tag. Social tags use that artwork only when it is landscape and at least 600 by 315 pixels. Otherwise the 1200 by 630 brand card remains. Run both build contexts, smoke.mjs and release-tests.mjs, then run python3 audit.py against production output. Verify dimensions against physical assets when adding images.
+
+- The ten engagement WebPs preserve the source dimensions from marriages_in_my_city_ADDONSFINAL_MERGED_MATT_READY.zip. They replace the three former placeholders in rendered pages and illustrate relevant editorial questions.
+- The Napa vineyard WebP from MIMC_Extracted_State_City_Assets.zip belongs on California and Napa. Sacramento retains its own file. Inspect the mapping before adding future cities.
+- The five home scenes and two brand details from marriages_in_my_city_launch_ready_v1_asset_mapped.zip are topic illustrations. Wendy consultation comes from real-wendy-canon-3.webp in the original real batch export. Sheet fragments with partial labels or unrelated frames have been excluded.
+- artwork.mjs owns the selection rules. Update image-sizes.json and the associated tests before changing a source. No claim of unique artwork for every geography, external image selection by search engines, field performance or confirmed indexing.

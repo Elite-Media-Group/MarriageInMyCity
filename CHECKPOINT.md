@@ -67,3 +67,13 @@ The hosted preview retained a manual photographer entry after reload, reopened a
 This repair generated, checked, committed, merged and released 326 new utility pages (313 vendor pages and 13 city workspaces). Zero new URLs were made indexable. All 1,176 target guides remain on the sitemap. This run did not confirm any indexed URLs. Google Places billable search and refresh remain off by owner instruction. No paid API was tested. Manual business entry uses the current browser, with no account sync.
 
 Next compare current main and the branch before editing. Do not replay the 140 content batches. Review LINKING.md, the ledger and the unchecked items in RELEASE-AUDIT.md. Resolve inherited shared specialty text, obtain location-specific art for uncovered states and cities, and verify external citations and Search Console coverage. Keep existing URLs intact and use the inventory rebuild and validation commands in LINKING.md before any subsequent release. Do not activate Places without explicit approval after Matt reviews the budget.
+
+## 2026-12-13 · Original artwork restoration, release candidate
+
+Draft parent cd451023d716a975678baa707b3f8cca215c670b. Last verified production commit 3a00479b1a94d2ad39f1f62c4589b10ec6e57690. The original 140 content batches, guide text, routing, relationships and paid Places hold are unchanged.
+
+The original asset handoff supplied ten finished engagement images, the missing Napa vineyard illustration, seven brand and wedding scenes and one Wendy consultation illustration. The homepage now uses the existing 114,726-byte Wendy WebP in place of the 2,859,634-byte PNG. No regenerated art. The 5 state and 26 city covers are location-specific. Other pages can share topical artwork. Do not label a shared illustration as a local venue or a specific government office.
+
+Build, smoke and release tests passed with both preview and production settings. Offline audit passed across 1,558 pages, 71,079 link checks and 1,219 sitemap entries. Each of the 1,218 Article nodes points to a visible lead image including all 1,176 target guides. No Article uses a logo. There are 282 Article pages using a landscape lead in social previews. Smaller or vertical images retain the branded social card. No new page, eligibility or verified indexing changes. See RELEASE-AUDIT.md for source notes.
+
+Next verify the candidate Git tree and file bytes, review the Netlify preview including narrow and tablet layouts, then check the exact released revision and the live sitemap. Recheck Places remains held. Keep the existing review queue for location-specific art, inherited specialty text, citation checks and Search Console coverage. Never replay completed content batches.

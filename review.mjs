@@ -1,6 +1,7 @@
 import {readFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
 
+import {restoreArt,representativeImage} from './artwork.mjs'
 const local = JSON.parse(readFileSync('local-review.json','utf8'))
 const sizes = JSON.parse(readFileSync('image-sizes.json','utf8'))
 const brand = 'Marriages In My City'
@@ -113,6 +114,7 @@ function inherited(slug,s,headline,description){
 export function metadata(p,s,a,url){
   const slug=p.slice(0,-5)
   const entry=local[slug]
+  s=restoreArt(s,a)
   const href=url(p)
   // Never rewrite the body of a researched batch to normalize inherited branding.
   if(!a)s=s.replaceAll('MarriagesInMyCity.com','MarriageInMyCity.com')
@@ -126,16 +128,19 @@ export function metadata(p,s,a,url){
   if(a)graph=JSON.parse([...s.matchAll(scripts)][0][1])['@graph']
   else [s,graph]=inherited(slug,s,headline,desc)
   const article=graph.find(e=>e['@type']==='Article')
+  const cover=representativeImage(s)
+  const dimensions=cover?sizes[cover.path.slice('assets/'.length)]:null
+  if(cover)assert(dimensions?.length===2,'Missing dimensions for '+cover.path)
   if(article){
-    const photo=entry?s.match(/<section class="banner"><img src="([^"]+)"/)?.[1]:null
-    Object.assign(article,{mainEntityOfPage:href,inLanguage:'en-US',publisher:{'@type':'Organization','@id':root+'#publisher',name:brand,url:root}})
-    if(photo)article.image=root+photo
-    else {
-      const cover=s.match(/<main\b[\s\S]*?<img [^>]*src="(assets\/[^"]+)"/)?.[1]
-      if(cover)article.image=root+cover
-    }
+    assert(cover,'Editorial art missing on '+slug)
+    Object.assign(article,{mainEntityOfPage:href,inLanguage:'en-US',publisher:{'@type':'Organization','@id':root+'#publisher',name:brand,url:root},image:root+cover.path})
   }
-  const tags={description:desc,'og:type':article?'article':'website','og:title':title,'og:description':desc,'og:url':href,'og:site_name':brand,'og:image':image,'og:image:width':'1200','og:image:height':'630','og:image:alt':brand,'twitter:card':'summary_large_image','twitter:title':title,'twitter:description':desc,'twitter:image':image,'twitter:image:alt':brand}
+  // Keep the wide branded social card when the source is a small illustration.
+  const share=cover&&dimensions[0]>=600&&dimensions[1]>=315&&dimensions[0]>dimensions[1]
+  const social=share?root+cover.path:image
+  const [width,height]=share?dimensions:[1200,630]
+  const alt=share?(cover.alt||headline):brand
+  const tags={description:desc,'og:type':article?'article':'website','og:title':title,'og:description':desc,'og:url':href,'og:site_name':brand,'og:image':social,'og:image:width':String(width),'og:image:height':String(height),'og:image:alt':alt,'twitter:card':'summary_large_image','twitter:title':title,'twitter:description':desc,'twitter:image':social,'twitter:image:alt':alt}
   const head=Object.entries(tags).map(([k,v])=>'<meta '+(k.startsWith('og:')?'property':'name')+'="'+k+'" content="'+esc(v)+'">').join('\n')
   s=s.replace(scripts,'').replace(/<meta\b[^>]*(?:name="(?:twitter:[^"]+|description)"|property="(?:og|twitter):[^"]+")[^>]*>/g,'')
      .replace(/<title>.*?<\/title>/,()=>'<title>'+esc(title)+'</title>\n'+head)

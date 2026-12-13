@@ -7,6 +7,7 @@ from xml.etree import ElementTree
 import json, re, sys
 
 root = 'https://marriageinmycity.com/'
+sizes = json.loads(Path('image-sizes.json').read_text())
 dist = Path(sys.argv[1] if len(sys.argv) > 1 else 'dist')
 def route(path):
     return root + ('' if path.stem == 'index' else path.stem)
@@ -16,6 +17,7 @@ class Page(HTMLParser):
         super().__init__()
         self.ids, self.assets, self.links, self.canonical, self.graph = [], [], [], [], []
         self.meta, self.missing_alt, self.main = {}, 0, 0
+        self.in_main, self.main_images = False, set()
         self.fields = defaultdict(list)
         self.capture = None
         self.feed(path.read_text())
@@ -26,6 +28,9 @@ class Page(HTMLParser):
             self.ids.append(a['id'])
         if tag == 'main':
             self.main += 1
+            self.in_main = True
+        if tag == 'img' and self.in_main and a.get('src'):
+            self.main_images.add(urljoin(root,a['src']))
         if tag == 'img' and 'alt' not in a:
             self.missing_alt += 1
         if tag in ('img','script','source') and a.get('src'):
@@ -45,6 +50,8 @@ class Page(HTMLParser):
         if self.capture:
             self.buf.append(data)
     def handle_endtag(self,tag):
+        if tag == 'main':
+            self.in_main = False
         if tag != self.capture:
             return
         value = ''.join(self.buf).strip()
@@ -99,11 +106,20 @@ for url,p in pages.items():
             check(unquote(u.fragment) in pages[dest].ids,'fragment',url,href)
         counts['link checks']+=1
         edges[url].add(dest)
-    for img in ('og:image','twitter:image'):
-        check(meta.get(img)==root+'assets/mimc-og-image.jpg','share image',url)
+    share = meta.get('og:image','')
+    check(share==meta.get('twitter:image') and (share==root+'assets/mimc-og-image.jpg' or share in p.main_images),'share image',url)
+    check(meta.get('og:image:alt') and meta['og:image:alt']==meta.get('twitter:image:alt'),'share alt',url)
+    dims = sizes.get(share.removeprefix(root+'assets/'))
+    check(dims and dims[0]>dims[1]>=315 and dims[0]>=600 and list(map(str,dims))==[meta.get('og:image:width'),meta.get('og:image:height')],'share dimensions',url)
+    check(not any(re.search(r'/(?:engagement-(hero|family|intro)|wendy-home-hero)\.png$',src) for src in p.main_images),'obsolete art',url)
     check(meta.get('og:description')==meta.get('twitter:description')==meta.get('description'),'share description',url)
     check(not any('.html' in h for h in p.links if h.startswith('/')),'internal extension',url)
     types = {g.get('@type'):g for g in p.graph}
+    if 'Article' in types:
+        cover = types['Article'].get('image','')
+        check(cover in p.main_images and not re.search(r'/(logo|avatar-)',cover),'visible article cover',url,cover)
+        counts['article images']+=1
+        counts['articles with custom social art']+=share==cover
     counts['schema nodes'] += len(p.graph)
     for key in ('FAQPage','SearchAction'):
         counts[key] += key in types or any(g.get('potentialAction',{}).get('@type')==key for g in p.graph)
