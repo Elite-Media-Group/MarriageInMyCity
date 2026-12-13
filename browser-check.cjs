@@ -3,7 +3,7 @@ const {chromium}=require('playwright')
 const fs=require('node:fs'), path=require('node:path'),assert=require('node:assert/strict')
 const root='https://marriageinmycity.com/'
 const dir=path.resolve(process.argv[2]||'dist')
-const paths=['','states','guides','california-los-angeles','state-new-mexico','county-new-mexico-eddy','new-york-staten-island','vendor-meals-timing','venue-rain-room','vendors','vendor-florists','venues','before-after-i-do','wedding-challenge-budget-fights','my-bridal-blueprint','account','privacy','engagement-planner']
+const paths=['','states','guides','before-i-do','new-york-staten-island-vendors?category=photographers','california-los-angeles','state-new-mexico','county-new-mexico-eddy','new-york-staten-island','vendor-meals-timing','venue-rain-room','vendors','vendor-florists','venues','before-after-i-do','wedding-challenge-budget-fights','my-bridal-blueprint','account','privacy','engagement-planner']
 async function run(){
  const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH})
  const errors=[], requests=[], issues=[]
@@ -38,7 +38,7 @@ async function run(){
     return {width,missing,broken,headings,right}
    })
    if(out.width>width||out.missing.length||out.broken.length||out.headings!==1)issues.push([slug,width,out])
-   if(process.env.SHOTS&&['','states','california-los-angeles','state-new-mexico','my-bridal-blueprint'].includes(slug)&&width!==768)
+   if(process.env.SHOTS&&['','states','before-i-do','new-york-staten-island-vendors?category=photographers','california-los-angeles','state-new-mexico','my-bridal-blueprint'].includes(slug)&&width!==768)
     await page.screenshot({path:'../'+(slug||'home')+'-'+width+'.png'})
    tests++
   }
@@ -70,7 +70,7 @@ async function run(){
    assert.equal(await page.inputValue('#tasks input[type=date]'),'2027-05-12')
    await page.goto(root+'vendor-florists')
    await page.locator('[data-use-location]').click()
-   assert.equal(await page.locator('[data-google-vendor-search] input').inputValue(),'Tampa')
+   assert.equal(await page.locator('[data-google-vendor-search] input[name=location]').inputValue(),'Tampa')
    await page.goto(root+'guides')
    await page.focus('#wendy-live-toggle')
    await page.keyboard.press('Space')

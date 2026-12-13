@@ -46,10 +46,10 @@ globalThis.fetch=async (url,options)=>{
  assert(!/rating|website|phone/i.test(options.headers['X-Goog-FieldMask']))
  return {ok:true,json:async()=>({places:[{id:'ChIJtest123456',displayName:{text:'Fixture only'},formattedAddress:'Private test address'}]})}
 }
-process.env.CONTEXT='production';process.env.MIMC_ENABLE_PLACES='true';process.env.GOOGLE_MAPS_API_KEY='test-only'
+process.env.CONTEXT='production';process.env.MIMC_PLACES_BUDGET_APPROVED='true';process.env.MIMC_ENABLE_PLACES='true';process.env.GOOGLE_MAPS_API_KEY='test-only'
 class Element {
  children=[];dataset={};value=''
- append(n){this.children.push(n)}
+ append(...nodes){this.children.push(...nodes)}
  replaceChildren(){this.children=[]}
  focus(){}
  setAttribute(){}
@@ -63,8 +63,8 @@ Object.assign(box,{input,'[data-search-location]':button,'[data-vendor-results],
 const document=Object.assign(el(),{createElement:el,querySelectorAll:()=>[box],'#shortlist':folder,'#tasks':tasks,'#summary':summary,'[data-plan-output]':notice})
 const cache=new Map([['mimcSavedVenues','[{"id":"ChIJtest000000","name":"Old entry","style":"Ballrooms"}]']])
 const localStorage={getItem:k=>cache.get(k)||null,setItem:(k,v)=>cache.set(k,v)}
-const js=read('assets/site.js')
-const start=()=>runInNewContext(js.slice(js.indexOf('(function activate'),js.indexOf('const chatForm=')).replace('})();','})(true);'),{document,localStorage,confirm:()=>true,fetch:async(url,options)=>{
+const js=read('assets/site.js').replace('})(true);','})(false);')
+const start=()=>runInNewContext(js.slice(js.indexOf('(function activate'),js.indexOf('const chatForm=')).replace('})(false);','})(true);'),{document,localStorage,confirm:()=>true,fetch:async(url,options)=>{
  assert.equal(url,'/.netlify/functions/google-places')
  const res=await handler(request.body===options.body?request:{httpMethod:'POST',body:options.body})
  return {ok:res.statusCode===200,json:async()=>JSON.parse(res.body)}
@@ -136,3 +136,69 @@ for(const a of articles){
  for(const related of a.related||[])assert(s.includes('href="/'+related+'"'),p+' missing related entry '+related)
 }
 console.log({articles:articles.length,sitemap:locs.length,metadata:canonicalSet.size})
+// Simulate the real city route and the manual card without a browser or Maps traffic.
+{
+ const screen=el(),places=el(),listBox=el(),ctx=el(),info=el(),term=el(),search=el(),title=el()
+ const first={value:'Wedding venues',textContent:'Venues',dataset:{category:'venues',kind:'venue'}}
+ const photo={value:'Wedding photographers',textContent:'Photographers',dataset:{category:'photographers',kind:'vendor'}}
+ const select={value:first.value,options:[first,photo],get selectedOptions(){return [this.options.find(o=>o.value===this.value)]}}
+ Object.assign(places,{select,input:term,'[data-search-location]':search,'[data-vendor-results],[data-venue-results]':listBox,'[data-google-helper]':info,'[data-category-heading]':title,dataset:{cityHub:'Staten Island, NY'}})
+ Object.assign(screen,{createElement:el,querySelectorAll:()=>[places],'#shortlist':ctx,'[data-plan-output]':el()})
+ term.value='Staten Island, NY'
+ const bag=new Map()
+ const store={getItem:k=>bag.get(k),setItem:(k,v)=>bag.set(k,v)}
+ const start=()=>runInNewContext(js.slice(js.indexOf('(function activate'),js.indexOf('const chatForm=')),{document:screen,localStorage:store,crypto:{randomUUID:()=>'42'},location:{search:'?category=photographers'},URL,URLSearchParams})
+ start()
+ assert.equal(title.textContent,'Photographers in Staten Island, NY')
+ const quick=places.children[0].children[1]
+ quick.reset=()=>{}
+ quick.children[0].children[0].value='Test nickname'
+ const link=quick.children[1].children[0]
+ link.value='https://maps.google.com.example.org/maps'
+ quick.onsubmit({preventDefault(){}})
+ assert(!bag.size)
+ link.value='https://maps.app.goo.gl/test'
+ quick.onsubmit({preventDefault(){}})
+ quick.onsubmit({preventDefault(){}})
+ const rows=JSON.parse(bag.get('mimcShortlist2'))
+ assert.equal(rows.length,1)
+ assert.equal(rows[0].style,'Wedding photographers')
+ assert.equal(rows[0].city,'Staten Island, NY')
+ start()
+ assert.equal(ctx.children[1].children[0].textContent,'Test nickname')
+ assert.equal(ctx.children[1].children[2].href,link.value)
+ console.log('Category deep link, manual city card, hostname validation, deduplication and folder reload passed')
+}
+{
+ const nodes={}
+ const node=k=>nodes[k]??=el()
+ const form=node('form')
+ const data={setting:'walk',gesture:'words',audience:'private',when:'Sunday',place:'Test park',memory:'<b>Breakfast</b>',limit:'0',access:'Seat'}
+ form.elements=Object.entries(data).map(([name,value])=>Object.assign(el(),{name,value}))
+ form.elements.audience=form.elements[2]
+ form.reset=()=>form.elements.forEach(n=>n.value='')
+ const memory=new Map()
+ const storage={getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v),removeItem:k=>memory.delete(k)}
+ runInNewContext(read('assets/proposal.js'),{document:{getElementById:id=>node(id.slice(9)),createElement:el},confirm:()=>true,localStorage:storage,window:{addEventListener(){}},FormData:class{constructor(f){return f.elements.map(n=>[n.name,n.value])}}})
+ form.onsubmit({preventDefault(){}})
+ const response=()=>node('steps').children.map(n=>n.children[1].textContent).join(' ')
+ assert.equal(memory.size,0)
+ assert(response().includes('<b>Breakfast</b>')&&response().includes('Test park')&&response().includes('free'))
+ node('save').onclick()
+ node('clear').onclick()
+ assert(node('result').hidden)
+ node('load').onclick()
+ assert(response().includes('Breakfast'))
+ node('edit').onclick()
+ assert(!form.hidden)
+ node('delete').onclick()
+ assert.equal(memory.size,0)
+ assert(node('result').hidden)
+ console.log('Private proposal generation, no automatic storage, opt-in save, clear, reopen, edit and delete passed')
+}
+process.env.MIMC_PLACES_BUDGET_APPROVED='false'
+const countBefore=calls
+assert(JSON.parse((await handler(request)).body).note)
+assert(JSON.parse((await handler({httpMethod:'POST',body:'{"id":"ChIJtest123456"}'})).body).note)
+assert.equal(calls,countBefore)
+console.log('Budget hold blocks both search and refresh with a configured mock key')

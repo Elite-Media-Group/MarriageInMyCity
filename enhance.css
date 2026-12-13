@@ -68,3 +68,63 @@
   .m-panel input,.m-panel select,.m-panel textarea{min-width:0}
   .planner-shell,.planner-shell>*{min-width:0;max-width:100%}
 }
+
+/* Local directory and planner. Keep links large enough to use with one thumb. */
+.state-jump,.choice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;margin:16px 0 24px}
+.m-panel .state-jump a,.m-panel .local-choice{display:flex;align-items:center;min-height:48px;gap:10px;padding:10px 14px;color:var(--deep);border:1px solid var(--line);border-radius:14px;background:var(--blush);text-decoration:none;font-weight:650;line-height:1.35}
+.m-panel .local-choice:after{content:"›";font-size:1.4rem;margin-left:auto}
+.local-choice span{overflow-wrap:normal}
+.m-panel .local-choice:has(img){padding:0 12px 0 0;overflow:hidden}
+.local-choice img{width:60px;height:72px;object-fit:cover;flex-shrink:0}
+.m-panel .state-jump a:hover,.m-panel .local-choice:hover{background:white;border-color:var(--plum);box-shadow:var(--soft)}
+.city-choices,.local-title,.category-panel{padding-block:5px}
+.local-title{max-width:850px;margin:auto}
+.local-title h1{font-size:clamp(1.9rem,4.5vw,3.2rem);line-height:1.12;color:var(--deep);margin:16px 0}
+.city-choices h2,.local-finder h2,.category-panel h2,#proposal h2{margin-top:0}
+.local-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;margin-block:18px}
+.local-actions a{font-weight:650}
+.category-groups .choice-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,218px),1fr))}
+.category-panel h2{margin-top:22px}
+.category-groups h3{margin-top:24px;border-top:1px solid var(--line);padding-top:22px}
+.finder-fields{display:grid;gap:0 16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.quick-save{border-top:1px solid var(--line);margin:18px 0 0;padding:16px 2px;text-align:left}
+.quick-save summary{cursor:pointer;color:var(--deep);font-weight:700;line-height:2}
+.quick-save input,.m-card input{display:block;max-width:100%;width:100%;padding:12px;border-radius:10px;border:1px solid var(--muted);font:inherit;background:white}
+.quick-save label{display:block;margin:10px 0}
+.m-panel .folder-link,.folder-link{display:inline-block;padding-block:10px;color:var(--plum);font-weight:650;text-decoration:underline}
+.google-content{background:white;border:1px solid #ccc;border-radius:12px;padding:14px;text-align:left}
+.google-content h3{margin-top:8px}
+.maps-credit{font:400 14px/20px Roboto,Arial,sans-serif;color:#1f1f1f;white-space:nowrap;letter-spacing:normal;text-transform:none}
+#proposal-steps{margin:20px 0}
+#proposal-form label,.finder-fields label{font-weight:600}
+#proposal-form input,#proposal-form select,.finder-fields input,.finder-fields select{font-weight:400;background:white;color:var(--ink);margin-top:6px}
+#proposal .ep-step p{color:var(--ink)}
+#proposal .btn,.local-finder .btn,.quick-save .btn,.local-actions .btn,.m-card .btn{max-width:100%;height:auto;white-space:normal;line-height:1.3;text-align:center}
+@media(max-width:600px){
+ .local-title{padding-inline:16px}
+ .city-choices .choice-grid,.state-jump{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .m-panel .state-jump a,.city-choices .local-choice{font-size:.91rem;padding-inline:9px;gap:4px}
+ .local-actions a,.local-actions button{width:100%}
+ #proposal .ep-step{padding:52px 15px 18px}
+ #proposal .ep-step:before{top:10px;left:15px}
+}
+.local-brief{padding:16px 20px;background:var(--blush);border-left:4px solid var(--plum);border-radius:0 14px 14px 0;margin-bottom:26px}
+.local-brief h2,.related-reading h2{font-size:1.4rem;margin:0 0 8px}
+.local-brief p{margin:6px 0}
+.note-source{font-size:.88rem;overflow-wrap:anywhere}
+.related-reading{background:var(--blush);padding:22px 28px}
+.related-reading h3{font-size:1.1rem}
+.related-reading ul{margin-bottom:0}
+.category-reading{border-top:1px solid var(--line)}
+.category-reading h3{margin:12px 0}
+.national-banner{min-height:410px}
+.national-banner h1{font-size:clamp(2.3rem,5vw,4.2rem);margin-top:10px}
+.national-banner:before{background:linear-gradient(90deg,var(--cream),rgba(255,250,247,.9) 35%,transparent 89%)}
+@media(max-width:760px){
+ .national-banner:before{background:linear-gradient(0deg,#fffaf7 4%,rgba(255,250,247,.94) 49%,transparent 99%)}
+ .national-banner{align-items:end;padding-top:145px}
+ .city-choices .local-choice:has(img){display:grid;grid-template-columns:1fr;padding:0;align-content:start;gap:0}
+ .city-choices .local-choice img{width:100%;height:82px}
+ .city-choices .local-choice:has(img) span{padding:10px}
+ .city-choices .local-choice:has(img):after{display:none}
+}
