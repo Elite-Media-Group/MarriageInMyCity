@@ -1,0 +1,220 @@
+[
+  {
+    "slug": "county-nebraska-cass",
+    "kind": "county",
+    "city": "Cass County, NE",
+    "title": "Is the Cass County marriage license office at 346 or 446 Main in Plattsmouth?",
+    "answer": "Go to 446 Main Street for the visit. The clerk points couples to the west entrance for Room 202. You’ll still see 346 Main on the license instructions and as the mailing address on the clerk’s page.",
+    "sections": [
+      [
+        "An hour when the building is closed",
+        "Don’t aim for a quick stop over lunch. The building closes from noon to one. The marriage sheet asks you to be there by four, even though the general hours on the county website run later."
+      ],
+      [
+        "What you get for $66",
+        "The license accounts for $50. The other $16 covers a certified copy sent once the paperwork comes back after the wedding. You both need to sign in person. Bring identification such as valid driver’s licenses and documentation of any legal name changes."
+      ],
+      [
+        "Before inviting anyone to Room 202",
+        "Cass says it currently has nobody available to marry couples. Make separate ceremony arrangements before asking witnesses to come to Plattsmouth. If you end up with an officiant in another Nebraska county, the Cass license still works there for a year from issuance."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.casscountyne.gov/county-clerk",
+    "localSources": [
+      "https://www.casscountyne.gov/business-hours",
+      "https://www.casscountyne.gov/utility/openPDF/cacone/Marriage_License_Information_2026.pdf?alt=media"
+    ],
+    "sourceLabels": [
+      "Cass Clerk · west entrance, Room 202 and ceremony notice",
+      "Cass County · current office locations",
+      "License worksheet instructions · arrival and fee breakdown"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 136,
+      "base": "33e9381a3f82851e0955080c13b0b28f4a32aa8f",
+      "status": "Seven Nebraska counties. Checked Dodge fees against § 33-110 and Cass visit address against county move notice. 479 counties. Local build, metadata, originality, links, XML and offline smoke passed. 1211 pages; 1125 new guides; 1196 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "137 Iowa, 138 North and South Dakota, 139 Oklahoma and remaining well-sourced counties. 21 counties left. Preserve Kansas holds from 134. Keep holds in 132 and earlier records. Correct the older New Mexico $25 claim to $55 before release. Review both XML omissions and inherited pages. No deployment."
+    }
+  },
+  {
+    "slug": "county-nebraska-scotts-bluff",
+    "kind": "county",
+    "city": "Scotts Bluff County, NE",
+    "title": "Can we get our Scotts Bluff County marriage license over lunch in Gering?",
+    "answer": "The clerk stays open over lunch on weekdays. Meet on the first floor of the Administration Building at 1825 10th Street in Gering. Both applicants have to be there, even if you’ve used the online form.",
+    "sections": [
+      [
+        "A good errand for the morning before",
+        "Find out where each of your parents was born and check both mothers’ maiden names. The clerk also asks for your Social Security numbers and photo IDs. If you’d like to do the form together over lunch, paper copies are available there."
+      ],
+      [
+        "Cash or check for the trip downtown",
+        "The county’s new fee notice puts the license at $50 and a certified copy at $16. Leave room in the lunch break to get cash if you normally pay by credit card. The clerk doesn’t take one for either item."
+      ],
+      [
+        "Save the send-off for later",
+        "For a wedding at Scotts Bluff National Monument, give the person decorating the getaway car a heads-up. The park bars trailing cans behind the car and honking in procession on Summit Road. Even the sparklers need to stay packed away inside the monument."
+      ]
+    ],
+    "related": [],
+    "source": "https://scottsbluffcountyne.gov/county-clerk/",
+    "localSources": [
+      "https://scottsbluffcountyne.gov/2026/05/27/new-fees-for-marriage-license/",
+      "https://www.nps.gov/scbl/planyourvisit/wedding-celebration-conditions.htm"
+    ],
+    "sourceLabels": [
+      "Scotts Bluff Clerk · lunch hours and identification",
+      "County notice · updated fees",
+      "National Park Service · wedding conditions at Scotts Bluff"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-nebraska-platte",
+    "kind": "county",
+    "city": "Platte County, NE",
+    "title": "What closes an hour early at the Platte County clerk’s office?",
+    "answer": "Marriage applications stop at four on weekdays, even though the office stays open until five. If one of you can’t make it to 2610 14th Street in Columbus before four, pick a different day to go together.",
+    "sections": [
+      [
+        "If you’re looking through a divorce file",
+        "Platte asks for copies of the divorce decree. Put those with a valid passport, driver’s license or state photo ID. Check your parents’ birthplaces down to the city and state for U.S. births, and have the country ready for births abroad."
+      ],
+      [
+        "A signature to leave for the counter",
+        "The application calls for Social Security information. If you don’t have a number, the county has an affidavit to sign in front of the administering officer. Wait for that person before putting your signature on it."
+      ],
+      [
+        "The fifty-cent copy and the $16 copy",
+        "Allow $50 in cash or by check for the license itself. Later, if Platte issued it, a regular copy costs 50 cents. Ask whether the office receiving your paperwork needs certification before ordering. The certified version costs $16."
+      ]
+    ],
+    "related": [],
+    "source": "https://plattecounty.ne.gov/county-clerk/",
+    "localSources": [],
+    "sourceLabels": [
+      "Platte Clerk · Columbus license counter and copy options"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-nebraska-wayne",
+    "kind": "county",
+    "city": "Wayne County, NE",
+    "title": "Can our interpreter handle the Wayne County marriage paperwork ahead of time?",
+    "answer": "An interpreter can complete the affidavit before a notary, but still needs to come with you to apply. Wayne also lets the interpreter complete it before the clerk or deputy. Make sure all three calendars line up.",
+    "sections": [
+      [
+        "Leave time for a translation too",
+        "A person coming along to interpret won’t take the place of a certified translation of your proof of age. Wayne asks for the translation attached if that document is in another language. Check it before heading to 510 Pearl Street."
+      ],
+      [
+        "A line on the worksheet worth slowing down for",
+        "If you were adopted, the clerk asks you to indicate whether you’ve listed biological or adoptive parents. Note any legal change to your own name, too. If a previous marriage ended in dissolution, look for the day the judge signed the decree."
+      ],
+      [
+        "The real target is 4:15",
+        "Wayne stays open until five on weekdays but recommends coming by 4:15 so there’s time to finish. Both of you sign there. Take the completed worksheet and budget $50 for the license, with another $16 for each certified copy requested."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.waynecountyne.gov/110/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Wayne County Clerk · interpreter affidavit and worksheet"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-nebraska-dodge",
+    "kind": "county",
+    "city": "Dodge County, NE",
+    "title": "Why does our Dodge County marriage license printout show a different price?",
+    "answer": "The Fremont checklist still shows $25 and $9. Nebraska’s current statute sets the license at $50 and each certified copy at $16. If you’re paying for both, allow $66 and check the payment instructions before you go.",
+    "sections": [
+      [
+        "What that first payment covers",
+        "The Nebraska fee covers issuing the license, administering the related oaths and recording the marriage certificate. If you need a certified copy, Dodge says you can get one once the completed paperwork is back in the office."
+      ],
+      [
+        "What you can still use from the old sheet",
+        "It’s a useful reminder to get both mothers’ maiden names and the parents’ birthplaces before heading to Fremont. Bring government photo IDs and have your Social Security numbers ready. Dodge lists cash or check and rules out paying by card."
+      ],
+      [
+        "When only one of you can get away",
+        "The courthouse at 435 N. Park lists regular hours of 8:30 to 4:30. Both signatures are needed. The clerk specifically invites you to discuss options if someone can’t be there. Do that before sending one person downtown with both IDs."
+      ]
+    ],
+    "related": [],
+    "source": "https://nebraskalegislature.gov/laws/statutes.php?statute=33-110",
+    "localSources": [
+      "https://dodgecounty.nebraska.gov/sites/default/files/doc/Marriage%20License%20Requirements.pdf#page=1",
+      "https://dodgecounty.nebraska.gov/"
+    ],
+    "sourceLabels": [
+      "Nebraska Legislature · current clerk fees under § 33-110",
+      "Dodge checklist · signatures and ID, fee lines outdated",
+      "Dodge County · Fremont courthouse location and hours"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-nebraska-saunders",
+    "kind": "county",
+    "city": "Saunders County, NE",
+    "title": "How do we book a Saunders County magistrate for a Wahoo wedding?",
+    "answer": "Call County Court at 402-443-8120 for a ceremony appointment. The weekday window of eight to 4:30 on the marriage page is for applying for a license with the county clerk. Ask the court which times are available for vows.",
+    "sections": [
+      [
+        "Plan the Wahoo stop around both workdays",
+        "Both of you need to be present at the clerk’s office. Bring photo IDs, your parents’ names and birthplaces and $50 in cash or by check. Download the worksheet to see which family details you still need to track down."
+      ],
+      [
+        "If the appointment works but the drive doesn’t",
+        "You can bring a license issued by another Nebraska county to the ceremony in Wahoo. That’s worth knowing if getting to the local clerk together would mean a second day away from work. Keep track of which county issued it."
+      ],
+      [
+        "Looking for proof around an anniversary",
+        "For a recent Saunders license, send the clerk both names, the wedding month and year and $16 by check or money order to PO Box 61, Wahoo, NE 68066. After five years, start with the Saunders County Historical Society at 402-443-3090. The clerk cites limited storage."
+      ]
+    ],
+    "related": [],
+    "source": "https://saunderscounty.ne.gov/county-clerk/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "Saunders County · magistrate booking and older records"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-nebraska-gage",
+    "kind": "county",
+    "city": "Gage County, NE",
+    "title": "Which Gage County marriage paperwork can we mail to Beatrice?",
+    "answer": "You can order a copy by mail. To get the original license, both applicants go to the clerk and sign in person. The two forms at the top of the Gage County page are for different stages of the wedding.",
+    "sections": [
+      [
+        "Before you fill out the worksheet",
+        "Bring a current ID with both a photo and birth date, such as a passport. Gage specifically says a birth certificate won’t serve as identification here. If you have no Social Security number, ask for the clerk’s separate form."
+      ],
+      [
+        "Check the address before buying a second copy",
+        "Gage’s $66 application total already includes $16 for a certified copy. It goes out once the clerk gets the completed paperwork back. If you plan to move between the wedding and the honeymoon, tell the clerk where you’ll be receiving mail."
+      ],
+      [
+        "For a later order from a Gage record",
+        "Use the certified copy form or send both names, including the applicable maiden name, the full wedding date and $16 by check or money order to the Gage County Clerk, 612 Grant Street, PO Box 429, Beatrice, NE 68310. A family history photocopy costs just $1 and carries no certification."
+      ]
+    ],
+    "related": [],
+    "source": "https://gagecountyne.gov/county-clerk/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "Gage Clerk · original applications, mail orders and genealogy copies"
+    ],
+    "verified": "2026-12-12"
+  }
+]
