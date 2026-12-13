@@ -1,0 +1,261 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-philadelphia",
+    "city": "Philadelphia County, PA",
+    "title": "Philadelphia County marriage licenses at City Hall, from Room 413 to the last signature",
+    "answer": "Bring two forms of ID apiece to Room 413 at Philadelphia City Hall. Both of you can walk in on weekdays between 8 a.m. and 3:15 p.m. Choose the kind of license before you pay.",
+    "source": "https://www.phila.gov/services/permits-violations-licenses/get-a-license/get-a-marriage-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "Philadelphia Register of Wills · Room 413, ID and license types"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Who will sign after the vows?",
+        "A regular license costs $90. A qualified officiant presides, signs and returns it. A self-uniting license costs $100. A friend can still tell your story or lead the readings. You marry yourselves, sign with two witnesses and take responsibility for the return. Either way, the deadline for getting the license back to the department is ten days after the ceremony."
+      ],
+      [
+        "Four documents on the kitchen table",
+        "Each person needs current photo ID plus proof of a Social Security number or ITIN. Look at the city’s list if your wallet comes up short. A W-2 is one option. If you have neither number, the city lists a birth certificate or another acceptable photo ID as alternatives. Contact the office at least a week ahead if you need translation help."
+      ],
+      [
+        "Put the start date in your phones",
+        "You leave City Hall with the license, but it becomes valid on the third day after applying. Check the 60-day window from issuance against the ceremony date. Bring Visa, Mastercard or a money order to City Hall. Cash and personal checks won’t work."
+      ]
+    ],
+    "related": [
+      "pennsylvania-philadelphia"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 25,
+      "base": "de8c0ae8b3f1ed645f217f0005199c799923154d",
+      "status": "Eight Pennsylvania county guides. Montgomery County held because the clerk pages could not be confirmed. Lancaster uses the regular procedure, excluding older temporary notices. Lehigh’s application room is distinct from certified copy pickup. Compared guides with inherited PA pages. Those five city openings need separate revision. Reviewed timing, payment, interviews and source links. Local build and offline smoke tests passed. 311 pages; 225 new guides; 296 sitemap entries No release, indexing or paid activity.",
+      "next": "026 original planning guides for comparing photography, film, florist, music, rental, catering and coordination proposals. Avoid vendor- and venue- prefixes. Then 027 honeymoon logistics, followed by geographic expansion. Hold Montgomery County PA until live clerk instructions can be reviewed. Separate inherited template and 020 noindex repairs pending."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-allegheny",
+    "city": "Allegheny County, PA",
+    "title": "Allegheny County marriage licenses for couples leaving Pittsburgh before the wedding",
+    "answer": "If you’ll be staying at the wedding destination by the time a license arrives in the mail, ask Allegheny County about pickup at the City-County Building. You can use the license anywhere in Pennsylvania.",
+    "source": "https://www.pa.gov/agencies/health/contact-us/customer-service",
+    "localSources": [
+      "https://www.alleghenycounty.us/Government/Records/Marriage-Records/Marriage-License-Application"
+    ],
+    "sourceLabels": [
+      "Pennsylvania Department of Health · which county keeps the record",
+      "Allegheny County Department of Court Records · application, interview and pickup"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Where will you be in three weeks?",
+        "The county recommends applying at least two to three weeks ahead. Start a draft online if you still need to gather information. You can save it and pick it up again. Check for the email confirming submission, especially if someone else usually sorts the wedding mail."
+      ],
+      [
+        "Make room for the interview",
+        "You both need to attend with photo ID, either in person or by video. The county lists a $90 fee. A three-day wait follows processing. Circle the day you leave Pittsburgh and ask the Marriage License Section whether the license will be ready for collection by then. The counter is on the first floor."
+      ],
+      [
+        "If the wedding is in another county",
+        "Check that the ceremony is within 60 days of issuance. Give the person handling the paperwork the Allegheny County details before you leave. Later, when you need a certified record, look to the county that issued the license. The Pennsylvania Department of Health doesn’t hold it."
+      ]
+    ],
+    "related": [
+      "pennsylvania-pittsburgh"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-dauphin",
+    "city": "Dauphin County, PA",
+    "title": "Joining a Dauphin County marriage interview from two different places",
+    "answer": "One of you can be on a break in Harrisburg and the other at home. Dauphin County lets partners join the same marriage license video appointment from separate places. Each person needs to be able to share a screen.",
+    "source": "https://www.dauphincounty.gov/government/publicly-elected-officials/register-of-wills-clerk-of-orphans-court/marriage-license",
+    "localSources": [],
+    "sourceLabels": [
+      "Dauphin County Register of Wills · video conference, e-filing and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Try it on the actual device",
+        "A work computer that blocks screen sharing could leave you halfway through a signature. Try the camera and sharing controls in advance. Turn off notifications and close private tabs. Both of you will show ID on camera and share your screens as you sign electronically."
+      ],
+      [
+        "The meeting invitation comes later",
+        "File the application, upload the requested records, select the conference time and authorize payment. Watch for two messages. The first confirms the filing. The county sends the Avaya Cloud Office invitation on the day you meet. Make sure both partners know where to look for it."
+      ],
+      [
+        "Ask when the license will print",
+        "The county starts its three-day wait when staff print the license after your appointment. Counting from the day you uploaded the documents could leave you short. Tell the clerk during the call whether you want pickup or mail. If your calendar is tight, ask for the first date the license can be used before you disconnect."
+      ]
+    ],
+    "related": [
+      "pennsylvania-harrisburg"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-lehigh",
+    "city": "Lehigh County, PA",
+    "title": "The two forms to send before a Lehigh County marriage license appointment",
+    "answer": "Lehigh County wants the license application packet and the separate interview request at least 20 business days before your wedding. The court also asks you to stay within 60 days of the ceremony when submitting.",
+    "source": "https://www.pa.gov/agencies/health/contact-us/customer-service",
+    "localSources": [
+      "https://www.lccpa.org/selfhelp/Marriagelicense/",
+      "https://www.lccpa.org/department/marriage/hourscontact.nex"
+    ],
+    "sourceLabels": [
+      "Pennsylvania Department of Health · which county keeps the record",
+      "Lehigh County Court · two application forms and interview procedure",
+      "Lehigh County Court · license office hours and room number"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with a call to the officiant",
+        "The bottom of the application asks for a confirmed date and the name, title and telephone number of the person who has agreed to marry you. If a congregation has several people who might lead the service, get those details settled. For a different ceremony arrangement, ask the office how to complete that part at 610-782-3173."
+      ],
+      [
+        "Moved since you got your ID?",
+        "Follow the court’s submission instructions for both forms and the supporting documents. Include readable photo IDs for both people. If an address differs from the application, the court lists a recent postmarked envelope or utility bill as possible proof of residence. Check the list for prior marriages as well."
+      ],
+      [
+        "Wait for an actual appointment",
+        "Look for the interview time by email. Both applicants go to Room 123.5 at 455 West Hamilton Street in Allentown. Walk-ins and video interviews aren’t offered. For a time-sensitive certified copy after recording, the court directs you to Room 123. That half a room matters when you come back."
+      ]
+    ],
+    "related": [
+      "pennsylvania-allentown"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-lancaster",
+    "city": "Lancaster County, PA",
+    "title": "The Lancaster County courthouse visit that starts your marriage license wait",
+    "answer": "In Lancaster County, count to the third day after the oral examination. The email receipt for paying online won’t start that clock. Weekday interviews finish at 3:45 p.m. when the courthouse is open.",
+    "source": "https://www.pa.gov/agencies/health/contact-us/customer-service",
+    "localSources": [
+      "https://www.co.lancaster.pa.us/278/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Pennsylvania Department of Health · where to request a marriage record",
+      "Lancaster County Register of Wills · oral examination and ID requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Plan around North Duke Street",
+        "The regular process takes you to the second floor of the Lancaster County Courthouse at 50 N. Duke Street. The office starts oral interviews at 9 a.m. and doesn’t schedule appointments. If you’re coming into town to meet a caterer, leave a gap between the courthouse and the tasting. Check for weather or holiday closings before leaving home."
+      ],
+      [
+        "Look at the expiration date on each ID",
+        "Lancaster asks for current government identification with a photo and an expiration date. If you don’t have your Social Security number memorized, take the original card. For a prior divorce, look for the court seal and signature on the decree. A foreign-language decree needs an official English translation that’s notarized."
+      ],
+      [
+        "What to save for later",
+        "Save the emailed credit card receipt for the nonrefundable application fee. If you need proof of the marriage later, go back to the issuing county’s instructions for requesting a certified copy by mail. Send those instructions to whoever will be handling household paperwork after the wedding."
+      ]
+    ],
+    "related": [
+      "pennsylvania-lancaster"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-bucks",
+    "city": "Bucks County, PA",
+    "title": "Bucks County marriage applications for weddings near the state line",
+    "answer": "Start as a guest in the Bucks County online portal and plan for a joint video meeting. If your wedding weekend crosses into New Jersey, check which side will host the vows before you file.",
+    "source": "https://www.buckscounty.gov/662/Applying-for-a-Marriage-License",
+    "localSources": [
+      "https://www.dauphincounty.gov/government/publicly-elected-officials/register-of-wills-clerk-of-orphans-court/marriage-license"
+    ],
+    "sourceLabels": [
+      "Bucks County Register of Wills · online entry and virtual signing",
+      "Pennsylvania license boundaries explained by the Dauphin County clerk"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Look at the ceremony address first",
+        "A Pennsylvania license works across Pennsylvania counties and stops at the state line. If you’re considering one room for dinner and a different spot across the river for the ceremony, look up both addresses. Do the same for the rain location before you put it on the invitation."
+      ],
+      [
+        "Find the filing option in the portal",
+        "Follow the Register of Wills link on the county application page. Choose guest access, then the marriage application under e-filing. After you finish online, both of you appear together virtually to show identification and sign. Leave space on both calendars for that conversation, even if one partner is doing all the typing."
+      ],
+      [
+        "Will you marry yourselves?",
+        "Bucks offers self-uniting licenses. Ask about that choice before signing if you want family members to lead parts of the gathering. To keep the two sets of directions straight, write “vows” and “supper” beside the addresses on the invitation, with the town and state on both lines."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-chester",
+    "city": "Chester County, PA",
+    "title": "The two Wednesday cutoffs at Chester County’s marriage license office",
+    "answer": "West Chester offers Wednesday marriage license appointments until 6 p.m. For couples needing interpretation, the rules change at 4 p.m. A second cutoff at 4:30 p.m. changes how everyone pays.",
+    "source": "https://www.dauphincounty.gov/government/publicly-elected-officials/register-of-wills-clerk-of-orphans-court/marriage-license",
+    "localSources": [
+      "https://www.chesco.org/435/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Dauphin County clerk · where a Pennsylvania license can be used",
+      "Chester County Marriage License Department · late appointments and payment"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "At four, bring your interpreter",
+        "For an appointment at 4 p.m. or later, couples who need an interpreter have to bring one. Choose someone at least 18 who can show photo ID. If your interpreter can only come on a different morning, ask for that appointment before taking the evening opening."
+      ],
+      [
+        "At half past four, bring a credit card",
+        "The county lists a $75 license and a $1.69 card processing charge. Credit cards are required from 4:30 p.m. onward. Earlier appointments also allow cash. A check or money order won’t cover the visit at either hour."
+      ],
+      [
+        "Use the right phone number on the way",
+        "Book at 610-344-6395. Save 610-344-6335 separately for calling if you’re running late. You may have to reschedule after 15 minutes. Both partners normally come to the appointment, so work back from the later commute. Those Wednesday evening hours are for applications only. Make a separate plan for the ceremony after the three-day wait."
+      ],
+      [
+        "A weekend outside West Chester",
+        "A ceremony in another Pennsylvania county still works with this license. For a wedding out of state, pause before you reserve that late Wednesday slot and check with the place where you’ll exchange vows."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-pennsylvania-delaware",
+    "city": "Delaware County, PA",
+    "title": "How much time to block for a Delaware County, Pennsylvania marriage license",
+    "answer": "Allow at least 45 minutes on site for a Delaware County license appointment. The office asks you to arrive 15 minutes before the half-hour visit. Call 610-891-4416 to reserve a time.",
+    "source": "https://www.delcopa.gov/row/marriage",
+    "localSources": [],
+    "sourceLabels": [
+      "Delaware County Register of Wills · scheduling, pre-application and records"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Why call a month ahead?",
+        "The county recommends starting at least 30 days before the wedding. It gives a window of three to 60 days before the ceremony for issuance. Leave yourself room for a second trip. Arriving more than 15 minutes late means booking again, even if the online paperwork is done."
+      ],
+      [
+        "Finish the pre-application together",
+        "Open the county’s walkthrough video if you get stuck on the online form. Set aside government photo IDs. For a previous marriage, the office asks about the most recent one. Check whether you’ll need a certified decree from the county where the divorce happened or a death certificate from the appropriate state."
+      ],
+      [
+        "One errand before you leave home",
+        "If you’d rather avoid the $1.80 card charge on the $60 payment, bring a check or arrange a money order. For a credit or debit card payment, put the extra charge on the license line of your wedding budget. Keep a link to the records section for finding the completed entry later."
+      ]
+    ]
+  }
+]

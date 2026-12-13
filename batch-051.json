@@ -1,0 +1,296 @@
+[
+  {
+    "slug": "rhode-island-providence",
+    "kind": "city",
+    "title": "Providence City Hall marriage license hours change in summer",
+    "answer": "In July and August, aim to reach Room 104 well before three in the afternoon. Providence’s regular summer office hours extend to four, but marriage applications stop an hour earlier.",
+    "related": [
+      "rhode-island-cranston"
+    ],
+    "sections": [
+      [
+        "Plan around the marriage desk",
+        "At 25 Dorrance Street, the city reviews applications in order of arrival on weekdays starting at 9:30. Outside July and August the window runs until 3:30. There’s no appointment to hold a spot while a partner is on the way. Meet at the entrance with both sets of papers."
+      ],
+      [
+        "Put the address evidence beside the ID",
+        "Providence asks for proof of residence as well as valid government identification. A pay stub or car registration bearing the current address is on its list. Check the certified birth records for parents’ names. For documents in another language the city calls for a certified and notarized English translation."
+      ],
+      [
+        "When your partner lives across the city line",
+        "If one of you lives in Cranston and the other in Providence, state guidance lets you choose either home city. Compare the Providence walk-in window with Cranston’s set appointments. Two people living out of state would use Providence only for a ceremony in the city."
+      ]
+    ],
+    "source": "https://www.providenceri.gov/vital-statistics/requirements-marriage-license/",
+    "localSources": [
+      "https://www.providenceri.gov/vital-records/",
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "Providence · application hours and documentation",
+      "Providence Vital Records · City Hall location",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Providence, RI",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 51,
+      "base": "aa4b96544d0852ae8774c1ab694d9c44ef64633e",
+      "status": "Nine Rhode Island municipal license guides. Checked each local clerk plus the state checklist. Separated local paperwork and visitor examples, reviewed against the state overview. Hold Newport and Middletown RI until direct official guidance can be opened. Local build, originality checks and offline smoke tests passed. 524 pages; 438 new guides; 509 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "052 Maine municipalities. Verify governing residency and application offices before Portland, South Portland, Bar Harbor, York, Kennebunkport, Camden and alternatives. Then 053 ceremony or relationship resources. Keep Connecticut New Haven/Stamford holds, 048 and 047 checks, 045, 043, 039 and 031 source list, 020 indexing and inherited reviews."
+    }
+  },
+  {
+    "slug": "rhode-island-cranston",
+    "kind": "city",
+    "title": "Choosing one of Cranston’s three marriage license appointments",
+    "answer": "Cranston offers three appointments each business day, at 9:30, 11:30 and 1:30. Call through the city clerk’s staff directory to book. Room 207 doesn’t take walk-ins.",
+    "related": [
+      "rhode-island-warwick"
+    ],
+    "sections": [
+      [
+        "Run the three times past both workplaces",
+        "If you’re hoping to use a lunch break, look at the trip to 869 Park Avenue from both directions before requesting 11:30. Cranston books in order of requests and warns that the calendar can fill quickly. Agree on a second date before one of you calls."
+      ],
+      [
+        "Keep the signature lines blank",
+        "You can complete the marriage worksheet ahead of time, but Cranston wants to watch you sign. Put both birth certificates and government photo IDs with the worksheet. If you’re applying on the strength of a Cranston address missing from your ID, add a lease or utility bill showing you live there."
+      ],
+      [
+        "Bring something other than a card",
+        "Room 207 lists $24 by cash, check or money order. If one partner lives in Cranston and the other outside Rhode Island, plan on this office even if you’ve picked a different Rhode Island town for the ceremony."
+      ]
+    ],
+    "source": "https://cranstonri.gov/departments/city-clerk-records-and-licenses/marriage-licenses-and-requirements/",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "Cranston City Clerk · Room 207 checklist and scheduling",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Cranston, RI"
+  },
+  {
+    "slug": "rhode-island-warwick",
+    "kind": "city",
+    "title": "The four pieces of mail to collect before a Warwick wedding visit",
+    "answer": "Warwick asks each partner for two pieces of first-class mail from different senders showing their name and current address. Start a stack for each person before you pick an appointment.",
+    "related": [],
+    "sections": [
+      [
+        "If the mailbox mostly holds one name",
+        "Spread out what arrived this week. Two envelopes from the same company don’t satisfy the different-sender instruction. If one of you just moved or receives everything electronically, ask the clerk what they can accept before clearing a morning for the trip."
+      ],
+      [
+        "Check the surface of the birth certificate",
+        "A laminated keepsake can look beautifully preserved and still be the wrong thing to bring. Warwick calls for certified long-form birth records and rules out laminated copies and photocopies. Bring driver’s licenses or other government photo ID. If you were born abroad, review the original-document and certified-translation directions with the office."
+      ],
+      [
+        "Leave the noon hour open",
+        "Contact Warwick for an appointment in its posted weekday windows, 8:30 to noon and one to 3:30 outside holidays. If neither of you lives in Rhode Island, check that your ceremony is in Warwick before arranging the visit. A hotel room here alone won’t put you at this counter."
+      ]
+    ],
+    "source": "https://www.warwickri.gov/204/City-of-Warwick-Marriage-License-Guideli",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "City of Warwick · first-class mail and long-form certificates",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Warwick, RI"
+  },
+  {
+    "slug": "rhode-island-new-shoreham",
+    "kind": "city",
+    "title": "A Block Island wedding and the trip to New Shoreham Town Hall",
+    "answer": "If you both live outside Rhode Island and plan to marry on Block Island, send your paperwork to New Shoreham before booking the Town Hall visit. Both of you need to be on the island for pickup.",
+    "related": [],
+    "sections": [
+      [
+        "Let the clerk see the papers while you’re still home",
+        "Complete both pages of the wedding worksheet with daytime contact details. Follow the town’s submission instructions for birth certificates, driver’s licenses and any applicable prior marriage records. Verify the recipient on the town site before sending personal documents. Request the appointment after submission so there’s time to resolve questions."
+      ],
+      [
+        "Pack for the counter as well as the ceremony",
+        "Sign the original worksheet at Town Hall. Take your original documents and photo IDs even after sending copies. If you’ve tucked away a hospital birth record, replace it in the folder with a government-issued certified birth certificate. Bring cash or a check for the $24 fee."
+      ],
+      [
+        "Decide whether you want mail from the island",
+        "The town won’t automatically send a certified copy afterward. Its first copy costs $22 in person or $25 by mail. If you’ll be home before the record is ready, ask about the mail order while you’re both at the desk."
+      ]
+    ],
+    "source": "https://newshorehamri.gov/152/Marriage-License-Information",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "New Shoreham Town Clerk · Block Island paperwork, appointments and copies",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "New Shoreham, RI"
+  },
+  {
+    "slug": "rhode-island-bristol",
+    "kind": "city",
+    "title": "Which birth certificate will Bristol accept for a marriage license?",
+    "answer": "Bristol, Rhode Island, wants a certified long-form certificate showing each parent’s full name and birthplace. Look beyond the seal before deciding the certificate in your drawer will work.",
+    "related": [
+      "rhode-island-portsmouth"
+    ],
+    "sections": [
+      [
+        "Check the lines below your own birthplace",
+        "The town specifically excludes short abstracts and records without the parent details. It also excludes church and hospital records. If you need another copy, tell the city or state of birth which fields Bristol expects so you don’t order a shorter version again."
+      ],
+      [
+        "Check the translation separately",
+        "For applicants born abroad, Bristol calls for a certified translator. The clerk specifically distinguishes a certified translation from one that has simply been notarized. Describe the paperwork you already have to the office at 401-253-7000 before paying to have anything redone."
+      ],
+      [
+        "Use the walk-in window once the records are ready",
+        "Bristol accepts applications from eight to 3:30 without appointments. Complete the worksheet and take your picture IDs. The two of you sign in front of the clerk or assistant. If you’re choosing between two Rhode Island home towns, consider whether that walk-in window fits better than a reserved slot elsewhere."
+      ]
+    ],
+    "source": "https://www.bristolri.gov/218/Marriage-License",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "Town of Bristol · long-form birth record and translation requirements",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Bristol, RI"
+  },
+  {
+    "slug": "rhode-island-portsmouth",
+    "kind": "city",
+    "title": "Thursday evening or Friday morning at the Portsmouth clerk?",
+    "answer": "Portsmouth gives couples until 5:30 p.m. to arrive together on Thursday. Friday’s cutoff is noon. For two different work schedules, that Thursday window can save a day off.",
+    "related": [],
+    "sections": [
+      [
+        "Build in the half hour at the counter",
+        "The town estimates about 30 minutes for licensing. Monday through Wednesday it asks you both to arrive by 3:30. If one partner is leaving work late, decide before setting out whether Thursday gives you a more comfortable margin. Check the town notice for holiday changes."
+      ],
+      [
+        "Set aside $24 in cash",
+        "Portsmouth specifies cash and excludes checks. Pair that with your current photo IDs and certified long-form birth records bearing raised seals and the parent details. If a passport is your ID, add evidence of where you live. Rhode Island asks for address proof when the ID doesn’t show it."
+      ],
+      [
+        "Make a separate plan for the vows",
+        "The town directs couples to arrange a qualified officiant elsewhere. Its page links a guide for completing the paperwork. Pass that on with the exact location of your ceremony, especially if you live out of state and the other wedding events are in a neighboring town."
+      ]
+    ],
+    "source": "https://portsmouthri.gov/161/Marriage-Licenses",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "Portsmouth · arrival cutoffs, license payment and officiant guide",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Portsmouth, RI"
+  },
+  {
+    "slug": "rhode-island-westerly",
+    "kind": "city",
+    "title": "A Westerly wedding when one partner lives in Connecticut",
+    "answer": "If one of you lives in Westerly and the other in Connecticut, apply in Westerly for your Rhode Island wedding. If you both live in Connecticut, your Rhode Island ceremony address decides where to go.",
+    "related": [],
+    "sections": [
+      [
+        "Make one call before ordering a translation",
+        "Westerly gives detailed directions for records in languages other than English. Ask which originals and certified translations the clerk needs and read its American Translators Association requirements before selecting a translator. That question belongs on the first call to 401-348-2507, while you can still change the appointment date."
+      ],
+      [
+        "Use the worksheet as a packing list",
+        "Print the town’s form and work through it beside your certified birth records. Save both signatures for the office. Check the addresses on your photo IDs. If one of you is still carrying a card from the other side of the state line, take proof of the current address."
+      ],
+      [
+        "Match the judge’s calendar to the clerk’s",
+        "Appointments with the clerk run on weekdays between nine and 3:30. Westerly also posts a separate list of judges who perform marriages. Call the person you’re considering and settle the location before making travel plans around the paperwork visit."
+      ]
+    ],
+    "source": "https://www.westerlyri.gov/401/Marriage-Licenses",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "Westerly Town Clerk · translation guidance and appointment number",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Westerly, RI"
+  },
+  {
+    "slug": "rhode-island-jamestown",
+    "kind": "city",
+    "title": "What goes ahead to Jamestown and what travels with you",
+    "answer": "Jamestown asks for scans before the visit and certified birth records with raised seals at the appointment. Keep the originals together after scanning so they make the trip with you.",
+    "related": [],
+    "sections": [
+      [
+        "Call before sending personal documents",
+        "Use 401-423-7282 to book a weekday appointment between 8:30 and four. Verify the submission address on the town’s current vital records page. The advance packet includes the marriage worksheet and scans of both birth records and government identification."
+      ],
+      [
+        "Open the folder once more",
+        "Bring the identification you scanned along with the original certified records. If there’s a previous marriage, review the clerk’s request for certified divorce or death records. Before leaving for Jamestown, ask whether anything in the scans needs clarification. That’s especially helpful when you’re both traveling from outside Rhode Island for the ceremony."
+      ],
+      [
+        "Put a reminder on the calendar for afterward",
+        "Jamestown doesn’t automatically mail a certified copy. You need to request and pay for it after the wedding. Pick the person who will follow up and write down the address where you want it sent if you’re moving after the trip."
+      ]
+    ],
+    "source": "https://www.jamestownri.gov/vitalrecords",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "Jamestown Town Clerk · advance review, originals and certificate orders",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Jamestown, RI"
+  },
+  {
+    "slug": "rhode-island-narragansett",
+    "kind": "city",
+    "title": "How much time to leave for a Narragansett marriage license",
+    "answer": "The Narragansett clerk estimates 20 to 30 minutes for processing and wants applications in by four. Call for an appointment before adding the clerk’s office to an afternoon of wedding errands.",
+    "related": [],
+    "sections": [
+      [
+        "Which part of the day happens here?",
+        "Two out-of-state applicants use Narragansett when the ceremony takes place here. If the shore is just where you’re having dinner and the vows happen in another town, check that town first. A Narragansett resident can use the local office for a wedding elsewhere in Rhode Island."
+      ],
+      [
+        "Bring the court seal into the conversation",
+        "If you’ve been in a previous legal relationship, the town’s instructions cover civil unions and registered domestic partnerships as well as marriages. For a court decree, look for a raised seal or original stamped court seal on the certified final record. Ask about any uncertainty before traveling."
+      ],
+      [
+        "Bring the worksheet off the screen",
+        "Download, complete and print the town’s worksheet to save time. Take certified government birth records and picture IDs for each of you. The town lists the license at $24 and gives you separate handbooks for the couple and the officiant. Share the latter with the person conducting your ceremony."
+      ]
+    ],
+    "source": "https://narragansettri.gov/318/Marriage-Licenses",
+    "localSources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2025-03/Marriage-Requirements-Checklist.pdf"
+    ],
+    "sourceLabels": [
+      "Narragansett · worksheet, processing time and prior records",
+      "Rhode Island Department of Health · choosing a town and proving residence"
+    ],
+    "verified": "2026-12-12",
+    "city": "Narragansett, RI"
+  }
+]

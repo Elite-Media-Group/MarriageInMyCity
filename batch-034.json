@@ -1,0 +1,251 @@
+[
+  {
+    "kind": "city",
+    "slug": "maryland-annapolis",
+    "city": "Annapolis, MD",
+    "title": "A wedding picnic at Truxtun Park in Annapolis before sunset",
+    "answer": "For a casual meal with family after the vows, ask Annapolis Recreation and Parks about one of the three Truxtun Park pavilions. Groups of ten or more need an advance permit. Everyone needs to be out before sunset.",
+    "source": "https://www.annapolis.gov/396/Pavilion-Rentals",
+    "localSources": [
+      "https://www.annapolis.gov/465/Special-Events"
+    ],
+    "sourceLabels": [
+      "Annapolis Recreation and Parks · Truxtun Park pavilions",
+      "City of Annapolis · park requests and special events"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which landmark goes in the family text?",
+        "The city lists the first pavilion near the boat ramp, the second by the skate park and the third by the pool playground. If the caterer needs power, ask about the boat ramp pavilion. Walk over to the Harbormaster’s Field Office building at 180 Truxtun Park Road so you can point guests toward the restrooms."
+      ],
+      [
+        "Pass the toast down the table",
+        "The pavilion rules exclude amplified music. A short toast around the picnic tables can work nicely here. If you’re picturing a DJ and an evening of dancing, save that part of the celebration for another space. Leave daylight to pack the remaining food and load the cars."
+      ],
+      [
+        "Check the price directly",
+        "The rate table carries old dates. Call 410-263-7958 to confirm current rent and deposit, describe the wedding gathering and ask whether any additional approval is needed. You can also visit the Pip Moyer Recreation Center at 273 Hilltop Lane."
+      ]
+    ],
+    "related": [
+      "county-maryland-anne-arundel"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 34,
+      "base": "3edf9a82064109bee652358fce54901cf45495ae",
+      "status": "Two Maryland cities and six counties. Frederick timing clarified against §2-405. Talbot conflicting fee timing flagged for callers. Excluded stale pavilion prices and inconsistent age summaries. Maryland office, park and coastal planning paths compared with 003. Each record contains sources checked 2026-12-12. Local build and offline smoke tests passed. 386 pages; 300 new guides; 371 sitemap entries No release, indexing or paid activity.",
+      "next": "035 tradition guides. Use primary institutions and community voices, qualify regional and family differences, avoid redoing batch 015 subjects. Then 036 Midwestern city and county coverage. Retain the sources on hold in 031 plus separate review of inherited templates and two excluded 020 articles."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-frederick",
+    "city": "Frederick County, MD",
+    "title": "Who fits in Frederick County’s civil wedding room?",
+    "answer": "The clerk describes space for the couple and four to six guests. A photographer uses one of those guest places. Confirm your count with the office before inviting both families into the room.",
+    "source": "https://www.mdcourts.gov/clerks/frederick/marriage",
+    "localSources": [
+      "https://mgaleg.maryland.gov/2026RS/Statute_Web/gfl/2-405.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Frederick County Circuit Court · application and ceremony room",
+      "Maryland General Assembly · Family Law §2-405, license effective time"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make two photo lists",
+        "Put the people who need to appear in the ceremony pictures on the first list. Make another for a larger portrait somewhere else afterward. The clerk limits courthouse photography to the designated ceremony room. Give the photographer the names on both lists and agree where the second group should wait."
+      ],
+      [
+        "Choose an application day before the ceremony day",
+        "For an in-person filing, one partner can take the completed preliminary application and proof of age for both people. Applications run from 8:30 a.m. to 4 p.m. on nonholiday weekdays. The clerk’s page uses both a 48-hour description and a calendar rule. State law ordinarily sets the start at 6 a.m. on the second calendar day after issuance. Confirm the time on your license."
+      ],
+      [
+        "What to budget for the two visits",
+        "The county charges $75 for the license. A clerk ceremony costs another $25, collected at the wedding. Reserve a ceremony appointment between 9 a.m. and 3:30 p.m. on a working weekday. Allow for a service charge if you use a card."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-prince-georges",
+    "city": "Prince George’s County, MD",
+    "title": "Mailing a marriage application to Prince George’s County from out of town",
+    "answer": "If neither of you lives in Prince George’s County and you can’t apply in person, ask the official who issues marriage licenses where you live to help with Maryland’s nonresident affidavit. An ordinary notary can’t do that job.",
+    "source": "https://www.mdcourts.gov/sites/default/files/court-forms/ccfm066.pdf#page=2",
+    "localSources": [
+      "https://princegeorgescourts.org/225/Marriage-License",
+      "https://mgaleg.maryland.gov/2026RS/Statute_Web/gfl/2-405.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Maryland Judiciary · nonresident application and signing instructions",
+      "Prince George’s Circuit Court · license department mail and ceremony fees",
+      "Maryland General Assembly · Family Law §2-405, license effective time"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make one call before taking time off",
+        "Ask if the local office will handle Maryland form CC-FM-066. An official outside Maryland can decline. Bring government records showing both dates of birth and wait for the official to tell you to sign. Check for the official seal before you leave."
+      ],
+      [
+        "Use the mailing instructions for Upper Marlboro",
+        "Prince George’s asks for a $70 money order payable to Clerk of the Court. Send it with the completed form to the License Department, 14735 Main Street, Upper Marlboro, MD 20772. A personal check can send the packet right back to you."
+      ],
+      [
+        "Leave room for a reply",
+        "The postmark won’t tell you when the wedding can happen. The ordinary effective time is 6 a.m. on the second calendar day after issuance. If you’re planning a clerk ceremony, confirm availability separately and budget another $25, payable just before the ceremony."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-harford",
+    "city": "Harford County, MD",
+    "title": "A Harford County courthouse wedding with children in the guest count",
+    "answer": "Twenty people means twenty in all at the civil ceremony in Bel Air. Count yourselves and every child, including a baby in someone’s arms. The clerk says people beyond the limit can’t come in.",
+    "source": "https://www.mdcourts.gov/clerks/harford/marriage",
+    "localSources": [],
+    "sourceLabels": [
+      "Harford County Circuit Court · license desk and Bel Air ceremony room"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Run the count with real names",
+        "Start with the two of you and add four parents, six siblings and their six partners. That leaves two places. Before offering them, ask how the office counts a photographer or someone helping with communication. Make plans for the rest of the family to join you afterward."
+      ],
+      [
+        "Two different ways to get on the calendar",
+        "The licensing counter takes walk-ins. One person can apply with valid government ID for both. Once you’ve applied, contact the licensing department for a weekday ceremony appointment. The office describes limited openings. It’s worth having a second date everyone can manage."
+      ],
+      [
+        "Give guests the room name",
+        "Meet at the Ceremonial Room, 24 Office Street, Bel Air. Both partners need valid identification for the wedding. Have $25 ready for the nonrefundable ceremony fee in cash or on an accepted credit card. Arrange any interpreting help before the day and check the clerk’s translator instructions."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-carroll",
+    "city": "Carroll County, MD",
+    "title": "When just one partner lives in Carroll County",
+    "answer": "If either of you lives in Carroll County and you’re marrying there, skip the nonresident affidavit. One of you can take both sets of identification to Land Records and Licensing to apply.",
+    "source": "https://www.mdcourts.gov/clerks/carroll/marriage",
+    "localSources": [
+      "https://www.mdcourts.gov/sites/default/files/court-forms/ccfm066.pdf#page=2"
+    ],
+    "sourceLabels": [
+      "Carroll County Circuit Court · residents, ceremony appointments and payment",
+      "Maryland Judiciary · who may use the nonresident form"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which partner should go?",
+        "Pick the one who can get to the counter with a government photo ID for each person. Work through the application together first. Check physical addresses, birth states and Social Security numbers. For each prior divorce or death of a spouse, gather the place and date. Ask about supporting records if it happened within the past 30 days."
+      ],
+      [
+        "Keep the two payments straight",
+        "The walk-in license visit costs $35. The clerk lists Visa, Mastercard and Discover for in-office payments. The office won’t take a card by phone. A ceremony with the clerk adds $25 at the wedding."
+      ],
+      [
+        "Who will meet us on the grounds?",
+        "Call 410-386-8760 for the separate ceremony appointment. If you’d like the clerk of court personally to officiate, mention that when you call. The county describes a ceremony on the courthouse grounds. Confirm the precise meeting point, what happens in bad weather and whether a guest who needs a chair will have one."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-talbot",
+    "city": "Talbot County, MD",
+    "title": "A Talbot County civil wedding when the payment instructions look different",
+    "answer": "Talbot County gives different instructions for in-person applicants and couples using the nonresident affidavit. If you’re applying by mail and also want the clerk to marry you, confirm the ceremony payment before buying a money order.",
+    "source": "https://www.mdcourts.gov/clerks/talbot/marriage",
+    "localSources": [],
+    "sourceLabels": [
+      "Talbot County Circuit Court · payment instructions and civil ceremonies"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "At the counter before four",
+        "Although the office stays open until 4:30 p.m., marriage applications finish at four. For an in-person license, bring proof of age for both partners. The $35 payment can be made with cash, Visa or Mastercard. If paying cash, break any bills larger than $50 before you arrive."
+      ],
+      [
+        "If neither of you lives here",
+        "If you can’t come in, call 410-822-2611, extension 2, about the affidavit. The mail instructions specify a certified check or money order for the license. They also mention paying the $25 ceremony fee with the application. A separate section instructs couples to bring cash for that fee on the day. Ask the department which applies to your booking."
+      ],
+      [
+        "Where to meet for the vows",
+        "Clerk ceremonies take place by appointment on the courthouse grounds on nonholiday weekdays. You need a Talbot County ceremony to use this license. If you’re moving the vows to another property on the Eastern Shore, check the county before changing the reservation."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-worcester",
+    "city": "Worcester County, MD",
+    "title": "A Worcester County marriage license for a Saturday on the Eastern Shore",
+    "answer": "The Worcester County clerk says Thursday is the latest ordinary application day for a Saturday wedding. That puts the start at 6 a.m. Saturday. If you’re arriving in Ocean City on Friday, plan an earlier visit to Snow Hill.",
+    "source": "https://www.mdcourts.gov/clerks/worcester/marriage",
+    "localSources": [
+      "https://oceancitymd.gov/oc/departments/city-clerk/beach-wedding-form/"
+    ],
+    "sourceLabels": [
+      "Worcester County Circuit Court · licensing, chapel and certified copies",
+      "Town of Ocean City · Snow Hill license office and beach wedding form"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Who can make the trip?",
+        "Only one partner needs to appear. Bring $35 in cash and proof of age for both of you. Check the court’s prior marriage section if either of you has been divorced. It asks for a copy of the decree as well as the date and place. If neither of you can make it, read the nonresident procedure early."
+      ],
+      [
+        "If you’d like the chapel instead",
+        "The clerk offers civil weddings on working weekdays by appointment. Ask specifically for the circuit court wedding chapel when you call 410-632-5500. Take another $25 in cash for the ceremony. A Saturday beach plan won’t automatically transfer into that room if the weather turns."
+      ],
+      [
+        "Three copies travel together",
+        "Keep all three license copies with their instructions for the person marrying you. Later, a certified copy request by mail should include the names at marriage, the wedding date, a return address and a $5.50 check or money order payable to Clerk of Court."
+      ]
+    ],
+    "related": [
+      "maryland-ocean-city"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "maryland-ocean-city",
+    "city": "Ocean City, MD",
+    "title": "Check the Ocean City events calendar before choosing your stretch of beach",
+    "answer": "Ocean City asks couples to check special events because a town event takes priority over a beach wedding. Pick the ceremony location with that calendar open and give your guests a precise way to find you.",
+    "source": "https://oceancitymd.gov/oc/departments/city-clerk/beach-wedding-form/",
+    "localSources": [
+      "https://www.mdcourts.gov/clerks/worcester/marriage"
+    ],
+    "sourceLabels": [
+      "Town of Ocean City · beach wedding notice and events calendar",
+      "Worcester County Circuit Court · effective date and county limits"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the walk from the hotel",
+        "Take the route a guest would use from the front door to the sand. Choose a landmark you can describe to someone who has never stayed here. If your favorite spot is near an event, look at the approach as well as the ceremony area. Ask the town about any conflict before you send directions."
+      ],
+      [
+        "Gather the answers for the beach form",
+        "Alongside your ceremony date, time and location, the town asks for guest numbers, where you’ll stay, how many nights and the reception location. Agree on those details before sitting down with the form. The town links to interested officiants and leaves the choice to you."
+      ],
+      [
+        "Save a local address for the rain plan",
+        "The county license comes through the circuit court in Snow Hill. The town’s beach form serves a different purpose. If the backup room is outside Worcester County, call the clerk before relying on it for the vows. A change of dinner address alone is a much simpler decision."
+      ]
+    ]
+  }
+]

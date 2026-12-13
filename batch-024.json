@@ -1,0 +1,273 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-texas-harris",
+    "city": "Harris County, TX",
+    "title": "Getting a Harris County marriage license closer to home",
+    "answer": "You can get a marriage license at any of the ten Harris County Clerk annexes. A couple meeting after work in Pasadena can leave downtown Houston out of the trip.",
+    "source": "https://guides.sll.texas.gov/marriage-in-texas/conducting-the-ceremony",
+    "localSources": [
+      "https://cclerk.hctx.net/PersonalRecords.aspx",
+      "https://cclerk.hctx.net/ContactUs.aspx"
+    ],
+    "sourceLabels": [
+      "Texas State Law Library · ceremony timing and return",
+      "Harris County Clerk · Personal Records, marriage fees and recording",
+      "Harris County Clerk · annex services and locations"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Where can you both get away for an hour?",
+        "If one of you works in Baytown, try the annex at 701 W. Baker Road. In Pasadena the address is 101 S. Richey Street. The clerk lists weekday hours of 8 a.m. to 4:30 p.m. across the system. Call the annex about the last application it can start if getting there means leaving a shift early."
+      ],
+      [
+        "Read both IDs before you budget",
+        "Go together with valid identification. Harris County lists an $81 fee when at least one applicant can show Texas residency on valid ID. Otherwise the figure jumps to $181. If you recently moved, ask Personal Records about your documents before you make the drive."
+      ],
+      [
+        "Where will the original go?",
+        "Give the officiant the Harris County return instructions. Texas allows up to 30 days after the ceremony to return the completed license to the issuing clerk. Harris accepts it by mail or at any location. The clerk allows another week or two after receipt for the original to make its way back to you. For a missing document, call 713-274-8686."
+      ]
+    ],
+    "related": [
+      "texas-houston"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 24,
+      "base": "d4c2d374a626405e81f00fd5d8075a06af1d0148",
+      "status": "Eight Texas counties. Source review covered annexes, records, certificate rules and local hours. Dallas JP page differs on booking hours and includes older procedures. Direct readers to confirm. El Paso closure labeled temporary. Five inherited Texas city intros share a template and need a separate rewrite pass. Independently compared text and links. Local build and offline smoke tests passed. 303 pages; 217 new guides; 288 sitemap entries No release, indexing or paid activity.",
+      "next": "025 Pennsylvania counties. Check Philadelphia, Allegheny, Dauphin, Lehigh, Lancaster, Bucks, Montgomery, Chester and Delaware individually. Next 026 planning guides to compare vendor proposals, then 027 honeymoon logistics. Hold edits to inherited pages and batch 020 exclusions for separate authorization."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-texas-bexar",
+    "city": "Bexar County, TX",
+    "title": "A Bexar County marriage license on the South Side or downtown",
+    "answer": "The Bexar County Clerk handles marriage licenses at the Southside Annex on Pleasanton Road, the Paul Elizondo Tower downtown and mobile Records on the Run stops.",
+    "source": "https://guides.sll.texas.gov/marriage-in-texas/marriage-licenses",
+    "localSources": [
+      "https://www.bexar.org/2957/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Texas State Law Library · where to apply",
+      "Bexar County Clerk · offices, forms and proof of identity"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Pick the counter that fits your week",
+        "A trip downtown for a tasting could double as a license visit if both of you are free. Look for Suite 120 at 101 W. Nueva. If your schedules overlap closer to the South Side, meet at 3505 Pleasanton Road instead. For a mobile stop, open the clerk’s current calendar and check how late the team will take applications there."
+      ],
+      [
+        "Two forms sit side by side",
+        "For a wedding that’s still ahead, choose the regular marriage license form. The neighboring informal marriage option concerns an existing relationship under different conditions. Follow the in-person instructions even if you fill in the details online. If a partner can’t attend, ask about the notarized absent applicant form before anyone goes alone."
+      ],
+      [
+        "Leave the American Express card at home",
+        "The standard license costs $80. The clerk accepts cash and credit cards other than American Express. A passport is one of the options to establish age and identity. Bring your Social Security numbers if applicable. If you’ll marry elsewhere in Texas, the Bexar license can travel with you."
+      ]
+    ],
+    "related": [
+      "texas-san-antonio"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-texas-dallas",
+    "city": "Dallas County, TX",
+    "title": "Two Dallas County doors marked Suite 2100 on the way to a wedding",
+    "answer": "The Dallas County Clerk’s Records Building is at 500 Elm Street. Judge Seider’s courtroom is at 6820 LBJ Freeway. Both list Suite 2100, an easy detail to get right at the wrong building.",
+    "source": "https://guides.sll.texas.gov/marriage-in-texas/conducting-the-ceremony",
+    "localSources": [
+      "https://guides.sll.texas.gov/marriage-in-texas/marriage-licenses",
+      "https://www.dallascounty.org/government/jpcourts/3-2/wedding-ceremonies-marriage-license-information.php"
+    ],
+    "sourceLabels": [
+      "Texas State Law Library · ceremony timing and return",
+      "Texas State Law Library · where to apply",
+      "Dallas County Justice of the Peace 3-2 · directions, license and ceremony details"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Separate the appointments in your calendar",
+        "For the license, contact the clerk directly about current booking and residency procedures. The court’s directory includes older distancing instructions. The Texas State Law Library explains that you can apply through any Texas county clerk. A license issued at noon Tuesday ordinarily clears the 72-hour wait at noon Friday."
+      ],
+      [
+        "Give guests the Hillcrest and LBJ landmark",
+        "For the ceremony in Precinct 3, Place 2, share the North Dallas Government Center at the southwest corner of Hillcrest and LBJ. Retire any directions to Marsh Lane or the former Richardson location. The elevators are just past the stairs. On the second floor, check in at the counter beyond the glass doors."
+      ],
+      [
+        "Talk about the vows when you book",
+        "The court offers ceremonies in English or Spanish and invites requests for family traditions. Call 214-904-3042 for a specific slot, especially late in the day. Two sections of the court page give different closing times for appointments. Ask about the size of your group and where a photographer can stand in the windowed courtroom."
+      ]
+    ],
+    "related": [
+      "texas-dallas"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-texas-tarrant",
+    "city": "Tarrant County, TX",
+    "title": "How to get a Tarrant County marriage license recorded while you wait",
+    "answer": "After the ceremony, Tarrant County offers recording on the spot when someone named on the license brings in the completed document. That can save a trip to the mailbox before a move.",
+    "source": "https://www.tarrantcountytx.gov/en/county-clerk/vital-records/marriage-licenses.html",
+    "localSources": [
+      "https://guides.sll.texas.gov/marriage-in-texas/conducting-the-ceremony"
+    ],
+    "sourceLabels": [
+      "Tarrant County Clerk · fees, residency evidence and hand delivery",
+      "Texas State Law Library · ceremony timing and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Agree on the handoff before the wedding",
+        "Tell your officiant you’d like to bring the signed license in personally. Agree on who will check it, where it will go after the vows and when you’ll deliver it. The Texas return deadline is 30 days after the ceremony. Tarrant says it mails the recorded license to the couple if somebody else delivers it."
+      ],
+      [
+        "Choose a subcourthouse if that’s easier",
+        "You can save the application online and go together to sign and pay downtown or at a Tarrant County subcourthouse. Look closely at the spelling on your photo IDs first. The clerk uses the names shown there, right down to the spelling."
+      ],
+      [
+        "Just moved to Fort Worth?",
+        "If you still carry out-of-state IDs, check the residency list. It includes vehicle registration and a pay stub, along with other options. A post office box address won’t work. The posted formal license fee is $76, with a $100 charge if neither partner can prove Texas residency."
+      ]
+    ],
+    "related": [
+      "texas-fort-worth"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-texas-travis",
+    "city": "Travis County, TX",
+    "title": "Which Austin address goes on a Travis County marriage license errand?",
+    "answer": "Travis County takes walk-ins at Airport Boulevard, the Civil Family Courthouse on Guadalupe and the Raul Martinez Office Building on McKinney Falls Parkway. The mailing address is different from all three.",
+    "source": "https://countyclerk.traviscountytx.gov/departments/recording/marriage-license/",
+    "localSources": [
+      "https://guides.sll.texas.gov/marriage-in-texas/conducting-the-ceremony"
+    ],
+    "sourceLabels": [
+      "Travis County Clerk · walk-in offices and return addresses",
+      "Texas State Law Library · timing and officiant duties"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Meeting downtown between appointments",
+        "At 1700 Guadalupe Street, go up to the fourth floor for Suite 4.300. If getting downtown would mean a second trip through town for one of you, try 5501 Airport Boulevard, Suite 196, or 4011 McKinney Falls Parkway, Suite 1200. Pick the office where you can arrive together with your proof of identity."
+      ],
+      [
+        "Before you leave for the courthouse",
+        "Follow the marriage application link from the clerk’s page. If you finished a qualifying Twogether course, dig out the completion certificate now. The county needs it at issuance for the $20 rate. The regular fee is $80."
+      ],
+      [
+        "Give a visiting officiant the right address",
+        "If the officiant is heading home after the wedding, have an envelope ready for Travis County Clerk, Recording Division, P.O. Box 149325, Austin, TX 78714. All three counters also take completed licenses in person. Ask the officiant to confirm when it’s been sent back and follow up well before the 30-day deadline."
+      ]
+    ],
+    "related": [
+      "texas-austin"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-texas-collin",
+    "city": "Collin County, TX",
+    "title": "When to start the Collin County marriage application for a Plano visit",
+    "answer": "Collin County gives you ten calendar days after online submission to come in together on a standard application. Choose your day at the Plano office before you press submit.",
+    "source": "https://www.collincountytx.gov/County-Clerk/marriage-licenses",
+    "localSources": [
+      "https://www.collincountytx.gov/county-clerk/plano-location",
+      "https://guides.sll.texas.gov/marriage-in-texas/conducting-the-ceremony"
+    ],
+    "sourceLabels": [
+      "Collin County Clerk · online filing window and fees",
+      "Plano branch · suite and services",
+      "Texas State Law Library · timing and officiant duties"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Count the weekend in the middle",
+        "If you fill in the form just before leaving for a week away, you may come home with only a couple of workable days. Look at the county’s closure notice and both work calendars. You can also do the application in person."
+      ],
+      [
+        "Meet on East Park Boulevard",
+        "The Plano branch handles marriage licenses at 900 East Park Boulevard, Suite 140A. The posted weekday application hours are 8 a.m. to 4 p.m. Compare each name on screen with the photo ID you’ll use there. Bring your Social Security numbers and any qualifying premarital education certificate."
+      ],
+      [
+        "Save the right date for the officiant",
+        "The date on the online confirmation won’t tell you when you can say your vows. Texas ordinarily counts 72 hours from issuance. Collin explains how an approved course can waive that wait and bring the $80 fee down to $20. Show the certificate when applying if you want the reduced rate."
+      ]
+    ],
+    "related": [
+      "texas-dallas"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-texas-fort-bend",
+    "city": "Fort Bend County, TX",
+    "title": "Fort Bend County marriage licenses and the course certificate worth checking twice",
+    "answer": "Fort Bend lists a $71 formal license and an $11 option with qualifying premarital education. Check both names and the instructor’s signature before you plan around the discount or the waiting-period exception.",
+    "source": "https://www.fortbendcountytx.gov/government/departments/county-clerk/vital-records-division/marriage-licenses/formal-marriage-license",
+    "localSources": [],
+    "sourceLabels": [
+      "Fort Bend County Clerk · formal licenses, course requirements and designs"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Pull up the document while the instructor is still handy",
+        "Look for the course name, both applicants’ names, the provider’s signature and the completion date. Fort Bend specifies completion within a year of filing. A receipt for two seats in a class leaves some of those details unanswered. Ask the provider to fix omissions before your clerk visit."
+      ],
+      [
+        "Need the license this week?",
+        "Fort Bend offers appointments and also issues licenses without one. The ordinary wait is 72 hours after purchase. If you’re relying on an exception for a Saturday wedding, confirm that the clerk accepts the paperwork before you tell relatives to change flights. The county links to identification lists in English and Spanish."
+      ],
+      [
+        "A license you might want to display",
+        "Take a minute together to open the clerk’s design previews. There’s a Texas flag option alongside the bell, heart and historic designs. If the paper is going from the counter to a rehearsal and then to a ceremony outdoors, the office offers a protective sleeve for $2."
+      ]
+    ],
+    "related": [
+      "texas-houston"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-texas-el-paso",
+    "city": "El Paso County, TX",
+    "title": "An El Paso County license run on a lunch break",
+    "answer": "El Paso County lists a noon to 1 p.m. lunch closure at the Northwest Annex and a temporary closure at Ysleta. Check the live notice before driving over, particularly if you have one lunch hour together.",
+    "source": "https://guides.sll.texas.gov/marriage-in-texas/conducting-the-ceremony",
+    "localSources": [
+      "https://www.epcounty.com/585/Marriage-License"
+    ],
+    "sourceLabels": [
+      "Texas State Law Library · timing and officiant duties",
+      "El Paso County Clerk · annex notices, payment and identification"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Leave some room before closing",
+        "The clerk lists walk-in service downtown from 8 a.m. to 5 p.m. and at the Northeast Annex from 8 a.m. to 4:30 p.m. If one partner gets off work at four, call about the last application the office can finish that afternoon. A later closing time buys you very little if both people have to cross town."
+      ],
+      [
+        "Read the names side by side",
+        "Open the county’s application link with your IDs in front of you. Both applicants normally appear in person, and the clerk follows the name as printed on the photo ID. If two records arrange your surnames differently, resolve which to present before you type them in."
+      ],
+      [
+        "Bring the right payment",
+        "The office lists $81 for a formal license and a separate $181 nonresident rate. Ask which applies if you have different home addresses. For cash, bring U.S. currency. Card payments carry convenience fees. Build the ordinary 72-hour wait from issuance into any plans for a short stay in El Paso."
+      ]
+    ]
+  }
+]

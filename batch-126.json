@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "county-oregon-linn",
+    "kind": "county",
+    "city": "Linn County, OR",
+    "title": "Which Linn County wedding waiver do we need?",
+    "answer": "A court ceremony fee and the three-day license wait are two different issues. The courthouse cashier in Room 107 has the financial hardship form. Ask the County Clerk for the waiting-period form.",
+    "sections": [
+      [
+        "If it’s the judge’s fee",
+        "Apply for a fee waiver before scheduling the ceremony. The court also posts the waiver or deferral form under Miscellaneous Forms. If you’re paying the regular amount, check the current circuit court schedule and arrange payment before the ceremony."
+      ],
+      [
+        "If it’s the date",
+        "Linn starts the three-day wait when you buy the license. The clerk describes a judge’s waiver for just cause and a separate route through the clerk for military personnel. Confirm the decision before telling family to travel on short notice."
+      ],
+      [
+        "When you’re ready to pick a time",
+        "Call 541-967-3845, choose two and then four, or ask for Calendaring. Courthouse weddings depend on a judge’s availability during business hours. Arrange your own adult witnesses. A valid license from another Oregon county also works here."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.courts.oregon.gov/courts/linn/programs-services/Pages/Weddings.aspx",
+    "localSources": [
+      "https://lc-helionweb.co.linn.or.us/Marriage/"
+    ],
+    "sourceLabels": [
+      "Oregon Judicial Department · Linn wedding calendar and hardship form",
+      "Linn County Clerk · license wait and waiver request"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 126,
+      "base": "eeae0ab77aa9fcc6de858fdb24bbd14a0cc92108",
+      "status": "Eight Oregon counties. Used clerk and court instructions. Explicitly flagged Columbia expiration wording. No age guidance based on older rules. Local build, metadata, originality, links, XML and offline smoke passed. 1164 pages; 1078 new guides; 1149 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "127 Washington then 128 Nevada, 129 Idaho. Continue county-specific sourcing toward 500. Verify earlier date holds separately before launch. Recheck Coos full-day chart, Columbia OR expiration, Polk age text, Umatilla contact and Douglas fee. Oregon statutory page unavailable this run. Recheck Mesa 2025 contacts, San Miguel closing time and current Colorado Title 14 consolidation. Defer Garfield, Arapahoe and La Plata. Hold Schuylkill legacy PDF, Armstrong access and Carbon document transmission review. Defer Kent MD timing discrepancy and Caroline access. Confirm Allegany room policy. Defer York external source, James City overlap, Stafford, Bedford and Fauquier. Reconfirm Spotsylvania Saturday calendar. Check Orangeburg payment wording and Georgetown mailing procedures before launch. Defer Dorchester and Kershaw until readable. Reconcile Franklin KY photo ID wording before release.  Hold Missouri return dates under §§451.080 and 451.130, Newton fee, Jasper legacy eligibility and application link. Preserve all source, editorial and release holds in 117 and referenced batches."
+    }
+  },
+  {
+    "slug": "county-oregon-tillamook",
+    "kind": "county",
+    "city": "Tillamook County, OR",
+    "title": "Does a Tillamook County marriage license reserve a spot on the beach?",
+    "answer": "The license covers the marriage. Tillamook sends beach permit questions to Oregon State Parks and Recreation at 503-986-0707. Give them the beach, access point and size of your group.",
+    "sections": [
+      [
+        "Count the people who will stand with you",
+        "Even for a very small wedding, arrange two witnesses aged 18 or older. Tillamook’s instructions call for everyone, including the officiant and both witnesses, to be physically together throughout the ceremony. A friend watching by video can’t fill one of those places."
+      ],
+      [
+        "If the weather makes you reconsider",
+        "For a courthouse ceremony with the clerk, call 503-842-3402. The $117 is due when you schedule and is nonrefundable. Talk through the decision before paying for a second location you might leave empty if the forecast improves."
+      ],
+      [
+        "Allow for the payment message",
+        "The $60 license has its own process. After the online application, the clerk asks for identification for both people before sending a payment link. Confirm how to deliver the ID securely and allow for the three-day wait when arranging your coast trip."
+      ]
+    ],
+    "related": [],
+    "source": "https://tillamookcounty.gov/1007/Marriage-LicenseDomestic-Partnership",
+    "localSources": [],
+    "sourceLabels": [
+      "Tillamook Clerk · beach inquiries, witness attendance and courthouse reservations"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oregon-umatilla",
+    "kind": "county",
+    "city": "Umatilla County, OR",
+    "title": "Can we get a marriage license in Hermiston without booking a time?",
+    "answer": "Umatilla County makes an appointment exception for Hermiston. Complete the online application and take proof of identity for both of you. Don’t assume the same walk-in option at Pendleton.",
+    "sections": [
+      [
+        "If you’re leaving in a week",
+        "The county advises against the mail route with fewer than ten days to go. That route involves ID review, a card payment link and delivery of the packet. The three-day wait runs from purchase. Starting the online form tonight won’t by itself move that date forward."
+      ],
+      [
+        "Where will you actually exchange vows?",
+        "Umatilla says judges don’t perform weddings at either county facility in Pendleton or Hermiston. Make arrangements for the person conducting the ceremony before you settle on a meeting place. You have 60 days from the effective date to use the license."
+      ],
+      [
+        "Leave a good mailing address",
+        "The nonrefundable $67.75 includes one certified copy. Records sends it automatically after the completed paperwork comes back. If you’ll need a second one, the county lists a $4 additional copy option when you buy the license."
+      ]
+    ],
+    "related": [],
+    "source": "https://vets.umatillacounty.gov/departments/records/marriage-licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Umatilla County Records · Hermiston exception, mail timing and certificate delivery"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oregon-coos",
+    "kind": "county",
+    "city": "Coos County, OR",
+    "title": "For a Saturday wedding, when should we pay for a Coos County license?",
+    "answer": "Coos County’s chart pairs Tuesday payment with Saturday use. Pay on Wednesday and the chart moves you to Sunday. The online application date doesn’t start the wait.",
+    "sections": [
+      [
+        "Keep lunch out of the equation",
+        "The county posts two weekday windows, nine to 11:30 and one to 3:30. Both of you need to sign and pay with valid ID and $60 cash. If you’re driving into Coquille separately, make sure the later person can reach the counter within the same window."
+      ],
+      [
+        "Before paying for a tight date",
+        "Coos requires approval of a waiver before you come in to pay. Use the clerk’s contact on the county page to request it. Approval depends on circumstances and the county lists an extra $25 in cash. Ask for the actual effective date before changing travel plans."
+      ],
+      [
+        "Coming to the coast from inland?",
+        "An Oregon license issued in another county works here too. If you’ll arrive after Tuesday for a Saturday ceremony, check the dates available at your home clerk before committing to a midweek drive to Coquille."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.courts.oregon.gov/courts/linn/programs-services/Pages/Weddings.aspx",
+    "localSources": [
+      "https://co.coos.or.us/marriage-license"
+    ],
+    "sourceLabels": [
+      "Oregon Judicial Department · Oregon licenses across county lines",
+      "Coos Clerk · first-use chart, split license hours and advance waiver"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oregon-yamhill",
+    "kind": "county",
+    "city": "Yamhill County, OR",
+    "title": "Will the last Yamhill County license appointment work for a clerk’s wedding too?",
+    "answer": "The license calendar runs to four, but the clerk’s ceremony window ends at 3:30. Even an earlier visit needs planning because there’s normally a three-day wait before you can use the license.",
+    "sections": [
+      [
+        "Tell the clerk which calendar you need",
+        "Complete the online application, then call 503-434-7518. Say if you’re also interested in a civil ceremony at the office. Set aside a time both of you can attend with government photo ID for purchase and get the wedding time confirmed separately."
+      ],
+      [
+        "When the vineyard weekend starts tomorrow",
+        "If you need a waiver, ask before the office issues the license. Yamhill charges $25 for the waiver. Wait for confirmation of the usable date before promising the officiant you’ll be ready the next morning."
+      ],
+      [
+        "What to bring for two appointments",
+        "The county lists $50 for the license and $117 for the clerk’s ceremony. That’s $167 before any waiver. Plan on cash, a cashier’s check or a money order. If family is covering one piece, tell them which appointment it goes with."
+      ]
+    ],
+    "related": [],
+    "source": "https://yamhillcounty.gov/772/Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Yamhill Clerk · license and wedding hours, waiver timing and fees"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oregon-polk",
+    "kind": "county",
+    "city": "Polk County, OR",
+    "title": "Which replacement should we ask Polk County for after the wedding?",
+    "answer": "If an agency asks for a certified copy, Polk lists that at $7.75. The $10 duplicate ceremonial certificate and the $25 replacement license packet are different orders.",
+    "sections": [
+      [
+        "If something went wrong with the paperwork",
+        "A lost packet before the ceremony is a different problem from a mistake on a recorded marriage. Polk also lists $25 for an amendment. Call 503-623-9217 and describe what’s missing or incorrect before paying for one of the two equally priced services."
+      ],
+      [
+        "If you’re trying to keep the ceremony small",
+        "The fee list includes a staff witness charge of $10 per person. Ask whether staff will actually be available at your intended time. If you need two people, leave $20 in the budget and agree on a backup with friends before finalizing the date."
+      ],
+      [
+        "The first purchase still happens together",
+        "For a new license Polk asks you to start online and visit in person together. Budget $60 plus a service fee if paying by card. Check the effective date after the three-day wait. The 60 days of use run from that effective date."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.polkcountyor.gov/320/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Polk County Clerk · witness charges, duplicates, amendments and certified copies"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oregon-douglas",
+    "kind": "county",
+    "city": "Douglas County, OR",
+    "title": "Can a Douglas County clerk marry us, or should we call someone in Reedsport?",
+    "answer": "The clerk can hold weddings during business hours if staffing allows. The county also lists a Reedsport contact at 541-271-3252. Ask about the date, location and charge before counting on either option.",
+    "sections": [
+      [
+        "Start with the geography",
+        "If everyone is staying near Reedsport, ask where the officiant can actually meet you. The county supplies contacts so you can check availability directly. A name beside a town doesn’t reserve a room there or mean the person can travel to your rental."
+      ],
+      [
+        "Two people to invite early",
+        "For the clerk’s ceremony, arrange two witnesses who are at least 18. Give them the time once the office confirms it can spare staff. Check the current charge then too, since the county’s published fee explanation dates to 2019."
+      ],
+      [
+        "If the appointment is this week",
+        "The license normally takes three days from purchase to become usable. Douglas offers a $25 waiver request through the clerk. Check the effective date before relying on it. With an already valid Oregon license, you can use it here even if another county issued it."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.douglascountyor.gov/715/Civil-Marriage-Ceremony",
+    "localSources": [
+      "https://clerkresearch.douglascountyor.gov/OnlineMarriage/"
+    ],
+    "sourceLabels": [
+      "Douglas County · clerk staffing, civil ceremony contacts and witnesses",
+      "Douglas Clerk · purchase, effective date and waiver"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oregon-columbia",
+    "kind": "county",
+    "city": "Columbia County, OR",
+    "title": "Who takes the signed marriage license back to St. Helens?",
+    "answer": "Columbia County assigns that job to your officiant. The completed record goes to the clerk at 230 Strand Street, St. Helens, OR 97051 within five days after the wedding.",
+    "sections": [
+      [
+        "An important line under the list of officiants",
+        "The county lists the clerk among those authorized to conduct weddings, but adds that the clerk currently isn’t performing ceremonies. If you pictured a wedding on Strand Street, arrange the person and location separately from the appointment to buy the license."
+      ],
+      [
+        "Which date should we use?",
+        "Finish the online application before booking the joint visit online or through 503-397-3796. Bring photo ID and allow $50. The county page describes expiration two ways, once from issue and once from the effective date. Ask staff to mark the first and last usable dates on your paperwork."
+      ],
+      [
+        "Once the record is back",
+        "Columbia doesn’t automatically mail proof. The first certified copy costs $8. A second ordered at the same time adds $4. If each partner needs a copy, wait for the clerk to receive the signed license and request both together."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.columbiacountyor.gov/marriage-licences",
+    "localSources": [],
+    "sourceLabels": [
+      "Columbia County Clerk · St. Helens return address, ceremony status and copy charges"
+    ],
+    "verified": "2026-12-12"
+  }
+]

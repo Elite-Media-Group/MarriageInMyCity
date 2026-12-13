@@ -1,0 +1,327 @@
+[
+  {
+    "slug": "county-montana-gallatin",
+    "kind": "county",
+    "title": "Two rooms at the Gallatin County Justice Center for a Bozeman wedding",
+    "answer": "Go to Room 1041 at 515 South 16th Avenue for a Gallatin County marriage license. Justice Court lists Suite 1100 at the same address. Its judges marry couples by appointment and say same-day openings are rare.",
+    "related": [
+      "montana-bozeman"
+    ],
+    "sections": [
+      [
+        "Get the judge on the calendar first",
+        "Contact Justice Court at 406-582-2191 about a date. Plan to be there at least 15 minutes before the appointment with your license already in hand. If a flight into Bozeman runs late, those first fifteen minutes are a poor place to look for extra time."
+      ],
+      [
+        "Which payment goes where?",
+        "Finish the license form online and visit the district clerk together with proof of age. Arrive by 4:30 on a weekday. The $53 license can go on a card or be paid in cash. Justice Court takes $30 for its ceremony by cash or check."
+      ],
+      [
+        "If you have two trips planned",
+        "Gallatin issues the license the day you apply and gives you 180 days to use it in Montana. If you’ll be in Bozeman for a tasting within that window, plan the trip to Room 1041 then. Confirm the completed license goes back within 30 days of the ceremony."
+      ]
+    ],
+    "source": "https://www.gallatinmt.gov/288/Marriage-License",
+    "localSources": [
+      "https://www.gallatinmt.gov/468/7-Wedding-Information"
+    ],
+    "sourceLabels": [
+      "Gallatin County · district court license office",
+      "Gallatin County Justice Court · wedding schedule and payments"
+    ],
+    "verified": "2026-12-12",
+    "city": "Gallatin County, MT",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 76,
+      "base": "b7e9fbdcba66ae30441bcecd92ec6ea528eed278",
+      "status": "Four Montana county and six city guides. Flathead covers certificate retrieval only. Hold local application claims there and Yellowstone and Lewis and Clark county pages pending direct county guidance. Missoula adds noon schedule and first-floor rules beyond state guide. XML and robots verified. Local build, originality checks and offline smoke tests passed. 751 pages; 665 new guides; 736 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "077 relationships. Compare 47 topics, focus on specific shared decisions after marriage including caregiving, routines, friends and extended family. Then 078 eastern regional counties and cities. Retain unresolved 076, 074, 072, 071, 069, earlier records and 059/020 release checks including inherited editorial review."
+    }
+  },
+  {
+    "slug": "montana-bozeman",
+    "kind": "city",
+    "title": "Who picks up the Story Mansion key before a Bozeman wedding?",
+    "answer": "For a weekend Story Mansion rental, the city directs you to Story Mill Community Center at 600 Bridger Drive by 2 p.m. Friday. Give the key pickup its own place on the calendar, especially if you’re marrying at Justice Court that afternoon.",
+    "related": [],
+    "sections": [
+      [
+        "When Friday is already spoken for",
+        "The city’s key window starts at nine. Justice Court asks couples to arrive at least fifteen minutes before their ceremony with the license. If that puts you on South 16th when you need to be on Bridger, call 406-582-2290 and find out who else can collect the key."
+      ],
+      [
+        "What the caterer should bring",
+        "Story Mansion has cold storage and a microwave. The city leaves cookware, dishes and utensils to you. Have the caterer name who brings the very last serving spoon and who packs it after the meal. Leave the piano where it is when drawing the floor plan."
+      ],
+      [
+        "Give the last dance an honest end time",
+        "The city calls for music to end by ten and counts setup and cleaning within the booked time. Its checklist suggests at least an hour for cleanup. Work back from the end of your own block if it finishes earlier."
+      ]
+    ],
+    "source": "https://www.gallatinmt.gov/468/7-Wedding-Information",
+    "localSources": [
+      "https://www.bozeman.net/home/showpublisheddocument/13498/638428959797970000#page=1"
+    ],
+    "sourceLabels": [
+      "Gallatin County Justice Court · wedding schedule and payments",
+      "City of Bozeman · Story Mansion key pickup and rental checklist"
+    ],
+    "verified": "2026-12-12",
+    "city": "Bozeman, MT"
+  },
+  {
+    "slug": "county-montana-missoula",
+    "kind": "county",
+    "title": "A noon wedding at the Missoula County Courthouse",
+    "answer": "Missoula County offers weekday weddings at noon by reservation. The district clerk accepts walk-ins for the license upstairs. Both offices are at 200 West Broadway, and the judge’s calendar is the one to check first.",
+    "related": [
+      "montana-missoula"
+    ],
+    "sections": [
+      [
+        "Call the first floor",
+        "Justice Court lists 406-258-3470 for its first-floor office. Ask about your noon date and where your guests should wait. Set aside $40 in cash for the ceremony. That payment is separate from the license you pick up on the second floor."
+      ],
+      [
+        "Use the online form before heading upstairs",
+        "Each of you needs the city, county and state or country where you were born. Look up your parents’ current towns as well as their birth information. Submit the application online, then take proof of age to the clerk together. The license costs $53 before any card fee."
+      ],
+      [
+        "Send the room number before walking in",
+        "Justice Court asks visitors to switch off electronics before entering its offices and keeps backpacks out of the courtroom. Tell a friend where to meet the rest of the family so nobody is counting on a text from you just before noon."
+      ]
+    ],
+    "source": "https://www.missoulacounty.gov/topics/marriage-licenses-weddings/",
+    "localSources": [
+      "https://www.missoulacounty.gov/departments/district-court/marriage-licenses/",
+      "https://www.missoulacounty.gov/departments/justice-court/"
+    ],
+    "sourceLabels": [
+      "Missoula County · weekday weddings and license visits",
+      "Missoula County Clerk of District Court · application checklist",
+      "Missoula County Justice Court · first floor and courtroom rules"
+    ],
+    "verified": "2026-12-12",
+    "city": "Missoula County, MT"
+  },
+  {
+    "slug": "montana-missoula",
+    "kind": "city",
+    "title": "An afternoon at Missoula’s Memorial Rose Garden after courthouse vows",
+    "answer": "The Memorial Rose Garden at 800 Brooks Street has picnic tables, play equipment and roses, but no shelter or restrooms. Think of it as a short visit between the courthouse and lunch if the weather cooperates.",
+    "related": [],
+    "sections": [
+      [
+        "Give the noon ceremony some breathing room",
+        "Missoula County’s reserved weekday weddings start at noon. If you’d like relatives to see the roses afterward, leave the exact garden arrival open. Choose somebody outside the courtroom to tell the lunch host when everyone has actually left the courthouse."
+      ],
+      [
+        "Ask what you can arrange on Brooks Street",
+        "The city directs special event requests to 721-PARK. Describe the number of people, the pictures you hope to take and whether you would bring anything for the tables. Ask which parts of the garden would still be available to other visitors."
+      ],
+      [
+        "Make lunch the dependable meeting place",
+        "If a grandparent would like to skip a second outdoor stop, send them straight to lunch with someone they enjoy. Take the big family picture there. Save the garden for a few quiet minutes together and a photograph you can send back to the table."
+      ]
+    ],
+    "source": "https://www.missoulacounty.gov/topics/marriage-licenses-weddings/",
+    "localSources": [
+      "https://www.ci.missoula.mt.us/Facilities/Facility/Details/29"
+    ],
+    "sourceLabels": [
+      "Missoula County · weekday weddings and license visits",
+      "City of Missoula · Memorial Rose Garden features and event requests"
+    ],
+    "verified": "2026-12-12",
+    "city": "Missoula, MT"
+  },
+  {
+    "slug": "county-montana-cascade",
+    "kind": "county",
+    "title": "Why lunchtime is a tough fit for a Cascade County marriage license",
+    "answer": "In Great Falls the district clerk processes applications from 8 to 11:30 and again from 1 to 4:30 on weekdays. Bring $60 cash for the license and one certified copy to Room 201 at 415 Second Avenue North.",
+    "related": [
+      "montana-great-falls"
+    ],
+    "sections": [
+      [
+        "If one of you works until noon",
+        "Choose the afternoon window and meet upstairs after one. Both adults need to be there with valid photo ID. Gather your birth cities and counties, Social Security numbers and the parent details from the checklist before you leave for Second Avenue."
+      ],
+      [
+        "A previous divorce in Great Falls",
+        "Cascade County says it can look up a dissolution obtained in the county. If the dissolution happened elsewhere, the clerk asks for a certified copy. Call 406-604-7796 before the visit if you’re unsure which court entered the final papers."
+      ],
+      [
+        "Where the seven dollars goes",
+        "The application accounts for $53 and the copy for $7. The clerk provides that copy once the completed license comes back. If somebody else delivers the document for you, check the mailing address because the county sends the recorded license and copies there."
+      ]
+    ],
+    "source": "https://cascadecountymt.gov/162/Marriage-Information",
+    "localSources": [],
+    "sourceLabels": [
+      "Cascade County Clerk of District Court · application windows, proof and recording"
+    ],
+    "verified": "2026-12-12",
+    "city": "Cascade County, MT"
+  },
+  {
+    "slug": "montana-great-falls",
+    "kind": "city",
+    "title": "The stone arch at the south end of Gibson Park’s gardens in Great Falls",
+    "answer": "For a Great Falls garden ceremony, ask Park and Recreation specifically about the Gibson flower garden and its rock arch. The city also lists the bandshell at Gibson, so the park name alone leaves an important choice open.",
+    "related": [],
+    "sections": [
+      [
+        "Walk in from Park Drive",
+        "Look for the gardens between Central Avenue and Fourth Street along Park Drive. Follow the brick path toward the rock wall at the south end. Try the approach with the person accompanying you to see where two people can comfortably walk side by side."
+      ],
+      [
+        "Give the photographer this year’s picture",
+        "The city changes the flower arrangement each year. Save a favorite photograph from another wedding for the view of the arch, then check the current planting before choosing flowers for the aisle. A close view of the stone can work with any palette."
+      ],
+      [
+        "The paperwork goes to River Drive",
+        "Great Falls handles reservations through the park office at 1700 River Drive North. Call 406-771-1265 on a weekday about access to the arch and any bandshell events that could overlap your vows. Send guests to the garden entrance once that’s settled."
+      ]
+    ],
+    "source": "https://greatfallsmt.gov/860/Facility-Reservations",
+    "localSources": [
+      "https://greatfallsmt.gov/Facilities/Facility/Details/Gibson-Park-18"
+    ],
+    "sourceLabels": [
+      "Great Falls Park and Recreation · reservation office and Gibson facilities",
+      "City of Great Falls · garden arch and paths at Gibson Park"
+    ],
+    "verified": "2026-12-12",
+    "city": "Great Falls, MT"
+  },
+  {
+    "slug": "county-montana-flathead",
+    "kind": "county",
+    "title": "Finding a Flathead County marriage certificate after a wedding near Kalispell",
+    "answer": "Start with the name of the county where you bought the license. If that was Flathead County, the Montana court directory lists the district clerk at 920 South Main, Suite 300 in Kalispell. Call 406-758-5870.",
+    "related": [
+      "montana-kalispell"
+    ],
+    "sections": [
+      [
+        "A lodge address can point you the wrong way",
+        "Say you picked up a license on a trip to Missoula, then held the wedding in the Flathead Valley. Montana keeps the marriage record with the issuing county. Look for the clerk’s name on the receipt before you make a trip to South Main."
+      ],
+      [
+        "What to ask for in Suite 300",
+        "Tell the clerk whether you’re trying to locate the filing or need an official certificate. Ask which names to put on the request, what proof to include and whether the copy can be sent to your current address. Write down the clerk’s answer beside the wedding date."
+      ],
+      [
+        "When nobody remembers the license trip",
+        "Montana Vital Records maintains an index dating back to 1943. Its mailed search request covers up to five years for $10. Use that search to identify the filing county. The official certificate still comes from the district clerk there."
+      ]
+    ],
+    "source": "https://courts.mt.gov/courtlocator/11thJudicialDistrict",
+    "localSources": [
+      "https://dphhs.mt.gov/vitalrecords/MarriageAndDivorce"
+    ],
+    "sourceLabels": [
+      "Montana Courts · Flathead County clerk directory",
+      "Montana Vital Records · issuing county and statewide index"
+    ],
+    "verified": "2026-12-12",
+    "city": "Flathead County, MT"
+  },
+  {
+    "slug": "montana-kalispell",
+    "kind": "city",
+    "title": "Which garden and pavilion go together at Woodland Park in Kalispell?",
+    "answer": "Kalispell estimates about 50 people in Woodland Park’s Rose Garden and about 100 in the Formal Garden. A group that fits the larger garden could easily outgrow the Lagoon Pavilion when it’s time to eat.",
+    "related": [],
+    "sections": [
+      [
+        "Try the plan with 80 names",
+        "At 705 Second Street East, start with the Formal Garden for a party of 80. The Lagoon Pavilion estimate is about 62. Walk over to the Woodland Pavilion instead and picture where you’d serve lunch among its thirteen picnic tables. Confirm the layout with the city before promising a covered seat."
+      ],
+      [
+        "If you’re keeping it very small",
+        "The park’s four mini pavilions each hold roughly fifteen, but they go to whoever arrives first. If a gathering depends on everyone being together after the vows, ask about reserving one of the larger spaces even for a short meal."
+      ],
+      [
+        "Two stops with similar sounding errands",
+        "Keep the garden reservation with the Second Street directions. If you need the Flathead district clerk, the court directory sends you to Suite 300 at 920 South Main. Give those directions only to the people doing the courthouse errand."
+      ]
+    ],
+    "source": "https://courts.mt.gov/courtlocator/11thJudicialDistrict",
+    "localSources": [
+      "https://www.kalispell.com/DocumentCenter/View/370/Pavilions--Gardens-Information-PDF?bidId=#page=1",
+      "https://www.kalispell.com/Facilities/Facility/Details/Woodland-Park-Pavilion-26"
+    ],
+    "sourceLabels": [
+      "Montana Courts · Flathead County clerk directory",
+      "City of Kalispell · Woodland Park gardens and shelter sizes",
+      "City of Kalispell · Woodland Pavilion equipment"
+    ],
+    "verified": "2026-12-12",
+    "city": "Kalispell, MT"
+  },
+  {
+    "slug": "montana-helena",
+    "kind": "city",
+    "title": "Choosing a meeting spot at Centennial/Bausch Park for a Helena wedding picnic",
+    "answer": "Helena lists a gazebo, picnic shelter and playground at Centennial/Bausch Park. For a welcome picnic, give guests the exact structure and an approach photo. The park covers about 58 acres, a lot of ground to search with a casserole.",
+    "related": [],
+    "sections": [
+      [
+        "Start at the Last Chance Gulch address",
+        "Use 1250 North Last Chance Gulch when you scout the park. Pick out the shelter in the city’s pavilion photos and walk from the parking area to the tables. Take a second photo facing back toward the car so helpers carrying food can recognize the turn."
+      ],
+      [
+        "Which landmark will your family notice?",
+        "One group may spot the softball fields first. Another may be looking for the dog park or playground. Give each group a single destination and explain how to reach the tables from the landmark they’re most likely to use."
+      ],
+      [
+        "Ask about the neighboring field",
+        "Call Helena Parks at 406-447-8463 during weekday office hours to ask which space can be reserved, which tables go with it and whether games overlap your meal. If a game lets out just as you’re arriving, leave extra time for the people unloading lunch."
+      ]
+    ],
+    "source": "https://www.helenamt.gov/Parks/CentennialBausch-Park",
+    "localSources": [],
+    "sourceLabels": [
+      "City of Helena · Centennial/Bausch Park address, reservations and amenities"
+    ],
+    "verified": "2026-12-12",
+    "city": "Helena, MT"
+  },
+  {
+    "slug": "montana-billings",
+    "kind": "city",
+    "title": "Two Billings stops to plan before a Rose Park wedding gathering",
+    "answer": "Rose Park is at 21st Street West and Avenue C. Questions about reserving a particular area go to Billings Parks on North 23rd Street. The Yellowstone County district clerk is on North 27th. Save all three locations under different names.",
+    "related": [],
+    "sections": [
+      [
+        "Bring the picnic plan to North 23rd",
+        "Billings Parks posts an in-person permit process at 360 North 23rd Street for requests to reserve a specific area. Applications must reach the department at least fourteen days ahead. Describe the shelter, the group and the setup so staff can match the request to the right booking."
+      ],
+      [
+        "For a courthouse errand on the same afternoon",
+        "The Montana court directory lists the district clerk at 217 North 27th Street in rooms 702 through 704. Call 406-256-2851 about the right counter and appointment availability before you try to fit that stop in with a trip to Parks."
+      ],
+      [
+        "Walk the last stretch at Rose Park",
+        "The park has paved jogging paths, courts, a playground and a pool. Go from the shelter to the grill and restrooms before assigning anyone to carry food. Tell the family which path brings them to your table if they arrive by the pool."
+      ]
+    ],
+    "source": "https://courts.mt.gov/CourtLocator/13thJudicialDistrict",
+    "localSources": [
+      "https://www.billingsparks.org/location/rose/",
+      "https://www.billingsparks.org/resources/policies-permits/park-permits/"
+    ],
+    "sourceLabels": [
+      "Montana Courts · Yellowstone County district clerk in Billings",
+      "Billings Parks · Rose Park shelter and amenities",
+      "Billings Parks · park use permit application"
+    ],
+    "verified": "2026-12-12",
+    "city": "Billings, MT"
+  }
+]

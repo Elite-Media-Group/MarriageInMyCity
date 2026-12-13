@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "county-north-carolina-pitt",
+    "kind": "county",
+    "city": "Pitt County, NC",
+    "title": "Which Greenville address goes in the GPS for a Pitt County marriage license?",
+    "answer": "Use 100 E. 1st Street for the Register of Deeds. The West Fifth Street address at the bottom of Pitt’s marriage page is the general county contact.",
+    "sections": [
+      [
+        "Send the department link to your partner",
+        "The Register lists weekday office hours of 8 a.m. to 5 p.m. For a late visit, call 252-902-1650 and ask when they take the last couple. If one of you heads for West Fifth by mistake, you’ll both lose time. Pitt needs you there together to issue the license."
+      ],
+      [
+        "Ask for birth names before opening the form",
+        "You can start online or apply in person. For each partner, collect both parents’ names at birth along with your own full legal name and current address. Read them back to each other. Pitt lists a $10 correction fee that includes a certified copy."
+      ],
+      [
+        "Put the right documents in the car",
+        "Even if you typed everything in at home, bring valid government photo IDs and proof of your Social Security numbers. The $60 covers the license. If you’ll need a certified copy afterward, the department lists that separately at $10."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.pittcountync.gov/249/Register-of-Deeds/",
+    "localSources": [
+      "https://www.pittcountync.gov/1093/Marriage-Licenses-Certificates"
+    ],
+    "sourceLabels": [
+      "Pitt Register of Deeds · department location, direct phone and correction fees",
+      "Pitt County · application checklist and county contact information"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 112,
+      "base": "ad1b368f57e7abc6c829fb36c31c237baf537843",
+      "status": "Six North Carolina counties. Cross-checked Pitt and Onslow addresses. Avoided conflicting divorce wait and minor guidance. Hold Dare, Union, Cabarrus, Henderson, Wake and Forsyth for current accessible instructions. Local build, metadata, originality, links, XML and offline smoke passed. 1066 pages; 980 new guides; 1051 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "113 Illinois county gaps, then 114 Indiana, 115 Ohio. Reconcile before each batch toward 500 county guides. Verify recent-divorce timing directly with Cumberland vs Johnston. Exclude legacy youth guidance on Gaston and Forsyth NC pages. Retain Georgia deferrals in 111. Recheck Munsinger group of 12 with city. Recheck Florida printed expiry vs issuance/effective language (110), Lee and Manatee access. Hold Brazoria, Galveston, Nueces, Bell, Lubbock, Carver MN, Racine, Marathon, Sheboygan and Outagamie for accessible final documents.  Keep San Jose, Contra Costa, Sonoma, Blair, Lackawanna, La Paz and Yuma on source hold. Preserve editorial, release and source checks in 096–104, 093–091, 089, 087–083, 081–069, 059 and 020 including WA expiry, NM fee and two XML omissions."
+    }
+  },
+  {
+    "slug": "county-north-carolina-onslow",
+    "kind": "county",
+    "city": "Onslow County, NC",
+    "title": "Can we pick up an Onslow marriage license after a shift ends at five?",
+    "answer": "Only if you can both get to 602 Anne Street in Jacksonville by 5:15 p.m. on a weekday. The office stays open until 5:30, but the last fifteen minutes won’t help with a new license.",
+    "sections": [
+      [
+        "Keep Old Bridge Street off the driving directions",
+        "109 Old Bridge Street is the mailing address. Share the Anne Street address and the confirmation number from your online application. If one of you is coming off base, choose a day when a delay leaving work won’t put the whole visit at risk."
+      ],
+      [
+        "Turn the pay stub over before you leave",
+        "Onslow accepts a current U.S. military ID for identification. For proof of a Social Security number, check whether your military paperwork or pay stub shows every digit. A document that hides all but the last four falls short. The county also lists the Social Security card."
+      ],
+      [
+        "Mark two dates if leave changes",
+        "Onslow wants the online application completed within the 60 days leading up to issuance. Then you have 60 days from purchase to use the license in North Carolina. If leave moves, check which deadline you’re facing before starting over."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.onslowcountync.gov/686/Marriage-License-Requirements",
+    "localSources": [
+      "https://www.onslowcountync.gov/1023/FAQ"
+    ],
+    "sourceLabels": [
+      "Onslow Register of Deeds · Jacksonville addresses, timing and military records",
+      "Onslow Register · cutoff and out-of-county weddings"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-north-carolina-brunswick",
+    "kind": "county",
+    "city": "Brunswick County, NC",
+    "title": "Do we have to spend a beach day getting a Brunswick County marriage license?",
+    "answer": "If you’re traveling from elsewhere in North Carolina, you can get the license at home. Couples applying in Brunswick need a weekday appointment. Call 910-253-2690 or email rod@brunswickcountync.gov.",
+    "sections": [
+      [
+        "Decide before the drive to the coast",
+        "A license issued here works immediately and lasts 60 days within North Carolina. If your rental starts on Saturday, getting it closer to home can spare you a Friday trip. Check the state line if the family is weighing two beaches on opposite sides of it."
+      ],
+      [
+        "When you’re doing both errands here",
+        "Brunswick’s appointment window runs from 8:30 a.m. to 4:30 p.m. on weekdays excluding holidays. Both partners appear. Bring $60 in cash or take a certified check or money order. Cards won’t work. For civil vows, call the magistrate separately at 910-253-3919 before telling guests when to arrive."
+      ],
+      [
+        "Count two sheets before leaving the beach",
+        "For a Brunswick license, have the officiant and two witnesses complete both copies and arrange for both to get back to the office within ten days. Tuck a stiff envelope in the officiant’s bag so a signed sheet doesn’t end up loose among the readings."
+      ]
+    ],
+    "related": [],
+    "source": "https://brunswickcountync.gov/998/Marriages",
+    "localSources": [],
+    "sourceLabels": [
+      "Brunswick County · separate booking lines, payment options and both return copies"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-north-carolina-johnston",
+    "kind": "county",
+    "city": "Johnston County, NC",
+    "title": "How do we schedule a Johnston County license visit after a recent divorce?",
+    "answer": "Call the vital records line at 919-989-5161 for the appointment. Johnston asks for an original or certified decree when the divorce was finalized within 30 days of applying.",
+    "sections": [
+      [
+        "Look up the day as well as the month",
+        "Johnston asks for the exact date of the last divorce. If you’re working from a folder full of court papers, locate the final decree before opening the online application. Read the date to the clerk when you call if the appointment falls right on the thirty-day mark."
+      ],
+      [
+        "Save the right Smithfield number",
+        "The general questions line ends in 5160. To reserve time for both of you, use 5161. That’s also where Johnston directs applicants without a Social Security number for document advice. Finish the online application and take government photo ID to the weekday appointment."
+      ],
+      [
+        "Pay by phone in person if you prefer",
+        "Johnston lists Apple Pay and Google Pay alongside cash and cards for the $60 license. Leave the checkbook at home. If you’ll need a certified copy later, the register takes written requests at P.O. Box 118, Smithfield, NC 27577 and lists $10 per copy."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.johnstonnc.gov/rod/content.cfm?pageid=172",
+    "localSources": [],
+    "sourceLabels": [
+      "Johnston Register of Deeds · vital records scheduling, recent decrees and copies"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-north-carolina-cumberland",
+    "kind": "county",
+    "city": "Cumberland County, NC",
+    "title": "Will a temporary DMV license work for a Cumberland County wedding application?",
+    "answer": "Cumberland won’t accept the paper driving document as photo ID. If the new card hasn’t arrived, check your passport or military ID for a valid alternative before heading into Fayetteville.",
+    "sections": [
+      [
+        "Start with the birth records",
+        "Even with a current passport, Cumberland asks every applicant for a certified birth certificate. For a birth outside the country the office calls for a certified translator. Start that conversation early, particularly if the record is already in English and you need to know how the office handles it."
+      ],
+      [
+        "Arrange language help for the visit too",
+        "Having a translated record won’t solve a language barrier at the counter. The register asks applicants who don’t fully understand English to bring an interpreter and won’t let the person they’re marrying fill that role. Check the third person’s schedule before choosing the day."
+      ],
+      [
+        "If the date falls through",
+        "North Carolina lets you marry immediately after issuance, but you’ll need to apply again if the wedding slips beyond the 60-day window. Cumberland asks for its unused license back within two weeks of expiration. Put that reminder beside the new date when you move the ceremony."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage",
+    "localSources": [
+      "https://www.ccrod.org/marriage-license-requirements/"
+    ],
+    "sourceLabels": [
+      "North Carolina courts · county choice and license validity",
+      "Cumberland Register of Deeds · birth records, ID, interpreters and unused licenses"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-north-carolina-gaston",
+    "kind": "county",
+    "city": "Gaston County, NC",
+    "title": "Does a Gaston County marriage appointment include a magistrate?",
+    "answer": "The half hour you reserve with the Register of Deeds is for the license. Use the separate magistrate link on Gaston’s marriage page if you’d like a civil wedding.",
+    "sections": [
+      [
+        "Look for two confirmations",
+        "Book the license visit online or call 704-862-7687. Submit the application online before your appointment. Both of you need to attend. If the only time on your calendar came from the register, keep the witnesses on standby until you hear from the magistrate."
+      ],
+      [
+        "Build in time for the signature check",
+        "Gaston asks for a copy of the judge-signed paperwork after divorce or annulment. Look at the signature page before packing a copy. If a page is missing, resolve that before tying a second appointment to the end of your half hour. North Carolina allows a wedding as soon as the license is issued."
+      ],
+      [
+        "Taking the license over to Charlotte?",
+        "You can use a Gaston license anywhere in North Carolina within 60 days of issuance. Choose at least two witnesses to stay and sign after the ceremony. Make sure the officiant sees the Gaston return instructions, especially if they usually file in Mecklenburg."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage",
+    "localSources": [
+      "https://www.gastongov.com/1119/Marriage-Information"
+    ],
+    "sourceLabels": [
+      "North Carolina Judicial Branch · witness signatures and ceremony timing",
+      "Gaston County · license booking, magistrate link and return instructions"
+    ],
+    "verified": "2026-12-12"
+  }
+]

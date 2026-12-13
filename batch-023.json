@@ -1,0 +1,252 @@
+[
+  {
+    "kind": "city",
+    "slug": "new-york-huntington",
+    "city": "Huntington, NY",
+    "title": "A friend is marrying you on Long Island. Which clerk handles the paperwork?",
+    "answer": "If Huntington issued your marriage license, your friend applies to Huntington for a one-day officiant license, even if the ceremony is at the other end of Long Island.",
+    "source": "https://www.huntingtonny.gov/marriage-licenses",
+    "localSources": [
+      "https://healthweb-back.health.ny.gov/publications/4210.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Town of Huntington · applications and one-day officiants",
+      "New York State Department of Health · marriage license and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make that decision before your friend applies",
+        "The town says the person applying must be at least 18 and must use the office that issued the couple’s license. If you change your mind about where to do your paperwork, tell your friend before they mail an application. A Huntington approval covers the couple named on it for a wedding anywhere in New York State."
+      ],
+      [
+        "Choose an errand or an envelope",
+        "The town wants an original application, a copy of photo ID and $25. The applicant can go in person without having the signature notarized. For a mailed application, have the signature notarized first. Wait for actual approval before treating the task as done."
+      ],
+      [
+        "Allow for the lunch line",
+        "For your own license visit, Huntington lists weekday hours of 8:30 a.m. to 3:45 p.m. Figure on about half an hour at the office, with extra time around noon to two. That makes a shared lunch break a tight fit."
+      ],
+      [
+        "If you move the wedding",
+        "The one-day authority ends when the marriage is solemnized or the couple’s license expires, whichever comes first. Ask the town at 631-351-3206 about any change to the date. Give your friend the return instructions for the officiant license as well."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 23,
+      "base": "e42536971f2dcae1ec2125a50c48daaabf868044",
+      "status": "Seven municipalities, including the Long Island towns of Huntington, Brookhaven and Hempstead. Existing NY inventory is Albany, Buffalo, New York City, Rochester and Staten Island. Qualified the Yonkers service-day notice. No outdated local age rules reproduced. Text compared for repeats and reviewed for place-specific decisions. Local build and offline smoke tests passed. 295 pages; 209 new guides; 280 sitemap entries No release, indexing or paid activity.",
+      "next": "024 Texas county offices serving Houston, San Antonio, Dallas, Fort Worth, Austin and other high-demand markets. Then 025 Pennsylvania counties and a separate vendor comparison or travel batch. Keep reserved prefixes clear."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "new-york-brookhaven",
+    "city": "Brookhaven, NY",
+    "title": "Using Brookhaven’s Monday evening marriage license hours",
+    "answer": "Monday evening applicants in Brookhaven need to submit the online form before arriving. For same-day license service, have it finished and be there by 6:30 p.m. on Monday or 4 p.m. Tuesday through Friday.",
+    "source": "https://www.brookhavenny.gov/457/Marriage-Licenses",
+    "localSources": [
+      "https://healthweb-back.health.ny.gov/publications/4210.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Town of Brookhaven · Monday service and translation rules",
+      "New York State Department of Health · marriage license and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "An evening visit can save a day off",
+        "The town doesn’t require a license appointment. Both people still need to come in and sign with the clerk. If one of you is getting off the train after work, agree on a point when you’ll call it and try another day. Same-day service refers to issuing the license. New York’s ordinary 24-hour wait still applies."
+      ],
+      [
+        "Ask about the translator before commissioning a translation",
+        "Brookhaven wants an approved certified translator working from the original document. Check the town’s instructions for letterhead, the attached copy and the notarized statement. Bring both the original record and the original translation to the clerk."
+      ],
+      [
+        "What to take out of the family file",
+        "The town lists an original or certified birth certificate as a birth document. Its alternative baptismal certificate has specific requirements, including a church seal and baptism before age twelve. Bring an accepted photo ID too."
+      ],
+      [
+        "If you’ve been divorced more than once",
+        "Gather the judgments for all prior marriages. This can take more time than finding a Monday when you’re both free. Check the papers first, then plan the evening."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-york-hempstead",
+    "city": "Hempstead, NY",
+    "title": "Getting married in the chapel at Hempstead Town Hall",
+    "answer": "Get your New York marriage license first. The Town of Hempstead books the chapel afterward. Call 516-812-3014 about weekday ceremonies between 10 a.m. and 3 p.m.",
+    "source": "https://hempsteadny.gov/710/Marriage-Ceremonies",
+    "localSources": [
+      "https://hempsteadny.gov/709/Marriage-Licenses",
+      "https://healthweb-back.health.ny.gov/publications/4210.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Town of Hempstead · chapel reservations and witnesses",
+      "Town of Hempstead · license and records",
+      "New York State Department of Health · marriage license and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Can we bring a license from another town?",
+        "Yes. Hempstead asks you to come in with the original New York State license and valid ID to schedule if a different office issued it. Put that extra visit on the calendar. The town lists a $65 chapel fee, separate from the cost of the license."
+      ],
+      [
+        "If you plan to apply in Hempstead too",
+        "Both partners sign before the clerk. Review the two lists for age and identity documents. A digital birth certificate needs special attention. The town calls for an apostille from the issuing country’s embassy or consulate and won’t accept a digital apostille. Ask the clerk to confirm your documents before making the trip."
+      ],
+      [
+        "Invite at least one adult to hear the vows",
+        "Hempstead says the witness for its ceremony must be at least 18. Ask someone who can come during the workday. Before inviting a larger group, confirm how many people the chapel can comfortably hold."
+      ],
+      [
+        "What will the marriage officer ask?",
+        "The town explains that you each need to say you take the other as a spouse. Ask the officer where personal words can fit. A short exchange in the chapel can leave plenty of time for family stories over lunch."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-york-yonkers",
+    "city": "Yonkers, NY",
+    "title": "Do you need an appointment for a Yonkers marriage license?",
+    "answer": "Yonkers takes couples together without an appointment. Before counting on an evening visit, check the city’s special notices. The regular hours and a temporary notice on the page list different days.",
+    "source": "https://www.yonkersny.gov/188/Marriage-Licenses",
+    "localSources": [
+      "https://healthweb-back.health.ny.gov/publications/4210.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Yonkers City Clerk · walk-in licensing and original documents",
+      "New York State Department of Health · marriage license and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start online or at the kitchen table",
+        "The city offers an online application or a version you can complete by hand. Have the completed application ready when you go. If you’re planning around work, call City Hall to confirm the evening service date and how early to arrive. The clerk warns of heavier demand during extended hours."
+      ],
+      [
+        "Hold the birth records up to the light",
+        "Both certified birth records need raised seals and parents’ names. The clerk won’t take laminated, torn or illegible documents. If a record has been in a plastic sleeve for years, check whether it comes out easily. Ask the issuing office for a replacement if the record itself is laminated."
+      ],
+      [
+        "When other records need to travel with you",
+        "Read the checklist for every earlier marriage and bring the required final judgments or death certificates. For documents in another language, Yonkers asks for a notarized English translation."
+      ],
+      [
+        "Plan for a later ceremony",
+        "The city lists a $40 license with an extra processing charge for cards. The ordinary state wait runs a full day from issue. If you leave City Hall late in the afternoon, a morning ceremony the next day comes too soon."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-york-white-plains",
+    "city": "White Plains, NY",
+    "title": "A White Plains marriage license for a Saturday morning wedding",
+    "answer": "White Plains issues licenses by appointment only. For an eleven o’clock Saturday ceremony, a license issued at noon Friday misses New York’s ordinary 24-hour wait by an hour.",
+    "source": "https://healthweb-back.health.ny.gov/publications/4210.pdf#page=1",
+    "localSources": [
+      "https://www.cityofwhiteplains.com/318/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "New York State Department of Health · marriage license and timing",
+      "White Plains City Clerk · appointment and document checklist"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Work back from the time of the vows",
+        "Call the city clerk to arrange a time you can both make. Ask how long the appointment normally takes. The time printed when the license is issued matters more than when you first sat down at the counter. Pick a day that leaves room to fix a document problem."
+      ],
+      [
+        "Look for the stamp or seal",
+        "White Plains wants certified birth certificates showing parents’ names, with a raised seal or a colored stamp. Photocopies won’t work. Check the additional identification list for your place of birth. The office lists a current passport for applicants born in the U.S. and abroad."
+      ],
+      [
+        "Give the translator the whole file",
+        "The clerk requires certified translations of foreign-language documents. Check records from prior marriages too. The city asks for a certified divorce judgment or death certificate for each previous marriage, as applicable."
+      ],
+      [
+        "An errand for two wallets",
+        "The license fee is $40. The clerk lists cash, money orders, Visa, Mastercard and American Express and excludes personal checks. Put the appointment confirmation with the documents and decide who is bringing payment."
+      ]
+    ],
+    "related": [
+      "new-york-yonkers"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-york-utica",
+    "city": "Utica, NY",
+    "title": "What to send to Utica City Hall before your license appointment",
+    "answer": "The Utica clerk asks for advance copies of records and a completed worksheet. Make the appointment first at 315-792-0118 or 315-792-0115, then confirm how the office wants the material delivered.",
+    "source": "https://healthweb-back.health.ny.gov/publications/4210.pdf#page=1",
+    "localSources": [
+      "https://www.cityofutica.com/Assets/Departments/City-Clerk/Forms/2025/Marriage%20License%20Application.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "New York State Department of Health · marriage license and timing",
+      "Utica City Clerk · appointment instructions and worksheet"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "There’s a drop box option",
+        "The clerk’s packet gives instructions for email and describes mail or the drop box in front of City Hall for people without email access. Ask which method works for your documents. Verify the recipient with the office before sending ID and keep those files out of the family planning chat."
+      ],
+      [
+        "Read the packet in two passes",
+        "The section about advance copies asks for identification and documents about earlier marriages, along with a birth or baptismal record if available. Check for anything needing a certified English translation. The appointment section has its own list of identification to have in hand."
+      ],
+      [
+        "Take exact cash to Kennedy Plaza",
+        "Both of you go to the appointment. The city says to bring exactly $40 in cash. A driver’s license or passport is on the in-person ID list. Check each other’s folder before heading out so both people can finish the visit."
+      ],
+      [
+        "If you’re home for the weekend",
+        "The ordinary wait lasts 24 hours from the time of issuance. A trip that starts Friday afternoon may leave no margin for a Saturday morning service. Ask for an earlier visit if you can."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-york-newburgh",
+    "city": "Newburgh, NY",
+    "title": "A City of Newburgh license before a Hudson Valley wedding",
+    "answer": "The City of Newburgh lists weekday license service from 8:30 a.m. to 3:30 p.m. Both partners go in person with ID and original or certified birth certificates.",
+    "source": "https://www.cityofnewburgh-ny.gov/309/Marriage-License",
+    "localSources": [
+      "https://healthweb-back.health.ny.gov/publications/4210.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "City of Newburgh · hours, fee and in-person paperwork",
+      "New York State Department of Health · marriage license and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put City of Newburgh on the directions",
+        "The city’s instructions apply to the city clerk. If someone in the family has already called a town office, confirm which clerk they spoke to. You can apply with a New York town or city clerk, but you want the right office’s hours and document list before driving over."
+      ],
+      [
+        "Make the trip count",
+        "The city lists $40 for the license. Bring actual records. The office explicitly rules out photocopied birth certificates. If a previous marriage ended, have the applicable divorce decree or death certificate ready. Call ahead about what form of that record the clerk will accept."
+      ],
+      [
+        "If the rehearsal is across the river",
+        "Back up from the time you’re due there, allowing for the clerk visit and the crossing. Getting the paperwork before the rehearsal doesn’t necessarily clear the wait. Check the exact hour of the wedding against the issue time."
+      ],
+      [
+        "Which anniversary date are you aiming for?",
+        "New York’s ordinary license lasts 60 calendar days starting the day after issue. If a meaningful date is fixed, find a visit comfortably inside the window. Follow current state eligibility rules if any older local language differs."
+      ]
+    ]
+  }
+]

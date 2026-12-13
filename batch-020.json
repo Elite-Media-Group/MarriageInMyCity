@@ -1,0 +1,170 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-utah",
+    "city": "Utah",
+    "title": "A Utah marriage license for a ceremony with two witnesses",
+    "answer": "Utah has no waiting period after the license is issued. Use it within 32 days. Include an officiant and two witnesses who are at least 18 when you work out the smallest possible guest list.",
+    "source": "https://le.utah.gov/xcode/Title81/Chapter2/C81-2-S302_2026050620260506.pdf#page=1",
+    "localSources": [
+      "https://www.utcourts.gov/en/self-help/case-categories/family/marriage.html"
+    ],
+    "sourceLabels": [
+      "Utah Code § 81-2-302 · solemnization, witnesses and timing",
+      "Utah State Courts · applications and officiants"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the county clerk",
+        "Utah’s courts direct you to any county clerk for the license. Check the process with your chosen county. For an in-person visit, plan to go together and bring identification. Gather your parents’ names and birthplaces before you start the application."
+      ],
+      [
+        "Why you want both witnesses there from the beginning",
+        "The statute calls for two adults to witness your declarations of intent and the officiant’s pronouncement. Tell the witnesses where to stand and when the ceremony starts. Someone arriving just in time to help sign afterward could miss what they came to witness."
+      ],
+      [
+        "Who will pronounce you married?",
+        "The courts list religious leaders, judges and county clerks among the people who can perform ceremonies. Ask about availability, the documents the officiant needs and where everyone should meet. If a friend wants to give a reading, explain when the officiant will take over."
+      ],
+      [
+        "If the date changes",
+        "Count from issue even if the first plan was a same-day wedding. Check a proposed replacement date with the clerk before rebooking. The officiant files the signed paperwork with the office that issued your license."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 20,
+      "base": "9245a2be756a2b17eb9e25d4a54518b6a75a1acf",
+      "status": "46 new state and district records plus 5 inherited. Verified 51 distinct state/DC directory links, correct extensionless canonicals and sitemap presence. All new geographic records linked from the directory. Two planning articles are unintentionally excluded by broad vendor-/venue- route filtering. 184 of 186 new guides appear in the draft sitemap. Inherited material needs editorial review. Local build and offline smoke tests passed. 272 pages; 186 new guides; 257 sitemap entries No release, indexing or paid activity.",
+      "next": "021 California counties. Preserve existing LA, Sacramento, San Diego, San Francisco and Santa Barbara articles. Then FL, NY, TX and PA municipalities and counties interleaved with nongeographic work. Avoid new vendor- or venue- slugs. In a later code-authorized pass scope the specialty filter to original specialty files, then verify vendor-meals-timing and venue-rain-room and the sitemap. Keep private pages excluded."
+    }
+  },
+  {
+    "kind": "state",
+    "slug": "state-nevada",
+    "city": "Nevada",
+    "title": "A Nevada wedding in Las Vegas from the license counter to the witness",
+    "answer": "Nevada has no wait after license issuance. For a Las Vegas wedding, plan for both people to visit the Marriage License Bureau, a Nevada-licensed officiant and a separate witness.",
+    "source": "https://www.clarkcountynv.gov/government/elected_officials/county_clerk/how-to-get-married-in-las-vegas",
+    "localSources": [],
+    "sourceLabels": [
+      "Clark County Clerk · getting married in Las Vegas"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Two different one-year periods",
+        "Clark County keeps the online application for a year. Once you’ve collected the actual license, its own one-year period runs from issuance. If you entered your details months ago, check which document you have before telling the chapel you’re ready."
+      ],
+      [
+        "What to do before you go downtown",
+        "Each of you fills in your information using the names on the photo IDs you’ll present. Save the confirmation number. Visit the bureau together. Clark County says no appointment is necessary and lists a $102 license fee with an extra charge for cards."
+      ],
+      [
+        "When only two of you are traveling",
+        "Ask the venue how it handles a witness if you haven’t brought a guest. The officiant can’t double as that person. Get an answer before booking a private time slot. A quick ceremony still needs someone else present to hear the vows."
+      ],
+      [
+        "When will there be proof?",
+        "Clark County gives the officiant ten calendar days to file the certificate. If you need proof quickly, discuss that before the wedding. Once it’s filed, you can order a certified certificate online or buy one in person."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-oregon",
+    "city": "Oregon",
+    "title": "When an Oregon marriage license takes effect and where it can travel",
+    "answer": "Look for the effective date the clerk writes on your Oregon license. The ordinary wait is three days and the license lasts 60 days after that effective date.",
+    "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html",
+    "localSources": [
+      "https://multco.us/services/get-marriage-license"
+    ],
+    "sourceLabels": [
+      "Oregon Legislature · ORS 106.077, effective date and waiver",
+      "Multnomah County · pickup, ceremony and return instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "For a Portland pickup and a coast wedding",
+        "Multnomah County asks you to collect the license together with photo ID. Check that the names match what you entered and review the printed dates before you leave. Once it’s effective, the license works anywhere in Oregon. Give the coastal officiant the issuing county’s return details."
+      ],
+      [
+        "If you started online well before the trip",
+        "Oregon’s statute refers to signing the application. Multnomah County explains its timing from issuance at the office. Use the actual effective date on the document. Don’t count on an early online start covering the wait before your appointment."
+      ],
+      [
+        "What if you need a waiver?",
+        "Ask the clerk about the written waiver procedure before making a same-day plan. Multnomah County lists a $60 license and an additional $5 for a waiver request. Confirm approval before relying on an earlier ceremony time."
+      ],
+      [
+        "What has to happen after the wedding?",
+        "Multnomah directs the officiant to sign and return the license within five days of the ceremony. If the officiant is traveling too, decide when the envelope will go out while everyone is still together."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-alaska",
+    "city": "Alaska",
+    "title": "An Alaska marriage license for a wedding on land or on the water",
+    "answer": "An Alaska license covers a ceremony in Alaska or Alaska state waters. The issuing office describes three business days from receipt of a complete application before pickup or mailing.",
+    "source": "https://health.alaska.gov/en/services/marriage-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "Alaska Department of Health · marriage license application and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If the boat is part of the plan",
+        "Ask the operator exactly where you expect to be when the officiant begins. Confirm the location with the licensing office. An itinerary with an Alaska port on it doesn’t tell you whether the boat will be in Alaska waters when you exchange vows. Pick an onshore backup."
+      ],
+      [
+        "Count the mail in both directions",
+        "The state lists a $60 application fee with an additional charge to mail the license. A mailed application needs a check or money order. Work back from your departure and leave time for delivery after the office’s processing period."
+      ],
+      [
+        "Keep the two windows separate",
+        "The application is good for a year. Once the license has been issued and picked up, it lasts only 90 days. If you plan a second visit for the ceremony, check the pickup and sailing dates before settling on that arrangement."
+      ],
+      [
+        "Who else needs a place on board?",
+        "Both partners have to be present with the officiant and a separate witness. Make sure you’ve included that person in the passenger count. Give the witness the backup meeting point as well as the departure time."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-hawaii",
+    "city": "Hawaii",
+    "title": "The Hawaiʻi marriage license appointment between arrival and the ceremony",
+    "answer": "Complete the application online, then meet an authorized license agent together in person. You can marry immediately after issue. The license works in Hawaiʻi for 30 days.",
+    "source": "https://health.hawaii.gov/vitalrecords/marriage-licenses-/",
+    "localSources": [],
+    "sourceLabels": [
+      "Hawaiʻi Department of Health · marriage license agents, fee and timing"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Save the locator number",
+        "After paying online, write down the authorization code or locator ID somewhere you can find it without digging through a travel inbox. The state lists $65 including the portal charge. Save the confirmation alongside the agent’s contact details."
+      ],
+      [
+        "Choose the meeting around your flights",
+        "Arrange the visit inside the 30 days before the ceremony. Both people must appear with valid government photo IDs. If you’re changing islands, confirm the meeting location and leave room for a delayed flight or a bag that didn’t make the connection."
+      ],
+      [
+        "Bring an extra record if the timing is close",
+        "If a prior divorce or a spouse’s death occurred less than 30 days before license pickup, read the department’s original documentation instructions and ask the agent what to present. Check the proof-of-age instructions separately if either applicant is 18."
+      ],
+      [
+        "After the appointment",
+        "Verify the names and dates before you leave. Tell the officiant you have the license and decide who will bring it to the ceremony. No waiting period is helpful, but leaving the agent visit until the hour before the wedding makes a small travel delay a big problem."
+      ]
+    ]
+  }
+]

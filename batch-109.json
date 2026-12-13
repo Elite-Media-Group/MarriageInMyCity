@@ -1,0 +1,255 @@
+[
+  {
+    "slug": "county-texas-montgomery",
+    "kind": "county",
+    "city": "Montgomery County, TX",
+    "title": "Can we pick up a license in The Woodlands and return it in Conroe?",
+    "answer": "Yes. Montgomery County accepts the completed license at any of its three locations. If your officiant lives closer to Conroe, the trip back to Lake Front Circle can come off the calendar.",
+    "sections": [
+      [
+        "Pick a counter for the two of you",
+        "Texas allows you to choose the issuing county. Montgomery lists weekday walk-ins at 1520 Lake Front Circle in The Woodlands and 21130 Legion Road in New Caney as well as the main office on Highway 105. Choose the stop that makes sense before the wedding."
+      ],
+      [
+        "Write two Conroe addresses on separate lines",
+        "For an in-person return, give your officiant 210 West Davis in Conroe. If mailing the signed license, the county instead directs it to the Montgomery County Clerk’s Office, PO Box 959, Conroe, TX 77305. Mark which line is for the envelope."
+      ],
+      [
+        "One address only you can check",
+        "The clerk sends the recorded original to the mailing address you gave. If you’ll be moving out of The Woodlands just as the paperwork comes back, ask about updating that address before the ceremony."
+      ]
+    ],
+    "related": [],
+    "source": "https://guides.sll.texas.gov/marriage-in-texas/marriage-licenses",
+    "localSources": [
+      "https://cms1files.revize.com/montgomerycountytx/CountyClerk/Vitals/Marriage%20FAQ%27s.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Texas State Law Library · choice of issuing county",
+      "Montgomery County Clerk · branch addresses and return instructions"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 109,
+      "base": "98ca97ba1055e09e44bc2f9d361cc6d54536caa1",
+      "status": "Eight Texas county guides. Skipped existing El Paso and held unavailable clerk pages. Compared older certificate and scheduling leads. Recheck fees and the Montgomery branch handout before release. Local build, metadata, originality, links, XML and offline smoke passed. 1045 pages; 959 new guides; 1030 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "110 Florida. Research Lee, Brevard, Polk, Pasco, Manatee, Escambia, Leon, Alachua, St Johns and Monroe county clerk services. Then 111 Georgia counties and 112 North Carolina. Recheck Munsinger group of 12 with city. Hold Brazoria, Galveston, Nueces, Bell, Lubbock, Carver MN, Racine, Marathon, Sheboygan and Outagamie for accessible final documents.  Keep San Jose, Contra Costa, Sonoma, Blair, Lackawanna, La Paz and Yuma on source hold. Preserve editorial, release and source checks in 096–104, 093–091, 089, 087–083, 081–069, 059 and 020 including WA expiry, NM fee and two XML omissions."
+    }
+  },
+  {
+    "slug": "county-texas-cameron",
+    "kind": "county",
+    "city": "Cameron County, TX",
+    "title": "Does applying by video in Cameron County mean one of us can skip the call?",
+    "answer": "Choose the video option when you can participate but can’t get to a branch. If one person can’t take part, read the clerk’s separate absent applicant instructions before choosing a form.",
+    "sections": [
+      [
+        "Find the second link",
+        "Cameron County lists an electronic application near the top of its page and a virtual option a little farther down. Use the virtual link for the video route. Set up a computer with reliable internet, speakers, a microphone and a working camera. Ask the office how both applicants should join."
+      ],
+      [
+        "When only one person can arrange time off",
+        "For a formal license, the clerk describes a notarized affidavit and a photocopy of the absent person’s valid ID. Confirm eligibility first. Ask separately about the ceremony itself so you don’t mistake an application arrangement for permission to marry by proxy."
+      ],
+      [
+        "Later, use the county on the paperwork",
+        "Cameron charges $21 per certified copy for its own marriage records. If you married here but purchased the license in another Texas county, follow up with that county’s clerk instead."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.cameroncountytx.gov/county-clerk/cameron-county-clerk-marriage/",
+    "localSources": [
+      "https://guides.sll.texas.gov/marriage-in-texas/marriage-licenses"
+    ],
+    "sourceLabels": [
+      "Cameron County Clerk · formal video applications, absent applicants and certified records",
+      "Texas State Law Library · when one applicant is absent"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-texas-mclennan",
+    "kind": "county",
+    "city": "McLennan County, TX",
+    "title": "Which Waco counter handles a first license and which search finds an older marriage?",
+    "answer": "Start at Recording in Room 223, A and B, at 215 North Fifth Street for a McLennan County license. If you’re looking up an earlier record, you can try the county’s online records search before making the drive.",
+    "sections": [
+      [
+        "When the wedding is still ahead",
+        "For a routine joint application, bring identification for each of you. McLennan lists a valid driver’s license, state ID, passport or certified birth certificate. Have your Social Security numbers ready. Allow for the usual 72 hours after issuance when fixing the ceremony time."
+      ],
+      [
+        "When you’re planning a renewal",
+        "Look at the type of record before entering dates. The electronic collection for formal marriages goes back to April 1, 1878. The county’s informal marriage index starts May 1, 1996. A blank result for an earlier date needs another question at the desk."
+      ],
+      [
+        "If you need help at a screen",
+        "The same records are available on public workstations at the office. Call Recording at 254-757-5078 and explain whether you need to confirm a date for an invitation or obtain a document for an agency."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.mclennan.gov/175/Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "McLennan County Clerk · Waco recording desk, ID and electronic indexes"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-texas-webb",
+    "kind": "county",
+    "city": "Webb County, TX",
+    "title": "Where do we meet for a Laredo wedding if everyone has a different suite number?",
+    "answer": "Webb County lists a contact office for license questions at 1110 Victoria Street, Suite 201. Several judges have offices in that building and others work elsewhere in Laredo. Confirm the ceremony room with the court before sending anyone to Victoria Street.",
+    "sections": [
+      [
+        "One page for two readers",
+        "The county prints the application requirements in English and Spanish. Read the same numbered items side by side. Both sections list weekday applications from eight to 4:30 and a license fee of $81. Ask the office about identification well before the afternoon cutoff."
+      ],
+      [
+        "Look at the edges of the card",
+        "Webb won’t accept torn or deteriorated identification. If one of you has a damaged card or needs to combine several documents, call 956-523-4266 and describe what you have. The page includes different lists in different sections."
+      ],
+      [
+        "A court address without a room can still be tricky",
+        "Two Precinct 2 offices appear at 901 South Milmo on different floors. Ask for the floor and the person meeting you. Share those details in the wedding message and keep the license desk number in your own notes."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.webbcountytx.gov/332/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Webb County Clerk · English and Spanish instructions, identification and court directory"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-texas-smith",
+    "kind": "county",
+    "city": "Smith County, TX",
+    "title": "Could a Friday lunch break work for a Smith County wedding?",
+    "answer": "Precinct 1 lists Friday ceremonies from ten to two. The clerk’s office also stays open through lunch, but a newly issued license normally carries a 72-hour wait. Plan an earlier lunch for the paperwork.",
+    "sections": [
+      [
+        "Look for Spring and Ferguson",
+        "The county puts its license desk in the Courthouse Annex at 200 East Ferguson, Suite 300. It lists weekday service from eight to five. If you’re bringing proof of an approved Twogether in Texas course, Smith County asks for both certificates. Bring identification for the application oath and check both names before signing."
+      ],
+      [
+        "Call about the shorter Friday window",
+        "Precinct 1 lists eleven to three Monday through Thursday. Friday shifts the entire window an hour earlier. Try 903-590-2601 to ask for an appointment and find out where to meet. Remember to give your lunch companions the court address once you have it."
+      ],
+      [
+        "If lunch is the wedding",
+        "Smith County also describes ceremonies away from the justice offices. Tell the clerk about your proposed dining location and ask about travel, timing and the fee. A judge’s availability at the courthouse won’t necessarily carry over to a visit across town."
+      ]
+    ],
+    "related": [],
+    "source": "https://tcss.legis.texas.gov/Docs/FA/htm/FA.2.htm",
+    "localSources": [
+      "https://www.smith-county.com/302/Marriage-Licenses",
+      "https://www.smith-county.com/186/Weddings"
+    ],
+    "sourceLabels": [
+      "Texas Legislature · application and proof of identity",
+      "Smith County Clerk · annex hours and course documentation",
+      "Smith County · precinct ceremony schedules"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-texas-ellis",
+    "kind": "county",
+    "city": "Ellis County, TX",
+    "title": "Why make two stops in Waxahachie before a Precinct Three wedding?",
+    "answer": "You need the marriage license in hand to schedule the ceremony with Ellis County Precinct Three. Start at the county clerk on South Jackson. Take the license to Suite 106 on West Main to put the wedding on the court calendar.",
+    "sections": [
+      [
+        "Before leaving South Jackson",
+        "The clerk lists weekday license hours of eight to four at 109 South Jackson Street. Go together with valid government photo identification. Read the names against your IDs before heading out, especially if you’ve recently started using an earlier surname again."
+      ],
+      [
+        "Bring exact change to the second stop",
+        "The court takes bookings in person at 101 West Main. For a ceremony during business hours you need $100 in exact cash at scheduling along with the license. Keep that money separate from whatever you bring to pay for the license."
+      ],
+      [
+        "When a call still helps",
+        "The court usually welcomes up to ten guests. Check with 972-825-5030 if your family is larger or you need a time outside business hours. Those prices vary and the court doesn’t schedule weddings by phone or online."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.elliscountytx.gov/816/Marriage-Licenses",
+    "localSources": [
+      "https://www.elliscountytx.gov/1098/Weddings"
+    ],
+    "sourceLabels": [
+      "Ellis County Clerk · South Jackson office and identification",
+      "Justice of the Peace Precinct Three · in-person ceremony scheduling"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-texas-rockwall",
+    "kind": "county",
+    "city": "Rockwall County, TX",
+    "title": "What’s the last call for marriage licenses in Rockwall County?",
+    "answer": "The clerk stops issuing marriage licenses at four even though the office lists a five o’clock closing time. Allow extra time to find Suite 100. The county specifically warns about inaccurate map directions.",
+    "sections": [
+      [
+        "The landmark to tell your driver",
+        "Save 1111 East Yellowjacket Lane, then compare your route with the clerk’s directions. The office is three tenths of a mile east of Goliad, also marked SH 205. If your map leaves you on the other side of the highway, check before parking."
+      ],
+      [
+        "The story behind the late hours",
+        "There’s a reason a relative may remember Rockwall as the place to get a license at any hour. The county recounts how a courthouse night watchman once served as deputy clerk. Today you need time before four for the identity check and application oath. Texas lets you choose another county clerk if Rockwall’s hours won’t work."
+      ],
+      [
+        "When you’re coming back for an anniversary",
+        "If you bought your original license in Rockwall County, ask about the $50 heirloom anniversary certificate. The pink floral design runs horizontally on an eight-and-a-half by eleven sheet. Measure a landscape frame if it’s a surprise for your partner."
+      ]
+    ],
+    "related": [],
+    "source": "https://guides.sll.texas.gov/marriage-in-texas/marriage-licenses",
+    "localSources": [
+      "https://www.rockwallcountytexas.com/110/Marriage-Licenses",
+      "https://tcss.legis.texas.gov/Docs/FA/htm/FA.2.htm"
+    ],
+    "sourceLabels": [
+      "Texas State Law Library · choosing a county",
+      "Rockwall County Clerk · directions, license hours and anniversary keepsake",
+      "Texas Legislature · Family Code chapter 2, identity and oath"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-texas-parker",
+    "kind": "county",
+    "city": "Parker County, TX",
+    "title": "Which Parker County office should we call about a license in Weatherford?",
+    "answer": "Look for Records-Deeds Division and Vitals at 1112 Santa Fe Drive. The county gives 817-594-7461 for marriage license questions. The courts in the directory keep different hours, even at the same address.",
+    "sections": [
+      [
+        "Where the lunchtime confusion starts",
+        "The County Court at Law 1 entry shows a noon break at Santa Fe Drive. The Vitals entry gives weekday hours from eight to 4:45. Ask Vitals about its last application time before trying to squeeze two work schedules around that published closing time."
+      ],
+      [
+        "Does the class count?",
+        "Parker’s sheet lists $82 for the regular license and $22 with the Twogether in Texas certificate. That $60 difference is worth checking with your instructor. The county says another marriage education certificate won’t qualify for the discount."
+      ],
+      [
+        "If your date is close",
+        "The usual wait runs for 72 hours from the time the clerk issues the license. Parker describes a waiver for completing the qualifying class. Have the clerk confirm your first usable time while you’re at the Vitals desk with the certificate."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.parkercountytx.gov/244/Eligibility",
+    "localSources": [
+      "https://www.parkercountytx.gov/DocumentCenter/View/4175/Marriage-License-Requirements?bidId=#page=1"
+    ],
+    "sourceLabels": [
+      "Parker County · Weatherford division directory and eligibility",
+      "Parker County Clerk · license charges and education discount"
+    ],
+    "verified": "2026-12-12"
+  }
+]

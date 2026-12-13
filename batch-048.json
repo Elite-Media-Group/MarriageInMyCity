@@ -1,0 +1,288 @@
+[
+  {
+    "slug": "county-utah-salt-lake",
+    "kind": "county",
+    "title": "One appointment or two at the Salt Lake County clerk?",
+    "answer": "Use Salt Lake County’s ceremony scheduler if you want the clerk to marry you and issue your license. One appointment covers both. The license-only booking doesn’t put a wedding on the calendar.",
+    "related": [
+      "utah-salt-lake-city"
+    ],
+    "sections": [
+      [
+        "If you’re bringing a license from another Utah county",
+        "You can bring a valid Utah license to the ceremony. The clerk still wants you to go through the appointment and online application steps on the ceremony page. Have the license in hand as you leave home. The county lists $50 for the ceremony alone and $100 when it also supplies the license."
+      ],
+      [
+        "Who needs to get away from work?",
+        "Both of you and two witnesses age 18 or older need to be there for the clerk wedding. Send the appointment time to the witnesses before they put in for leave. Each partner needs valid identification. Anyone divorced in the last 30 days should bring a certified copy of the decree."
+      ],
+      [
+        "If you’ve already booked someone else",
+        "Use the license page instead. Make the appointment and submit the application online. You can leave the printer off. Both of you still go in, and the $50 license payment is separate from whatever arrangements you’ve made with your officiant."
+      ]
+    ],
+    "source": "https://www.saltlakecounty.gov/clerk/marriage/schedule/",
+    "localSources": [
+      "https://www.saltlakecounty.gov/clerk/marriage/apply/"
+    ],
+    "sourceLabels": [
+      "Salt Lake County Clerk · ceremony appointments and witnesses",
+      "Salt Lake County Clerk · license-only visits"
+    ],
+    "verified": "2026-12-12",
+    "city": "Salt Lake County, UT",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 48,
+      "base": "9287e14b88d6542594992df2f475bf52e734f366",
+      "status": "Seven Utah county and two city guides. Reviewed state and local agency material, flagged Summit expiry and Ogden capacity discrepancies. No inferred Provo or Park City venue conditions. Local build, originality checks and offline smoke tests passed. 500 pages; 414 new guides; 485 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "049 travel after reviewing earlier destinations. Research independently in the Northeast, including Acadia outside carriage road coverage and nearby coastal routes. Then 050 more counties and cities in the Northeast. Maintain Summit and Ogden confirmation, 047 seasonal checks, 045/043, 039 and 031 holds, batch 020 exclusions and inherited review."
+    }
+  },
+  {
+    "slug": "utah-salt-lake-city",
+    "kind": "city",
+    "title": "Will everyone get a seat at a Salt Lake City garden wedding?",
+    "answer": "At the Peace Gardens in Jordan Park, Salt Lake City allows up to 50 chairs. A party of 60 can fit the city’s general garden attendance guidance and still be ten seats short.",
+    "related": [],
+    "sections": [
+      [
+        "Ask who would like to sit",
+        "Give everyone an easy way to ask for a chair without having to explain why. Count musicians and readers who need a seat too. If standing for the ceremony won’t suit your group, ask Public Lands at 801-972-7800 about holding the whole event in a pavilion."
+      ],
+      [
+        "Time the walk with a chair in hand",
+        "The city requires chairs to be carried in and out. Parks staff won’t provide or set them up. Two hours in a garden include all of that work. Walk from the unloading point, count how many trips your helpers would make and leave the paths open to other visitors."
+      ],
+      [
+        "Move the cake before you move the guests",
+        "Receptions belong at park pavilions under the city policy. Arrange the pavilion separately and have someone there to receive dessert while you’re in the garden. If relatives offer to stay back and carry chairs, save them a place at the first table to be served."
+      ]
+    ],
+    "source": "https://www.slc.gov/parks/wedding-reservations/salt-lake-city-parks-wedding-policy/",
+    "localSources": [
+      "https://www.slc.gov/parks/wedding-reservations/salt-lake-city-wedding-venues-fees/"
+    ],
+    "sourceLabels": [
+      "Salt Lake City Public Lands · garden permits, chairs and receptions",
+      "Salt Lake City · wedding locations and reservations"
+    ],
+    "verified": "2026-12-12",
+    "city": "Salt Lake City, UT"
+  },
+  {
+    "slug": "county-utah-utah",
+    "kind": "county",
+    "title": "Finishing one Utah County marriage application on two devices",
+    "answer": "Utah County uses one application per couple. Use your personal link to move from a phone to a computer before payment. If you each started a file, the county says to finish one and leave the other alone.",
+    "related": [],
+    "sections": [
+      [
+        "Save the link somewhere private",
+        "Decide whose application you’ll finish and check that each of you has filled out your own part. You can get help in person at the county office in Provo. The license will still be digital. Keep that in mind if you’re counting on picking up an envelope before leaving town."
+      ],
+      [
+        "If the name on screen looks wrong",
+        "Stop and check the birth date too. Utah County explains that information taken from an ID can come through incorrectly. Call the Marriage License Division at 801-851-8109 for help. If the county sends you through manual verification, expect an ID upload, a short video affidavit and potentially several business days for review."
+      ],
+      [
+        "Read the last address field again",
+        "A move between apartments can leave you with two perfectly good answers to the address question. The county explains that documents go to the shipping address. Make sure the address where you can actually collect mail appears there, even if you already entered it as your residence."
+      ]
+    ],
+    "source": "https://clerk.utahcounty.gov/marriage-license/application-guide",
+    "localSources": [
+      "https://clerk.utahcounty.gov/marriage-license/ceremonies"
+    ],
+    "sourceLabels": [
+      "Utah County · application guide and manual review",
+      "Utah County · Marriage License Division contact in Provo"
+    ],
+    "verified": "2026-12-12",
+    "city": "Utah County, UT"
+  },
+  {
+    "slug": "county-utah-davis",
+    "kind": "county",
+    "title": "Can a friend perform your wedding in Davis County?",
+    "answer": "The Davis County clerk can designate someone for your particular ceremony at no charge. Apply before the wedding and get confirmation from the clerk before announcing who will officiate.",
+    "related": [],
+    "sections": [
+      [
+        "Give your friend one small first job",
+        "Ask them to call 801-451-3213 with the two of you and ask about becoming a single ceremony designee. Find out who submits the application, what confirms approval and what papers they’ll be responsible for that day. Write their role into the program after the clerk confirms it."
+      ],
+      [
+        "Meet in Room 104",
+        "For your license visit, head to the Davis County Administration Building at 61 South Main Street in Farmington. Both of you need to be there with valid photo identification. Check the appointment link and make sure you have the details of where you were born, including the county."
+      ],
+      [
+        "Count the copies before ordering more",
+        "The $60 license fee includes two certified copies. Davis lists $5 for each additional copy. If your friend would prefer to read a poem and let the clerk perform the ceremony, ask about availability for the separate $10 office service. You can still give your friend the first words at dinner."
+      ]
+    ],
+    "source": "https://www.daviscountyutah.gov/clerk/marriage/information",
+    "localSources": [],
+    "sourceLabels": [
+      "Davis County Clerk · single ceremony designation and Farmington office"
+    ],
+    "verified": "2026-12-12",
+    "city": "Davis County, UT"
+  },
+  {
+    "slug": "county-utah-weber",
+    "kind": "county",
+    "title": "A small civil ceremony at the Weber Center in Ogden",
+    "answer": "Weber County offers walk-in civil ceremonies when staff are available. The room is for the couple and witnesses. Arrange a second meeting point for children and other guests.",
+    "related": [
+      "utah-ogden"
+    ],
+    "sections": [
+      [
+        "Get the license visit underway",
+        "Fill out the county application online and go together to Suite 320 at 2380 Washington Boulevard. Bring government photo identification showing age. The clerk lists a $50 license fee. If you see another $10 for domestic violence shelters, the county identifies it as a voluntary donation."
+      ],
+      [
+        "Ask who can witness before everyone sets out",
+        "The ceremony page lists $10 for the statement and pronouncement or $25 with one or two staff witnesses. Those are ceremony charges. Check that staff are available that day if you need them. A relative who is looking after children outside can’t also stand in the room as your witness."
+      ],
+      [
+        "Let lunch be the gathering",
+        "The clerk lists weekday hours of 8:30 to 4:30 outside holidays. Since the walk-in ceremony depends on staffing, arrange for a friend to send the family a message when you’re finished. Leave the first group picture for a place everyone can join you."
+      ]
+    ],
+    "source": "https://www.webercountyutah.gov/Clerk_Auditor/marriage.php",
+    "localSources": [
+      "https://www.webercountyutah.gov/Clerk_Auditor/clerk-officiator.php"
+    ],
+    "sourceLabels": [
+      "Weber County · online application and Suite 320",
+      "Weber County · civil ceremony space and staff witnesses"
+    ],
+    "verified": "2026-12-12",
+    "city": "Weber County, UT"
+  },
+  {
+    "slug": "utah-ogden",
+    "kind": "city",
+    "title": "A wedding lunch in Ogden’s Wattis Dumke Room",
+    "answer": "Ogden lists a Monday-through-Thursday wedding lunch of up to three hours in the Wattis Dumke Room. If you’re inviting 49 or 50, get a seating plan from Union Station before you confirm.",
+    "related": [],
+    "sections": [
+      [
+        "Why two seats matter",
+        "The room page lists 50 for a banquet and the general rental chart lists 48. Ask the events team to draw the setup for your actual number, including the two of you. Tell them if you want a separate cake table or space to show pictures. The theater count won’t settle a question about lunch."
+      ],
+      [
+        "Give the kitchen description to your caterer",
+        "The room includes kitchen access without a stove. Union Station describes the space as a warming kitchen and says to supply your own serving pieces. Ask who will bring the utensils and clear the tables. Check the price of furniture separately and include linens in your order."
+      ],
+      [
+        "Make the first half hour flexible",
+        "If you’re coming from a walk-in wedding at the Weber Center, have someone outside the ceremony room greet the larger family at Union Station. Agree on what the caterer can put out before your arrival. Check whether setup and cleanup use part of those three hours."
+      ]
+    ],
+    "source": "https://www.webercountyutah.gov/Clerk_Auditor/clerk-officiator.php",
+    "localSources": [
+      "https://www.ogdencity.com/1352/Wattis-Dumke-Room",
+      "https://www.ogdencity.com/1331/Venue-Rentals"
+    ],
+    "sourceLabels": [
+      "Weber County · space at a civil ceremony",
+      "Ogden Union Station · Wattis Dumke Room and wedding luncheons",
+      "Ogden Union Station · rental chart and kitchen conditions"
+    ],
+    "verified": "2026-12-12",
+    "city": "Ogden, UT"
+  },
+  {
+    "slug": "county-utah-washington",
+    "kind": "county",
+    "title": "When to reach the St. George marriage license counter",
+    "answer": "At 111 East Tabernacle in St. George, four o’clock means your application is complete and you’re seated with a deputy clerk. Arriving at the building at four leaves you too late.",
+    "related": [],
+    "sections": [
+      [
+        "Choose the earlier part of the drive",
+        "Washington County requests appointments and lists weekday service starting at 8:30. Get the form from the clerk’s page before leaving. You both have to appear with identification and proof of age. If your arrival is slipping, call 435-301-7220 while you still have another weekday available."
+      ],
+      [
+        "Build a second stop into the day",
+        "The county says the license takes effect immediately. The clerk’s office does not conduct ceremonies. Arrange a separate time and place with the officiant. If you’re thinking about another part of Utah for the vows, Washington County says you can use the license statewide."
+      ],
+      [
+        "Take the first copy off your shopping list",
+        "One certified copy comes with the $50 license. Card payments carry a 2.5 percent fee with a $1.50 minimum. If plans move, check the issue date before shifting the rest of the trip. Utah gives you 32 days after the day of issue to use the license."
+      ]
+    ],
+    "source": "https://www.washco.utah.gov/departments/clerk/marriage-information/",
+    "localSources": [
+      "https://le.utah.gov/xcode/Title81/Chapter2/C81-2-S302_2026050620260506.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Washington County Clerk · East Tabernacle appointments",
+      "Utah Legislature · section 81-2-302, license use and expiry"
+    ],
+    "verified": "2026-12-12",
+    "city": "Washington County, UT"
+  },
+  {
+    "slug": "county-utah-summit",
+    "kind": "county",
+    "title": "Confirm your Summit County wedding date before driving to Coalville",
+    "answer": "Summit County’s clerk page says 30 days. Utah’s current statute says an unused license becomes invalid after 32 days following the issue day. Ask the clerk to confirm your exact last usable date in writing.",
+    "related": [],
+    "sections": [
+      [
+        "Bring two dates to the call",
+        "Call 435-336-3204 with the day you’d like to collect the license and the day you’ll marry. If either can move, pick a visit comfortably inside the shorter window. Summit asks for unused licenses back and says it can’t extend them or refund the fee."
+      ],
+      [
+        "Head for Main Street with a printout",
+        "The clerk lists 60 North Main Street in Coalville. Appointments for licenses and ceremonies fall on the hour from nine through four on weekdays. You can complete the form ahead and print it. Both of you sign in person with identification and proof of age."
+      ],
+      [
+        "Picture a counter wedding",
+        "Summit describes its clerk ceremony as a brief exchange at the counter. If you want longer readings or a group gathered around you, ask about other officiants on its list. The posted $50 license fee covers two certified copies. Ask separately about ceremony arrangements when booking."
+      ]
+    ],
+    "source": "https://www.summitcountyutah.gov/276/Marriage-Licenses",
+    "localSources": [
+      "https://le.utah.gov/xcode/Title81/Chapter2/C81-2-S302_2026050620260506.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Summit County Clerk · appointments in Coalville",
+      "Utah Legislature · current expiration provision, section 81-2-302"
+    ],
+    "verified": "2026-12-12",
+    "city": "Summit County, UT"
+  },
+  {
+    "slug": "county-utah-cache",
+    "kind": "county",
+    "title": "When illness prevents a Cache County marriage license visit",
+    "answer": "Cache County’s clerk describes a notary process for an applicant unable to visit because of illness or incarceration. Start with both county forms and discuss the circumstances with the clerk before arranging the visit.",
+    "related": [],
+    "sections": [
+      [
+        "Get the two forms together",
+        "Look under the question about being unable to visit the office. You’ll need the Application to Marry and the Notary Certificate. The county asks the notary to check the applicant’s portion and have them read and affirm the eligibility oath at item 64. Keep that step for your time together."
+      ],
+      [
+        "Confirm what the notary will record",
+        "The county calls for current photo ID and proof of the Social Security number. Its examples include a passport for identity and a W-2 for the number. Review the list with the notary before they travel so the visit can cover both checks."
+      ],
+      [
+        "Plan the trip back to the clerk",
+        "The notary completes and attaches the certificate. The applicant is responsible for returning the documents to Cache County. Decide who can handle that trip and how the license will reach the officiant. Ask separately about ceremony arrangements since the county puts finding both the notary and officiant on the applicants."
+      ]
+    ],
+    "source": "https://www.cachecounty.gov/clerk/marriage-info/marriage-faqs.html",
+    "localSources": [],
+    "sourceLabels": [
+      "Cache County Clerk · notary instructions and ceremony choices"
+    ],
+    "verified": "2026-12-12",
+    "city": "Cache County, UT"
+  }
+]

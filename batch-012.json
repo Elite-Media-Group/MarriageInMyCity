@@ -1,0 +1,391 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-colorado",
+    "city": "Colorado",
+    "title": "Getting married in Colorado with or without an officiant",
+    "answer": "Colorado lets you perform your own wedding ceremony. You still need a marriage license and must complete and return the certificate. You can also choose an authorized officiant.",
+    "source": "https://www.larimer.gov/clerk/recording/marriage",
+    "localSources": [
+      "https://bouldercounty.gov/records/licenses/marriages-and-civil-unions/apply-for-marriage-license/",
+      "https://www.weld.gov/Government/Departments/Clerk-and-Recorder/Recording-Department/Marriage-Civil-Union-Licenses",
+      "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Recording-Division/marriages-and-civil-unions"
+    ],
+    "sourceLabels": [
+      "Larimer County Clerk and Recorder · licenses and returns",
+      "Boulder County Recording · applications and self-solemnization",
+      "Weld County Clerk and Recorder · where and when to use the license",
+      "Denver Clerk and Recorder · appointments and license requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the county that fits the trip",
+        "Colorado residency isn’t required. A Colorado license can be used anywhere in the state within 35 days of issuance, including the day it’s issued. Compare the office visit or delivery arrangements with your itinerary. A video call that ends with a license in the mail takes more planning than a stop at a counter."
+      ],
+      [
+        "If you want a friend to lead the vows",
+        "Your friend can read a poem or tell the story of how you met. If you’re solemnizing your own marriage, ask the issuing clerk to show you exactly how to sign as the officiating parties. Being a friend doesn’t by itself authorize someone to sign as an officiant."
+      ],
+      [
+        "Can it really be just the two of us?",
+        "Colorado doesn’t require witnesses. If you’re heading for a quiet spot outdoors, check site rules before settling on it. A park can have a permit requirement even for the smallest ceremony. Bring a firm writing surface so you can complete the certificate legibly."
+      ],
+      [
+        "Finish the trip with one last errand",
+        "The completed paperwork goes back to the issuing office for recording within 63 days after the ceremony. Late fees apply. Plan the return before leaving Colorado and keep a note of where and when you sent it."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 12,
+      "base": "6ba197ab1fc1d6af4f4750a1a1e1180769a69abb",
+      "status": "Colorado added one state, five counties, four city guides and a national park destination article. Checked ceremony authority, filing windows, visitor logistics and public venue conditions. Denver clerk availability needs direct confirmation. Recheck City Park construction before publication. Local build and offline smoke tests passed. 204 pages; 118 new guides; 189 sitemap entries No release, indexing or paid activity.",
+      "next": "013 Arizona, 014 Washington, then traditions. Continue statewide coverage and add city and county guides with independent local material."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-colorado-boulder",
+    "city": "Boulder County, CO",
+    "title": "Boulder County’s video marriage appointment for locals and visitors",
+    "answer": "Boulder County issues marriage licenses through an online process. For the video appointment you both need to be together in the same room in Colorado.",
+    "source": "https://bouldercounty.gov/records/licenses/marriages-and-civil-unions/apply-for-marriage-license/",
+    "localSources": [
+      "https://www.larimer.gov/clerk/recording/marriage"
+    ],
+    "sourceLabels": [
+      "Boulder County Recording · applications and self-solemnization",
+      "Larimer County Clerk and Recorder · licenses and returns"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Find the second email",
+        "After applying and reserving your time, look for a confirmation and then a separate Teams invitation. It’s the second message that gets you into the meeting. Have the accepted IDs and payment ready. The county offers appointments with Spanish-speaking staff."
+      ],
+      [
+        "Decide where the paper will go",
+        "The county mails licenses within Colorado. If you live out of state, call Recording to arrange pickup before choosing a meeting time. The county requires the applicants themselves to collect the license the same day in that situation. A friend picking it up while you’re on the road won’t solve it."
+      ],
+      [
+        "Where did the wedding actually happen?",
+        "Boulder’s self-solemnization example asks for the county of the ceremony. If you picked the license up in Boulder and exchanged vows somewhere else, check that location. Use the sample on the county page for the signature and title lines."
+      ],
+      [
+        "Mail or drop it off",
+        "The return envelope comes addressed but needs postage. You can also use a drop box in Boulder or Longmont. Check which option fits your route and put the completed form in the car with the things you need before heading home."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "colorado-boulder",
+    "city": "Boulder, CO",
+    "title": "A wedding on the Chautauqua lawn in Boulder at the 50-person mark",
+    "answer": "Boulder treats a group of 50 differently from a group of 49 on Chautauqua’s manicured lawn. Even with a permit, the city doesn’t hold a particular patch of grass for you.",
+    "source": "https://bouldercolorado.gov/locations/chautauqua-park",
+    "localSources": [
+      "https://bouldercounty.gov/records/licenses/marriages-and-civil-unions/apply-for-marriage-license/"
+    ],
+    "sourceLabels": [
+      "City of Boulder · Chautauqua Park lawn gatherings",
+      "Boulder County Recording · applications and self-solemnization"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Count the people standing with you",
+        "For fewer than 50 people the city allows a lawn gathering without a group permit under its general rules. For ceremonies of 50 to 100 it takes large-group requests up to a year ahead. If a photographer, musician or last-minute guest puts you near the line, ask Parks how to count them."
+      ],
+      [
+        "Choose a time that fits the lawn",
+        "The city describes four-hour permit windows between 8 a.m. and 5 p.m. and posts a $25 booking fee upon approval. If you’re dreaming of evening vows, check another location before asking guests to save that hour."
+      ],
+      [
+        "Have a plan for a busy patch of grass",
+        "Walk the lawn with whoever will meet your guests. Pick two possible gathering points and one unmistakable place for the greeter to stand. Tell the photographer which person to look for instead of promising a particular view."
+      ],
+      [
+        "Keep the celebration and ceremony separate",
+        "The lawn permission here is for the ceremony. Make separate arrangements for a meal. If you want pictures beyond the maintained lawn, check the rules for that part of Chautauqua with the city before finalizing the shot list."
+      ]
+    ],
+    "related": [
+      "county-colorado-boulder"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-colorado-larimer",
+    "city": "Larimer County, CO",
+    "title": "Choosing a Larimer County license stop in Fort Collins, Loveland or Estes Park",
+    "answer": "Larimer County accepts walk-ins as space allows in Fort Collins. For a marriage license in Loveland or Estes Park, the county requires an appointment.",
+    "source": "https://www.larimer.gov/clerk/recording/marriage",
+    "localSources": [],
+    "sourceLabels": [
+      "Larimer County Clerk and Recorder · licenses and returns"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When your route runs through Fort Collins",
+        "The Recording Department is on the first floor at 200 W. Oak St. Appointments are encouraged, with walk-ins handled in order of arrival. Decide how long you can reasonably wait before you need to leave for the next stop."
+      ],
+      [
+        "When you’re headed toward the mountains",
+        "Loveland’s location is at 200 Peridot Ave. Estes Park’s is at 1601 Brodie Ave. Both are listed as vehicle licensing offices on the county page. That heading can be easy to skip when you’re looking for weddings. Use the booking link for the location you actually want."
+      ],
+      [
+        "Do the typing before leaving home",
+        "The application calls for parent information. Submit the form and keep the transaction number. Plan to go together with valid identification to finish and sign. The fee is $30 and the license needs to be used within 35 days of issue."
+      ],
+      [
+        "Keep the return trip simple",
+        "The county lets someone else return the completed form. If you’re leaving for your honeymoon immediately, choose someone who can get it back well inside 63 days. Go over the date, time, county and signatures before you hand it over."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "colorado-fort-collins",
+    "city": "Fort Collins, CO",
+    "title": "One hour or the evening at the Gardens on Spring Creek?",
+    "answer": "The Fort Collins garden offers a ceremony-only hour after 4 p.m. or a full wedding from 4 to 9 p.m. Both options need to be reserved at least 60 days ahead.",
+    "source": "https://gardens.fortcollins.gov/Events/Rentals/Weddings",
+    "localSources": [
+      "https://www.larimer.gov/clerk/recording/marriage"
+    ],
+    "sourceLabels": [
+      "City of Fort Collins · Gardens on Spring Creek weddings",
+      "Larimer County Clerk and Recorder · licenses and returns"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What can you actually do in an hour?",
+        "Write down when the first guest arrives, when everyone sits, the length of the processional and how many group photos you want. Ask when chairs will be ready and when you have to be out. If the list already fills the hour, move portraits to another part of the day."
+      ],
+      [
+        "Put the included equipment on the right list",
+        "The ceremony option includes chairs, sound and a welcome table. The longer booking includes tables as well as chairs and sound. Have your caterer review quantities and sizes before quoting extra rentals. Ask how much time the team needs to clear everything by closing."
+      ],
+      [
+        "Compare the days that work for you",
+        "The city lists different rates for Sunday through Thursday and for Friday and Saturday. Ask for both if you can move the date by a day. Add transportation to dinner if you’ll be leaving the garden after the vows."
+      ],
+      [
+        "Remember the second deadline",
+        "The 60-day reservation lead time comes before the 35-day license window. Set a separate reminder for the county visit so you can enjoy booking the garden without immediately chasing paperwork."
+      ]
+    ],
+    "related": [
+      "county-colorado-larimer"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-colorado-denver",
+    "city": "Denver, CO",
+    "title": "How to time a Denver marriage license when you’re flying in",
+    "answer": "Denver opens appointments up to seven days ahead. If the wedding is less than two weeks away, the clerk advises against relying on a license arriving by mail in time.",
+    "source": "https://www.weld.gov/Government/Departments/Clerk-and-Recorder/Recording-Department/Marriage-Civil-Union-Licenses",
+    "localSources": [
+      "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Recording-Division/marriages-and-civil-unions"
+    ],
+    "sourceLabels": [
+      "Weld County Clerk and Recorder · marriage licenses",
+      "City and County of Denver · marriage appointments and recording"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start the application before you look for a time",
+        "Fill out Denver’s online paperwork first. The clerk says you can do that without creating an account. If the calendar is empty, check again the next day. Keep any confirmation handy since it contains the link for a virtual meeting."
+      ],
+      [
+        "If you want to go in person",
+        "The city page lists appointment instructions alongside a construction notice about a pause in office visits. Confirm current availability with the clerk before making the trip. A nearby Colorado office can issue a license for a Denver ceremony, but you’ll need to follow that office’s own application process."
+      ],
+      [
+        "A video call still puts you both in Colorado",
+        "Denver requires both of you to be in Colorado, together in one room on the same screen. Have IDs and card payment ready. The clerk mails the license to a Colorado address. If you’re staying with family, check that someone will be there to get the mail."
+      ],
+      [
+        "On the way out of town",
+        "The clerk lists a return drop box at the Webb Municipal Building near 15th Street and Court Place. You can also mail the completed papers back. Return them within 63 days after the ceremony to avoid late fees."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "colorado-denver",
+    "city": "Denver, CO",
+    "title": "A Denver City Park Pavilion wedding from the first tour to load-in",
+    "answer": "Save the required City Park Pavilion walkthrough for the people handling setup. Denver offers an earlier open-house tour for couples still deciding if the space works.",
+    "source": "https://www.larimer.gov/clerk/recording/marriage",
+    "localSources": [
+      "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Park-Permits/Event-Facilities",
+      "https://denvergov.org/files/assets/public/v/4/parks-and-recreation/documents/rentals-amp-permits/event-facilities/eventfacility_rulesregulations.pdf#page=2"
+    ],
+    "sourceLabels": [
+      "Larimer County · Colorado license validity and filing",
+      "Denver Parks and Recreation · facility tours and construction notices",
+      "Denver Parks and Recreation · event facility rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Take the right people the second time",
+        "On the tour, pay attention to the distance between the entrance, guest seating and dinner tables. Save specific questions about power and equipment for the walkthrough. The city allows one walkthrough per event. Bring the people making the decisions about sound, catering and rentals."
+      ],
+      [
+        "Put three reminders on your calendar",
+        "Denver suggests a walkthrough 30 to 45 days out and posts the next month’s appointments on the 25th. The facility rules call for the walkthrough, proof of insurance and full payment at least 21 days before the permit starts. Share those dates with whoever is coordinating the event."
+      ],
+      [
+        "For spring 2027, ask about the bandshell",
+        "The city expects work next door into early June 2027. During the affected period it lists 2 p.m. as the earliest setup and recommends starting at 4 p.m. or later. Check for changes before fixing a sound check or agreeing to an early rental delivery."
+      ],
+      [
+        "Which appointment is for the license?",
+        "Schedule that separately from the park meetings. Colorado gives you 35 days from issue to use the license. If you’re flying in for the walkthrough six weeks ahead, that trip comes too early for the license."
+      ]
+    ],
+    "related": [
+      "county-colorado-denver"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-colorado-weld",
+    "city": "Weld County, CO",
+    "title": "Where to take your Weld County marriage application number",
+    "answer": "Weld County requires appointments at Greeley, Fort Lupton and Del Camino. Save the order number marked SST when you finish the online form, then call 970-304-6530.",
+    "source": "https://www.weld.gov/Government/Departments/Clerk-and-Recorder/Recording-Department/Marriage-Civil-Union-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Weld County Clerk and Recorder · marriage licenses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose the desk before entering an address",
+        "Greeley’s marriage listing is at 1250 H St. Fort Lupton’s is at 2950 Ninth St. The Del Camino location uses a Longmont mailing address at 4209 WCR 24½. Look at the route to your ceremony and confirm the address for the appointment you actually get."
+      ],
+      [
+        "Get the dates right before you submit",
+        "If a previous marriage or civil union ended, the county asks for the date, county and state. Weld says it doesn’t need proof of that event, but the information is given under oath. Look it up instead of counting backward from an anniversary."
+      ],
+      [
+        "Bring the order number and cash",
+        "Take $30 in cash and an accepted current photo ID. If you plan to use a passport, check the county’s language requirements. Ordinarily you finish the application together at the office. If someone can’t attend, ask about the notarized absentee paperwork before booking."
+      ],
+      [
+        "If your ceremony is the same day",
+        "The county says the license can be used immediately. Leave enough space between the visit and the ceremony to handle a delay. Weld warns that arriving late may cost you the appointment."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-colorado-pueblo",
+    "city": "Pueblo County, CO",
+    "title": "What time to arrive for a Pueblo County marriage license",
+    "answer": "Pueblo County welcomes resident walk-ins on weekdays from 8 a.m. to 4 p.m. Allow 30 minutes for processing even though Recording stays open until 4:30.",
+    "source": "https://www.weld.gov/Government/Departments/Clerk-and-Recorder/Recording-Department/Marriage-Civil-Union-Licenses",
+    "localSources": [
+      "https://county.pueblo.org/clerk-and-recorder-department/marriage-licenses"
+    ],
+    "sourceLabels": [
+      "Weld County Clerk and Recorder · marriage licenses",
+      "Pueblo County Clerk and Recorder · resident walk-ins and fees"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Visitors should call before the drive",
+        "The clerk says Colorado residency isn’t required, but the walk-in instructions specifically mention Pueblo County residents. If you’re coming from elsewhere, check how the office wants you to arrange your visit. Give them your actual ceremony date so they can advise on timing."
+      ],
+      [
+        "Pack cash or a card",
+        "The posted license fee is $30. The office doesn’t take checks for it. Bring valid identification showing your identity and birth date. If either of you can’t be there, contact the office about the affidavit, notary and ID requirements for an absent applicant."
+      ],
+      [
+        "Look up an old court name",
+        "After a divorce, the county wants the date, place and court name. A widowed applicant should have the date and place of the spouse’s death. Put those details with your personal papers before you head in."
+      ],
+      [
+        "Give your dog a souvenir of its own",
+        "Pueblo County expressly rules out paw prints on the application and pets serving as witnesses. If the dog is part of your day, bring a separate keepsake card for the photo and store the official paperwork in another folder."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "colorado-littleton",
+    "city": "Littleton, CO",
+    "title": "Booking a Littleton courthouse ceremony on West Littleton Boulevard",
+    "answer": "For a judicial wedding in Littleton, request an appointment with a judicial officer. You can ask for a date before getting the license, but you must bring it to the ceremony.",
+    "source": "https://www.coloradojudicial.gov/sites/default/files/2026-08/18th%20-%20Wedding%20Information%206-16-26.pdf#page=1",
+    "localSources": [
+      "https://www.weld.gov/Government/Departments/Clerk-and-Recorder/Recording-Department/Marriage-Civil-Union-Licenses"
+    ],
+    "sourceLabels": [
+      "Colorado Judicial Branch · 18th District wedding locations and scheduling",
+      "Weld County Clerk and Recorder · marriage licenses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose the courthouse by street",
+        "The 18th Judicial District lists Arapahoe County Court at 1790 W. Littleton Blvd. The same sheet includes a justice center in Centennial and a clerk’s address on South Prince Street. When you reserve a date, ask for the exact courtroom and send guests that one address."
+      ],
+      [
+        "Make the first call useful",
+        "Start with your preferred weekday, the number of people you hope to bring and whether anyone needs extra time to enter or sit down. Ask the officer about the fee and how to pay it. If you need an evening or an off-site ceremony, confirm that the particular officer offers it."
+      ],
+      [
+        "Bring a license from the office that works for you",
+        "The district accepts a license from any Colorado clerk and recorder. It needs to be used within 35 days of issue. That gives you room to handle the license near home even if you’re coming across town to meet family in Littleton."
+      ],
+      [
+        "Keep a copy of the plan",
+        "Give one guest the confirmation and a list of who is coming. They can help relatives find the room while the two of you take care of check-in."
+      ]
+    ]
+  },
+  {
+    "kind": "travel",
+    "slug": "rocky-mountain-national-park-ceremony",
+    "title": "A Rocky Mountain National Park elopement with room for everyone’s car",
+    "answer": "Even a two-person ceremony needs a special use permit in Rocky Mountain National Park. Pick a designated site by its vehicle limit as well as its guest limit.",
+    "sections": [
+      [
+        "Start with the cars at 3M Curve",
+        "The park caps this site at 15 people and three vehicles. Count yourselves, children including babies, photographers, videographers and any officiant. If the photographer arrives separately and you drive together, you’ve already used two of the three vehicles. Draw up the carpool before you add more guests."
+      ],
+      [
+        "Check the season as well as the view",
+        "Bear Lake is a winter weekday option for weddings. The park defines summer from the Friday of Memorial Day weekend through the second Monday in October. Check the site table and dates directly before anyone commits to travel."
+      ],
+      [
+        "Set an alert for the first of the month",
+        "Applications open a year ahead of the wedding month. The park lists a nonrefundable $300 administrative fee per application and tells couples to wait for email instructions before paying. Normal entrance fees still apply. Carry the signed permit and share the arrival instructions with every driver."
+      ],
+      [
+        "Keep the vows simple",
+        "The two-hour maximum includes setup, pickup and photography at the ceremony site. Visitors can still use the area. The park limits decorations, allows a few chairs for people unable to stand through the ceremony and prohibits drones. Tell your photographer before choosing coverage."
+      ]
+    ],
+    "related": [
+      "state-colorado",
+      "county-colorado-larimer"
+    ],
+    "source": "https://www.nps.gov/romo/planyourvisit/weddings.htm",
+    "sourceLabels": [
+      "National Park Service · Rocky Mountain ceremony permits, seasons and site limits"
+    ],
+    "verified": "2026-12-12"
+  }
+]

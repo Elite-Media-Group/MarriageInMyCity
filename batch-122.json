@@ -1,0 +1,239 @@
+[
+  {
+    "slug": "county-virginia-chesterfield",
+    "kind": "county",
+    "city": "Chesterfield County, VA",
+    "title": "Typed a name wrong on Chesterfield’s marriage application?",
+    "answer": "Keep the original submission. Chesterfield asks you to point out mistakes at your license appointment instead of submitting a second application. Write down the exact correction while it’s fresh.",
+    "sections": [
+      [
+        "Submit first, pick the slot second",
+        "Both buttons are on the clerk’s application site. Finish entering your information and submit it before opening the appointment calendar. Choose a date within 60 calendar days of the wedding. If you need help with a submission, the clerk lists 804-717-6517."
+      ],
+      [
+        "What happens in the Record Room",
+        "Go together with unexpired photo ID. The clerk will check answers with you, collect the fee and administer an oath. Bring up the spelling issue at the start of that conversation so you can read the corrected version before affirming it."
+      ],
+      [
+        "Find the second confirmation",
+        "If you want someone from the court to perform the ceremony, email circuitcourtclerk@chesterfield.gov to request a separate appointment. A reservation for the Record Room covers the license step. Hold off on giving guests a time until the officiating appointment is confirmed too."
+      ]
+    ],
+    "related": [],
+    "source": "https://marriagelicensing.chesterfield.gov/",
+    "localSources": [],
+    "sourceLabels": [
+      "Chesterfield Circuit Court · scheduling order, corrections and officiating requests"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 122,
+      "base": "00eb94af91be03aaaabd7ae70efa70f623ac4e5f",
+      "status": "Eight Virginia counties. Kept independent cities separate and omitted shared Williamsburg process. Checked application corrections, scheduling, courthouse returns and copies. Local build, metadata, originality, links, XML and offline smoke passed. 1133 pages; 1047 new guides; 1118 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "123 Maryland then 124 Pennsylvania and 125 New York municipal gaps only where appropriate. Reconcile against 500 county or municipality guides. Defer York external source, James City overlap, Stafford, Bedford and Fauquier. Reconfirm Spotsylvania Saturday calendar. Check Orangeburg payment wording and Georgetown mailing procedures before launch. Defer Dorchester and Kershaw until readable. Reconcile Franklin KY photo ID wording before release.  Hold Missouri return dates under §§451.080 and 451.130, Newton fee, Jasper legacy eligibility and application link. Preserve all source, editorial and release holds in 117 and referenced batches."
+    }
+  },
+  {
+    "slug": "county-virginia-henrico",
+    "kind": "county",
+    "city": "Henrico County, VA",
+    "title": "Do we need to order a certified copy after our Henrico wedding?",
+    "answer": "If Henrico issued your license, the clerk mails a certified copy after receiving the completed paperwork. Before ordering another, check whether the officiant sent back both copies.",
+    "sections": [
+      [
+        "From Room 240 to the ceremony",
+        "Henrico issues licenses in Room 240 of the county courthouse between eight and four on weekdays. The $33 license travels anywhere in Virginia within its 60 days. If you’re getting married across the line in Richmond, make sure your officiant knows to send the forms back to Henrico."
+      ],
+      [
+        "Ask about A and B",
+        "The officiant has five days after the ceremony to return both A and B. If you’re waiting for the mailed copy, find out when both went back. Additional certified copies cost $2.50 in person or by mail with a stamped return envelope, $3 by mail without one."
+      ],
+      [
+        "For an anniversary trip through the files",
+        "Henrico treats licenses issued July 1, 1997 through June 30, 2001 differently. Even a spouse asking for their own copy needs written permission. Check the clerk’s signature and photo ID instructions for those years before mailing the request."
+      ]
+    ],
+    "related": [],
+    "source": "https://henrico.gov/services/marriage-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "Henrico Circuit Court · Room 240, mailed proof and the 1997–2001 records rule"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-virginia-spotsylvania",
+    "kind": "county",
+    "city": "Spotsylvania County, VA",
+    "title": "Can we get a marriage license on Saturday in Spotsylvania?",
+    "answer": "Check the individual dates before driving over. The Saturday list on the county page ends November 21, 2026. For a later date, call the Records Room at 540-507-7609 before assuming it’s open.",
+    "sections": [
+      [
+        "A Saturday list has a shelf life",
+        "The listed openings run from nine to noon on selected dates. They skip some weekends even within the published stretch. If you’re holding a Friday rehearsal nearby and considering a Saturday morning errand, get confirmation of the exact day before making it part of the wedding schedule."
+      ],
+      [
+        "Use 3:30 for a weekday arrival",
+        "The clerk closes at four and asks for half an hour to process applications. Meet at 9107 Judicial Center Lane with valid identification for each of you. Spotsylvania lists $32.50 including one certified copy, with a three percent charge for credit cards."
+      ],
+      [
+        "If the weekday drive won’t work",
+        "Virginia allows a different city or county circuit clerk to issue the license. Look for one near work instead of making a special trip to Spotsylvania. Make sure the wedding falls within 60 days of issuance."
+      ]
+    ],
+    "related": [],
+    "source": "https://law.lis.virginia.gov/vacode/title20/chapter2/section20-14/",
+    "localSources": [
+      "https://www.spotsylvania.va.us//328/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Virginia Code § 20-14 · choice of circuit clerk",
+      "Spotsylvania Circuit Court · Records Room, Saturday dates and included copy"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-virginia-hanover",
+    "kind": "county",
+    "city": "Hanover County, VA",
+    "title": "Can we download a certified Hanover marriage record right away?",
+    "answer": "The immediate download in Hanover’s Self Service system is an uncertified copy. If you order a certified one online, watch the mail. For in-person service, head to the second floor at Hanover Courthouse.",
+    "sections": [
+      [
+        "Follow the index in two steps",
+        "In Self Service, choose Document Search (Index), then Marriage Licenses (Index). Before paying, ask the office requesting your proof whether it needs certification. That answer tells you whether the download will finish the errand today."
+      ],
+      [
+        "What to take to County Complex Road",
+        "The clerk at 7530 County Complex Road lists $2.50 for each certified copy in person and accepts cash, check or money order for that purchase. For a new license, the office lists $30 and a $2 card convenience fee. Keep those two prices separate."
+      ],
+      [
+        "If you’re still on the first visit",
+        "You can walk in on weekdays. Aim to be upstairs by 4:15 p.m., fifteen minutes before closing. If coming in person is the difficulty, call 804-365-6151 and select option four before making arrangements for someone else to drive you."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.hanovercounty.gov/346/Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Hanover Circuit Court · walk-in cutoff, online index and certified copy routes"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-virginia-montgomery",
+    "kind": "county",
+    "city": "Montgomery County, VA",
+    "title": "What do we send back to the Montgomery County clerk in Christiansburg?",
+    "answer": "After the wedding, your officiant completes the bottom of both A and B and returns both within five days. If the license expires unused, the clerk wants both sheets back from you immediately.",
+    "sections": [
+      [
+        "If the envelope went missing",
+        "The county posts a replacement instruction packet on its marriage page. Use that to recover the directions and copy request form. If it’s one of the actual license sheets you’ve lost, call the clerk about the missing sheet before relying on a blank download."
+      ],
+      [
+        "For your own certified record",
+        "The request form asks for both names, the wedding date, the delivery address and how many copies you need. Allow $2.50 each and include a stamped return envelope. Address the request to Montgomery County Circuit Court, 55 East Main Street, Suite 1, Christiansburg, VA 24073."
+      ],
+      [
+        "Before you leave town with the packet",
+        "The online application is always available. In-person issuance for both partners ends at 3:45 p.m. on weekdays. Book the ceremony independently, since the county says its circuit judges aren’t currently conducting weddings."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.montgomerycountyva.gov/1/departments-services/clerk-of-circuit-court/marriage-licenses",
+    "localSources": [
+      "https://www.montgomerycountyva.gov/docs/default-source/clerks-office/marriage-license-packet.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Montgomery County Circuit Court · cutoff, officiants and replacement instructions",
+      "Clerk’s marriage packet · copies A and B and certified request form"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-virginia-rockingham",
+    "kind": "county",
+    "city": "Rockingham County, VA",
+    "title": "Can we finish a Rockingham marriage application at Court Square?",
+    "answer": "Yes. The clerk has public stations at the office if you can’t complete the application beforehand. Aim to reach 80 Court Square in Harrisonburg by 4:15 p.m. at the latest.",
+    "sections": [
+      [
+        "Leave time for the oath",
+        "Rockingham asks you to come in together to review the application and take the oath. Filling in the form on site takes part of that afternoon window. If you’re coming straight from separate jobs, have the first person there check where the public stations are."
+      ],
+      [
+        "If you can’t both make it",
+        "Read the Marriage Affidavit Process linked by the clerk before sending one partner alone. Call 540-564-3126 to ask about your situation. If you’re both going, check your photo ID expiration dates and allow $30 with cash, check or money order, or $31.20 by credit card."
+      ],
+      [
+        "When a date slips away",
+        "The court tracks licenses that haven’t come back. If yours expires or you decide you won’t use it, send both copies back yourselves. For a wedding that goes ahead, the officiant handles the two-copy return within five days to the clerk who issued it."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.rockinghamcountyva.gov/348/Marriage-License-Information",
+    "localSources": [],
+    "sourceLabels": [
+      "Rockingham Circuit Court · public terminals, affidavit process and unused licenses"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-virginia-isle-of-wight",
+    "kind": "county",
+    "city": "Isle of Wight County, VA",
+    "title": "Who can give us the Isle of Wight marriage commissioner list?",
+    "answer": "Call 757-365-6233 or ask at the Circuit Court Clerk’s Office. Staff can supply the list, but nobody in that office is authorized to perform your wedding.",
+    "sections": [
+      [
+        "Get the list before bringing the family",
+        "Ask a commissioner whether your preferred time and ceremony location are possible. A trip to the clerk between nine and four on a weekday gets you to the license counter. It won’t put you on a commissioner’s calendar, even if you’d like to marry close to the courthouse."
+      ],
+      [
+        "Two details to check with your parents",
+        "The clerk asks for full parental names. Settle spelling and middle names before the two of you visit with photo ID. For the $30 license, the court takes cash, checks and money orders as well as cards. Card use carries a convenience charge."
+      ],
+      [
+        "Keep the request form for later",
+        "You have 60 days to use the license in Virginia. When you need proof from Isle of Wight afterward, open the Marriage License Request Form on the county page. Mail it with a stamped return envelope and $2.50 per certified copy."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.isleofwight.gov/government/clerk_of_the_circuit_court/marriage_licenses.php",
+    "localSources": [],
+    "sourceLabels": [
+      "Isle of Wight Circuit Court · commissioner list and mailed requests"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-virginia-madison",
+    "kind": "county",
+    "city": "Madison County, VA",
+    "title": "Can we stop in Madison for a Virginia marriage license without an appointment?",
+    "answer": "Yes. The clerk at 1 Main Street in Madison takes weekday walk-ins from 8:30 a.m. to 4:15 p.m. outside holidays. Both partners go in, even when the wedding will be elsewhere.",
+    "sections": [
+      [
+        "A morning errand before a weekend away",
+        "If Friday is your only shared day in town, call 540-948-6888 about any holiday changes before routing the drive through Madison. You don’t have to live here. The clerk accepts military ID and passports among the options for proving age."
+      ],
+      [
+        "Which card is in your wallet?",
+        "Madison lists Mastercard, Visa and Discover with a four percent convenience charge. On the posted $30 price that brings a card payment to $31.20. If the only card you carry is from another network, plan on cash, a check or a money order."
+      ],
+      [
+        "If your plans move down the road",
+        "You can use a Madison license immediately anywhere in Virginia for a ceremony within 60 days. A change of venue within the state doesn’t call for another stop at Main Street. Check that your chosen officiant has Virginia circuit court authorization."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.madisonco.virginia.gov/235/Apply-for-Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Madison Circuit Clerk · Main Street walk-ins, proof of age and license use"
+    ],
+    "verified": "2026-12-12"
+  }
+]

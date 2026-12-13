@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "county-south-dakota-meade",
+    "kind": "county",
+    "city": "Meade County, SD",
+    "title": "Which Sherman Street for a Meade County marriage license during the Sturgis rally?",
+    "answer": "For Sturgis, save 1300 Sherman Street, Suite 138. The state also lists a Sherman Street office in Deadwood. Either can issue a license for a South Dakota wedding, but the Sturgis desk wants cash.",
+    "sections": [
+      [
+        "Work back from 4:45",
+        "Meade estimates 15 minutes to apply and asks you to arrive by 4:45 at the latest on regular weekdays. During the rally, allow time to get from wherever you leave the bike to the office together. Call 605-347-2356 about any change in hours."
+      ],
+      [
+        "If you’re traveling with just a card",
+        "Bring $40 cash to Sturgis and take valid driver’s licenses. If your route already takes you through Deadwood, the Lawrence County desk at 90 Sherman Street accepts credit cards too. Either way, make this a stop before the vows."
+      ],
+      [
+        "One job for the two people riding with you",
+        "If they’re your witnesses, ask them to stay through the signing. Hand the license to your officiant, who needs both signatures and must return the completed license to a South Dakota Register of Deeds within ten days after the wedding."
+      ]
+    ],
+    "related": [],
+    "source": "https://doh.sd.gov/licensing-and-records/vital-records/marriage-requirements",
+    "localSources": [
+      "https://www.meadecounty.org/register-of-deeds",
+      "https://www.lawrence.sd.us/171/Register-of-Deeds"
+    ],
+    "sourceLabels": [
+      "South Dakota Health · application portal, ID and return",
+      "Meade Register of Deeds · Sturgis arrival time and cash payment",
+      "Lawrence County · Deadwood payment option"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 139,
+      "base": "2e96bdc3d4e263b8f3d88ef716a218861247baef",
+      "status": "Four South Dakota counties. Checked park and rally routes and state ID guidance. Hold Custer phone and birth certificate wording for reconfirmation. 496 counties. Local build, metadata, originality, links, XML and offline smoke passed. 1228 pages; 1142 new guides; 1213 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "140 Oklahoma. Four distinct counties left. Carry forward 138 and earlier holds. At target stop production and hand off review, do not deploy. Keep holds in 132 and earlier records. Correct the older New Mexico $25 claim to $55 before release. Review both XML omissions and inherited pages. No deployment."
+    }
+  },
+  {
+    "slug": "county-south-dakota-lawrence",
+    "kind": "county",
+    "city": "Lawrence County, SD",
+    "title": "Can we get a Lawrence County marriage license in Deadwood and use it that afternoon?",
+    "answer": "Yes. Lawrence County says you can use the license as soon as it’s issued. If the ceremony falls on a weekend, make an earlier trip. The Deadwood office posts weekday hours of eight to five, excluding holidays.",
+    "sections": [
+      [
+        "Two names to think about before you walk in",
+        "The clerk asks about middle names as well as surnames. Write out what each of you wants to use after the wedding. If you’re considering a different middle name, check your preferred version with the office at 605-578-3930."
+      ],
+      [
+        "Use the street address for the visit",
+        "The box number on the directory is for mail. Both of you go to 90 Sherman Street with valid photo identification. Lawrence takes cash or a credit card for the $40 fee. Leave the checkbook at home."
+      ],
+      [
+        "What comes home from the ceremony",
+        "The person who marries you gives you the certificate and sends the license back within ten days. If a move or a change of name means you’ll need a certified record, ask the Register of Deeds for that copy after filing."
+      ]
+    ],
+    "related": [],
+    "source": "https://doh.sd.gov/licensing-and-records/vital-records/marriage-requirements",
+    "localSources": [
+      "https://www.lawrence.sd.us/171/Register-of-Deeds",
+      "https://ujs.sd.gov/self-help/family-law-help/marriage"
+    ],
+    "sourceLabels": [
+      "South Dakota Health · application portal, ID and return",
+      "Lawrence Register of Deeds · same-day use and names",
+      "South Dakota courts · in-person signatures and certificates"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-south-dakota-lincoln",
+    "kind": "county",
+    "city": "Lincoln County, SD",
+    "title": "A Lincoln County marriage license and a family weekend at Newton Hills",
+    "answer": "You can reserve a lodge at Newton Hills up to a year ahead. The marriage license runs for just 90 days from purchase. Put the Canton visit on a separate calendar reminder after you’ve booked the family stay.",
+    "sections": [
+      [
+        "Before promising everyone a room",
+        "The Upper and Scout group lodges each list four bedrooms and sleeping space for twelve. Both require a stay of at least two nights. Check the sleeping arrangements before counting each bedroom as a private room for a couple."
+      ],
+      [
+        "If you’re arriving on Friday",
+        "Check-in starts at four Central. The Register of Deeds in Canton closes at five on ordinary weekdays. If you still need the license, go together to Suite 130 at 104 N. Main before driving out to unpack."
+      ],
+      [
+        "What goes in the car with you",
+        "Take $40 for the license, your Social Security numbers and photo IDs showing birth dates. Lincoln says you can leave the Social Security cards at home. The county asks noncitizens for passports. For document or payment questions, call 605-764-5661 before the trip."
+      ]
+    ],
+    "related": [],
+    "source": "https://lincolncountysd.gov/191/Marriage-Licenses",
+    "localSources": [
+      "https://www.lincolncountysd.gov/190/Register-of-Deeds",
+      "https://doh.sd.gov/licensing-and-records/vital-records/marriage-requirements",
+      "https://gfp.sd.gov/parks/detail/newton-hills-state-park/pages/37/"
+    ],
+    "sourceLabels": [
+      "Lincoln County · number and passport instructions",
+      "Register of Deeds · Suite 130 in Canton",
+      "South Dakota Health · application portal, ID and return",
+      "South Dakota Game, Fish and Parks · Newton Hills lodge stays"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-south-dakota-custer",
+    "kind": "county",
+    "city": "Custer County, SD",
+    "title": "What should we budget for a Custer County marriage license and a drive into Custer State Park?",
+    "answer": "The register lists $40 in cash for the license. The park lists $25 for seven days of entry per vehicle. If you need one of each, that’s $65 before any ceremony arrangements or lodging.",
+    "sections": [
+      [
+        "Count vehicles before you send the itinerary",
+        "If your parents arrive separately and nobody has a pass, two seven-day vehicle passes would cost $50. Ask which cars will already have entry covered before buying anything. The entrance charge tells you nothing about reserving a ceremony site."
+      ],
+      [
+        "Make the stop in Custer together",
+        "The state lists the register at 420 Mount Rushmore Road. Take valid driver’s licenses for an adult application. If you plan to rely on a birth certificate, check the state’s additional identification requirements first. The county office lists 605-673-8171 as its direct phone."
+      ],
+      [
+        "When the officiant heads the other way",
+        "You can use the license within 90 days of purchase. Once you marry, the officiant has ten days to return it. South Dakota accepts that return at any county Register of Deeds, so a trip back to Custer isn’t necessary."
+      ]
+    ],
+    "related": [],
+    "source": "https://doh.sd.gov/licensing-and-records/vital-records/marriage-requirements",
+    "localSources": [
+      "https://www.custercountysd.com/register-of-deeds/",
+      "https://gfp.sd.gov/pel-fees/",
+      "https://ujs.sd.gov/self-help/family-law-help/marriage"
+    ],
+    "sourceLabels": [
+      "South Dakota Health · application portal, ID and return",
+      "Custer County · register’s direct phone and license payment",
+      "South Dakota Game, Fish and Parks · seven-day vehicle entry",
+      "South Dakota courts · in-person signatures and certificates"
+    ],
+    "verified": "2026-12-12"
+  }
+]

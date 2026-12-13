@@ -1,0 +1,297 @@
+[
+  {
+    "slug": "indiana-fort-wayne",
+    "kind": "city",
+    "title": "From a Fort Wayne court wedding to Promenade Park",
+    "answer": "Make a meeting plan on paper if you’re heading from the Allen County Courthouse to the riverfront. You won’t have a phone or camera with you inside the courthouse.",
+    "related": [
+      "county-indiana-allen"
+    ],
+    "sections": [
+      [
+        "Decide where the photographer will be",
+        "If a judicial officer has confirmed your ceremony at 715 South Calhoun, give the photographer the time you expect to be out and a specific meeting place. Ask Riverfront staff about arrangements for any posed group pictures before promising your family a spot at Promenade Park."
+      ],
+      [
+        "Circle the pavilion on the park map",
+        "Park Foundation Pavilion is number 13. For a relative who needs accessible parking, point out the priority spaces along Wells Street near the pavilion. For drivers comfortable walking a couple of blocks, the park lists paid parking at the Rousseau Center garage. Send each group its own directions."
+      ],
+      [
+        "Try the walk with the whole family in mind",
+        "Look over the sloped paths and outdoor tables with wheelchair seating. If little ones are coming, locate a family restroom before you settle on the meeting point. For a gathering that needs rented space, get current terms from Riverfront staff. The event page leaves key rental details unfinished."
+      ]
+    ],
+    "source": "https://allencountyclerk.in.gov/marriage-licenses/marriage-info/",
+    "localSources": [
+      "https://riverfrontfw.org/visit/",
+      "https://riverfrontfw.org/accessibility/",
+      "https://riverfrontfw.org/calendar/host-an-event/"
+    ],
+    "sourceLabels": [
+      "Allen County Clerk · courthouse limits on phones and cameras",
+      "Riverfront Fort Wayne · park map and parking",
+      "Fort Wayne Parks and Recreation · accessible routes",
+      "Riverfront Fort Wayne · event inquiries"
+    ],
+    "verified": "2026-12-12",
+    "city": "Fort Wayne, IN",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 45,
+      "base": "71c07fc8fe5636d0fbcb635f4173ea0ca1e2672b",
+      "status": "Two Indiana cities plus four Ohio counties and three Ohio cities. Recovered Bloomington via Indiana University and Fort Wayne via Riverfront access and courthouse sources. Omitted incomplete Promenade venue numbers. Marion and Hendricks direct licensing guidance still unreadable. Recheck Greene virtual procedure before release. Local build, originality checks and offline smoke tests passed. 473 pages; 387 new guides; 458 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "046 fill planning gaps in quotes, payment calendars and rental or guest logistics after checking all earlier titles. Then 047 Pacific or Mountain West city and county expansion after inventory. Keep holds from 043, 039, 031, batch 020 index review and inherited rewrites."
+    }
+  },
+  {
+    "slug": "indiana-bloomington",
+    "kind": "city",
+    "title": "A Bloomington wedding on Beck Chapel’s three-hour clock",
+    "answer": "Indiana University lists wedding starts at 11:30 a.m., 2:30 p.m. and 5:30 p.m. at Beck Chapel. The hour before each start belongs to preparation and the hour after the ceremony to cleanup.",
+    "related": [
+      "county-indiana-monroe"
+    ],
+    "sections": [
+      [
+        "Read the invitation against the reservation",
+        "An afternoon booking from 1:30 to 4:30 means inviting people for a 2:30 ceremony. Tell the florist when the preparation hour begins. If the whole family wants pictures against the Indiana limestone, ask the curator where to gather while someone else clears the dressing room."
+      ],
+      [
+        "Bring the music question to the Union",
+        "Beck includes an hour of rehearsal and a curator for rehearsal and ceremony. Ask Indiana Memorial Union about arranging a Jacobs School of Music student to play the organ for an extra fee. Try the length of the aisle against your entrance piece before settling on a verse to end with."
+      ],
+      [
+        "Put the license on the shorter calendar",
+        "You can reserve the chapel up to a year out. A license issued through Monroe County has a 60-day life in Indiana. If you’re applying there, make a separate plan for both of you to go in with government identification. Confirm your officiant directly. The chapel lets you bring your own."
+      ]
+    ],
+    "source": "https://www.in.gov/counties/monroe/Departments/clerk-of-court/marriage-licenses/",
+    "localSources": [
+      "https://imu.indiana.edu/event-planning/spaces/beck-chapel.html"
+    ],
+    "sourceLabels": [
+      "Monroe County Clerk · applying for an Indiana license",
+      "Indiana Memorial Union · Beck Chapel reservations and music"
+    ],
+    "verified": "2026-12-12",
+    "city": "Bloomington, IN"
+  },
+  {
+    "slug": "county-ohio-wood",
+    "kind": "county",
+    "title": "What to bring upstairs for a Wood County marriage license",
+    "answer": "Keep the tracking number if you start online. Wood County asks for at least 24 hours between submitting that form and visiting the second floor of the courthouse in Bowling Green.",
+    "related": [
+      "ohio-bowling-green"
+    ],
+    "sections": [
+      [
+        "Nobody calls you to finish",
+        "Pick your day together. The court says it won’t follow up after online entry. Both of you go in, with the number and your documents. Although the weekday application window runs until 4:30, staff ask you to arrive by four. Allow for legal holidays."
+      ],
+      [
+        "Look at the corner of the decree",
+        "If your last marriage ended by divorce, dissolution or annulment, find the copy of the final order bearing both the court’s filing stamp and the judge’s signature. For a legal name change, Wood also wants a copy of the judgment entry. Check the paperwork before leaving it to a quick printout at work."
+      ],
+      [
+        "A check has one very particular use here",
+        "Bring valid ID, such as a passport or driver’s license. Wood lists a check alongside a bill or signed lease as possible additional address evidence. The counter won’t accept a check for payment. The cash price is $40, with a $2 charge for accepted credit cards."
+      ]
+    ],
+    "source": "https://juvprobcourt.woodcountyohio.gov/161/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Wood County Probate Court · license counter and tracking number"
+    ],
+    "verified": "2026-12-12",
+    "city": "Wood County, OH"
+  },
+  {
+    "slug": "ohio-bowling-green",
+    "kind": "city",
+    "title": "Planning a Bowling Green reception around the Simpson piano",
+    "answer": "Start the Simpson Banquet Room plan with the piano where it stands. Bowling Green’s parks agreement says renters can’t move it. That affects the dance floor, musicians and the path to dinner.",
+    "related": [],
+    "sections": [
+      [
+        "Walk in as the last person seated",
+        "Pick the table that would be farthest from the doors and walk there with the piano and a full band footprint in mind. Try the trip again from the food service area. If the same narrow stretch carries both lines, move a table before drawing the final plan."
+      ],
+      [
+        "Get the room sketch in two weeks ahead",
+        "For the Simpson Building, parks staff set up tables and chairs from your signed form. The city ties the security deposit refund to finalizing that form at least 14 days before the event. Ask how to handle a late change in head count without delaying the whole drawing."
+      ],
+      [
+        "Choose the person who can stay",
+        "The renter has to remain on site during rental hours. Those hours include teardown, and you or your caterer handle the catering kitchen cleanup. Before putting your own name on the agreement, decide whether you’re willing to be there after the last platter leaves."
+      ],
+      [
+        "If the rehearsal is your courthouse day",
+        "For couples applying in Wood County, the license counter is upstairs at the courthouse in Bowling Green and asks for arrival by four on weekdays. Keep both applicants free for that visit. Give a different person the first call from the parks staff if you’re sorting out a room question that afternoon."
+      ]
+    ],
+    "source": "https://juvprobcourt.woodcountyohio.gov/161/Marriage-Licenses",
+    "localSources": [
+      "https://www.bgohio.org/DocumentCenter/View/879/Facilities-Rental-Agreement--Policy-PDF#page=4"
+    ],
+    "sourceLabels": [
+      "Wood County Probate Court · second-floor application counter",
+      "Bowling Green Parks and Recreation · facility agreement and room setup (PDF)"
+    ],
+    "verified": "2026-12-12",
+    "city": "Bowling Green, OH"
+  },
+  {
+    "slug": "county-ohio-delaware",
+    "kind": "county",
+    "title": "The officiant letter for a Delaware County, Ohio, wedding",
+    "answer": "If you both live outside Ohio and plan to marry in Delaware County, get a letter on your officiant’s letterhead confirming the ceremony will take place in the county. Bring it when you apply.",
+    "related": [],
+    "sections": [
+      [
+        "Check the ceremony address first",
+        "A reception in Delaware County and a ceremony in another county give two out-of-state applicants a different place to file. Ohio uses the ceremony county in that situation. If you’re Ohio residents, you can apply here when at least one of you lives in Delaware County."
+      ],
+      [
+        "Keep the two expiration dates apart",
+        "Delaware County gives the application 30 days. The Ohio license itself has a 60-day term measured from issuance. Use the court’s eMarriage portal to enter the details, choose an appointment and pay. If you need a public terminal, call 740-833-2680 to arrange that visit."
+      ],
+      [
+        "Check the address on each license",
+        "The court asks each of you for current state identification and proof of your Social Security number. If your driver’s license still shows the old place, take current mail showing your residential address. For a prior marriage, consult the court’s list of certified records before going in."
+      ]
+    ],
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://probate.co.delaware.oh.us/formsservice/marriage/",
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.07"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code § 3101.05 · county of application",
+      "Delaware County Probate Court · appointments and officiant letter",
+      "Ohio Revised Code § 3101.07 · license expiration"
+    ],
+    "verified": "2026-12-12",
+    "city": "Delaware County, OH"
+  },
+  {
+    "slug": "county-ohio-greene",
+    "kind": "county",
+    "title": "How to get a Greene County, Ohio, marriage license appointment",
+    "answer": "Start in Greene County Probate Court’s online application. The regular appointment calendar appears after you enter your details. Walking up to the counter or calling to book that slot won’t work.",
+    "related": [],
+    "sections": [
+      [
+        "When a phone call does help",
+        "For a Zoom appointment the order is different. Complete the application online, then contact the court at 937-562-5284. Ohio’s general statute describes a personal appearance. Confirm with Greene how the video appointment meets that step for you and how to get the physical license before you count on it."
+      ],
+      [
+        "Leave the Friday after Thanksgiving out",
+        "The bureau lists weekday hours of 8:30 to 3:30 and specifically closes the day after Thanksgiving. For a holiday weekend wedding, check the date of your appointment against the court calendar. Make a separate arrangement for the vows. This probate court issues licenses but doesn’t perform weddings."
+      ],
+      [
+        "Will you need a certified copy quickly?",
+        "Greene’s license fee is $50. If you use a check drawn on a local bank, the court waits for it to clear before issuing a certified marriage record. Ask about the convenience charge for a card, or bring cash if you’d rather avoid both issues."
+      ]
+    ],
+    "source": "https://www.greenecountyohio.gov/456/Marriage-License",
+    "localSources": [
+      "https://codes.ohio.gov/ohio-revised-code/section-3101.05"
+    ],
+    "sourceLabels": [
+      "Greene County Probate Court · appointment and payment options",
+      "Ohio Revised Code § 3101.05 · application and appearance"
+    ],
+    "verified": "2026-12-12",
+    "city": "Greene County, OH"
+  },
+  {
+    "slug": "county-ohio-stark",
+    "kind": "county",
+    "title": "What to do if the Stark County marriage portal shows an error",
+    "answer": "Stop before submitting a second time. Stark County says your payment or application may already be on file. Call the marriage department at 330-451-7762 to check.",
+    "related": [
+      "ohio-canton"
+    ],
+    "sections": [
+      [
+        "Look for two details in your inbox",
+        "After a successful eMarriage submission, the court sends a receipt and confirmation of the appointment time. Put that time on both calendars. Stark asks you to schedule the visit within 60 days of the wedding. You’ll go together with driver’s licenses or state IDs."
+      ],
+      [
+        "Bring the certified paper itself",
+        "For a most recent marriage that ended in divorce, dissolution or annulment, take the certified court entry. If your spouse died, Stark asks for a certified death certificate. The court specifically rules out electronic copies and photocopies of certified documents. Check what you have before you put it in the scanner."
+      ],
+      [
+        "Choose the certificate you actually want",
+        "Budget $75 for the application. A $1 keepsake certificate has room for signatures if you’d like something to frame. The $2 certified copy is the item the court lists for proof after the wedding. Decide how many you’ll want before checking out."
+      ]
+    ],
+    "source": "https://www.starkcountyohio.gov/government/legal_judicial/probate_court/faqs/marriage.php",
+    "localSources": [],
+    "sourceLabels": [
+      "Stark County Probate Court · application errors and certified documents"
+    ],
+    "verified": "2026-12-12",
+    "city": "Stark County, OH"
+  },
+  {
+    "slug": "ohio-canton",
+    "kind": "city",
+    "title": "Touring the McKinley Room for a Canton wedding reception",
+    "answer": "Call 330-438-6179 to tour the McKinley Room at Canton Memorial Civic Center. Ask to start where your guests will arrive at 1101 Market Avenue North.",
+    "related": [],
+    "sections": [
+      [
+        "Walk in from Market Avenue",
+        "Try giving your partner just the building address and the room name. See where they look for the entrance and where they hesitate once inside. Ask staff which doors will be open that evening. Use their answer for the directions card, especially if another event could be letting out around dinner."
+      ],
+      [
+        "Ask who will answer on Saturday",
+        "Canton lists weekday office hours of ten to four and notes that events can run outside them. Before leaving the tour, get the day-of contact for the McKinley Room and ask where a driver with the cake should meet that person. Send the delivery instructions separately from the guest directions."
+      ],
+      [
+        "Keep the ceremony town on the paperwork",
+        "If you both live outside Ohio, Stark’s court directs you to apply in the county where the marriage takes place. The Market Avenue reception address matters for the driver. Confirm the actual location of the vows before starting the court application."
+      ]
+    ],
+    "source": "https://www.cantonohio.gov/729/McKinley-Room",
+    "localSources": [
+      "https://www.starkcountyohio.gov/government/legal_judicial/probate_court/faqs/marriage.php"
+    ],
+    "sourceLabels": [
+      "City of Canton · McKinley Room tours at the Civic Center",
+      "Stark County Probate Court · where to apply"
+    ],
+    "verified": "2026-12-12",
+    "city": "Canton, OH"
+  },
+  {
+    "slug": "ohio-toledo",
+    "kind": "city",
+    "title": "Three wedding meeting points at Toledo’s Walbridge Park",
+    "answer": "Toledo lists an indoor shelter house, an open-air shelter and a gazebo at 2801 Broadway. “Meet at Walbridge Park” leaves guests guessing even if they arrive at the right address.",
+    "related": [],
+    "sections": [
+      [
+        "Put the structure on the first line",
+        "Compare the exact entry in the city reservation system with the structure you walked through. Ask what your booking covers if you want the gazebo for vows and the indoor shelter for lunch. Work out where a guest arriving halfway through the move should go."
+      ],
+      [
+        "Try the walk carrying something",
+        "If your family wants to bring arrangements from the gazebo to lunch, walk the route carrying a box about the size of the largest centerpiece. Count the people who could make the trip without also helping guests. It may be simpler to have flowers waiting on the lunch tables."
+      ],
+      [
+        "Check the numbers at Ottawa Park too",
+        "The same city directory lists two close but different addresses on Kenwood Boulevard. The open-air shelter uses 2200 and the amphitheater uses 2205. If you switch sites, update the map pin inside your invitation link as well as the words on the page. Test it on somebody else’s phone."
+      ]
+    ],
+    "source": "https://toledo.oh.gov/residents/parks/rentals",
+    "localSources": [],
+    "sourceLabels": [
+      "City of Toledo · indoor shelters, gazebos and amphitheater listings"
+    ],
+    "verified": "2026-12-12",
+    "city": "Toledo, OH"
+  }
+]

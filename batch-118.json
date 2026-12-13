@@ -1,0 +1,229 @@
+[
+  {
+    "slug": "county-missouri-cass",
+    "kind": "county",
+    "city": "Cass County, MO",
+    "title": "Which door leads to the Cass County marriage office in Harrisonville?",
+    "answer": "Use the north door of the Historical Courthouse on the Square at 102 East Wall Street. The first office on your right handles marriages. Get there together by four on a weekday.",
+    "sections": [
+      [
+        "The last half hour belongs to processing",
+        "A 4:15 arrival looks fine if you’re reading the building hours. Cass asks couples to be in by 4 p.m. even though the office closes at 4:30. Take $53 in cash and identification showing your ages. You can start the application online before heading to the square."
+      ],
+      [
+        "Decide who keeps the Harrisonville address",
+        "If you exchange vows elsewhere in Missouri, the record still stays with Cass when you buy the license here. Give your officiant the recorder’s return details when you hand over the license, especially if they usually work in another county."
+      ],
+      [
+        "Get the return date before choosing a pickup day",
+        "Cass describes a fifteen-day return period after the wedding. The state provisions linked below use the date of issue. A three-week gap between pickup and vows makes those instructions hard to reconcile. Ask the recorder to confirm both dates in writing for your officiant before the license is issued."
+      ]
+    ],
+    "related": [],
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.130",
+    "localSources": [
+      "https://www.casscounty.com/2169/Marriage-License-Requirements",
+      "https://revisor.mo.gov/main/OneSection.aspx?section=451.080"
+    ],
+    "sourceLabels": [
+      "Missouri § 451.130 · deadline measured from issuance",
+      "Cass Recorder · Harrisonville entrance, payment and local return instructions",
+      "Missouri § 451.080 · license return wording"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 118,
+      "base": "bc79e5e32e5212a97f514fbcc126b23a469c45dc",
+      "status": "Seven Missouri county guides. Checked Jasper via recorder contact and fee notices. Kept statutory and county return language distinct. No ruling on timing. Hold Lincoln use restriction and Jefferson PDF. Local build, metadata, originality, links, XML and offline smoke passed. 1105 pages; 1019 new guides; 1090 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "119 Kentucky county gaps, 120 Tennessee, 121 South Carolina. Reconcile the 500 county target against all prior records. Hold Missouri return dates under §§451.080 and 451.130, Newton fee, Jasper legacy eligibility and application link. Preserve all source, editorial and release holds in 117 and referenced batches."
+    }
+  },
+  {
+    "slug": "county-missouri-jasper",
+    "kind": "county",
+    "city": "Jasper County, MO",
+    "title": "Where is the marriage license counter in Carthage, Missouri?",
+    "answer": "The Jasper County Recorder lists Annex 2 at 116 W. 2nd Street for the office. Use that address for your trip into Carthage. P.O. Box 387 is the mailing address.",
+    "sections": [
+      [
+        "Coming over from Joplin",
+        "If one of you is leaving work in Joplin, agree to meet at Annex 2 well before the recorder stops issuing licenses at 4 p.m. The regular weekday opening is 8:30 a.m. Check the county holiday calendar before making an early trip."
+      ],
+      [
+        "Ask for the current total",
+        "The recorder posted a change to marriage license fees effective August 28, 2026. Call 417-358-0431 and ask what you’ll pay including a certified copy and which payment methods the office accepts. That’s especially worth doing if a relative gave you an older checklist."
+      ],
+      [
+        "Which date belongs on the calendar?",
+        "Give the office the ceremony date when you call. Missouri measures the thirty days from issuance. If you’re in Carthage for a fitting five weeks before the wedding, use that trip to find the entrance and save the license pickup for closer to the day."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.jaspercountymo.gov/recorder",
+    "localSources": [
+      "https://www.jcrecorder.org/contactus/",
+      "https://www.jcrecorder.org/",
+      "https://revisor.mo.gov/main/OneSection.aspx?section=451.040"
+    ],
+    "sourceLabels": [
+      "Jasper County · recorder mailing address and business hours",
+      "Recorder of Deeds · Annex 2 and license cutoff",
+      "Jasper Recorder · August 2026 fee notice",
+      "Missouri § 451.040 · license term"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-missouri-st-francois",
+    "kind": "county",
+    "city": "St. Francois County, MO",
+    "title": "What should we save after applying online in St. Francois County?",
+    "answer": "Look for the county’s verification email after you save your information. Take that message with you when you go to sign and collect the license.",
+    "sections": [
+      [
+        "A lookup and an application do different jobs",
+        "The county page has a marriage license lookup near the top. For a new wedding, follow the application link farther down the page instead. Save the verification where you can reach it away from home. A printed copy can spare you a password reset at the counter."
+      ],
+      [
+        "Bring both people to finish",
+        "The recorder wants original signatures from both applicants, along with photo identification. If one person completed the form while the other was at work, read the saved information together before signing. The office lists no waiting period and allows 30 days from issue to use the license."
+      ],
+      [
+        "Leave the personal check at home",
+        "The fee schedule effective August 28, 2026 puts the total at $62. That includes the $53 license and a $9 certified copy. Paying with a debit or credit card adds at least $2. Cash avoids that charge."
+      ]
+    ],
+    "related": [],
+    "source": "https://stfrancoiscounty.gov/recorder-of-deeds/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "St. Francois County · verification email, original signatures and current fee"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-missouri-taney",
+    "kind": "county",
+    "city": "Taney County, MO",
+    "title": "Should we fill in the Taney County form before calling about our Branson wedding?",
+    "answer": "Call 417-546-7234 first. The recorder wants you to have an appointment before you start the online application. Save the appointment details with your travel plans.",
+    "sections": [
+      [
+        "Two links, two different ways to pay",
+        "You may spot a credit card option while looking through Taney’s page. That’s for ordering a certified copy of an existing record. A new license costs $62 in cash, includes a certified copy and carries no refund. Have the cash with you before your appointment."
+      ],
+      [
+        "Read the middle line of your ID",
+        "The recorder specifically calls out a middle name on identification. If your license has only an initial, tell the office when you call and ask which document to bring. You’ll both sign an affidavit in person, so choose a time after the second traveler arrives."
+      ],
+      [
+        "Who’s doing the marrying?",
+        "If you’d like a judge, Taney directs you to the Circuit Clerk to check availability. Confirm that separate date before committing to a license visit on an earlier Branson trip. Missouri’s thirty days start when the license is issued."
+      ]
+    ],
+    "related": [],
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.040",
+    "localSources": [
+      "https://www.taneycounty.org/index.php?department=18&page=10544&section=departments"
+    ],
+    "sourceLabels": [
+      "Missouri § 451.040 · application and issue date",
+      "Taney County Recorder · appointment sequence, cash payment and civil ceremony contacts"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-missouri-newton",
+    "kind": "county",
+    "city": "Newton County, MO",
+    "title": "What if we’re in Newton County more than a month before the wedding?",
+    "answer": "You can start the paperwork early. Newton asks couples whose ceremony is more than 30 days away to wait to collect the license. Ask which visit will set the date of issue.",
+    "sections": [
+      [
+        "Have an actual phone number for the officiant",
+        "Newton asks for the name and phone number of the person who will marry you. If you’ve booked a church but the minister hasn’t been assigned, ask the office there for the right contact before sitting down with the online application."
+      ],
+      [
+        "Make room for a second trip",
+        "The recorder directs both applicants to come together with valid government ID. If you’re meeting the minister on an early planning visit, ask the recorder whether you’ll both need to return for pickup. Missouri’s clock starts at issuance, so an early handoff could leave you with an expired license."
+      ],
+      [
+        "Double-check the amount before leaving home",
+        "Newton’s page shows a package with a certified copy and also announces a fee increase effective August 28, 2026. Confirm whether the displayed total includes that adjustment. The recorder rules out checks."
+      ]
+    ],
+    "related": [],
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.040",
+    "localSources": [
+      "https://www.ncrecorder.org/marriage/"
+    ],
+    "sourceLabels": [
+      "Missouri § 451.040 · date of issue and application information",
+      "Newton County Recorder · advance application, officiant details and fee notice"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-missouri-pettis",
+    "kind": "county",
+    "city": "Pettis County, MO",
+    "title": "When will Pettis County mail our certified marriage copy?",
+    "answer": "The recorder says a completed license received before noon can put your copy in that day’s mail. A return after 1 p.m. moves mailing to the following day. Ask about the lunch hour if timing matters.",
+    "sections": [
+      [
+        "Address the envelope for life after the wedding",
+        "Pettis asks you to supply a stamped envelope addressed to yourself. The recorder uses the address on the application. If you’re moving from one apartment to another the week of the wedding, check that the address and envelope agree before you hand them over."
+      ],
+      [
+        "Make one application together",
+        "The county says a couple can use one application. Both of you come in to verify the information, pay and collect the license. Check the Social Security numbers carefully. Pettis says you can verify the numbers you entered without bringing the cards."
+      ],
+      [
+        "Allow time to talk through the form",
+        "The office estimates ten to fifteen minutes for that visit during its weekday window of 8:30 a.m. to 4 p.m., excluding holidays. If you need help communicating in English, arrange an interpreter to come with you. Allow extra time to check each answer together."
+      ]
+    ],
+    "related": [],
+    "source": "https://revisor.mo.gov/main/OneSection.aspx?section=451.040",
+    "localSources": [
+      "https://pettiscomo.com/wp-content/uploads/2025/04/Marriage-License-Information.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Missouri § 451.040 · application and Social Security information",
+      "Pettis Recorder · pickup, interpreter and outgoing mail instructions"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-missouri-johnson",
+    "kind": "county",
+    "city": "Johnson County, MO",
+    "title": "Does the Johnson County Recorder have someone who can marry us?",
+    "answer": "The recorder issues licenses and says there’s no justice of the peace there to conduct your ceremony. Find the person who will marry you before booking a trip with witnesses.",
+    "sections": [
+      [
+        "Keep the smaller appointment small",
+        "Call 660-747-6811 for a time when both of you can apply together. If either partner was married before, find the month and year that marriage ended. Have government ID and your Social Security numbers ready. Save the family gathering for your separate ceremony."
+      ],
+      [
+        "Show the officiant the raised seal",
+        "Johnson identifies the signed paper with the raised seal as the document that needs to come back. The county describes a return clock starting after the wedding, while Missouri’s statutory form counts from issuance. Ask the recorder for a specific return date before you leave with that paper."
+      ],
+      [
+        "If you celebrate in another county",
+        "A Johnson license can travel to a ceremony elsewhere in Missouri. When you need certified copies later, come back to the office where you bought the license. Saving the appointment number under Johnson County will help even years after the wedding."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.jocomo.gov/m/faq?cat=18",
+    "localSources": [
+      "https://revisor.mo.gov/main/OneSection.aspx?section=451.080"
+    ],
+    "sourceLabels": [
+      "Johnson County Recorder · appointment phone, ceremony limits and sealed document",
+      "Missouri § 451.080 · return to the issuing officer"
+    ],
+    "verified": "2026-12-12"
+  }
+]

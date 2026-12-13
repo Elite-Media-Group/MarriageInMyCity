@@ -1,0 +1,141 @@
+[
+  {
+    "slug": "county-oklahoma-comanche",
+    "kind": "county",
+    "city": "Comanche County, OK",
+    "title": "Room 504 or 205 for a Comanche County marriage license in Lawton?",
+    "answer": "The clerk gives Room 504 for mailing the application and Room 205 for bringing it in. Both are at 315 SW Fifth Street. Call 580-355-4017 and press four to arrange your visit or follow up on a mailed application.",
+    "sections": [
+      [
+        "Before sealing the envelope",
+        "Include phone numbers for both applicants. Match your current names to your IDs and fill in the full names you’ll use after marriage in the spaces for that purpose. Submit proof of qualifying premarital counseling with the application if you’re seeking the $5 rate instead of $50."
+      ],
+      [
+        "Keep the ceremony off the courthouse itinerary",
+        "Comanche says it no longer performs courthouse weddings. Settle on an officiant and two adult witnesses before the license visit. Have each witness bring a mailing address to the ceremony for the certificate as well as a pen."
+      ],
+      [
+        "Use the earlier deadline",
+        "The county page describes returning the original to Room 205 within 30 days after the ceremony. Oklahoma’s section 20 starts those 30 days at issuance. Get the license and completed certificate back to the issuing clerk within that earlier window."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.comanchecountyok.gov/196/Marriage-License",
+    "localSources": [
+      "https://oklegislature.gov/OK_Statutes/CompleteTitles/os43.pdf"
+    ],
+    "sourceLabels": [
+      "Comanche Court Clerk · Lawton rooms and appointment line",
+      "Oklahoma Legislature · Title 43, §§ 5–8 and 20"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 140,
+      "base": "a19b185a957ac0e3d4fd7833c4fe7c680debb676",
+      "status": "Four Oklahoma counties complete the approved numerical inventory. Based on 43 O.S. §20, return is measured from issuance despite older Payne and Comanche instructions. Batches 133–140 add 40 county guides, 107 citations across 80 URLs, checked Dec 12 ET. Inventory 1,146 batch articles (46 states/DC, 275 cities, 500 counties, 100 planning, 50 traditions, 75 relationships, 100 travel) plus 5 inherited states and 25 inherited cities/boroughs = 1,176 target articles. 86 inherited HTML files total, including all five before-after pages. All target pages reachable from home by static internal links. 1,174 target articles locally eligible, including these 40. Production status unverified. Audit outstanding. Local build, metadata, originality, links, XML and offline smoke passed. 1232 pages; 1146 new guides; 1217 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "Production target met. Stop adding batches. On an authorized review pass, peek for active runs, refresh this branch HEAD and CHECKPOINT.md and read 001–140 through first missing. Get this record’s SHA from its GitHub commit. Address release holds before launch under separate edit authority. First correct state-new-mexico in 019 using 071/133 ($55). Reconcile clerk/statute conflicts in 127, 130, 133, 136–140 and open prior holds, including Cecil and Kansas. Check every older guide for local voice and stale facts (York and Oconee SC repeat one legal sentence). In build.mjs narrow the specialty exclusion after review of vendor-meals-timing and venue-rain-room, both noindex and absent from XML. Restore inbound links to all five before-after pages. Exclude nongeographic Hawaii lei and Indiana Dunes travel entries from city/county grouping. Check social cards, schema, links, redirects, actual mobile/accessibility, performance and privacy. Re-run build.mjs and smoke.mjs offline. Planner remains device-only, sign-in unavailable. Keep embedded Places and billing off. No main, deployment, submission or schedule change authorized."
+    }
+  },
+  {
+    "slug": "county-oklahoma-washington",
+    "kind": "county",
+    "city": "Washington County, OK",
+    "title": "Can we apply at 4:15 for a Washington County marriage license in Bartlesville?",
+    "answer": "Aim earlier. The court clerk’s general payment cutoff is 4:45, but the marriage desk asks both applicants to come between eight and four on weekdays. Call 918-337-2870 to check how early you should arrive.",
+    "sections": [
+      [
+        "Put a building name in the calendar",
+        "The county lists the Judicial Center at 420 S. Johnstone and the courthouse administration building at 400 S. Johnstone. Ask for the current marriage counter location when you call so neither of you waits at the other entrance."
+      ],
+      [
+        "If you’ve finished counseling",
+        "Take the signed completion certificate to the clerk. Washington lists a $5 fee for qualifying programs of at least four hours and $50 cash at the regular rate. If your course was led by a marriage educator, confirm the instructor’s qualifications with the clerk first."
+      ],
+      [
+        "When relatives are driving down from Kansas",
+        "For adults otherwise eligible to marry, the county lists no waiting period. Bring current identification such as a passport or state driver’s license. The wedding can include family from either side of the line, but the vows with this license need to happen in Oklahoma."
+      ]
+    ],
+    "related": [],
+    "source": "https://washingtoncountyok.gov/court-clerk-faq",
+    "localSources": [
+      "https://washingtoncountyok.gov/court-clerk",
+      "https://oklegislature.gov/OK_Statutes/CompleteTitles/os43.pdf"
+    ],
+    "sourceLabels": [
+      "Washington Court Clerk · license hours and counseling proof",
+      "Court clerk · general filing cutoff and Bartlesville buildings",
+      "Oklahoma Legislature · Title 43, §§ 5–8 and 20"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oklahoma-payne",
+    "kind": "county",
+    "city": "Payne County, OK",
+    "title": "Does the ten-day limit on the Payne County marriage handout still apply?",
+    "answer": "Oklahoma’s current Title 43, section 20 gives you 30 days from issuance for both the wedding and the return of the license and completed certificate. The Stillwater handout gives a shorter schedule. Confirm the dates printed on your own license before leaving Room 207.",
+    "sections": [
+      [
+        "What the old sheet still helps you plan",
+        "The court clerk at 606 S. Husband Street lists weekday hours of eight to five, including lunch outside holidays. The handout estimates half an hour for the two of you to apply. Check the day’s schedule at 405-372-4774 if you’re squeezing it between classes."
+      ],
+      [
+        "Read the names aloud together",
+        "Check the full names you plan to use after the ceremony while you’re at the counter. Those are the names you’ll use when you sign the certificate. It’s much easier to ask about a missing middle name here than at the reception."
+      ],
+      [
+        "Give someone the return trip",
+        "The county handout also mentions five days after the wedding. If you marry near the end of the state window, even five days could be too long. Arrange prompt delivery to the issuing clerk before you head out of Stillwater."
+      ]
+    ],
+    "related": [
+      "oklahoma-stillwater"
+    ],
+    "source": "https://oklegislature.gov/OK_Statutes/CompleteTitles/os43.pdf",
+    "localSources": [
+      "https://courtclerk.paynecounty.org/licenses/",
+      "https://courtclerk.paynecounty.org/wp-content/uploads/2015/08/Marriage-License_08102015.pdf"
+    ],
+    "sourceLabels": [
+      "Oklahoma Legislature · Title 43, §§ 5–8 and 20",
+      "Payne Court Clerk · Stillwater address and hours",
+      "Payne County · Room 207 handout with older deadlines"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-oklahoma-grady",
+    "kind": "county",
+    "city": "Grady County, OK",
+    "title": "Where do we return a Grady County marriage license after a Chickasha wedding?",
+    "answer": "If Grady issued it, the license and completed certificate go back to the court clerk in Chickasha. For a visit, use 326 West Choctaw, Chickasha, OK 73018. The clerk’s mailing address has a different ZIP code.",
+    "sections": [
+      [
+        "If you’re gathering at Shannon Springs",
+        "Chickasha lists the Shannon Springs Bath House and Rock Island Depot among its rental options. The city handles the facility form. Keep the court clerk’s envelope apart from the rental paperwork so the person tidying up knows which documents travel together."
+      ],
+      [
+        "While your witnesses are still in the room",
+        "Oklahoma calls for at least two competent adult witnesses. Have them write their names and mailing addresses on the certificate. Check the way you each sign against the names shown on the license for after the marriage."
+      ],
+      [
+        "If someone offers to mail it Monday",
+        "The court clerk lists PO Box 605, Chickasha, OK 73023. Check delivery arrangements at 405-224-7446 first. The return deadline falls 30 days from license issuance, so a wedding late in that window could leave too little time for the mail."
+      ]
+    ],
+    "related": [],
+    "source": "https://oklegislature.gov/OK_Statutes/CompleteTitles/os43.pdf",
+    "localSources": [
+      "https://www.gradycountyok.com/200/Court-Clerk",
+      "https://www.chickasha.org/parks"
+    ],
+    "sourceLabels": [
+      "Oklahoma Legislature · Title 43, §§ 5–8 and 20",
+      "Grady Court Clerk · Chickasha street address and PO box",
+      "Chickasha Parks · community center rental application"
+    ],
+    "verified": "2026-12-12"
+  }
+]

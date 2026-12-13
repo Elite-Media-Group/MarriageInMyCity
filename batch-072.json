@@ -1,0 +1,370 @@
+[
+  {
+    "slug": "county-idaho-canyon",
+    "kind": "county",
+    "title": "A Canyon County wedding has a walk-in counter and a separate call to the judge",
+    "answer": "The Canyon County Recorder takes license applicants without an appointment and asks you to arrive by 4:45 on weekdays. Call 208-454-7360 separately to schedule a judge for the wedding.",
+    "related": [
+      "idaho-caldwell",
+      "idaho-nampa"
+    ],
+    "sections": [
+      [
+        "Do the typing before leaving Nampa or Caldwell",
+        "Complete the county’s online application and compare your entries against your government photo IDs. Adults apply together in front of a deputy clerk. Have your Social Security numbers handy if assigned. The county has a separate document list for someone who has never had one."
+      ],
+      [
+        "Why the small card fee matters",
+        "For a $28 license, the county’s 2.5 percent card calculation comes to 70 cents. The $2 minimum takes over, bringing an ordinary card payment to $30. The county also accepts cash. Ask the judge’s office what to allow for the ceremony itself."
+      ],
+      [
+        "If the two of you want to go alone",
+        "Canyon County says you can marry at the courthouse without witnesses. Bring the license and confirm the judge’s availability before taking a holiday week off together. A walk-in visit to the recorder gets the paperwork started even when a judge can’t see you that day."
+      ]
+    ],
+    "source": "https://www.canyoncounty.id.gov/clerk/recorder/marriage-license/",
+    "localSources": [
+      "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH4/SECT32-403/"
+    ],
+    "sourceLabels": [
+      "Canyon County Recorder · adult application and courthouse weddings",
+      "Idaho Legislature · section 32-403, application details"
+    ],
+    "verified": "2026-12-12",
+    "city": "Canyon County, ID",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 72,
+      "base": "8017dcdb1e82d8c5377cf74b4f41067a66260094",
+      "status": "Four Idaho county and seven city guides. Ada recorder held for primary access. No same-day claim for Kootenai because officiant instructions and FAQ differ. XML and robots verified. Local build, originality checks and offline smoke tests passed. 712 pages; 626 new guides; 697 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "073 honeymoon travel. Check 46 existing travel articles then cover Southwest high desert and canyon outings with distinct official access guidance. Then 074 West Virginia. Retain 071 fee correction and Roswell recheck, earlier source holds, 059 release checks, 020 exclusions and inherited review."
+    }
+  },
+  {
+    "slug": "county-idaho-kootenai",
+    "kind": "county",
+    "title": "Which Kootenai County marriage paper goes home with you?",
+    "answer": "The top sheet with the gold seal is the keepsake. Your officiant fills out both copies and returns the bottom one to the Kootenai County recorder within 30 days after the wedding.",
+    "related": [
+      "idaho-coeur-d-alene"
+    ],
+    "sections": [
+      [
+        "Before you go to Government Way",
+        "Fill in the application online before visiting 451 Government Way in Coeur d’Alene together. Adults should bring government photo identification and know their US Social Security numbers if assigned. The recorder lists $31 in cash or $32.78 by card. Check the separate instructions for non-US residents."
+      ],
+      [
+        "Give your officiant the county’s diagram",
+        "The form asks about the officiant’s residence as well as the city and county where the wedding happens. If someone is coming over from Washington, circle those separate sets of blanks on the instruction sheet so their home county stays out of the ceremony box."
+      ],
+      [
+        "Catch a mistake on the keepsake?",
+        "Compare both sheets before you part ways. Kootenai County directs couples with an error on an issued license to send a signed, notarized correction affidavit by mail or bring it in. Keep the gold seal copy somewhere separate from the outgoing envelope."
+      ]
+    ],
+    "source": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title32/T32CH4.pdf#page=2",
+    "localSources": [
+      "https://www.kcgov.us/DocumentCenter/View/3935/Instructions-for-Officiants-PDF#page=1",
+      "https://www.kcgov.us/351/Marriage-Licenses",
+      "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH4/SECT32-403/"
+    ],
+    "sourceLabels": [
+      "Idaho Legislature · section 32-402, return to the issuing recorder",
+      "Kootenai County · officiant instructions for both copies",
+      "Kootenai County Recorder · online form and corrections",
+      "Idaho Legislature · section 32-403, application details"
+    ],
+    "verified": "2026-12-12",
+    "city": "Kootenai County, ID"
+  },
+  {
+    "slug": "county-idaho-bonneville",
+    "kind": "county",
+    "title": "The 4:30 license cutoff at the Bonneville County courthouse",
+    "answer": "Bonneville County’s general office hours extend to 5, but its marriage page ends the in-person application window at 4:30. You both need to finish at the recorder’s office in Idaho Falls.",
+    "related": [
+      "idaho-idaho-falls"
+    ],
+    "sections": [
+      [
+        "Meet upstairs on North Capital",
+        "Use 605 North Capital Avenue and head for the second floor of the courthouse. If one of you is finishing a shift, count the time to get upstairs when you agree on a meeting time. The recorder offers a scheduling link for faster service."
+      ],
+      [
+        "What the online form saves",
+        "You can start the application on the county site. Work through the name fields and your Social Security numbers at home if you have assigned numbers. Anyone never assigned a number should check Idaho’s separate document requirements before picking an appointment."
+      ],
+      [
+        "Ask one question before you drive downtown",
+        "If you need to use a particular form of ID, call the recorder at 208-529-1350, extension 1350, to check it. Bonneville lists the license at $28 and accepts money orders, cash and debit or credit cards. Ask about any card costs at the same time."
+      ]
+    ],
+    "source": "https://www.bonnevillecountyidaho.gov/page/marriage-license",
+    "localSources": [
+      "https://www.bonnevillecountyidaho.gov/administration/clerk-auditor-and-recorder",
+      "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH4/SECT32-403/"
+    ],
+    "sourceLabels": [
+      "Bonneville County · license fee and in-person cutoff",
+      "Bonneville County Recorder · courthouse floor and scheduling",
+      "Idaho Legislature · section 32-403, application details"
+    ],
+    "verified": "2026-12-12",
+    "city": "Bonneville County, ID"
+  },
+  {
+    "slug": "county-idaho-twin-falls",
+    "kind": "county",
+    "title": "How to line up a Friday courthouse wedding in Twin Falls County",
+    "answer": "Reserve the judge first by calling 208-736-4046. Twin Falls County lists Friday ceremonies at the Theron Ward Judicial Building and asks for $5 in cash. The license counter takes walk-ins.",
+    "related": [
+      "idaho-twin-falls"
+    ],
+    "sections": [
+      [
+        "Pin 427 Shoshone Street North for the ceremony",
+        "Tell guests to meet you at the judicial building at that address. The county permits a same-day wedding, but both of you still need to appear together for the license. Ask the judge’s secretary how much time to allow between those stops."
+      ],
+      [
+        "If the Social Security card is missing",
+        "Bring current picture ID. For a person with an assigned number, Twin Falls accepts alternatives such as a W-2 copy or pay stub showing the number. Check that your document actually displays it. Idaho has separate requirements for someone never assigned a number."
+      ],
+      [
+        "Keep a five out of the license payment",
+        "The county’s $30 figure combines a $28 license and a $2 certified copy. Even if you pay that amount by card, tuck a five into the envelope going with you to the Theron Ward building for the ceremony."
+      ]
+    ],
+    "source": "https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH4/SECT32-403/",
+    "localSources": [
+      "https://twinfallscounty.org/clerk/marriage/"
+    ],
+    "sourceLabels": [
+      "Idaho Legislature · section 32-403, application details",
+      "Twin Falls County · Friday appointments, paperwork and cash ceremony fee"
+    ],
+    "verified": "2026-12-12",
+    "city": "Twin Falls County, ID"
+  },
+  {
+    "slug": "idaho-idaho-falls",
+    "kind": "city",
+    "title": "Can we reserve the Japanese Friendship Garden for our Idaho Falls wedding?",
+    "answer": "Idaho Falls no longer accepts reservations for the Japanese Friendship Garden or the surrounding area. Treat the island as a place you might visit together and secure a separate place for guests to gather.",
+    "related": [],
+    "sections": [
+      [
+        "Why three names turn up in a search",
+        "The city lists Sportsman Park, Pederson Park and Friendship Garden together at 600 Broadway. If friends have sent different versions of that listing, read down to the reservation notice before assuming another park name gives you a second way to book the island."
+      ],
+      [
+        "Save the Dragon’s Path for a quiet visit",
+        "The garden sits on a rocky island in the Snake River. Its pond crossing, viewing platform and lantern from Tokai-Mura give two people plenty to look at on a slow walk. Let other visitors pass on the crossing and skip any plan that depends on an empty deck."
+      ],
+      [
+        "For a photograph with the family",
+        "Call Parks at 208-612-8580 to check what sort of photography is permitted before asking a professional to meet you. Arrange the big family picture at your booked gathering place so nobody has to wait on Broadway for the island to clear."
+      ]
+    ],
+    "source": "https://www.idahofallsidaho.gov/facilities/facility/details/Sportsman-Park-Pederson-Park-Friendship--39",
+    "localSources": [],
+    "sourceLabels": [
+      "Idaho Falls Parks & Recreation · Friendship Garden reservation notice"
+    ],
+    "verified": "2026-12-12",
+    "city": "Idaho Falls, ID"
+  },
+  {
+    "slug": "idaho-caldwell",
+    "kind": "city",
+    "title": "Choosing a wedding date for the Rose Garden at Luby Park in Caldwell",
+    "answer": "The Caldwell Rose Garden can be rented all year. If the roses are the reason you picked Luby Park, the city gives June through the first fall frost as the usual bloom window.",
+    "related": [],
+    "sections": [
+      [
+        "What would you like in the picture in May?",
+        "Walk the garden off Marble Front Road and look at the rock ledges that date to the original garden project. Pick a spot where the shape of the garden would carry the picture even if the roses are still in bud. Show that view to your photographer."
+      ],
+      [
+        "Check the chair delivery against the rental block",
+        "Caldwell quotes separate garden rates for up to two hours and for two to four hours. Chairs come separately. Give Parks both the drop-off time and the pickup time and ask which block covers the full visit. The garden also lists electricity without guaranteeing it, so try a reading without a speaker."
+      ],
+      [
+        "A place to spend the gap before dinner",
+        "If relatives are heading toward Middleton, Ward Memorial Park has picnic tables, restrooms and a walking path between the two towns. Offer it as a quiet stop for early arrivals. Ask Canyon County about group use if you want to send everyone there."
+      ]
+    ],
+    "source": "https://www.canyoncounty.id.gov/parks-cultural-natural-resources/ward-memorial-park/",
+    "localSources": [
+      "https://www.cityofcaldwell.org/Departments/Parks-Recreation/Parks/Rose-Garden-at-Luby-Park?dlv_OC+CL+City+Parks+Reserves+Listing=%28dd_OC+Park+Categories%3DParks%29&lang_update=639275921735284504"
+    ],
+    "sourceLabels": [
+      "Canyon County · Ward Memorial Park picnic area",
+      "City of Caldwell · Luby Park Rose Garden reservations and bloom season"
+    ],
+    "verified": "2026-12-12",
+    "city": "Caldwell, ID"
+  },
+  {
+    "slug": "idaho-nampa",
+    "kind": "city",
+    "title": "Pairing a Lakeview Park rose garden wedding with lunch in Nampa",
+    "answer": "Lakeview Park has two covered picnic shelters with power and water in addition to its wedding garden. Ask which shelter you can book alongside the roses before announcing a single location for the day.",
+    "related": [],
+    "sections": [
+      [
+        "Count back 180 days",
+        "Nampa opens facility reservations up to 180 days ahead and secures the space on full payment. Mark the actual day on your calendar. If you’re planning courthouse vows first and gathering at Lakeview afterward, call Canyon County at 208-454-7360 to check the judge’s calendar before paying for lunch space."
+      ],
+      [
+        "Walk the gap from the garden",
+        "The park covers more than 44 acres. Take the route from the garden to each shelter with someone carrying the sort of tray you’ll use at lunch. Mark a meeting point for relatives arriving by way of the Garrity exit who plan to skip the ceremony."
+      ],
+      [
+        "If the amphitheater caught your eye",
+        "The amphitheater is an exception to Nampa’s online booking options. Take your questions to the Program Desk at Harward Recreation Center. Ask whether your plans fit the space and what equipment can go on the grass before ordering a canopy."
+      ]
+    ],
+    "source": "https://www.canyoncounty.id.gov/clerk/recorder/marriage-license/",
+    "localSources": [
+      "https://www.cityofnampa.us/Facilities/Facility/Details/6",
+      "https://www.nampaparksandrecreation.org/262/Reserve-a-Park",
+      "https://www.nampaparksandrecreation.org/Facilities/Facility/Details/Lakeview-Park-10"
+    ],
+    "sourceLabels": [
+      "Canyon County · courthouse ceremony scheduling",
+      "City of Nampa · Lakeview Park features and hours",
+      "Nampa Parks · facility reservation windows and exceptions",
+      "Nampa Parks · Lakeview shelters and rose garden"
+    ],
+    "verified": "2026-12-12",
+    "city": "Nampa, ID"
+  },
+  {
+    "slug": "idaho-coeur-d-alene",
+    "kind": "city",
+    "title": "Which shelter can you actually reserve at McEuen Park in Coeur d’Alene?",
+    "answer": "At McEuen Park you can reserve Avista Pavilion. The smaller shelter goes to whoever gets there first. If you need to give a caterer a firm delivery point, start with Avista.",
+    "related": [],
+    "sections": [
+      [
+        "Give relatives more than the park name",
+        "Ask the first person arriving to meet the delivery at an approved handoff point and lead the way to Avista Pavilion. A relative who finds the smaller shelter empty might start setting out place cards there while the food goes to the reserved space."
+      ],
+      [
+        "Before the band brings the van",
+        "Coeur d’Alene requires extra approval and fees for gate or vehicle access and for amplification. Ask the musician how far they can carry their equipment. Take that answer to Parks at 208-769-2252 along with the request for sound."
+      ],
+      [
+        "A quiet hour while lunch goes out",
+        "For relatives who’d rather take a walk than watch tables being set, point them to the end of South Third Street for Tubbs Hill. Idaho Fish and Game suggests looking for osprey on the north side from April through September. Set a meeting time back at Avista."
+      ]
+    ],
+    "source": "https://idfg.idaho.gov/sites/default/files/ibt/doc-IBT2020-NO-site-020A.pdf#page=1",
+    "localSources": [
+      "https://www.cdaid.org/government/departments/parks-and-recreation/reserve-a-park-facility/"
+    ],
+    "sourceLabels": [
+      "Idaho Fish and Game · Tubbs Hill directions and seasonal birds",
+      "City of Coeur d’Alene · McEuen shelters, Jewett House and event approvals"
+    ],
+    "verified": "2026-12-12",
+    "city": "Coeur d’Alene, ID"
+  },
+  {
+    "slug": "idaho-twin-falls",
+    "kind": "city",
+    "title": "A Twin Falls wedding weekend with a waterfall stop and lunch at Dierkes Lake",
+    "answer": "If the family wants to see Shoshone Falls, spring snowmelt gives you the best chance of seeing a strong flow. For a summer wedding, plan the gathering around a Dierkes Lake shelter and leave the waterfall stop flexible.",
+    "related": [],
+    "sections": [
+      [
+        "What the river might look like",
+        "The city explains that winter snowfall affects the spring display and that irrigation draws water away in summer. Check the Bureau of Reclamation’s Snake River page for current streamflow links. A photograph taken during spring runoff can set a pretty unfair expectation for an August visit."
+      ],
+      [
+        "For 45 adults bring the south shelter map",
+        "Dierkes Lake has two reservable shelters. The north one seats 36 and the south one seats 54 adults. Both have electricity and a grill. Ask Parks at 208-736-2265 about the south shelter before assigning someone to bring nine extra chairs to the smaller one."
+      ],
+      [
+        "Give walkers a place to rejoin",
+        "The 1.7-mile loop around the lake is unpaved. Set a time for everyone to meet back at the grill. If road conditions close Shoshone Falls, send the change before guests drive out for the overlook."
+      ]
+    ],
+    "source": "https://www.usbr.gov/pn/hydromet/uppersnake/",
+    "localSources": [
+      "https://www.tfid.org/Facilities/Facility/Details/Dierkes-Lake-13?mobile=ON",
+      "https://www.tfid.org/309/Shoshone-Falls"
+    ],
+    "sourceLabels": [
+      "Bureau of Reclamation · Snake River conditions and streamflow links",
+      "City of Twin Falls · Dierkes Lake shelter sizes and trail",
+      "City of Twin Falls · Shoshone Falls flow and access"
+    ],
+    "verified": "2026-12-12",
+    "city": "Twin Falls, ID"
+  },
+  {
+    "slug": "idaho-boise",
+    "kind": "city",
+    "title": "Planning a weekday Rose Garden wedding at Julia Davis Park in Boise",
+    "answer": "Boise opens reservations at Julia Davis Park starting January 1 each year. Check the Rose Garden and your preferred pavilion together, then work out how the weekday two-hour parking limit affects the people doing setup.",
+    "related": [],
+    "sections": [
+      [
+        "Pick the second stop by name",
+        "The park has three reservable pavilions plus the Gene Harris Bandshell and the Rose Garden. A lunch invitation that simply sends people to a pavilion at 670 Julia Davis Drive leaves room for confusion. Draw the walk from the roses to the shelter on the city park map."
+      ],
+      [
+        "Who will be there for three hours?",
+        "Boise lists a two-hour parking restriction on weekdays from 8 to 5 year-round. A photographer arriving before the vows could reach that limit while the couple is still at lunch. Ask Parks where longer-stay wedding guests and suppliers should park. The extended pass information refers to ticketed attractions."
+      ],
+      [
+        "An indoor dinner on the same street",
+        "The Idaho State Museum is at 610 Julia Davis Drive. If the stained glass dome in the Idaho Room catches your eye, read the banquet line on the layout sheet. The room lists 160 places at rounds compared with 210 seats in rows."
+      ]
+    ],
+    "source": "https://history.idaho.gov/rentals/",
+    "localSources": [
+      "https://www.cityofboise.org/departments/parks-and-recreation/parks/julia-davis-park/",
+      "https://history.idaho.gov/museum/"
+    ],
+    "sourceLabels": [
+      "Idaho State Historical Society · Idaho Room layouts",
+      "City of Boise · Julia Davis Park reservations, parking and restrooms",
+      "Idaho State Museum · Julia Davis Drive location"
+    ],
+    "verified": "2026-12-12",
+    "city": "Boise, ID"
+  },
+  {
+    "slug": "idaho-meridian",
+    "kind": "city",
+    "title": "The two-hour gap in a wedding picnic at Meridian’s Kleiner Park",
+    "answer": "At Julius M. Kleiner Memorial Park the usual shelter blocks end at 2 p.m. and start again at 4. Crews clean in between. Ask about a full-day reservation if your lunch could run through the break.",
+    "related": [],
+    "sections": [
+      [
+        "What a noon ceremony leaves you",
+        "Try a 12:30 arrival after the vows. With a morning reservation you’d have 90 minutes to welcome the couple, serve lunch, clear the tables and get out. A 4 p.m. start gives the family time to visit elsewhere without leaving belongings in the shelter."
+      ],
+      [
+        "Which side of the recreation complex?",
+        "Shelter A-2 is on the north side by the playground and splash pad. A-1 is south of the complex. Meridian lists a large propane griddle as an extra rental at A-1. Ask about it before promising a morning-after pancake breakfast."
+      ],
+      [
+        "If you really want to eat at three",
+        "Compare the city schedule with Eagle Island State Park. Its published day shelter policy uses sunrise to sunset unless posted otherwise. For a family of 60, ask about Harrier or Kestrel. The state sheet limits Osprey and Falcon to 50 each. Confirm current hours before switching parks."
+      ]
+    ],
+    "source": "https://parksandrecreation.idaho.gov/wp-content/uploads/EISP-Shelter-Policies-2024.pdf#page=1",
+    "localSources": [
+      "https://meridiancity.org/parks/current-parks/julius-m-kleiner-memorial-park/"
+    ],
+    "sourceLabels": [
+      "Idaho State Parks · Eagle Island day shelter rules for comparison",
+      "City of Meridian · Kleiner Park rental blocks, cleanup and equipment"
+    ],
+    "verified": "2026-12-12",
+    "city": "Meridian, ID"
+  }
+]

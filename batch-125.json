@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "county-colorado-el-paso",
+    "kind": "county",
+    "city": "El Paso County, CO",
+    "title": "Can we get a marriage license on Saturday in El Paso County, Colorado?",
+    "answer": "Yes. The clerk lists Saturday service at the North Office from 8 a.m. to 1 p.m. Complete the online application before heading over. The regular weekday stop is the main office’s Recording Department.",
+    "sections": [
+      [
+        "If Friday traffic puts you behind",
+        "El Paso publishes general weekday hours through 4:30 p.m. but specifically ends Friday marriage service at four. For Saturday, check the North Office location and any holiday changes before heading to the building you use during the week. The clerk doesn’t require an appointment."
+      ],
+      [
+        "Who should come inside?",
+        "Keep the party to four people as the office requests. Check that both dates of birth are legible on your IDs. The $30 license is usable immediately in Colorado, so you can leave for the ceremony once it’s issued."
+      ],
+      [
+        "Give the dog a different job",
+        "El Paso expressly rules out paw prints in the witness space. If you want one as a keepsake, pack a second sheet of paper or a copy of your vows for the print. Keep the official document separate for its return within 63 days of the wedding."
+      ]
+    ],
+    "related": [],
+    "source": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-14.pdf#page=5",
+    "localSources": [
+      "https://clerkandrecorder.elpasoco.com/recording/marriage-licenses/"
+    ],
+    "sourceLabels": [
+      "Colorado General Assembly · Title 14, license use and return",
+      "El Paso Clerk · Saturday North Office, Friday cutoff and witness lines"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 125,
+      "base": "76be555b38de3e15948b29a4f4032c5fbf690f59",
+      "status": "Seven Colorado counties. Checked separate appointment and recording routes, Saturday options and Spanish ceremony contact. Flagged older Mesa list and Telluride closing discrepancy. Local build, metadata, originality, links, XML and offline smoke passed. 1156 pages; 1070 new guides; 1141 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "126 Oregon then 127 Washington, 128 Nevada. Use remaining county gaps after inventory and avoid duplicate city intents. Recheck Mesa 2025 contacts, San Miguel closing time and current Colorado Title 14 consolidation. Defer Garfield, Arapahoe and La Plata. Hold Schuylkill legacy PDF, Armstrong access and Carbon document transmission review. Defer Kent MD timing discrepancy and Caroline access. Confirm Allegany room policy. Defer York external source, James City overlap, Stafford, Bedford and Fauquier. Reconfirm Spotsylvania Saturday calendar. Check Orangeburg payment wording and Georgetown mailing procedures before launch. Defer Dorchester and Kershaw until readable. Reconcile Franklin KY photo ID wording before release.  Hold Missouri return dates under §§451.080 and 451.130, Newton fee, Jasper legacy eligibility and application link. Preserve all source, editorial and release holds in 117 and referenced batches."
+    }
+  },
+  {
+    "slug": "county-colorado-jefferson",
+    "kind": "county",
+    "city": "Jefferson County, CO",
+    "title": "Can friends join us for a marriage license visit in Golden?",
+    "answer": "Jefferson County asks groups to book. The calendar opens 21 days ahead and refreshes daily. For a quieter visit, the clerk flags Monday as the busiest day for walk-ins.",
+    "sections": [
+      [
+        "Match the right hours to the trip",
+        "Appointments run Monday through Thursday from eight to three. Drop-ins have a longer 7:30 a.m. to 5 p.m. window on those same days. Either way, complete the online application before going to 100 Jefferson County Parkway, Suite 2560."
+      ],
+      [
+        "If your friend is leading the vows",
+        "Decide who will sign as the person solemnizing the marriage before you hand over the pen. The county says a friend needs proper authorization to do that. If you’re solemnizing your own marriage, ask staff to show you how to fill out that section while your friend handles the reading."
+      ],
+      [
+        "Remember where you actually stood",
+        "Record the ceremony county, date and location, even if none of those details match the Golden pickup. Sign as shown on the license and return the completed certificate to Jefferson by mail or hand delivery within 63 days."
+      ]
+    ],
+    "related": [],
+    "source": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-14.pdf#page=5",
+    "localSources": [
+      "https://www.jeffco.us/1023/Marriage-Licenses-Civil-Unions"
+    ],
+    "sourceLabels": [
+      "Colorado General Assembly · solemnization and return under § 14-2-109",
+      "Jefferson County · Golden appointments, drop-ins and certificate signatures"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-colorado-adams",
+    "kind": "county",
+    "city": "Adams County, CO",
+    "title": "Why won’t our online marriage application work for an Adams County appointment?",
+    "answer": "Adams needs its own seven-digit order number. An application started with another Colorado county won’t work in the Adams scheduler, even though an issued Colorado license can travel across county lines.",
+    "sections": [
+      [
+        "First check whether you already have a license",
+        "If you’ve actually received a license from a different Colorado county, moving the ceremony to Adams doesn’t by itself call for another application. Check the date and keep the original issuing office’s instructions with the document. The signing needs to happen in Colorado."
+      ],
+      [
+        "For a new Adams booking",
+        "Fill in every field including parental information, then save the seven digits. The clerk recommends reserving two to three weeks ahead of the wedding. For Bennett, call 720-523-6020 about appointments instead of assuming a Government Center booking will transfer."
+      ],
+      [
+        "Read the confirmation aloud together",
+        "For a Government Center appointment, both partners need to arrive on time with government IDs. The clerk issues the license but doesn’t perform ceremonies. If you had a judge in mind, follow the court contact list on the county page and arrange that time independently."
+      ]
+    ],
+    "related": [],
+    "source": "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+    "localSources": [],
+    "sourceLabels": [
+      "Adams Clerk · seven-digit transaction number, Bennett line and ceremony limits"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-colorado-douglas",
+    "kind": "county",
+    "city": "Douglas County, CO",
+    "title": "Can we marry and record the license in one Castle Rock appointment?",
+    "answer": "Yes. Douglas County gives couples the option to solemnize their own marriage, sign and record it during the visit at 301 Wilcox Street. Decide whether that’s the date you want on the record.",
+    "sections": [
+      [
+        "Book for the day you mean",
+        "If the mountain ceremony next month is when you want to marry, tell the recording staff you’re taking the license with you. Douglas also issues licenses for religious, civil or self-solemnized weddings elsewhere in Colorado. Plan that ceremony within 35 days of issuance."
+      ],
+      [
+        "When you can see the date but can’t select it",
+        "Appointments open 28 days in advance. Douglas suggests trying again the following morning if you see no openings. Write down the transaction number when you finish the online application. You’ll need it at the recording office."
+      ],
+      [
+        "Decide whose bag carries the paperwork",
+        "When you finish everything at Wilcox Street, confirm recording before you leave. If you take the license away, arrange now for the signed document to come back to Douglas Recording within 63 days after the ceremony."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.douglasco.gov/recording/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "Douglas Recording · Castle Rock calendar, self-solemnization and recording"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-colorado-pitkin",
+    "kind": "county",
+    "city": "Pitkin County, CO",
+    "title": "Which appointment do we choose for an Aspen marriage license?",
+    "answer": "Pick Marriage Appointment Only. Pitkin specifically warns against choosing a recording appointment to get a new license. Returning it for recording later doesn’t require another reservation.",
+    "sections": [
+      [
+        "Don’t close the third tab too soon",
+        "Complete all three parts of the online form, including parental details. Submit to the county, then use Print Confirmation. If you’re working from a hotel without a printer, Pitkin also takes a screenshot or the transaction number you wrote down."
+      ],
+      [
+        "Go to Suite 104 on East Main",
+        "At 530 E. Main Street, bring IDs for both of you and $30 by cash, check or credit card. Tell the clerk how you plan to marry. Pitkin supplies instructions for the version you choose, including a ceremony you solemnize yourselves."
+      ],
+      [
+        "When the wedding party heads home",
+        "Witnesses aren’t required. If it’s just the two of you, use that guide sheet to check the signatures while you’re together. Return the license to Pitkin in person or by mail within Colorado’s 63-day period after the ceremony."
+      ]
+    ],
+    "related": [],
+    "source": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-14.pdf#page=5",
+    "localSources": [
+      "https://pitkincounty.com/281/Marriage-and-Civil-Union-Licenses"
+    ],
+    "sourceLabels": [
+      "Colorado General Assembly · Title 14, completing and returning the license",
+      "Pitkin Clerk · Aspen appointment type, proof sheet and ceremony guides"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-colorado-san-miguel",
+    "kind": "county",
+    "city": "San Miguel County, CO",
+    "title": "Can we pick up a Telluride marriage license on Friday?",
+    "answer": "The San Miguel County clerk lists Friday as closed. Get there together before five on Thursday or plan an earlier weekday visit. A late Thursday arrival deserves a call ahead.",
+    "sections": [
+      [
+        "Why the extra half hour matters",
+        "One notice offers walk-ins through 5:30 p.m. The application directions on the same page end at five. If your trip into Telluride cuts it that close, confirm the last application time before leaving. Bring $30 in cash or a check."
+      ],
+      [
+        "Ask about parents’ addresses before the drive",
+        "The application asks for names and addresses of parents, including parents who’ve died. Ask the clerk what to enter if you don’t know a last address. For a previous divorce, have the final date and the court that issued the decree ready too."
+      ],
+      [
+        "If you’re leaving town after the vows",
+        "You can use the license immediately in Colorado within its 35 days. For a certified copy after recording, the clerk lists $1.25 each. Give both names, the ceremony date, your current mailing address and phone number. Confirm the delivery address for your particular carrier before mailing payment."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.sanmiguelcountyco.gov/166/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "San Miguel Clerk · Telluride walk-in hours, payment and certified records"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-colorado-mesa",
+    "kind": "county",
+    "city": "Mesa County, CO",
+    "title": "How do we ask for a courthouse wedding in Spanish in Mesa County?",
+    "answer": "The Colorado Judicial Branch lists Judge Dan Robinson for ceremonies in Spanish or English. Use the numbers on the Mesa contact sheet to ask about language and dates before inviting relatives.",
+    "sections": [
+      [
+        "Open with the language you want for the vows",
+        "The court’s list is dated February 2025. Confirm the judge still takes those appointments. If you’d like one partner to speak Spanish and one to speak English, ask how that would work. The sheet lists both languages but doesn’t describe a bilingual ceremony."
+      ],
+      [
+        "If Saturday is your only shared day",
+        "The same sheet identifies several judges willing to discuss evening or weekend times. All ceremonies require appointments. Ask for the exact meeting place, payment instructions and a confirmed time. A weekend listing alone doesn’t guarantee your particular date."
+      ],
+      [
+        "Save South Spruce Street for the license",
+        "The court points you to the Mesa County Clerk and Recorder at 200 South Spruce Street in the Central Services Building for the license. Check weekday access separately. Colorado gives you 35 days from issue to use it, so an earlier trip can protect a weekend booking."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.coloradojudicial.gov/sites/default/files/2025-02/Weddings%202025.pdf#page=1",
+    "localSources": [
+      "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-14.pdf#page=5"
+    ],
+    "sourceLabels": [
+      "Colorado Judicial Branch · Mesa judge contacts, languages and hours",
+      "Colorado legislature · statewide 35-day license limit"
+    ],
+    "verified": "2026-12-12"
+  }
+]

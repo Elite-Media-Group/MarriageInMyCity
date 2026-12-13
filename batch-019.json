@@ -1,0 +1,167 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-oklahoma",
+    "city": "Oklahoma",
+    "title": "The Oklahoma marriage deadline that can fall right after your wedding",
+    "answer": "Oklahoma gives you 30 days from license issuance for both the ceremony and the return of the license and completed certificate. Leave room at the end for the trip back to the issuing court clerk.",
+    "source": "https://oklegislature.gov/OK_Statutes/CompleteTitles/os43.pdf",
+    "localSources": [],
+    "sourceLabels": [
+      "Oklahoma Legislature · Title 43, sections 6, 7, 8 and 20"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put the issue date where you can see it",
+        "If you marry late in the 30-day window, the officiant could have very little time left to finish the return. Tell the court clerk your planned date before applying. Ask about the last day for delivery and the best route if a holiday falls near the deadline."
+      ],
+      [
+        "Who needs to stay after the vows?",
+        "Arrange for at least two competent adult witnesses. The certificate calls for the witnesses’ names and mailing addresses. Have them check the addresses they use for mail before they sign, particularly if someone just moved."
+      ],
+      [
+        "Check the names on both documents",
+        "Read the license for the names you’ll use after the wedding. The certificate signing instructions refer to those names. Get questions about spelling or a change of name answered by the court clerk before the officiant starts filling in the document."
+      ],
+      [
+        "Make a return plan before the honeymoon",
+        "Agree on who will deliver both pieces to the issuing clerk. If you’re traveling right away, ask for a message confirming delivery. A reminder set for a month after the wedding could come too late."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 19,
+      "base": "ca8ff285a6fbbc17981e8a1572082526cdf707b9",
+      "status": "Five state guides. Oklahoma checked against the current legislative text including sections 6–8 and 20. Verified local examples for New Mexico, Montana, Wyoming and Idaho. Local build and offline smoke tests passed. 267 pages; 181 new guides; 252 sitemap entries No release, indexing or paid activity.",
+      "next": "020 Utah, Nevada, Oregon, Alaska and Hawaii. Then verify all 51 state/district directory links in the build. Expand high-demand counties and municipalities for inherited states, starting with California."
+    }
+  },
+  {
+    "kind": "state",
+    "slug": "state-new-mexico",
+    "city": "New Mexico",
+    "title": "A New Mexico marriage license in one county and a ceremony in another",
+    "answer": "A New Mexico license can be used anywhere in the state. The signed license goes back to the issuing county clerk within 90 days after the ceremony.",
+    "source": "https://www.eddycountynm.gov/300/Marriage-License",
+    "localSources": [
+      "https://metro.nmcourts.gov/services-programs/weddings/"
+    ],
+    "sourceLabels": [
+      "Eddy County Clerk · New Mexico licenses and return",
+      "Bernalillo County Metropolitan Court · wedding appointments"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the stop that works for both of you",
+        "If your drive begins in southeastern New Mexico, Eddy County asks both applicants to appear in person. The office lists $25 in cash and asks for proof of age and identity, usually a government photo ID. Contact the clerk about judicial authorization if someone can’t appear."
+      ],
+      [
+        "For a courthouse ceremony in Albuquerque",
+        "Bernalillo County Metropolitan Court takes advance wedding appointments through the judges listed on its wedding page. The court says it doesn’t charge for the ceremony. Bring the New Mexico license and your own witnesses, who must be at least 18 for this court."
+      ],
+      [
+        "Give the officiant the issuing county",
+        "If your license came from Eddy County, make sure the return details travel with it to Albuquerque. Write down when it goes back and check when the record is complete. You can take care of the return well before the 90 days run out."
+      ],
+      [
+        "If you need proof after the wedding",
+        "Ask the organization requesting the record what it needs. Eddy County posts $2 per certified copy after recording. Include your current address when you ask about delivery if you’ve moved since the wedding."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-montana",
+    "city": "Montana",
+    "title": "Where to get a Montana marriage license before a summer wedding",
+    "answer": "You can obtain a marriage license in any Montana county. It lasts 180 days and works only in Montana. Pick a clerk’s office that fits a trip you’re already making together.",
+    "source": "https://www.missoulacounty.gov/departments/district-court/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "Missoula County Clerk of District Court · application, payment and validity"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If you’ll be in Missoula before the wedding",
+        "Missoula County lets you enter application information online. To get the actual license, both of you visit the clerk on the second floor of the Missoula County Courthouse. The county posts weekday hours of 8 a.m. to 5 p.m. Check closures and ask about the final application time."
+      ],
+      [
+        "Have the family information handy",
+        "Look at the parent information fields before you start. If either of you was married previously, the county asks for the dates and counties and states of earlier divorces, dissolutions or a spouse’s death. Look up the location on the record if you’re unsure."
+      ],
+      [
+        "Decide how to pay",
+        "Missoula lists a $53 fee and accepts cash, money order and certain cards. Card processing adds a charge and personal checks aren’t accepted. Check the current amount before sending someone to get cash."
+      ],
+      [
+        "Check the backup on a map",
+        "For a wedding near a state line, confirm the indoor plan is in Montana too. A lodge that’s the nearest drive from the trailhead could still put the ceremony outside the territory covered by the license."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-wyoming",
+    "city": "Wyoming",
+    "title": "A Wyoming marriage license for a Jackson Hole wedding weekend",
+    "answer": "Wyoming has no waiting period, but Teton County recommends making your license appointment one or two business days before the ceremony. A Wyoming license is for a Wyoming wedding.",
+    "source": "https://www.tetoncountywy.gov/296/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Teton County Clerk · Jackson appointments and Wyoming requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Work back from a Saturday",
+        "Try for Thursday in Jackson so Friday is still open if you need to resolve a question. Teton County schedules weekday appointments between 9 a.m. and 3:30 p.m., excluding federal holidays. Call 307-733-4430 before going to the office."
+      ],
+      [
+        "Gather more than your photo IDs",
+        "You’ll appear in person. Teton County asks for parent names and birthplaces, along with your own identifying details. After a divorce, the checklist calls for the date and state. Look at the full list while you still have your papers nearby."
+      ],
+      [
+        "Pay for the license and plan the vows separately",
+        "The county lists $30 for the license, with another $1.55 for card payment. Its office and courthouse don’t perform weddings. You’ll need to arrange for a qualified officiant. Check the clerk’s guidance if you’re inviting someone from home to lead the service."
+      ],
+      [
+        "If your guests are staying across Teton Pass",
+        "Make sure they know which side of the state line the ceremony is on. If weather forces you indoors, confirm the backup address is in Wyoming before moving the vows to the place where everyone is staying."
+      ]
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "state-idaho",
+    "city": "Idaho",
+    "title": "Does an Idaho marriage license expire if you change the date?",
+    "answer": "Idaho marriage licenses have no expiration date and work in any Idaho county. Return the completed license to the county that issued it, even if the wedding moved.",
+    "source": "https://www.cassia.gov/departments/RECORDER/marriage-license",
+    "localSources": [],
+    "sourceLabels": [
+      "Cassia County Recorder · Idaho license, ID, fees and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When you open the folder months later",
+        "Read the names and check that you still have the entire packet. If a legal name changed, a page is missing or the form was damaged, call the issuing recorder before making any marks. Give the officiant a chance to see the instructions before the ceremony."
+      ],
+      [
+        "For a visit in Cassia County",
+        "The office asks both applicants to come to the courthouse in person with photo ID. Its adult checklist calls for Social Security cards for people who have numbers. If you’ve never been assigned a number, read the recorder’s separate proof requirements and contact the office about your documents."
+      ],
+      [
+        "Two different appointments",
+        "Cassia lists a $28 license and directs couples to 208-878-7351 for an appointment with a judge. Ask when you can finish the license application and when a judge can see you. Confirm the meeting place before inviting family to join."
+      ],
+      [
+        "What if you move across the border?",
+        "A change of date and a change of state are different questions. For a ceremony outside Idaho, check with the state where you’ll marry. For a wedding elsewhere in Idaho, keep the original county’s return address with the paperwork."
+      ]
+    ]
+  }
+]

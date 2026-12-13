@@ -1,0 +1,233 @@
+[
+  {
+    "slug": "schoodic-peninsula-picnic",
+    "kind": "travel",
+    "title": "A Schoodic honeymoon drive with the picnic in the right place",
+    "answer": "Stop at Frazer Point on the way into Acadia’s Schoodic Peninsula. The road turns one-way after the picnic area, and those tables by the water are hard to come back to on a whim.",
+    "related": [
+      "bar-harbor-carriage-roads",
+      "isle-au-haut-landing"
+    ],
+    "sections": [
+      [
+        "Decide in Winter Harbor whether you’re hungry",
+        "Drive past the campground and ranger station and look for Frazer Point. There’s drinking water and a place to sit looking out across the coves. Even if lunch can wait, take the coffee out of the car and give yourselves a few minutes to watch the boats."
+      ],
+      [
+        "Let the quieter passenger call the stops",
+        "Along the western shore the turnouts give you views toward Mount Desert Island. Agree that either of you can call for the next turnout without a vote. At Schoodic Point, look for the dark bands crossing the pink granite. Beyond the point, the one-way stretch leads on toward Blueberry Hill."
+      ],
+      [
+        "If your honeymoon home is on wheels",
+        "Measure the vehicle before taking this route. The park prohibits vehicles over 21 feet on Schoodic Loop Road. Look into the Schoodic Woods day-use parking and confirm Island Explorer service for your dates. Pick a return bus before you unfold the picnic blanket."
+      ]
+    ],
+    "source": "https://www.nps.gov/acad/planyourvisit/schoodic.htm",
+    "localSources": [
+      "https://www.nps.gov/places/acad_schoodic-point.htm"
+    ],
+    "sourceLabels": [
+      "Acadia National Park · Schoodic road directions and vehicle limits",
+      "National Park Service · Schoodic Point"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 49,
+      "base": "92bd1a8fcadbb6861e135f3c42b1390f9a8d5e63",
+      "status": "Seven coastal honeymoon guides. Compared against Bar Harbor, Eastham and Provincetown coverage. Checked ferry landings, park maps, walking surfaces and seasonal transit using agency guidance. Recheck timetables before publishing. Local build, originality checks and offline smoke tests passed. 507 pages; 421 new guides; 492 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "050 Connecticut municipal licenses and city wedding routes. Verify town-specific filing, fees and appointment details for Hartford, New Haven, Stamford, Bridgeport and shoreline towns. No county pages where towns issue. Then 051 Rhode Island or Maine. Preserve 048 and 047 checks and earlier issues."
+    }
+  },
+  {
+    "slug": "isle-au-haut-landing",
+    "kind": "travel",
+    "title": "Two ways to spend a honeymoon day on Isle au Haut",
+    "answer": "From Stonington, choose your ferry landing around what you want to do on Isle au Haut. Duck Harbor puts you near the park trails. A bicycle can only travel to and from Town Landing.",
+    "related": [
+      "schoodic-peninsula-picnic"
+    ],
+    "sections": [
+      [
+        "For the day you want to hike",
+        "The park describes the Duck Harbor stop as seasonal, usually mid-June through late September. Check the trip back before settling on a walk. The trails can be rough and the island cooler than the mainland. Bring layers and a lunch you can carry comfortably for the whole outing."
+      ],
+      [
+        "For the day you want to ride",
+        "The passenger ferry calls at Town Landing year-round and charges extra to transport bikes. The island has more rough unpaved road than paved road. Take that into account before bringing a pair of narrow-tired bikes. Leave hiking trails to walkers."
+      ],
+      [
+        "Settle the last crossing first",
+        "National Park Service guidance describes first-come boarding. Check both landings on the current timetable with the boat service at 207-367-5193. Pack what you need in Stonington. The small store near Town Landing keeps limited hours and is a poor place to depend on for a late lunch."
+      ]
+    ],
+    "source": "https://www.nps.gov/acad/planyourvisit/isle-au-haut.htm",
+    "localSources": [],
+    "sourceLabels": [
+      "Acadia National Park · Isle au Haut ferry landings, bicycles and trail map"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "boston-georges-island-picnic",
+    "kind": "travel",
+    "title": "A Boston Harbor honeymoon picnic on Georges Island",
+    "answer": "Choose a ferry with time on the island for a picnic and a 45-minute tour. Leave a little space afterward for the story of the Lady in Black if you both like a ghost story.",
+    "related": [
+      "race-point-bike-or-beach"
+    ],
+    "sections": [
+      [
+        "Start in the visitor center",
+        "The summer walks are planned around the boats. Weather and staffing can change the day’s program, so stop in when you arrive and ask when the next walk will actually begin. Compare its end time with when you want to be back at the dock."
+      ],
+      [
+        "Try the outside route together",
+        "The paths around the outside of Fort Warren and through the picnic areas are wide and paved. Inside you’ll find stone underfoot as well as pavement, with narrow openings and some steep stairs. If those make the tour a poor fit, ask about the route before joining the group."
+      ],
+      [
+        "Keep a little island time to yourselves",
+        "Pick the picnic spot on the first walk around, then come back with lunch. The exhibits and restrooms in the visitor center are at ground level with no steps. If you have only a short stretch left before the boat, choose one exhibit to show each other and call it a day."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/explore-fort-warren.htm",
+    "localSources": [
+      "https://www.nps.gov/thingstodo/fort-tours-on-georges-island.htm"
+    ],
+    "sourceLabels": [
+      "Boston Harbor Islands · exploring Georges Island independently",
+      "National Park Service · summer tours and arrival information"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "race-point-bike-or-beach",
+    "kind": "travel",
+    "title": "A Provincetown honeymoon ride or a day at Race Point?",
+    "answer": "A half-mile spur connects Race Point Beach to the Province Lands bicycle loop. The loop itself has sharp turns, tunnels and steep hills, so make sure both riders want that kind of afternoon.",
+    "related": [
+      "massachusetts-provincetown",
+      "cape-cod-eastham-beach-day"
+    ],
+    "sections": [
+      [
+        "Do the dune arithmetic",
+        "From the beach, riding the spur both ways adds a mile to the 5.45-mile loop. You’ll pass pines, bogs and dunes. A detour to Herring Cove adds 1.1 miles each way. Decide at the visitor center how much riding sounds fun before adding another beach."
+      ],
+      [
+        "Give the nonrider a good afternoon",
+        "At the end of Race Point Road you’ll find the Old Harbor Life-Saving Station. The 1897 building began its working life down by Chatham Harbor. Check whether the seasonal museum is open or a summer demonstration is scheduled before setting your meeting time."
+      ],
+      [
+        "Agree on a landmark off the sand",
+        "Choose a meeting place near the station instead of counting on a particular stretch of beach. Shorebird closures can change where you can walk from late spring into fall. Check signs when you get there. Showers and changing rooms are also seasonal, so bring a dry layer for the trip back."
+      ]
+    ],
+    "source": "https://www.nps.gov/places/province-lands-bike-trail.htm",
+    "localSources": [
+      "https://www.nps.gov/caco/planyourvisit/race-point-beach.htm",
+      "https://www.nps.gov/places/old-harbor-life-saving-station.htm"
+    ],
+    "sourceLabels": [
+      "Cape Cod National Seashore · Province Lands loop and spurs",
+      "National Park Service · Race Point access and seasonal facilities",
+      "National Park Service · Old Harbor Life-Saving Station"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "hammonasset-middle-beach",
+    "kind": "travel",
+    "title": "A car-free afternoon together at Hammonasset Beach",
+    "answer": "For a summer honeymoon near Clinton, look up the Clinton Trolley. Connecticut lists a free weekend connection to the circle at Middle Beach. That circle makes a useful meeting spot on a two-mile beach.",
+    "related": [
+      "montauk-two-parks",
+      "race-point-bike-or-beach"
+    ],
+    "sections": [
+      [
+        "Start with the Friday timetable",
+        "The park describes service on Fridays, Saturdays and Sundays between Memorial Day and Labor Day. Check the transit operator’s schedule for the date you want, especially the last ride back to Clinton. Save a picture of the circle when you get off so you can recognize the right path back."
+      ],
+      [
+        "Spend the middle of the day apart if you like",
+        "One of you might want a long look at Long Island Sound from the boardwalk. The other might have been waiting all week for a walk along the sand. Agree on a stretch you’ll share, then leave some time for each person’s version of the beach."
+      ],
+      [
+        "If you’d both prefer two wheels",
+        "Look for the three-mile BURT trail between West Beach and Meigs Point. Riding end to end and back makes six miles. The connection to the Shoreline Greenway Trail gives you another way in. Check your approach separately before deciding whether you even need the trolley."
+      ]
+    ],
+    "source": "https://ctparks.com/parks/hammonasset-beach-state-park",
+    "localSources": [],
+    "sourceLabels": [
+      "Connecticut State Parks · Hammonasset Beach transport and cycling"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "montauk-two-parks",
+    "kind": "travel",
+    "title": "A Montauk honeymoon walk beyond the lighthouse picture",
+    "answer": "At Montauk Point, spend a few minutes looking out where the Atlantic meets Block Island Sound. On a calm day you may be able to see a line in the water where the tides converge.",
+    "related": [
+      "hammonasset-middle-beach",
+      "sandy-hook-two-bikes"
+    ],
+    "sections": [
+      [
+        "Let the water pick your first stop",
+        "If the sea is smooth, look for that meeting of currents before you head for the lighthouse. Try spotting Block Island in the distance. Bring binoculars if you have them. Sometimes seals are out on the rocks, and you can spend a surprising amount of time watching one barely move."
+      ],
+      [
+        "Try the woods at Camp Hero",
+        "For a change from the exposed shoreline, look at the Camp Hero trail map. The park brings together maritime forest, freshwater wetlands and Atlantic bluffs. Choose a route that spends time under the trees before you return to the water. The park lists daytime hiking from sunrise to sunset."
+      ],
+      [
+        "Separate the lighthouse visit from the walk",
+        "The state park lists parking for visits to the neighboring lighthouse as well as for shoreline walks. Check the lighthouse’s own hours before making an indoor visit the centerpiece of the afternoon. If you arrive late, choose the rocky shoreline and save the climb for another morning."
+      ]
+    ],
+    "source": "https://parks.ny.gov/visit/state-parks/montauk-point-state-park?os=0",
+    "localSources": [
+      "https://parks.ny.gov/parks/camphero/"
+    ],
+    "sourceLabels": [
+      "New York State Parks · Montauk Point and the meeting of the tides",
+      "New York State Parks · Camp Hero trails and landscapes"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "sandy-hook-two-bikes",
+    "kind": "travel",
+    "title": "Two bikes and a lighthouse on a Sandy Hook honeymoon",
+    "answer": "The flat multi-use path at Sandy Hook runs seven miles from the park entrance. Allow for the ride back before you promise each other an afternoon on the sand too.",
+    "related": [
+      "montauk-two-parks"
+    ],
+    "sections": [
+      [
+        "Find the right side of the bridge",
+        "Driving in from the north on Route 36, keep right after crossing the Highlands Bridge for the park. The park’s GPS address is 128 South Hartshorne Drive in Highlands. Decide where to unload before putting the beach bag at the bottom of a trunk full of bikes."
+      ],
+      [
+        "Make the lighthouse the longer stop",
+        "The path takes you past the beaches and toward Officers Row and the parade ground. Plan a stop at the lighthouse and look for the keepers’ quarters next door. That’s the visitor center. Check weekend opening times before counting on going inside."
+      ],
+      [
+        "Turn around while you’re still enjoying it",
+        "Riding the full path in both directions adds up to fourteen miles. If one of you wants more beach than bike ride, pick a beach on the way out and make it your stop on the return. Put a towel and a lock in the bag you take with you."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/sandy-hook-multi-use-path.htm",
+    "localSources": [
+      "https://www.nps.gov/gate/planyourvisit/sandy-hook.htm"
+    ],
+    "sourceLabels": [
+      "Gateway National Recreation Area · Sandy Hook multi-use path",
+      "National Park Service · Highlands approach and visitor center"
+    ],
+    "verified": "2026-12-12"
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "county-iowa-pottawattamie",
+    "kind": "county",
+    "city": "Pottawattamie County, IA",
+    "title": "Is Tuesday too late to apply for a Saturday wedding in Pottawattamie County?",
+    "answer": "For a standard pickup in Council Bluffs, yes. Pottawattamie’s chart sends Tuesday and Wednesday applicants back the following Monday. For a Saturday ceremony, aim for the previous week so even a holiday or a missing signature leaves you options.",
+    "sections": [
+      [
+        "Why a calendar count can strand you",
+        "Iowa leaves out the application day and counts three full calendar days. After a Tuesday application, those are Wednesday through Friday. The recorder is closed when Saturday arrives. An accepted Monday application would ordinarily let you pick up on Friday."
+      ],
+      [
+        "When your witness can get away",
+        "The marriage desk in Room 251 at 227 S. Sixth Street finishes at 3:30 on regular weekdays. Bring a witness who knows you both and valid IDs for all three. If you’re completing the forms elsewhere, arrange notarization of all three signatures before submitting them."
+      ],
+      [
+        "If you’ve already booked for this weekend",
+        "Call 712-328-5612 and choose option four. Ask the recorder about timing and the district judge’s waiver process. A waiver depends on the judge. Even with a quick turnaround, an Iowa license won’t cover a ceremony across the river in Omaha."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.pottcounty-ia.gov/recorder/marriage_applications/",
+    "localSources": [
+      "https://www.legis.iowa.gov/docs/iac/rule/03-18-2026.641.98.5.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Pottawattamie Recorder · Room 251 and weekend pickup",
+      "Iowa rule 641—98.5 · calendar days and collection"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 137,
+      "base": "31a30a4bf05464828ab029cc7697d3148bcecf15",
+      "status": "Eight Iowa counties, 487 total. Matched county pickup and calendar examples against Iowa rule 641—98.5. Flagged Muscatine wording and weekend closures. Polk source remains inaccessible. Local build, metadata, originality, links, XML and offline smoke passed. 1219 pages; 1133 new guides; 1204 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "138 Dakotas, 139 Oklahoma and additional source-rich counties as necessary. 13 remaining. Preserve earlier fee and process holds in 134 and 136. Keep holds in 132 and earlier records. Correct the older New Mexico $25 claim to $55 before release. Review both XML omissions and inherited pages. No deployment."
+    }
+  },
+  {
+    "slug": "county-iowa-dallas",
+    "kind": "county",
+    "city": "Dallas County, IA",
+    "title": "Where’s the actual Dallas County marriage application on the Adel recorder’s page?",
+    "answer": "The download is an instruction sheet. Dallas County says it can’t post the application itself. Call 515-993-5804 to request it, especially if you’re planning to mail everything back.",
+    "sections": [
+      [
+        "Invite one person to Court Street",
+        "Pick someone at least 18 who knows you both. For an in-person application the three of you need valid photo IDs. Find Suite 130 on the first floor of the Administration Building, 800 Court Street in Adel. The weekday transaction window ends at four."
+      ],
+      [
+        "When the three of you work different hours",
+        "Ask for the mail packet and arrange to have the application notarized. Return it with the $35 fee. The day you put it in the mailbox is a poor starting point for counting Iowa’s three full waiting days. Confirm the accepted date with the recorder."
+      ],
+      [
+        "Make a separate invitation for the wedding",
+        "It’s easy to ask the person who came to Adel to stand up with you and assume you’re all set. At the actual ceremony you’ll need two witnesses there in person with you and your officiant."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.dallascountyiowa.gov/203/Marriage-License",
+    "localSources": [
+      "https://www.legis.iowa.gov/docs/iac/rule/03-18-2026.641.98.5.pdf#page=1",
+      "https://www.storycountyiowa.gov/146/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Dallas Recorder · Adel office, application and mail option",
+      "Iowa rule 641—98.5 · calendar days and collection",
+      "Story County registrar · witnesses at an Iowa ceremony"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-iowa-story",
+    "kind": "county",
+    "city": "Story County, IA",
+    "title": "We’re moving after our Story County wedding. Where will our marriage certificate go?",
+    "answer": "The registrar sends your included certified copy to the most recent address on file. If the lease in Ames ends before the honeymoon does, look for the address update form in your license packet and send a signed change in writing.",
+    "sections": [
+      [
+        "When the checking account is still back home",
+        "Story accepts checks drawn on Story County banks. For an application mailed from elsewhere, the registrar suggests a money order. In person you can use cash or a credit card. The $35 application includes a certified copy after registration."
+      ],
+      [
+        "Give the officiant the moving date",
+        "If Story issued your license, the signed certificate comes back to Story for registration. The officiant has 15 days after the ceremony to return it. Ask for an early handoff if that envelope could arrive while you’re between homes."
+      ],
+      [
+        "Why a call won’t settle it",
+        "The registrar can’t confirm receipt of the record for registration over the phone. Make a copy of your signed address update for yourselves. Ask the officiant to tell you the day they submitted the certificate so you know when it left their hands."
+      ]
+    ],
+    "related": [],
+    "source": "https://storycountyiowa.gov/408/Fees-Further-Information",
+    "localSources": [
+      "https://www.storycountyiowa.gov/146/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Story County · bank restriction, filing and address changes",
+      "Story County registrar · witnesses at an Iowa ceremony"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-iowa-marshall",
+    "kind": "county",
+    "city": "Marshall County, IA",
+    "title": "Can we arrange a civil wedding in Spanish in Marshall County?",
+    "answer": "The county lists District Court Judge Bethany Currie for ceremonies in Spanish on request. Call 515-382-7434 about availability and language before choosing a time. The marriage license is a separate stop on the third floor of the Marshalltown courthouse.",
+    "sections": [
+      [
+        "Decide what you’d like each family to hear",
+        "If some guests speak English and others Spanish, ask which parts of the ceremony can be repeated and where you can read your own vows. For an appointment outside normal court hours, ask about the judge’s time and expenses too."
+      ],
+      [
+        "At 1 E. Main Street",
+        "For an in-person visit to the Auditor and Recorder, bring an adult witness. Check the expiration dates on all three photo IDs. An expired one won’t work. The $35 application includes a certified copy. Credit cards carry a processing fee."
+      ],
+      [
+        "Count from acceptance in Marshalltown",
+        "The first full waiting day is the day after processing. A Friday acceptance points to Tuesday on the county chart. If you’re requesting the application by mail, call 641-754-6323 and find out when you’ll have the paperwork in hand before confirming the judge."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.marshallcountyia.gov/auditor_recorder/apply_for_a_marriage_license/",
+    "localSources": [
+      "https://www.legis.iowa.gov/docs/iac/rule/03-18-2026.641.98.5.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Marshall Auditor and Recorder · Spanish ceremony contact and application desk",
+      "Iowa rule 641—98.5 · calendar days and collection"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-iowa-cerro-gordo",
+    "kind": "county",
+    "city": "Cerro Gordo County, IA",
+    "title": "Can we collect our Cerro Gordo County marriage license on the Saturday shown in the chart?",
+    "answer": "The chart gives the date the certificate becomes valid. The Mason City recorder lists weekday hours only and asks you to come back after the wait. Don’t rely on a Saturday pickup for a weekend at Clear Lake.",
+    "sections": [
+      [
+        "Try the calendar in reverse",
+        "Take a Saturday wedding. A Tuesday application that week points to Saturday on paper, but that leaves no weekday pickup before the ceremony. With a regular Monday acceptance, the chart points to Friday. Better yet, leave a second Friday in reserve."
+      ],
+      [
+        "One trip with a witness",
+        "For the application, meet at 220 N. Washington Avenue with a witness who’s at least 18. Everyone brings valid photo ID. The office takes $35 in cash or adds a fee for a credit card. For forms by mail call 641-421-3056."
+      ],
+      [
+        "Which envelope comes to you",
+        "Collect the ceremony paperwork within six months of applying or the application lapses. The certified copy included in the fee goes the other direction. Once your completed certificate comes back and is recorded, the office mails that copy to you."
+      ]
+    ],
+    "related": [],
+    "source": "https://cerrogordo.gov/recorder/apply_for_a_marriage_license/",
+    "localSources": [
+      "https://cerrogordo.gov/recorder/",
+      "https://www.legis.iowa.gov/docs/iac/rule/03-18-2026.641.98.5.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Cerro Gordo · application chart, pickup and mailing",
+      "Recorder · Mason City office and hours",
+      "Iowa rule 641—98.5 · effective date and waiver"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-iowa-warren",
+    "kind": "county",
+    "city": "Warren County, IA",
+    "title": "Can we use a Warren County marriage license the day we leave the recorder’s office?",
+    "answer": "Ordinarily, no. Warren lets couples pick up the license and certificate when they apply in Indianola. Look at the valid date before handing them to your officiant. Taking the documents home right away doesn’t shorten Iowa’s wait.",
+    "sections": [
+      [
+        "What to decide before North Buxton Street",
+        "Call 515-690-9110 for the application or stop at the office. Decide how each of your names should read after marriage. Double-check how your parents’ names are spelled. For an adult application, bring an adult witness, three photo IDs and the $35 fee."
+      ],
+      [
+        "If a relative can only stay through Friday",
+        "For a Monday application, let Tuesday, Wednesday and Thursday pass before Friday vows. If your dates are tighter, ask the recorder for the waiver form. A district judge has to approve it. The additional fee on approval is $5."
+      ],
+      [
+        "Watch for a pricey email offer",
+        "Warren warns about a service offering a certified record by email for $70. If you need another certified copy, start with the recorder. The office lists $20 per copy and asks for proof you’re entitled to the record."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.warrencountyia.gov/government/county-government/recorder/vital-records/",
+    "localSources": [
+      "https://www.legis.iowa.gov/docs/iac/rule/03-18-2026.641.98.5.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Warren County · Indianola application, pickup and copy warning",
+      "Iowa rule 641—98.5 · effective date and waiver"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-iowa-muscatine",
+    "kind": "county",
+    "city": "Muscatine County, IA",
+    "title": "Why does the Muscatine County marriage page mention both three days and five?",
+    "answer": "The state counts three full calendar days after the application day. Muscatine’s Monday-to-Friday example spans five dates when you count both ends. Ask the recorder to confirm the actual pickup date because the page uses both descriptions.",
+    "sections": [
+      [
+        "For a Friday ceremony",
+        "If the recorder accepts your application Monday, the three intervening days are Tuesday through Thursday. That puts collection and the ceremony on the same Friday if you wait until wedding week. An earlier trip gives you a chance to fix a signature problem."
+      ],
+      [
+        "An application you can request by email",
+        "Ask Recorder@Muscatinecountyiowa.gov for the form. Both applicants and one adult witness need photo ID. All three signatures go before a notary. Set aside $35 in cash and check department hours before going to 414 E. Third Street."
+      ],
+      [
+        "When you’d like a magistrate",
+        "The recorder lists separate contacts for the vows. Try 563-332-8181 or 563-445-5883 to discuss ceremony details with a magistrate. Have the pickup day you confirmed with the recorder handy before agreeing to a particular hour."
+      ]
+    ],
+    "related": [],
+    "source": "https://muscatinecountyiowa.gov/recorder/marriage_license/",
+    "localSources": [
+      "https://www.legis.iowa.gov/docs/iac/rule/03-18-2026.641.98.5.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Muscatine County · timing chart and magistrate contacts",
+      "Iowa rule 641—98.5 · effective date and waiver"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-iowa-clinton",
+    "kind": "county",
+    "city": "Clinton County, IA",
+    "title": "Can we use the Wednesday notary stop in DeWitt for a Clinton County marriage application?",
+    "answer": "Call 563-244-0565 before heading to DeWitt. The recorder advertises Wednesday notary service there, but marriage applications require an appointment. Ask where the recorder will see the three of you when you book.",
+    "sections": [
+      [
+        "Two addresses on the recorder’s site",
+        "DeWitt’s notary desk is at 226 11th Street. The recorder lists the Administration Building at 1900 N. Third Street in Clinton on the marriage page. If someone’s driving in just to be your witness, send the address the office confirmed for your appointment."
+      ],
+      [
+        "An appointment for three",
+        "Clinton asks both applicants and a witness over 18 to appear with current government IDs. The license application costs $35. For a separate certified record request, the fee rose to $20 in July 2026. Check which service you’re paying for."
+      ],
+      [
+        "If Wednesday is the only day off",
+        "An application accepted Wednesday leaves Thursday, Friday and Saturday as Iowa’s three full waiting days. The Clinton office lists weekday hours, so ask before leaving how you’ll collect everything you need if you’re hoping to marry that Sunday."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.clintoncounty-ia.gov/recorder/marriage_records_applications/",
+    "localSources": [
+      "https://www.clintoncounty-ia.gov/recorder/notary_service/",
+      "https://www.legis.iowa.gov/docs/iac/rule/03-18-2026.641.98.5.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Clinton Recorder · license appointments and copy fees",
+      "Recorder’s notary service · DeWitt and Clinton locations",
+      "Iowa rule 641—98.5 · effective date and waiver"
+    ],
+    "verified": "2026-12-12"
+  }
+]

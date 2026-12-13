@@ -1,0 +1,260 @@
+[
+  {
+    "kind": "city",
+    "slug": "virginia-virginia-beach",
+    "city": "Virginia Beach, VA",
+    "title": "Do we need a permit for a wedding on the sand in Virginia Beach?",
+    "answer": "Even a few ceremony chairs change the answer. Virginia Beach requires a beach wedding permit for equipment, an exclusive area or a group of 200 or more. A small gathering that meets all the city’s exemption conditions can go without one.",
+    "source": "https://cvb.virginiabeach.gov/resort-management/special-events-film/beach-weddings",
+    "localSources": [
+      "https://courts.virginiabeach.gov/circuit-court-clerks-office/marriage",
+      "https://law.lis.virginia.gov/vacode/title20/chapter2/section20-14.1/"
+    ],
+    "sourceLabels": [
+      "Virginia Beach Resort Management · ceremony permit and beach use",
+      "Virginia Beach Circuit Court · marriage license office",
+      "Code of Virginia §20-14.1 · license duration"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the people who need a seat",
+        "Walk the stretch of sand with your guests in mind. If a grandparent needs a chair, put the permit on the list now. The city also counts an arch or tent as equipment. For a simple ceremony without a permit, keep the beach open to other visitors, bring no equipment and stay below 200 attendees."
+      ],
+      [
+        "Give the crew part of your three hours",
+        "The permit can provide up to three hours of exclusive use, including setup and clearing the beach. Have the rental company count back from the last chair leaving. Put the meal somewhere else. The beach permit covers the ceremony, and the city excludes food and alcohol."
+      ],
+      [
+        "Make a separate trip for the license",
+        "A Virginia circuit court clerk handles the marriage license. It runs for 60 days from issuance. Give the officiant the ceremony location and let your setup crew know who has the beach paperwork. It’s easy for the two envelopes to end up in different cars."
+      ]
+    ],
+    "related": [
+      "virginia-norfolk",
+      "virginia-chesapeake"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 33,
+      "base": "7e3834be9bfa34aebb8337d0f850da32ec9b409c",
+      "status": "Five Virginia municipalities and three counties. Reviewed overlapping court districts and appointment timing. Used Code §32.1-267 C instead of Norfolk’s conflicting return interval. Chesapeake fee instructions conflict on cards. Albemarle uses the judiciary directory and code only, with unconfirmed local intake details referred to the clerk. Local build and offline smoke tests passed. 378 pages; 292 new guides; 363 sitemap entries No release, indexing or paid activity.",
+      "next": "034 Maryland. Add distinct municipal wedding options and county licensing guidance beyond Baltimore City, Baltimore, Anne Arundel, Howard, Montgomery, Washington and Cecil counties. Prioritize Annapolis, Frederick, Prince George’s, Harford, Carroll and the Eastern Shore. Then 035 traditions. Preserve 031 source holds and 020 index issues."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "virginia-norfolk",
+    "city": "Norfolk, VA",
+    "title": "How much cash to take to a Norfolk civil wedding",
+    "answer": "Set aside $75 in cash for Norfolk’s marriage commissioner. The clerk’s $30 license charge is separate. If you’ll pay cash for both, that’s $105 before any keepsakes or copies.",
+    "source": "https://www.norfolk.gov/1579/Courts",
+    "localSources": [
+      "https://www.norfolkcircuitcourt.us/marriage-license/",
+      "https://law.lis.virginia.gov/vacode/title32.1/chapter7/section32.1-267/"
+    ],
+    "sourceLabels": [
+      "City of Norfolk · marriage commissioner contact and payment",
+      "Norfolk Circuit Court Clerk · application terminals and license fees",
+      "Code of Virginia §32.1-267 C · five-day return by the officiant"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Find a time for the ceremony",
+        "Call 757-664-4175 to ask about the commissioner’s availability during business hours. Agree on where everyone will meet and how much time to leave at the clerk’s counter first. A friend coming only for the vows will want the meeting point for the commissioner."
+      ],
+      [
+        "At the application terminal",
+        "Both of you go to the clerk’s office. The application is on terminals in the customer waiting area. Take photo identification and have your Social Security number or Virginia DMV control number ready. The clerk also lists a commemorative package with a picture. Decide whether you’d enjoy it before adding it to the day’s expenses."
+      ],
+      [
+        "Which return deadline applies?",
+        "The Norfolk page mentions seven days. Virginia Code §32.1-267 C gives the officiant five days after the ceremony to file both copies with the issuing office. Share the state deadline when you hand over the paperwork. Ask the clerk to confirm recording before ordering proof of the marriage."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "virginia-chesapeake",
+    "city": "Chesapeake, VA",
+    "title": "What to leave at home for a Chesapeake marriage license appointment",
+    "answer": "Chesapeake requires the online marriage application and an appointment before your clerk visit. Leave the phone, smartwatch, purse and bags out of the building. Take $30 in cash and valid picture identification.",
+    "source": "https://law.lis.virginia.gov/vacode/title20/chapter2/section20-14.1/",
+    "localSources": [
+      "https://www.cityofchesapeake.net/1171/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Code of Virginia §20-14.1 · time to use the license",
+      "Chesapeake Circuit Court Clerk · application, appointment and what to bring"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Agree where you’ll meet while you can still text",
+        "If you’re arriving in separate cars, pick a meeting point and decide how long to wait if one person is running late. Write down the appointment details. Bring your Social Security card if you’re unsure of the number. The clerk lists passports, military IDs and driver’s licenses as ID options."
+      ],
+      [
+        "Why cash is the easier choice",
+        "One part of the clerk’s page mentions credit cards. The detailed fee section and appointment checklist both specify cash only. Bringing cash avoids a second trip. If you plan to use a card, verify acceptance directly before leaving home."
+      ],
+      [
+        "Where the wedding fits",
+        "Deputy clerks don’t perform ceremonies. You’ll find a list of commissioners below the appointment instructions. Arrange a Virginia ceremony within 60 days of issuance directly with the person marrying you. Chesapeake offers certified copies for $2.50 once the ceremony has happened and the license is back at the clerk’s office."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "virginia-williamsburg",
+    "city": "Williamsburg, VA",
+    "title": "A Williamsburg wedding with one trip to Monticello Avenue",
+    "answer": "Williamsburg and James City County share a circuit court. For the marriage license, look for Suite Six at 5201 Monticello Avenue. The clerk handles issuance. You make arrangements with the person performing the ceremony.",
+    "source": "https://www.jamescitycountyva.gov/160/Marriage-Licenses",
+    "localSources": [
+      "https://vacourts.gov/courts/circuit/Williamsburg~James_City_County/home"
+    ],
+    "sourceLabels": [
+      "Williamsburg and James City County · in-person filing and commissioner list",
+      "Virginia Judicial System · court directory and entry rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Write down the suite and the phone number",
+        "The court directory lists a different suite for the judge. Keep the marriage desk number, 757-564-2352, with your directions. Review the courthouse entry rules before you leave. They restrict phones and other electronics, so a screenshot alone won’t get you through the appointment."
+      ],
+      [
+        "Leave room before four",
+        "Plan to arrive together well before the 4 p.m. close with proof of age such as a passport, military ID or valid photo driver’s license. The $30 payment can be made by card, cash or check. You can use the license immediately for a Virginia ceremony within the 60-day window."
+      ],
+      [
+        "If your minister is coming in from home",
+        "Ask early about Virginia circuit court authorization for an out-of-state minister. If you prefer a civil service, the county links to local commissioners. Confirm the venue and any travel expense directly with the commissioner before deciding how much of the day you need to keep free."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "virginia-charlottesville",
+    "city": "Charlottesville, VA",
+    "title": "Can the sheriff marry us in Charlottesville on a weekend?",
+    "answer": "Charlottesville’s Sheriff’s Office schedules weekend and after-hours weddings. Call 434-970-3777 for a ceremony time. The city circuit court issues licenses on weekdays, so collect yours before the weekend.",
+    "source": "https://charlottesville.gov/307/Weddings",
+    "localSources": [
+      "https://www.charlottesville.gov/177/Marriage-License-Information"
+    ],
+    "sourceLabels": [
+      "Charlottesville Sheriff’s Office · scheduling and ceremony settings",
+      "Charlottesville Circuit Court Clerk · kiosk and filing times"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Pick a place as well as a day",
+        "The Sheriff’s Office lists its own office, an empty courtroom when available and Jackson Park when weather allows. Ask which space you’d have if it rains and where to meet if the courtroom is in use. For a venue you’ve chosen yourselves, ask whether the person performing the service can come to you."
+      ],
+      [
+        "Work back from Friday afternoon",
+        "The city directs applicants to the clerk at 315-C East High Street. Plan to arrive by 4:15 p.m. on a working day. The form at the marriage kiosk takes about ten to fifteen minutes, followed by staff review and an oath. Bring current government photo IDs and budget $30 for the license."
+      ],
+      [
+        "Can it just be the two of us?",
+        "The sheriff welcomes guests but doesn’t require witnesses. You can keep the vows private and meet family for a meal afterward. The office also welcomes couples who live outside Charlottesville. Confirm any guest limits for the space you’re actually using."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-virginia-albemarle",
+    "city": "Albemarle County, VA",
+    "title": "Albemarle County or Charlottesville city clerk? Look at the street",
+    "answer": "An address that ends in Charlottesville can take you to either circuit court. For Albemarle County, look for Court Square at 350 Park Street. The city court is on East High Street.",
+    "source": "https://www.vacourts.gov/courts/circuit/albemarle/home",
+    "localSources": [
+      "https://www.vacourts.gov/courts/circuit/charlottesville/home",
+      "https://law.lis.virginia.gov/vacode/title20/chapter2/section20-14/",
+      "https://law.lis.virginia.gov/vacode/title20/chapter2/section20-14.1/",
+      "https://law.lis.virginia.gov/vacode/title32.1/chapter7/section32.1-267/"
+    ],
+    "sourceLabels": [
+      "Virginia Judicial System · Albemarle County Circuit Court",
+      "Virginia Judicial System · Charlottesville Circuit Court",
+      "Virginia Code §20-14 · who can issue a license",
+      "Virginia Code §20-14.1 · license duration",
+      "Virginia Code §32.1-267 · filing the record"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Whose counter are you heading to?",
+        "Virginia allows a circuit court clerk in any city or county to issue the license. If you’re getting married in Albemarle, you have a choice. Check the office name on any application you’ve started before heading out. The two court listings even have different opening hours."
+      ],
+      [
+        "A half hour at either end",
+        "Virginia’s court directory gives the county clerk hours of 8 a.m. to 4 p.m. and the city clerk hours of 8:30 a.m. to 4:30 p.m. Call Albemarle at 434-972-4083 for the last marriage application time, payment method and documents. A courthouse closing time alone doesn’t tell you how late you can start."
+      ],
+      [
+        "Which address goes on the envelope?",
+        "You have 60 days from issuance for the ceremony. Show the officiant the issuing office on the license, particularly if you picked the city for its later hours and the wedding is in the county. Both copies go back to the issuing office within five days after the wedding."
+      ]
+    ],
+    "related": [
+      "virginia-charlottesville"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-virginia-loudoun",
+    "city": "Loudoun County, VA",
+    "title": "Can we apply for a Loudoun County marriage license by video?",
+    "answer": "Loudoun offers a virtual appearance if either applicant lives in the county or the ceremony will take place there. If neither condition applies, the clerk directs both applicants to appear in person.",
+    "source": "https://www.loudoun.gov/1162/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Loudoun County Circuit Court Clerk · virtual appearances, celebrants and copies"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which address qualifies you?",
+        "A couple living elsewhere who have booked a ceremony in Loudoun can use the location condition. If only the reception is in Loudoun and neither of you lives there, don’t use the dinner address to qualify. Have the ceremony address ready when you ask about scheduling."
+      ],
+      [
+        "One application for the two of you",
+        "The county encourages a single online application per couple, followed by scheduling the appearance. Both of you need valid government photo ID. The office lists a $30 fee. Before setting the rehearsal date, ask when and how the physical license will reach you after a video appointment."
+      ],
+      [
+        "Book someone for the vows",
+        "The clerk provides civil celebrant lists in English and Spanish but has no ceremony space or officiant service. Talk with your celebrant about returning both copies. Loudoun specifically directs the officiant to do that within five days. Request any certified copies you need afterward. They aren’t sent automatically."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-virginia-prince-william",
+    "city": "Prince William County, VA",
+    "title": "Booking a Friday courthouse wedding in Prince William County",
+    "answer": "Prince William requires a processed license before you can schedule the courthouse ceremony. Book the license appointment first, then fill in the online application within 72 hours of that visit.",
+    "source": "https://www.pwcva.gov/department/circuit-court/marriage",
+    "localSources": [],
+    "sourceLabels": [
+      "Prince William Circuit Court · applications, Friday weddings and recording"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Put a second reminder on the calendar",
+        "If your appointment is next month, resist the urge to finish the online form today. The county system retains the application for only three days. Set a reminder for the evening before your visit. The clerk lists 703-792-6036 for appointment requests."
+      ],
+      [
+        "Go up to the third floor",
+        "Meet at the front counter of the Public Services Center with photo identification and proof of age. Review the printed information carefully before signing, especially the address where you’ll receive the certified copy. If one partner can’t attend, check the clerk’s notarized affidavit instructions in advance."
+      ],
+      [
+        "Now you can ask for Friday",
+        "The courthouse offers Friday afternoon ceremonies by appointment with a $60 fee at check-in. The license can be used right away, but you still need an available ceremony time. Ask about openings once the paperwork is issued and get the booking confirmed before telling guests which Friday to keep free."
+      ]
+    ]
+  }
+]

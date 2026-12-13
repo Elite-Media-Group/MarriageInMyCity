@@ -1,0 +1,130 @@
+[
+  {
+    "slug": "county-utah-iron",
+    "kind": "county",
+    "city": "Iron County, UT",
+    "title": "Can we get an Iron County marriage license on Friday afternoon?",
+    "answer": "The Parowan marriage counter closes at noon Friday. Monday through Thursday it stays open until five. If you’re driving in for a weekend wedding, plan to reach 68 S 100 E together before the shorter day runs out.",
+    "sections": [
+      [
+        "Put Parowan on both calendars",
+        "The clerk opens at eight. If one person is still on the road from Cedar City, the other can’t complete the errand alone. Take identification such as a passport or driver’s license. The nonrefundable fee is $30."
+      ],
+      [
+        "Two numbers worth separating",
+        "Iron asks for a judge-signed decree if a divorce became final in the past 60 days. That lookback is longer than the life of the license. You can use the license immediately, but Utah gives you 32 days after issue to marry."
+      ],
+      [
+        "If your plans change on the drive",
+        "Moving the vows elsewhere in Utah still works with an Iron license. If you end up skipping the ceremony altogether, the clerk wants the unused paperwork back. For a completed wedding, make sure the officiant knows to return it to Parowan. A certified copy follows by mail after filing."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.ironcountyut.gov/clerk/marriage-license",
+    "localSources": [
+      "https://le.utah.gov/xcode/title81/chapter2/C81-2-S302_2026050620260506.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Iron Clerk · Parowan office and Friday hours",
+      "Utah Code § 81-2-302 · unused license deadline"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 130,
+      "base": "ea70effb3d68ab053328be2091752615599c637c",
+      "status": "Four Utah counties. Rechecked Wasatch 30 versus statutory 32 days and flagged last-day uncertainty. Hold Duchesne, Box Elder, Carbon UT and Tooele sources. Local build, metadata, originality, links, XML and offline smoke passed. 1186 pages; 1100 new guides; 1171 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "131 Montana, 132 Wyoming, 133 New Mexico. Prioritize current accessible government instructions, including records and ceremony contacts. Nevada deferrals include unreadable Carson City and unverified Pershing. Keep 127 and earlier holds."
+    }
+  },
+  {
+    "slug": "county-utah-grand",
+    "kind": "county",
+    "city": "Grand County, UT",
+    "title": "Can a friend conduct our Moab wedding without getting ordained?",
+    "answer": "Grand County offers a free designation for a single ceremony through the Clerk/Auditor. Ask for the designation before counting on your friend to conduct the wedding. You’ll need an officiant’s name when you apply.",
+    "sections": [
+      [
+        "Send your friend the right form",
+        "The county page links both a list of local officiants and the Single Ceremony Designee Form. Give your friend the latter and ask the clerk how approval will be confirmed. Set the wedding date too. Grand requires it on the application."
+      ],
+      [
+        "Save the signatures for Center Street",
+        "You can print the license application at home. Leave it unsigned until both of you reach 125 E. Center Street with current photo IDs showing birth dates. The clerk estimates half an hour or less and takes applicants from eight to 4:30. A courthouse wedding needs an appointment."
+      ],
+      [
+        "Hand over two documents",
+        "The $50 includes one certified copy. Before the wedding, give your approved officiant the license and certificate from the clerk. The printed application you brought to Moab can stay behind. Agree on how your friend will get the completed license back to Grand."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.grandcountyutah.gov/586/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Grand Clerk/Auditor · Moab appointment exception and single-ceremony designation"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-utah-wasatch",
+    "kind": "county",
+    "city": "Wasatch County, UT",
+    "title": "Why do we see both 30 and 32 days for a Wasatch County license?",
+    "answer": "Wasatch’s instructions say 30 days. Utah Code § 81-2-302 says a license goes invalid if unused within 32 days after the day of issuance. Get the clerk’s confirmation before counting on the extra days.",
+    "sections": [
+      [
+        "If you haven’t made the trip yet",
+        "Choose a visit comfortably inside the shorter window if possible. Bring the completed application on paper and wait until staff ask you to sign. Both of you appear with valid picture ID, so a last-minute return trip can be hard to coordinate. Ask staff to write down the final usable date while the form is in front of you."
+      ],
+      [
+        "Look at what’s included in forty dollars",
+        "Wasatch includes two certified copies in the $40 fee. Cash and checks are options. The county excludes American Express and adds 2.5 percent for other cards. That comes to one dollar on the posted license price."
+      ],
+      [
+        "If a venue move changes the date",
+        "The license can follow you to a different Utah county. Check the new date with Wasatch before assuming it still works. The clerk asks for unused licenses back and says extensions and refunds aren’t available."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.wasatchcounty.gov/181/Marriage-Licenses",
+    "localSources": [
+      "https://le.utah.gov/xcode/title81/chapter2/C81-2-S302_2026050620260506.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Wasatch County · unsigned worksheet, payment choices and unused licenses",
+      "Utah Legislature · 2026 license validity language"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-utah-sanpete",
+    "kind": "county",
+    "city": "Sanpete County, UT",
+    "title": "How do we find a Sanpete County marriage record from a family wedding?",
+    "answer": "Start with the county that issued the license. Sanpete divides its online search into three sets covering 1880–1950, 1951–1999 and 2000 onward. A wedding in the county doesn’t guarantee a Sanpete filing.",
+    "sections": [
+      [
+        "If the family says it was around 1950",
+        "Open both of the first two files. A date remembered as the summer of 1950 could be one anniversary off, and 1951 starts a new file. For a New Year’s wedding around 2000, check the last two sets."
+      ],
+      [
+        "Found the couple? Switch forms",
+        "The Record of Marriage Request Form sits with the historical files. Use that route for an existing record. The application link at the top starts a new license. Confirm the delivery method with the county before sending personal information."
+      ],
+      [
+        "When Sanpete comes up empty",
+        "Utah licenses come from county clerks and are for use in Utah. Sanpete points to the Western States Marriage Search for leads on other issuing counties. If another office issued the license, send your record question directly there."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.sanpetecountyutah.gov/301/Marriage-Records-Information",
+    "localSources": [
+      "https://le.utah.gov/xcode/title81/chapter2/C81-2-S302_2026050620260506.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Sanpete County · record ranges, application and copy request",
+      "Utah Code § 81-2-302 · county issuance and state use"
+    ],
+    "verified": "2026-12-12"
+  }
+]

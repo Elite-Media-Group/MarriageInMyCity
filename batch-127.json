@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "county-washington-island",
+    "kind": "county",
+    "city": "Island County, WA",
+    "title": "Can we take a late ferry for a Coupeville courthouse wedding?",
+    "answer": "Work backward from 4:30 p.m. Island County Superior Court lists weddings by appointment at that time Monday through Thursday. Build in an earlier sailing if a missed boat would put you past the ceremony.",
+    "sections": [
+      [
+        "Put both witnesses on the travel plan",
+        "Arrange two adult witnesses and take $75 cash for the ceremony. Give everyone the Law and Justice Building address, 101 NE 6th Street in Coupeville. Call 360-679-7361 to arrange the wedding before reserving travel. If anyone misses the sailing, have them call the couple’s point person on the island instead of heading to the auditor’s office."
+      ],
+      [
+        "Ask about the court’s own timing language",
+        "Washington’s statute starts a three-day wait from application. Superior Court separately says the license must be valid for 72 hours before the appointment. Read your dates to staff and confirm which day they’ll accept. Don’t book the first possible statewide day on an assumption."
+      ],
+      [
+        "Leave the license errand off the ferry itinerary",
+        "If you’re using the Island Auditor, the weekday processing window ends at four. Fill out the documents in black ink. Have your valid license in hand well ahead of the trip you’re taking to get married."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.islandcountywa.gov/413/Wedding-Ceremony",
+    "localSources": [
+      "https://islandcountywa.gov/164/Marriage-Licenses",
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Island Superior Court · Coupeville wedding schedule and 72-hour instruction",
+      "Island Auditor · black ink, weekday issuance and ceremony phone",
+      "Washington RCW 26.04.180 · license timing"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 127,
+      "base": "d4ed1f1fa1f3e9caae1f36d0b9be35d6268b32c8",
+      "status": "Seven Washington counties. Compared local wording to RCW 26.04.180 and distinguished application from issuance. No assumption about disputed final dates. Local build, metadata, originality, links, XML and offline smoke passed. 1171 pages; 1085 new guides; 1156 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "128 Nevada then 129 Idaho, 130 Utah, 131 Montana. Continue verified county coverage toward 500, avoid independent city duplication. Resolve Skagit and Clallam expiry with auditors, Island court 72-hour instruction and deferred WA offices before launch. Retain 126 and earlier holds."
+    }
+  },
+  {
+    "slug": "county-washington-grays-harbor",
+    "kind": "county",
+    "city": "Grays Harbor County, WA",
+    "title": "Can we send Grays Harbor a check for our marriage license?",
+    "answer": "A cashier’s check works for the mailed application. At the auditor’s counter the $170 is cash only. Decide how you’re applying before going to the bank.",
+    "sections": [
+      [
+        "If you can visit together",
+        "Use the online application to get started before the trip. The auditor lists normal hours of 8:30 a.m. to 4:30 p.m. Neither a credit card nor a check will rescue a forgotten cash envelope at that counter."
+      ],
+      [
+        "If one of you can’t make the drive",
+        "Choose the printable form instead. Both people sign in front of a notary. For mail, use a money order or cashier’s check for $170. Add a phone number where the auditor can reach you and the address where you want the issued license delivered."
+      ],
+      [
+        "If you’ll be traveling along the coast",
+        "Ask the auditor to confirm when your application was filed. Washington’s three days run from application, and the license still needs to reach you. Pick an address you can check before leaving for the coast rather than a rental you’ll only have for the weekend."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.graysharbor.gov/government/auditor/recordings-marriage-licenses/",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Grays Harbor Auditor · different forms and payments for mail and counter service",
+      "Washington legislature · timing after application"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-washington-skagit",
+    "kind": "county",
+    "city": "Skagit County, WA",
+    "title": "Can we ask a Skagit County judge to marry us?",
+    "answer": "The Skagit auditor says local judges have stopped performing ceremonies. Ask the auditor about the officiant list and confirm your date directly with the person who will marry you.",
+    "sections": [
+      [
+        "A list of qualifications can be misleading",
+        "The county page describes judges among the people legally able to perform weddings. Read on for the local availability note. If you want a small civil ceremony, ask where the person you’re considering will meet you before settling on a courthouse backdrop."
+      ],
+      [
+        "Use the lobby visit for the signatures",
+        "Both signatures on the affidavit need a deputy auditor or a notary. For in-person service, the county posts 8:30 a.m. to 4 p.m. on weekdays. Skagit charges $164 for the license and offers a certified copy for another $3. Personal checks won’t work."
+      ],
+      [
+        "When the dates are close",
+        "Skagit’s example pairs Monday issuance and verified payment with Thursday use. Its expiration wording starts from validity, while the statute counts 60 days from issuance. Ask staff to mark the last usable day if a postponement puts you near the limit."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.skagitcountywa.gov/government/auditor-s-office/recording-department/marriage-licenses",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Skagit Auditor · judge availability, affidavit and certified copy",
+      "RCW 26.04.180 · expiration from issuance"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-washington-franklin",
+    "kind": "county",
+    "city": "Franklin County, WA",
+    "title": "What does the Franklin County application number get us in Pasco?",
+    "answer": "It lets the auditor find the online application when you come in to purchase the license. Both of you should take photo ID to the main floor at 1016 N. 4th Avenue.",
+    "sections": [
+      [
+        "When a required box stops you",
+        "Franklin asks you to complete every field as accurately as possible. The county allows N/A for information you don’t know. Save the application number once you’re through. If someone can’t come in, ask about the Marriage Affidavit at 509-545-3502, extension four."
+      ],
+      [
+        "Update the old price in your budget",
+        "A checklist showing $59 predates the county’s July 2025 increase. The published charge is $159 plus 2.7 percent if you use a card. The office takes a cashier’s check but won’t take a personal one."
+      ],
+      [
+        "A separate call for the ceremony",
+        "The county lists a District Court judge who performs weddings. Check current scheduling directly with the court. Franklin says the three-day wait after purchase can’t be waived, so don’t count the day you received the application number as a completed counter visit."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.franklincountywa.gov/369/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Franklin County Auditor · application number, current fee and Pasco office"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-washington-walla-walla",
+    "kind": "county",
+    "city": "Walla Walla County, WA",
+    "title": "How many forms go in a Walla Walla marriage application envelope?",
+    "answer": "For the mailed route, put two application forms and one payment in the envelope. Each person completes a separate form and signs in front of a notary.",
+    "sections": [
+      [
+        "If you live in different places",
+        "Decide who will collect the signed originals. Walla Walla asks for them together, so allow time for one partner’s notarized application to reach the other. Print clearly and include a phone number the recording office can use if anything needs attention."
+      ],
+      [
+        "Write the payee before sealing the envelope",
+        "Use a single $159 money order or cashier’s check payable to the Walla Walla County Auditor. Mail it with the forms to the Auditor’s Office, care of Recording, P.O. Box 1856, Walla Walla, WA 99362. The instructions rule out paying by phone or electronic transfer."
+      ],
+      [
+        "If the mail schedule is too tight",
+        "Call 509-524-2549 about delivering the application. Staff request arrival at least half an hour before the four o’clock close and usually break from 12:30 to 1:30. Check the Washington three-day wait against the filing date before finalizing plans."
+      ]
+    ],
+    "related": [],
+    "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180",
+    "localSources": [
+      "https://cms7files.revize.com/wallawallacounty/Marriage%20Application%20With%20Instructions%20-%20AUG%202025.pdf#page=1"
+    ],
+    "sourceLabels": [
+      "Washington RCW 26.04.180 · dates for a mailed application",
+      "Walla Walla Auditor · two forms, single payment and office breaks"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-washington-grant",
+    "kind": "county",
+    "city": "Grant County, WA",
+    "title": "Who handles a Grant County marriage certificate from the 1950s?",
+    "answer": "Try Washington State Archives’ Central Branch in Ellensburg at 509-963-2136. Grant County places 1950s certificates in that collection even though the published online range is much shorter.",
+    "sections": [
+      [
+        "A missing search result doesn’t settle it",
+        "The county lists scanned certificates from 1909 through 1930 and says scanning continues with the oldest first. For a golden anniversary project or a family album, write down the year and both names before calling about an entry you couldn’t find online."
+      ],
+      [
+        "Ask for the right series",
+        "Grant distinguishes marriage certificates from marriage returns. The Central Branch listing runs through 2002 for certificates but only through 1943 for returns. If you’re looking for something from the 1950s, tell the archivist exactly which piece of the record you hope to see."
+      ],
+      [
+        "For a new license, use Recording instead",
+        "The county’s Recording Department takes applications from eight to four with both people present. Bring current picture IDs and $159 in cash or by check. The office says it can’t process a debit or credit card for this transaction."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.grantcountywa.gov/272/Recording",
+    "localSources": [],
+    "sourceLabels": [
+      "Grant County Recording · license counter and historical record collections"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-washington-clallam",
+    "kind": "county",
+    "city": "Clallam County, WA",
+    "title": "What if we can’t get to the Clallam County auditor together?",
+    "answer": "The walk-in option calls for both of you with current photo ID. If that won’t work, download Clallam’s application and instruction packet and arrange notarization of both signatures.",
+    "sections": [
+      [
+        "Check the payment route first",
+        "The posted license charge is $162. A card is an in-person option with processing fees. If you’re preparing the packet away from the office, check the delivery instructions and confirm the payee for a money order or cashier’s check before buying one."
+      ],
+      [
+        "Ask about privacy before submitting",
+        "Clallam warns that a recorded marriage can’t be taken off the record. Its public access notice specifically addresses Washington’s Address Confidentiality Program. If you’re enrolled, ask the auditor how to handle your address before putting it on the application."
+      ],
+      [
+        "If the wedding date moves",
+        "The county describes a 60-day window beginning on the third day after application. State law measures expiration from issuance. Have the auditor verify the final date on your license before agreeing to a rescheduled ceremony near that boundary."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.clallamcountywa.gov/469/Marriage-Licenses",
+    "localSources": [
+      "https://app.leg.wa.gov/RCW/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Clallam County Auditor · alternate application, payment and public record notice",
+      "Washington legislature · statutory expiration date"
+    ],
+    "verified": "2026-12-12"
+  }
+]

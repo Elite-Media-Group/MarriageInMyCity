@@ -1,0 +1,429 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-north-carolina",
+    "city": "North Carolina",
+    "title": "One North Carolina marriage license, from the mountains to the coast",
+    "answer": "You can get a license in any North Carolina county for a wedding anywhere in the state. It expires after 60 days, and there’s no mandatory wait after issuance.",
+    "source": "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage",
+    "localSources": [
+      "https://deeds.mecknc.gov/Services/Marriage-Licenses",
+      "https://www.buncombenc.gov/502/Apply-for-a-Marriage-License"
+    ],
+    "sourceLabels": [
+      "North Carolina Judicial Branch · marriage requirements",
+      "Mecklenburg County Register of Deeds",
+      "Buncombe County Register of Deeds"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Already making a trip to the mountains?",
+        "If you live in Charlotte and plan to get married in Asheville, you can get the license in Mecklenburg County before you head up the mountain. Tell the person conducting the service which county issued it. The completed paperwork needs to find its way back to that office, even if the venue hosts Buncombe County weddings all summer."
+      ],
+      [
+        "Choose two people who will stay for the signatures",
+        "North Carolina requires at least two witnesses to sign the license after the ceremony. Give them a clear meeting place. If you’re planning a small ceremony, ask in advance who can serve and whether your chosen venue or magistrate has any additional instructions. Someone driving relatives to the reception may be halfway down the road before you realize they’re missing."
+      ],
+      [
+        "When you have a travel day and a wedding day",
+        "No waiting period sounds convenient until you realize the licensing counter and the ceremony have different hours. Reserve or check the ceremony time first, then look for an earlier visit when you can both get to the Register of Deeds. A same-day plan leaves very little room to replace an ID or find a missing record."
+      ],
+      [
+        "Make one last check near the state line",
+        "Ask for the exact address of a mountain overlook or beach house before choosing it as your backup. A North Carolina license is for a North Carolina ceremony. The reception can have its own address. Keep the clerk’s return instructions with the license, away from the seating cards and programs."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 8,
+      "base": "461354ce31659c8a0cf4241a3dc4d2fbfdbbf5f1",
+      "status": "Eleven North Carolina geographic guides and one destination guide. Venue and county instructions are separate. Reviewed the NPS permitted-location list, fees and restrictions. Local build and offline smoke tests passed. 157 pages; 71 new guides; 142 sitemap entries No release, indexing or paid activity.",
+      "next": "009 Ohio. Include Ohio residency and county rules. Follow with Michigan and a batch of relationship or tradition resources."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-north-carolina-buncombe",
+    "city": "Buncombe County, NC",
+    "title": "Getting a Buncombe County license on College Street",
+    "answer": "The Buncombe County Register of Deeds issues licenses at 205 College Street in Asheville. The $60 license and a Friday courthouse wedding are two separate errands.",
+    "source": "https://www.buncombenc.gov/502/Apply-for-a-Marriage-License",
+    "localSources": [
+      "https://www.buncombenc.gov/1189/Civil-Ceremonies"
+    ],
+    "sourceLabels": [
+      "Buncombe County Register of Deeds",
+      "Buncombe County Friday courthouse weddings"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make the College Street trip together",
+        "Start the county’s online application before you leave home. Bring valid photo identification and Social Security cards for both partners. The county provides a separate affidavit process in the office for people who have never been issued a number or are ineligible for one. Check the specific instructions before relying on a different document."
+      ],
+      [
+        "The counter and the courtroom have different hours",
+        "The licensing office lists 8 a.m. to 4:30 p.m. The Friday courthouse ceremony window ends at 2:30 p.m. Couples making a quick trip to Asheville should work backward from the ceremony, even when the licensing counter will still be open after the vows."
+      ],
+      [
+        "What the two visits cost",
+        "The $60 application can be paid by card, cash, personal check or money order. The magistrate lists $50 for a courthouse ceremony with cash or money order. If you’re using both services, that’s $110 and two payment decisions. Keep the ceremony money handy rather than leaving it with your bags at the hotel."
+      ],
+      [
+        "After the wedding",
+        "Buncombe County instructs couples to have the completed license returned within ten days. Put a reminder a few days after the ceremony to confirm it was sent. Ask about the certificate once the office has recorded the marriage."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "north-carolina-asheville",
+    "city": "Asheville, NC",
+    "title": "How to plan a Friday wedding in Asheville’s Courtroom 2D",
+    "answer": "Buncombe County takes Friday morning wedding reservations up to 90 days ahead. After 12:30 p.m., the old courthouse handles walk-ins in arrival order until the afternoon session ends.",
+    "source": "https://www.buncombenc.gov/1189/Civil-Ceremonies",
+    "localSources": [
+      "https://www.buncombenc.gov/502/Apply-for-a-Marriage-License"
+    ],
+    "sourceLabels": [
+      "Buncombe County Friday courthouse weddings",
+      "Buncombe County Register of Deeds"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the people you need in the room",
+        "If your two witnesses are driving in Friday morning, check their arrival times before taking the first available slot. The courthouse asks for the whole party to be together before entering Courtroom 2D on the second floor. Ask everyone to meet inside after security instead of trying to spot each other from cars."
+      ],
+      [
+        "Morning reservation or afternoon line?",
+        "The county’s booking window runs from 9 a.m. to noon. The full Friday service ends at 2:30 p.m. For a fixed lunch reservation, try booking a morning slot first. For the walk-in window, tell the restaurant you’ll call when you’re finished. The possibility of a standby opening is a poor reason to book a photographer for exactly fifteen minutes."
+      ],
+      [
+        "Pack what the civil magistrate asks for",
+        "Bring two copies of the marriage license, at least two witnesses over 18 and the $50 ceremony payment in cash or by money order. The county prefers exact change. If you obtained your license elsewhere in North Carolina, call the civil magistrate at 828-259-6471 with questions about the copies before heading downtown."
+      ],
+      [
+        "Choose a place to gather afterward",
+        "Give the rest of the group a meeting spot separate from the courtroom. If you’re heading out for mountain portraits, build the route from the courthouse rather than the hotel. Ask the photographer for an in-town alternative if a road closure changes the drive."
+      ]
+    ],
+    "related": [
+      "county-north-carolina-buncombe"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-north-carolina-durham",
+    "city": "Durham County, NC",
+    "title": "The name check to make before your Durham County license visit",
+    "answer": "Durham County asks for matching first, middle and last names on photo identification and proof of Social Security. Check both documents before scheduling time off together.",
+    "source": "https://dconc.gov/Register-of-Deeds/Vital-Records/Marriage",
+    "localSources": [
+      "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage"
+    ],
+    "sourceLabels": [
+      "Durham County marriage appointments and identification",
+      "North Carolina Judicial Branch · marriage requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What if one has only a middle initial?",
+        "Lay the documents next to each other. If the passport spells out a middle name and the other record uses initials, ask the Register of Deeds which accepted proof will resolve the difference. Use the county list to find a second option. It includes a Social Security card and certain recent W-2 forms. Keep numbers and photos of the documents out of shared planning notes."
+      ],
+      [
+        "Book a real appointment",
+        "Durham requires an appointment and asks you to complete the online application before the visit. The county lists weekday issuance from 9 a.m. to 4 p.m. except holidays. A submitted form alone does not reserve your spot. If you’re coming from a campus or hospital shift, agree where you’ll meet before you select the time."
+      ],
+      [
+        "Bring cash and check the age rule",
+        "The county lists a $60 cash-only fee. Applicants ages 18 through 21 also need a certified copy of their birth certificate. Do that check before traveling from another state to meet your partner for the appointment."
+      ],
+      [
+        "Plan for a second request",
+        "Durham says a marriage certificate does not automatically arrive by mail when the signed license comes back. Ask how to request a copy and what the current charge is. Save the order instructions with your post-wedding errands rather than assuming a document is on its way."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-north-carolina-orange",
+    "city": "Orange County, NC",
+    "title": "What to take to the third floor on South Churton Street",
+    "answer": "Orange County asks each applicant to bring a plain copy of a birth certificate as well as valid ID. Call 919-245-2700 to arrange a marriage license visit in Hillsborough.",
+    "source": "https://www.orangecountync.gov/763/Marriage-License",
+    "localSources": [
+      "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage"
+    ],
+    "sourceLabels": [
+      "Orange County Register of Deeds · licenses in Hillsborough",
+      "North Carolina Judicial Branch · marriage requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Give your partner the building name",
+        "The Register of Deeds is on the third floor of the Gateway Center Building at 228 South Churton Street. If you’re both coming over from Chapel Hill on different schedules, send the building and floor along with the time. Look for the license application on the county site before the visit. The certificate request is a different service."
+      ],
+      [
+        "Put two sets of paperwork together",
+        "Each partner should check their own birth certificate copy and current passport, driver’s license or state ID. Have Social Security numbers available for the official application. The county provides an affidavit for people who haven’t been assigned one. Plan to appear together and check directly with the office about special circumstances."
+      ],
+      [
+        "What’s in your wallet?",
+        "The $60 fee can be paid with cash, an accepted credit or debit card, a money order or a certified bank check. Orange County excludes Apple Pay and American Express. If one partner usually leaves the physical wallet at home, decide who will carry a payment method that works at this counter."
+      ],
+      [
+        "If you’re celebrating elsewhere",
+        "The license is valid for 60 days in North Carolina. You can head back to Chapel Hill or on to a different county for the ceremony. Ask your officiant where you’ll meet the two witnesses for signatures after the service."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-north-carolina-mecklenburg",
+    "city": "Mecklenburg County, NC",
+    "title": "Mecklenburg County marriage paperwork before a Charlotte wedding",
+    "answer": "Both applicants should visit the Register of Deeds in person. The office issues licenses and directs couples seeking civil ceremonies to the magistrate.",
+    "source": "https://deeds.mecknc.gov/Services/Marriage-Licenses",
+    "localSources": [
+      "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage"
+    ],
+    "sourceLabels": [
+      "Mecklenburg County Register of Deeds",
+      "North Carolina Judicial Branch · marriage requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with your proof of identity",
+        "Bring an unexpired government photo ID and proof of your Social Security number. The county lists a Social Security card, W-2 or pay stub showing the number among its options. Applicants from 18 through 20 must also bring a certified birth certificate. If a document shows only the last four digits, check the office’s instructions before relying on it."
+      ],
+      [
+        "One errand you can’t do at the counter",
+        "If you don’t have a U.S. Social Security number or are ineligible for one, Mecklenburg requires the applicable notarized affidavit. The office says it doesn’t provide notary services. Use the form it links and arrange notarization before the day you go together."
+      ],
+      [
+        "If you’ve been married before",
+        "For a divorce, the county asks for an original or certified true copy of the decree showing the final date. A widowed applicant needs a certified copy of the death certificate with the date of death. Obtain those records before you set aside a morning for the visit."
+      ],
+      [
+        "When the wedding is outside Charlotte",
+        "The county lists application visits from 8 a.m. to 4:30 p.m. A license issued here works across North Carolina for 60 days and goes back to the issuing office. For a venue close to the South Carolina line, confirm which side the vows will take place on before relying on that flexibility."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "north-carolina-charlotte",
+    "city": "Charlotte, NC",
+    "title": "Planning a small Charlotte wedding at St. Mary’s Chapel",
+    "answer": "Historic St. Mary’s Chapel sits in Thompson Park in Elizabeth. Mecklenburg County lists room for 70 guests, one dressing room and weekend wedding reservations.",
+    "source": "https://parkandrec.mecknc.gov/Places-to-Visit/Unique-Facilities/st-marys-chapel",
+    "localSources": [
+      "https://deeds.mecknc.gov/Services/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Mecklenburg County Park and Recreation · Historic St. Mary’s Chapel",
+      "Mecklenburg County Register of Deeds"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What you need before inviting 70 people",
+        "Ask the county whether the capacity includes the couple, officiant, musicians and photographer. Then mark seats for relatives who need easy access. For a guest who hasn’t been to the chapel, send the name of the park along with the building. Ask staff to point out the easiest path from drop-off to the entrance during your visit."
+      ],
+      [
+        "Decide who gets the dressing room",
+        "There’s one. If you both want a quiet space before the vows, plan who arrives dressed and who will use the room for a final change. Tell the photographer where to meet each of you. Ask staff exactly when the room opens and when you need to take everything out."
+      ],
+      [
+        "Read the reservation terms before you leave",
+        "The county says bookings can be made 12 months ahead. It requires full payment to secure the booking and offers no temporary holds. Arrange the appointment for the forms before assuming the date is yours. Confirm the exact end time on the agreement and work backward through pictures, guest departures and cleanup."
+      ],
+      [
+        "Who has to be in town by Friday?",
+        "The county lists one-hour rehearsals on Thursdays and Fridays. If a sibling’s flight lands Saturday, have someone walk their part at rehearsal and send them the instructions. Put the marriage license visit on its own line. Booking the chapel doesn’t handle it."
+      ]
+    ],
+    "related": [
+      "county-north-carolina-mecklenburg"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-north-carolina-new-hanover",
+    "city": "New Hanover County, NC",
+    "title": "New Hanover County marriage appointments for a coast weekend",
+    "answer": "Reserve the license appointment first. New Hanover County puts the optional advance application link in the email confirming that appointment.",
+    "source": "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage",
+    "localSources": [
+      "https://www.nhcgov.com/439/Marriage-Application"
+    ],
+    "sourceLabels": [
+      "North Carolina Judicial Branch · marriage requirements",
+      "New Hanover County marriage applications"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Before you book the beach house",
+        "Check the actual day you can both get to the Register of Deeds. If the only day your trip allows is full, a North Carolina license from another county can work for the same ceremony. Couples already living elsewhere in the state might get it closer to home before driving to the coast."
+      ],
+      [
+        "Find the right message",
+        "Search both inboxes for the appointment confirmation. Use its application link to save time at the office. Put the visit on both calendars, but keep personal application details out of a calendar shared with the wedding party. The office lists a $60 fee payable by check, cash or credit card."
+      ],
+      [
+        "When a partner is away on military duty",
+        "New Hanover describes a special process for extreme hardship, including certain military and hospital situations. Ask which affidavit and identification the attending partner must bring. Get the instructions before arranging notarization. A work conflict on its own is no reason to assume the exception applies."
+      ],
+      [
+        "Plan for a change of weather",
+        "The wedding must happen in North Carolina within 60 days of issuance. If a storm postpones a beach ceremony, check the new date against the license before moving the rest of your reservations. Ask the officiant whether a smaller indoor service on the original day is feasible if you want to keep that date."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "north-carolina-wilmington",
+    "city": "Wilmington, NC",
+    "title": "A daytime wedding at Wilmington’s Rotary Wheel Garden",
+    "answer": "Wilmington lists the Rotary Wheel Garden rental window at Greenfield Park as 10 a.m. to 2 p.m. Private events need a reservation, and renters handle setup and cleanup.",
+    "source": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Parks-Trails/Greenfield-Park",
+    "localSources": [
+      "https://www.nhcgov.com/439/Marriage-Application"
+    ],
+    "sourceLabels": [
+      "Wilmington Parks · Rotary Wheel Garden rental rules",
+      "New Hanover County marriage applications"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Build toward lunch instead of sunset",
+        "A noon ceremony gives you two hours before the listed end. Try penciling in the ceremony, twenty minutes of hugs and a family portrait at the gazebo. Ask the florist how much time is needed to take everything down. Work the final photo backward from that answer. For a sunset portrait, make a separate plan with the photographer."
+      ],
+      [
+        "Price the things that aren’t in the garden",
+        "The city says the rental has no access to bathrooms, water or electricity. Portable options are at the renter’s expense and their placement needs advance approval. Before telling a grandparent the walk is short, ask exactly where the nearest usable restroom will be. Ask the sound provider about battery power."
+      ],
+      [
+        "Give the florist the actual rules",
+        "The city requires approval for decorations and prohibits staking and open flames. Have the florist show you how arrangements will stand on their own and come out without disturbing the beds. Mark a clear path to the seats on the proposed layout."
+      ],
+      [
+        "What if exactly 50 people are coming?",
+        "The city’s online fee table has categories for under 50 and over 50. Ask which rate applies at exactly 50, whether vendors count and how residency is determined. That answer belongs in the quote before you compare the garden with a private space that includes utilities."
+      ]
+    ],
+    "related": [
+      "county-north-carolina-new-hanover"
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "north-carolina-raleigh",
+    "city": "Raleigh, NC",
+    "title": "Timing a Raleigh Rose Garden wedding around the theatre",
+    "answer": "At 301 Pogue Street, the Rose Garden shares a home with Raleigh Little Theatre. Check the production calendar before building your wedding weekend around the flowers.",
+    "source": "https://raleighnc.gov/parks-and-recreation/places/raleigh-rose-garden-raleigh-little-theatre-and-stephenson-amphitheatre",
+    "localSources": [
+      "https://raleighlittletheatre.org/visit-us/rentals/",
+      "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage"
+    ],
+    "sourceLabels": [
+      "City of Raleigh · Rose Garden grounds and bloom season",
+      "Raleigh Little Theatre · outdoor rental terms and calendar",
+      "North Carolina Judicial Branch · marriage requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Ask about rehearsal as well as showtime",
+        "A Saturday without a ticketed performance can still have a rehearsal or a class. Raleigh Little Theatre describes weekend rentals as especially limited. If the people you need can manage a weekday, send a second date and approximate hours with the first inquiry. Include setup and pack-out so the theatre can check the whole window."
+      ],
+      [
+        "What three hours buys you",
+        "The theatre posts a three-hour outdoor minimum and a $300 hourly base rate for the Rose Garden. That works out to $900 before extras. Optional electricity adds $50 per event. The theatre doesn’t provide technical services for outdoor rentals. Ask the musician where they’ll plug in, who brings the equipment and what they’d do if the power were unavailable."
+      ],
+      [
+        "Visit the flower beds at the right hour",
+        "The city describes the usual blooming stretch as around Mother’s Day through the first hard freeze. Ask the photographer to show you an angle that would still work if your favorite variety were between blooms. The arbor and gazebo give you a starting point. Check the city’s photography requirements separately from the event booking."
+      ],
+      [
+        "Keep the paperwork on its own calendar",
+        "You can get a North Carolina marriage license in any county in the state. Decide who will bring it to Pogue Street, and ask your two witnesses to stay nearby after the vows. That way the wedding party can get to pictures before the garden rental ends."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-north-carolina-guilford",
+    "city": "Guilford County, NC",
+    "title": "Greensboro or High Point for a Guilford County civil wedding?",
+    "answer": "Both magistrate offices require wedding appointments. Call 336-412-7870 for Greensboro or 336-822-6719 for High Point. The license application is a separate step.",
+    "source": "https://www.guilfordcountync.gov/index.php/government/register-deeds/marriage-license",
+    "localSources": [
+      "https://www.nccourts.gov/help-topics/divorce-and-marriage/marriage"
+    ],
+    "sourceLabels": [
+      "Guilford County · licensing and both magistrate offices",
+      "North Carolina Judicial Branch · marriage requirements"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose the office your witnesses can reach",
+        "Before calling either number, find a time when both witnesses can be there. Ask about the first available slot at each office if your date is flexible. Save the confirmed street address and entrance with the appointment. “Guilford County courthouse” leaves your guests with two plausible destinations."
+      ],
+      [
+        "Separate the license from the keepsake",
+        "The county lists $60 for the license and an optional $1 keepsake certificate. It accepts cash, check, debit or credit for the license. Ask the magistrate about a separate ceremony charge and payment method during the booking call. A souvenir certificate and the official proof you can order after recording serve different purposes."
+      ],
+      [
+        "Who signs what afterward?",
+        "North Carolina requires at least two witnesses to sign the marriage license. Tell them where to meet you immediately after the vows. For a Guilford County license, the county directs the officiant to return both copies to the Register of Deeds within ten days. Ask who will handle that step before you leave for the reception."
+      ],
+      [
+        "When to request a record",
+        "Once the license comes back, Guilford makes proof of marriage available by request in person or by mail. A call about a missing record should start with the issuing office. Keep the city of your ceremony and the county where you received the license in your notes."
+      ]
+    ]
+  },
+  {
+    "kind": "travel",
+    "slug": "blue-ridge-parkway-wedding",
+    "title": "A Blue Ridge Parkway wedding or vow renewal by milepost",
+    "answer": "Start with a milepost on the National Park Service list, then count every person attending. A Parkway wedding permit covers a two-hour ceremony window, with the site still open to visitors.",
+    "sections": [
+      [
+        "Twelve means twelve at Chestoa View",
+        "At milepost 320.8 the Park Service limits the group to twelve. With two partners, one officiant and a photographer, that leaves eight other people. Decide whether those eight include everyone you need as witnesses. Other approved spots may accommodate more people, but most Parkway permits top out at 25 including the people working the ceremony."
+      ],
+      [
+        "Check whose land you’re standing on",
+        "Grandfather Mountain and Mount Mitchell are among the locations the Park Service directs to the relevant state parks. Black Balsam Knob falls under a different authority too. Give the exact location to the permitting office. “Off the Parkway” is great for a postcard and too vague for a permit."
+      ],
+      [
+        "What to do before paying",
+        "Open the road closure and construction links on the Park Service page. Check the approach from where guests will sleep as well as the overlook itself. The posted application cost is $150 and is nonrefundable. If the road closes, having the permit won’t get the group through. Arrange an alternative you actually have permission to use."
+      ],
+      [
+        "Keep the celebration afterward easy",
+        "The permit does not cover a reception. Pick a second place to eat and send both locations to guests before they head out. For a legal wedding, handle the license and officiant separately. For a renewal, decide which original promises you want to read again. A short ceremony leaves room for the public to pass and for everyone to enjoy the view."
+      ]
+    ],
+    "related": [
+      "north-carolina-asheville",
+      "venue-rain-room"
+    ],
+    "source": "https://www.nps.gov/blri/planyourvisit/wedding-permits.htm",
+    "sourceLabels": [
+      "National Park Service · Parkway permits, approved locations and road conditions"
+    ],
+    "verified": "2026-12-12"
+  }
+]

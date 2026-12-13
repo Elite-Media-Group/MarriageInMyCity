@@ -1,0 +1,309 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-florida-miami-dade",
+    "city": "Miami-Dade County, FL",
+    "title": "A Miami-Dade marriage appointment starts with a confirmation number",
+    "answer": "Complete Miami-Dade’s pre-application before heading to the clerk. The appointment system asks for your application confirmation number. Save it before you close the page.",
+    "source": "https://www.miamidadeclerk.gov/clerk/marriage-licenses.page",
+    "localSources": [
+      "https://www2.miamidadeclerk.gov/MLSWeb/ApptApplication",
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.04",
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.041"
+    ],
+    "sourceLabels": [
+      "Miami-Dade Clerk · marriage licenses and office hours",
+      "Miami-Dade Clerk · appointment application",
+      "Florida Statutes § 741.04 · license effective date",
+      "Florida Statutes § 741.041 · expiration date"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Pick a time when you’ll both be in town",
+        "The clerk lists weekday service from 9 a.m. to 4 p.m. outside legal holidays. Walk-ins are accepted with potentially longer waits. If one of you is flying in, make a plan that leaves time to get to the right branch together with original identification."
+      ],
+      [
+        "Check the names on both IDs",
+        "The clerk asks for an accepted ID showing your correct legal name, date of birth and signature. Compare the spelling with the pre-application. If a passport and another document differ, ask which records to bring before going in."
+      ],
+      [
+        "Give the clerk your actual addresses",
+        "Florida residents ordinarily have a three-day wait. Bring your qualifying premarital course paperwork at application if you’re using that exception. Nonresidents have an exemption. If only one of you lives in Florida, ask for the precise effective date before making a same-day plan."
+      ],
+      [
+        "If dinner and vows are in different counties",
+        "You can use the license anywhere in Florida. Put a reminder in your calendar with the final usable date printed on it. The state limits the term to 60 days after issue."
+      ]
+    ],
+    "related": [
+      "florida-miami"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 22,
+      "base": "6ab1562c0384e9b4be3dd37452f4fc38ebb7568a",
+      "status": "Eight Florida counties. Compared official state statutes with the clerks’ instructions. Broward wording for expiration flagged. 51 state and DC routes linked. Preserve inherited editorial review queue. Local build and offline smoke tests passed. 288 pages; 202 new guides; 273 sitemap entries No release, indexing or paid activity.",
+      "next": "023 New York. Use the five borough and state pages already in the inventory to avoid duplicates. Cover distinct municipal licensing routes outside NYC and county guidance only where useful. Then Texas, Pennsylvania, vendor and travel resources. In a separate code pass fix the two excluded planning slugs in 020. No main or release."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-florida-broward",
+    "city": "Broward County, FL",
+    "title": "The Broward County marriage forms to read before your visit",
+    "answer": "Broward links the Family Law Handbook in English, Spanish and Creole. Both applicants sign an affidavit about reading it. Check whether the county’s form for children born in Florida also applies.",
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.041",
+    "localSources": [
+      "https://www.browardclerk.org/Divisions/Marriage"
+    ],
+    "sourceLabels": [
+      "Florida Statutes § 741.041 · expiration date",
+      "Broward County Clerk of Courts · handbook, forms and identification"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Get the same information in the language you prefer",
+        "Each of you can start with a version you’re comfortable reading. The handbook is also available at the clerk’s marriage and One-Stop courthouse service locations. Give yourself time to read it before the day you plan to finish the application."
+      ],
+      [
+        "When you already have children together",
+        "Broward directs couples who share a child born in Florida to complete the affirmation about children born in the state. Look for that link near the pre-application on the clerk’s page. If you’re unsure how it applies, contact the clerk privately."
+      ],
+      [
+        "Which dates and numbers should you know?",
+        "Have the exact date of any last divorce, annulment or spouse’s death. The clerk requests Social Security numbers if issued and says the card itself isn’t needed. Both of you should come with current accepted photo ID."
+      ],
+      [
+        "Read the last day off the license",
+        "The Broward page describes the term from the effective date while state law specifies 60 days after issue. Ask the clerk to confirm the printed expiration date if your ceremony is near the limit."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-florida-palm-beach",
+    "city": "Palm Beach County, FL",
+    "title": "A Palm Beach County license appointment, ceremony or both?",
+    "answer": "After the online Marriage Kiosk, Palm Beach County asks you to choose the location and service. Eligible couples can request both the license and ceremony. Confirm eligibility before inviting guests.",
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.08",
+    "localSources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.04",
+      "https://www.mypalmbeachclerk.com/services/marriage-licenses-ceremonies/"
+    ],
+    "sourceLabels": [
+      "Florida Statutes § 741.08 · certification and return",
+      "Florida Statutes § 741.04 · license effective date",
+      "Palm Beach County Clerk · Marriage Kiosk, scheduling and certificates"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Keep the kiosk number with the appointment",
+        "Bring the transaction number from the kiosk. An appointment time alone won’t give you that number. Have a valid government ID or passport for each person and the course certificate if you’re using one. Both people ordinarily attend. Contact the office ahead of time about hospitalization or incarceration."
+      ],
+      [
+        "When you want everything on one visit",
+        "For two Florida residents planning around the usual three-day delay, ask whether your course records meet the requirements. Two visitors from out of state should ask about the nonresident exception. Have the office confirm when you can marry before putting the same time on the family calendar."
+      ],
+      [
+        "Leave the packet with the person marrying you",
+        "After the vows, the officiant completes and signs the license. State law calls for its return to the issuing office within ten days. Palm Beach describes mail and drop-off options. Give the officiant the correct county information if you’re celebrating somewhere else."
+      ],
+      [
+        "Look for the certified copy",
+        "The clerk says a certified copy will be mailed after recording. If the wedding falls during a move, ask which address is on file and how to update it before the document goes out."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-florida-orange",
+    "city": "Orange County, FL",
+    "title": "An Orange County license for an Orlando wedding on a short trip",
+    "answer": "Orange County doesn’t offer same-day appointments, but couples can walk in to apply. Getting a license that day and being able to marry that day are separate questions.",
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.04",
+    "localSources": [
+      "https://www.myorangeclerk.com/Divisions/Marriages/Schedule-Appointment",
+      "https://www.myorangeclerk.com/Divisions/Marriages/Apply-Online",
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.041"
+    ],
+    "sourceLabels": [
+      "Florida Statutes § 741.04 · license effective date",
+      "Orange County Clerk · appointments and walk-ins",
+      "Orange County Clerk · handbook and online application",
+      "Florida Statutes § 741.041 · expiration date"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What you can finish before the trip",
+        "Read the Family Law Handbook and review the acceptance statement before you apply. Complete the eMarriage application before a scheduled visit. Take current government photo ID for both people. Check that you have the actual documents before you leave the hotel."
+      ],
+      [
+        "When the clock starts",
+        "If the three-day wait applies, Orange County says it starts at the office when you obtain the license. Submitting the online form before your flight doesn’t start the count. For a Florida couple relying on a premarital course, the clerk describes a certificate or printed completion letter."
+      ],
+      [
+        "Should we plan on a walk-in?",
+        "If you have time to spare on a weekday, ask the clerk which location is taking applications. When a ceremony or family outing is already fixed, a booked visit on an earlier day gives you more room if a document is missing."
+      ],
+      [
+        "Take the license to the ceremony",
+        "The license works throughout Florida for 60 days after issue. If the wedding is outside Orange County, tell the officiant where you obtained it. Keep the printed effective date with the itinerary you send to the person leading the service."
+      ]
+    ],
+    "related": [
+      "florida-orlando"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-florida-hillsborough",
+    "city": "Hillsborough County, FL",
+    "title": "What Hillsborough County asks about previous marriages and payment",
+    "answer": "Hillsborough asks how each prior marriage ended and when it began and ended. Gather the dates for both people before starting the joint application.",
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.08",
+    "localSources": [
+      "https://hillsclerk.com/additional-services/marriage-license/marriage-license-faq"
+    ],
+    "sourceLabels": [
+      "Florida Statutes § 741.08 · certification and return",
+      "Hillsborough County Clerk · marriage FAQ, payments and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Build a private list for the two of you",
+        "Use the actual records for the dates. If a wedding was followed by a separation years before a divorce, check the date on the final record. Ask the clerk about any gap rather than making a guess on the application."
+      ],
+      [
+        "Compare payment options before picking a route",
+        "The posted license price is $86 or $61 with qualifying premarital preparation from a registered provider. The clerk says an online application requires a credit card. For an office visit it lists alternatives including cash and money orders. Check the current fee before paying."
+      ],
+      [
+        "Keep the appointments straight",
+        "Hillsborough offers scheduling for license applications and for weddings. Look at the service name on your confirmation and make sure it covers what you intend to do. Bring the actual identification documents. A driver’s license or passport is among the options."
+      ],
+      [
+        "When your reception is across Tampa Bay",
+        "If the ceremony is in another Florida county, tell the officiant which county issued the license. The officiant has ten days to make the certificate on the license and send it back to the issuing office. Put that address in the folder before you cross the bay."
+      ]
+    ],
+    "related": [
+      "florida-tampa"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-florida-pinellas",
+    "city": "Pinellas County, FL",
+    "title": "A Pinellas County wedding when your date is already set",
+    "answer": "For a Pinellas license question, call 727-464-7000 and select option 4. Have your ceremony date and both places of residence handy so the clerk can help you check timing.",
+    "source": "https://pinellas.gov/services/apply-for-a-marriage-license/",
+    "localSources": [
+      "https://www.mypinellasclerk.gov/Portals/0/Info%20Cards/MarriageLicenses.pdf#page=4",
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.04",
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.08"
+    ],
+    "sourceLabels": [
+      "Pinellas County · marriage license contact",
+      "Pinellas Clerk · marriage and ceremony information",
+      "Florida Statutes § 741.04 · license effective date",
+      "Florida Statutes § 741.08 · certification and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When you’re coming in for a beach weekend",
+        "If you already have a valid Florida license from another county, bring it with you. You can marry in Pinellas and return the completed paperwork to the issuing county. Keep that address in the envelope even if the person performing the wedding is local."
+      ],
+      [
+        "When Florida is home",
+        "For Florida residents, the ordinary delay is three days. If you’ve taken a qualifying course, ask what completion documents to show when applying. The state also addresses hardship exceptions. Discuss your specific circumstances with the clerk before treating an early date as settled."
+      ],
+      [
+        "When the beach plan falls through",
+        "The Pinellas information sheet describes deputy clerk ceremonies for a fee. Ask which offices currently offer them, whether the ceremony needs a separate appointment and how many guests can attend. Have the clerk confirm the license is effective for that day."
+      ],
+      [
+        "After everyone leaves",
+        "The officiant has ten days to certify and send the paperwork back. If your family is traveling and the officiant is staying in town, leave a contact number so a question about the form reaches you directly."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-florida-duval",
+    "city": "Duval County, FL",
+    "title": "Downtown Jacksonville or Neptune Beach for a Duval marriage license?",
+    "answer": "Duval’s downtown courthouse takes walk-ins for marriage applications. The Beaches Branch in Neptune Beach also offers scheduled visits. Pick the approach that fits where you’ll be staying.",
+    "source": "https://www.flsenate.gov/Laws/Statutes/2026/741.04",
+    "localSources": [
+      "https://www.duvalclerk.com/departments/county-services/marriage-license"
+    ],
+    "sourceLabels": [
+      "Florida Statutes § 741.04 · license effective date",
+      "Duval County Clerk · downtown and Beaches Branch instructions"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "For the courthouse on Adams Street",
+        "Go to 501 W. Adams St. Look for the QR code in the marriage department lobby to join the line. Plan for both of you to be there together. A friend arriving earlier to hold a place is a poor substitute for having both applicants and their IDs ready."
+      ],
+      [
+        "If you’re staying at the beach",
+        "The branch at 1543 Atlantic Blvd. has a QR code in the front window and a self-service kiosk inside for walk-ins. To reserve a time, follow the clerk’s eMarriage pre-application instructions. Confirm you picked the Beaches location before setting out."
+      ],
+      [
+        "Check the ID details",
+        "The clerk asks for current government photo identification with the legal name, birth date and signature. Read the county’s additional identification instructions for your circumstances before you leave home."
+      ],
+      [
+        "When you’ve completed a course",
+        "Ask the clerk about the provider and certificate before the appointment. Duval publishes a registered provider search but doesn’t teach the course itself. If you need to wait the usual three days, confirm the effective date before booking a ceremony time."
+      ]
+    ],
+    "related": [
+      "florida-jacksonville"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-florida-lake",
+    "city": "Lake County, FL",
+    "title": "A Lake County marriage license on Friday for a Monday wedding",
+    "answer": "Lake County’s example for the ordinary Florida resident wait starts with Friday issuance. Saturday and Sunday fill the next two days and the couple can marry Monday.",
+    "source": "https://www.lakecountyclerkfl.gov/departments/records-administrative-services/official-records/marriage-licenses/marriage-license-faqs/",
+    "localSources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.041",
+      "https://www.flsenate.gov/Laws/Statutes/2026/741.08"
+    ],
+    "sourceLabels": [
+      "Lake County Clerk · timing examples and officiant paperwork",
+      "Florida Statutes § 741.041 · expiration date",
+      "Florida Statutes § 741.08 · certification and return"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Why Friday can be too late",
+        "If you were planning to apply on the way to a Saturday rehearsal, count out the days before booking an officiant for Sunday. Look at the effective date the clerk puts on your actual license. The expiration date will be there too."
+      ],
+      [
+        "If both of you completed preparation",
+        "The Lake County clerk describes an exception for Florida residents who both completed a qualifying course from a registered provider within the previous twelve months. Check the provider list and ask about documentation before your appointment. The clerk also explains the separate nonresident rule."
+      ],
+      [
+        "An inland license for a coast wedding",
+        "You can apply here and use the license in another Florida county. Tell the person performing the wedding to send the signed paperwork back to the issuing office within ten days. Put the office details in your wedding folder before leaving for the coast."
+      ],
+      [
+        "What about an anniversary celebration?",
+        "Lake County specifically says you don’t need a new license to renew your vows. If you’re already married and planning a celebration with family, spend that time arranging the service and asking the venue what it needs for the gathering."
+      ]
+    ]
+  }
+]

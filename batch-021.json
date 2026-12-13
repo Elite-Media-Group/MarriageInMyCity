@@ -1,0 +1,284 @@
+[
+  {
+    "kind": "county",
+    "slug": "county-california-los-angeles",
+    "city": "Los Angeles County, CA",
+    "title": "Which Los Angeles County appointment includes the wedding?",
+    "answer": "Choose Marriage License and Express Ceremony if you want to marry at the counter in one visit. A license-only appointment leaves the ceremony to arrange separately.",
+    "source": "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/apply-for-a-marriage-license/apply",
+    "localSources": [
+      "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/general-info/eligibility"
+    ],
+    "sourceLabels": [
+      "Los Angeles County Clerk · license appointments and express ceremonies",
+      "Los Angeles County Clerk · identification and eligibility"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Before everyone gets in the car",
+        "The express service is a 45-minute appointment offered at all seven county branches. Both people go together with valid identification. For a public license, bring a witness to the window. Additional family and friends have to wait outside. If seeing your parents in the room matters, ask about a different ceremony arrangement."
+      ],
+      [
+        "When you’re coming as a pair",
+        "The county lists a $20 charge to supply a witness if you don’t have one. Confirm that arrangement with the branch. A confidential license has different eligibility conditions and doesn’t require a witness. Read those conditions before deciding which license fits."
+      ],
+      [
+        "If someone else will marry you",
+        "The county’s license-only booking instructions let you look up to three weeks ahead. Keep the confirmation number from your application. You’ll need it to reserve your visit or to check again if you didn’t find an opening the first time."
+      ],
+      [
+        "One message for the group",
+        "Put the exact branch, the people expected at the counter and the meeting place afterward into a single message. A photo and lunch afterward can include everyone who couldn’t come to the window."
+      ]
+    ],
+    "related": [
+      "california-los-angeles"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 21,
+      "base": "e365aa1d022b3dc0d429c927ae8ed069346c9c05",
+      "status": "Eight California counties with separate local purposes and citations. Original CA city pages preserved. Check Orange County fees again in January. 51 state/DC routes verified at batch 020. Two unrelated planning guides remain out of the draft sitemap due to route filter. Local build and offline smoke tests passed. 280 pages; 194 new guides; 265 sitemap entries No release, indexing or paid activity.",
+      "next": "022 Florida. Inspect existing city slugs before drafting, prioritize official county clerk guidance for Miami-Dade, Broward, Palm Beach, Orange, Hillsborough, Pinellas and Duval. Check fees and timing on current clerk sites, cite local differences. Next NY, TX and PA. Continue adding planning and editorial resources. Later code pass must address the vendor-/venue- exclusion documented in batch 020."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-california-san-diego",
+    "city": "San Diego County, CA",
+    "title": "Who can sign a San Diego County marriage license as a witness?",
+    "answer": "A public license needs at least one witness at the ceremony and allows up to two to sign. San Diego County looks for understanding and the ability to sign independently, with no set witness age.",
+    "source": "https://www.sdarcc.gov/content/arcc/home/divisions/recorder-clerk/marriage-license-civil-ceremony.html",
+    "localSources": [],
+    "sourceLabels": [
+      "San Diego County · California license terms and witness rules"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "When a younger relative wants to help",
+        "Explain what the ceremony means and what the signature is for. Ask if they would actually enjoy doing it. If they’re uncertain, give them another job they can choose and invite a different witness. Check any questions about the person’s role with the county before booking."
+      ],
+      [
+        "If you’re considering a confidential license",
+        "That option has no witness signatures. The county requires applicants to be living together as spouses and to attest to that under penalty of perjury. Read the rules for record access as part of the decision."
+      ],
+      [
+        "Leave yourself a choice of appointment times",
+        "San Diego handles licensing and civil weddings by appointment. Its calendar opens up to seven weeks ahead. Confirm the right service and complete the application before you go. Use the license in California within 90 days of issuance. The county offers no extensions."
+      ],
+      [
+        "After the officiant sends it back",
+        "Registration can take up to ten business days. Once the license is registered, order and pay separately for any certificate copy you need. You won’t receive one automatically."
+      ]
+    ],
+    "related": [
+      "california-san-diego"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-california-sacramento",
+    "city": "Sacramento County, CA",
+    "title": "The three dates to track for a Sacramento County marriage license",
+    "answer": "Sacramento stores an online application for up to 60 days. The issued license has a separate 90-day term. After the ceremony, the officiant has ten days to return it.",
+    "source": "https://ccr.saccounty.gov/us/en/marriage/apply-for-license.html",
+    "localSources": [
+      "https://ccr.saccounty.gov/us/en/faq/faq-marriage-licenses.html"
+    ],
+    "sourceLabels": [
+      "Sacramento County Clerk/Recorder · appointments and license term",
+      "Sacramento County · after the wedding and filing deadline"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "First, choose a day at the counter",
+        "Pick an appointment you can both attend before doing the online portion too early. Entering the information at home saves time at the office. You still need to appear together and show valid identification. The county encourages appointments and asks you to arrive no more than twenty minutes early."
+      ],
+      [
+        "Then put the ceremony on the calendar",
+        "A Sacramento County license can go to a wedding elsewhere in California. Check that you’re within 90 days of issue. If you postpone past that point, the office says you’ll need to purchase a new license."
+      ],
+      [
+        "Last, give the return date to the officiant",
+        "If you’re traveling for the wedding, put Sacramento’s return directions in the same envelope as the form. The officiant completes and returns it to the county within ten days. Agree on when that errand will happen before everyone starts traveling home."
+      ],
+      [
+        "If you need a copy",
+        "The county checks the returned license before registering it. After registration you can purchase a copy. Ask about the status of the record before making a separate trip to the counter."
+      ]
+    ],
+    "related": [
+      "california-sacramento"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-california-san-francisco",
+    "city": "San Francisco County, CA",
+    "title": "What to decide before signing San Francisco’s public marriage application",
+    "answer": "Read the new-name fields together before a public license is issued. San Francisco’s form lets you choose from specific middle and last name options. It doesn’t let you change a first name.",
+    "source": "https://media.api.sf.gov/documents/Public_Marriage_License_Application.pdf#page=2",
+    "localSources": [],
+    "sourceLabels": [
+      "San Francisco County Clerk · public license instructions and name choices"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Write the whole name on a spare page",
+        "Try the names you’re considering, including every space and hyphen. Compare them with the options on the first page of the county form. If you’re combining portions of two last names, ask the clerk to walk through the exact spelling with you before signing."
+      ],
+      [
+        "Make your own choices on the form",
+        "The county describes the bride and groom checkboxes as optional. Each applicant can choose either, both or neither. Check the selections on the final version as carefully as you check the names. The form says those boxes can’t be changed after issue."
+      ],
+      [
+        "What if we’re still deciding?",
+        "Ask the clerk about your options before you complete the application. The instructions distinguish a clerical error in a new-name field from a later change of mind. Don’t leave the decision for the morning of a tightly timed ceremony."
+      ],
+      [
+        "Keep room for a separate copy fee",
+        "The public license lasts 90 days for a California ceremony. The certified marriage certificate costs extra. Ask when it will be available and how to request it if you’ll be out of town."
+      ]
+    ],
+    "related": [
+      "california-san-francisco"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-california-orange",
+    "city": "Orange County, CA",
+    "title": "Orange County marriage walk-ins still start online",
+    "answer": "Complete Orange County’s marriage application online before going to the office, even for walk-in service. If you want a public-license ceremony there, arrange your own witness.",
+    "source": "https://www.sdarcc.gov/content/arcc/home/divisions/recorder-clerk/marriage-license-civil-ceremony.html",
+    "localSources": [
+      "https://www.ocrecorder.com/services/marriage-services"
+    ],
+    "sourceLabels": [
+      "San Diego County · California license terms and witness rules",
+      "Orange County Clerk-Recorder · walk-ins, ceremonies and witnesses"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "An appointment gives the day some shape",
+        "The clerk offers both appointments and walk-ins and strongly recommends booking. Go together with unexpired government photo IDs. Leave room in your plans to get from the counter to wherever your guests will be waiting."
+      ],
+      [
+        "Who can be in charge of the ceremony?",
+        "In the department’s ceremony rooms, county deputy clerks perform the weddings. If a relative or your own clergy member is leading, arrange a separate ceremony location. A private party on the third floor of the Old County Courthouse is a separate inquiry for OC Parks."
+      ],
+      [
+        "One person you can’t leave off the list",
+        "For a public license, bring someone who can actually witness the ceremony and sign. Orange County says it won’t provide a witness. Ask a backup person to be available if your first choice is driving in after work."
+      ],
+      [
+        "If a prior marriage ended recently",
+        "For a divorce in the last 90 days the county asks for a copy of the decree. For the death of a spouse within that period it asks for a certified death certificate. Check the posted fees again before going, particularly for appointments in 2027."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-california-fresno",
+    "city": "Fresno County, CA",
+    "title": "Fresno County’s marriage application link arrives with your appointment",
+    "answer": "Book your Fresno County appointment online first. The clerk sends the link for the application in the confirmation email. Both people need physical identification at the visit.",
+    "source": "https://www.fresnocountyca.gov/Departments/County-ClerkRegistrar-of-Voters/County-Clerk/Marriage-License/",
+    "localSources": [],
+    "sourceLabels": [
+      "Fresno County Clerk · application link, documents and certificate contacts"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If you can’t find the link",
+        "Search your inbox for the appointment confirmation. If you can’t complete the form before going, the county asks you to arrive fifteen minutes early to use its computers, with an exception for the 8:30 a.m. slot. Contact the office ahead of that first appointment if you need help."
+      ],
+      [
+        "What to have next to the computer",
+        "Check your parents’ full names and states of birth as they appear on your birth certificate. The county wants those details even though it doesn’t require the certificate itself. If your divorce became final within the last year, the clerk requests a copy of the judgment."
+      ],
+      [
+        "Check both wallets",
+        "A photo of an ID on a phone won’t work here. Bring the actual government photo IDs with proof of age. For payment the office takes cash and cards and excludes checks and hundred-dollar bills."
+      ],
+      [
+        "Where the certificate question goes",
+        "For a public marriage certificate copy, contact the Recorder’s Office at 559-600-3471. The County Clerk points people there after handling the licensing visit. Follow the separate county directions for a confidential record."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-california-san-bernardino",
+    "city": "San Bernardino County, CA",
+    "title": "Can a friend perform a San Bernardino County wedding for one day?",
+    "answer": "San Bernardino County offers a commission for one event. At least one partner or the proposed officiant must live in the county. Call at least six weeks before the ceremony to schedule the appointment.",
+    "source": "https://arc.sbcounty.gov/marriage/",
+    "localSources": [
+      "https://arc.sbcounty.gov/commissioner-for-one-day-program/"
+    ],
+    "sourceLabels": [
+      "San Bernardino County · appointment order and offices",
+      "San Bernardino County · Commissioner for One Day"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Ask the friend before you announce it",
+        "The person applying must be at least 18 and ready to show current government ID. Call 909-252-5651 about the appointment. If you’re all traveling into the county for the day, check the residency condition before you build the ceremony around the program."
+      ],
+      [
+        "The couple still needs a license",
+        "Finish the marriage application before reserving the in-person license visit. Both of you go to the appointment. The county lists the Hall of Records and High Desert Government Center for issuance. Make sure the friend knows when and where you’ll have the license ready to show them."
+      ],
+      [
+        "Give the rehearsal a paperwork moment",
+        "Once approved, the friend gets a copy of the commission, sample vows and instructions for completing the license. Walk through those instructions together. Decide where you’ll sign and who will bring a pen and a firm surface."
+      ],
+      [
+        "If your plans change",
+        "The license gives you 90 days from issuance for the wedding. Contact the program separately about a change to the date or event. A one-event appointment deserves its own confirmation."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-california-riverside",
+    "city": "Riverside County, CA",
+    "title": "A Riverside County public marriage license after a recent divorce",
+    "answer": "If a divorce or dissolution of a state-registered domestic partnership falls within 90 days of license issuance, Riverside County asks for proof of the final dissolution.",
+    "source": "https://www.sdarcc.gov/content/arcc/home/divisions/recorder-clerk/marriage-license-civil-ceremony.html",
+    "localSources": [
+      "https://www.rivcoacr.org/publicmarriagelicense"
+    ],
+    "sourceLabels": [
+      "San Diego County · California license terms and witness rules",
+      "Riverside County Clerk · public marriage license checklist"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Find the right page in the file",
+        "The clerk accepts a copy of the final dissolution and describes another option, a register of actions showing entry of the written final decree. A minute order won’t do. If you have several similar pages, call the office before relying on the one with the most recent date."
+      ],
+      [
+        "Keep the order number",
+        "Complete the online application and save the number labeled SST. The county recommends making an appointment. You both need to attend together with valid current government photo identification. Compare the names on the IDs with the information you entered before you leave home."
+      ],
+      [
+        "Which charge are you budgeting for?",
+        "The Riverside page lists $111 for a public license. Ask separately about the ceremony and any copies. If you’re using a private venue, tell the person helping with the budget which county services you’ve actually requested."
+      ],
+      [
+        "Two different 90-day questions",
+        "The lookback for a recent dissolution concerns what you bring to the office. The California license term concerns when you can hold the wedding after issue. Keep those dates separate and make sure your planned ceremony is inside California."
+      ]
+    ]
+  }
+]

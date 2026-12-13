@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "county-arizona-cochise",
+    "kind": "county",
+    "title": "Can we pick up a license in Sierra Vista and have a judge marry us there?",
+    "answer": "Sierra Vista issues marriage licenses, but the county currently lists only Bisbee and Douglas Justice Courts for weddings. Bisbee appears on both lists. Even there you’ll be dealing with two separate offices.",
+    "related": [],
+    "sections": [
+      [
+        "Start with the judge’s calendar",
+        "Contact the participating Justice Court about a ceremony appointment. Court proceedings take priority. If you want vows in Spanish, ask who can perform them before your two witnesses commit to a drive. Both witnesses need to be at least eighteen."
+      ],
+      [
+        "Which stop takes the $98?",
+        "Both applicants bring valid government photo ID to the Superior Court clerk in Bisbee or Sierra Vista. Pay the license fee there by cash, money order, Visa or Mastercard. A personal check won’t work at this counter."
+      ],
+      [
+        "If you’re heading on to Douglas",
+        "Take the issued license with you. The Justice Court can perform the ceremony but can’t issue the license. You can use it the same day. Arrange for the signed paperwork to reach the clerk within thirty days afterward by mail or hand delivery."
+      ]
+    ],
+    "city": "Cochise County, AZ",
+    "verified": "2026-12-12",
+    "source": "https://cochise.az.gov/190/Marriage-License",
+    "localSources": [
+      "https://www.cochise.az.gov/921/Weddings"
+    ],
+    "sourceLabels": [
+      "Cochise Superior Court · license pickup and return",
+      "Cochise Justice Courts · participating locations and witnesses"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 104,
+      "base": "59aa57eabfa259c6485a78f799a708213d9c85d2",
+      "status": "Three Arizona county guides. Compared existing Arizona coverage. Verified distinct Cochise locations and Mohave hours. Gila focuses on correcting a license, not a legal name change. Hold La Paz pending updated handout and Yuma pending accessible official evidence. Local build, originality, XML, metadata, links and offline smoke passed. 1011 pages; 925 new guides; 996 sitemap entries. Draft only. No paid activity, deployment or indexing submission.",
+      "next": "105 research Arizona city guides for Bisbee, Sierra Vista, Kingman, Lake Havasu City, Bullhead City and Payson, then 106 additional county coverage. San Jose pending city source. Keep Contra Costa, Sonoma, Blair, Lackawanna, La Paz, Yuma and checks 096–104. Carry forward source and release holds in 093–091, 089, 087–083, 081–069, 059, 020 including WA expiry, NM fee, older copy review and two XML exclusions."
+    }
+  },
+  {
+    "slug": "county-arizona-mohave",
+    "kind": "county",
+    "title": "Which Mohave County marriage counter stays open over lunch?",
+    "answer": "Kingman lists continuous weekday hours from eight to five at 415 East Spring Street. Both Bullhead City and Lake Havasu City show a break from noon until 1:30. Check before making a special trip.",
+    "related": [],
+    "sections": [
+      [
+        "When the drive eats the lunch break",
+        "If you’re already in Bullhead City, see whether you can both get to 2225 Trane Road after the break instead. Lake Havasu City uses 2001 College Drive. Both counters list afternoon hours ending at 4:30. Bring government photo ID for each of you."
+      ],
+      [
+        "Could an earlier trip work?",
+        "Arizona gives you a year from issuance to use the license. If you have a free weekday together in Kingman well before the wedding, consider taking care of the application then. Call 928-753-0713 to confirm the counter schedule."
+      ],
+      [
+        "Before switching to mail",
+        "Mohave warns that the mail process can take six weeks. The clerk also excludes covenant marriage applications from that route. Check the full eligibility list and required identification copies on the court page before deciding to skip the drive."
+      ]
+    ],
+    "city": "Mohave County, AZ",
+    "verified": "2026-12-12",
+    "source": "https://www.mohavecourts.az.gov/forms-form-kits-page/marriage-forms-kits",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00121.htm"
+    ],
+    "sourceLabels": [
+      "Mohave Superior Court · three clerk offices and mail restrictions",
+      "Arizona Legislature · section 25-121, license expiration"
+    ]
+  },
+  {
+    "slug": "county-arizona-gila",
+    "kind": "county",
+    "title": "What if we spot a mistake on a Gila County marriage license?",
+    "answer": "Gila County has a court packet specifically for errors on licenses it issued. A partner seeking a legal name change needs a different process. Check the issuing county before filling in the correction forms.",
+    "related": [],
+    "sections": [
+      [
+        "Find the original entry",
+        "Arizona’s application affidavit includes each person’s name, age and home address. Compare the exact wording on your license with your own records. Tell the clerk which entry looks wrong and ask whether the correction packet fits your situation."
+      ],
+      [
+        "Take a copy to Globe or Payson",
+        "The county instructions list 1400 East Ash Street in Globe and 714 South Beeline Highway in Payson. They recommend arriving at least two hours before the five o’clock weekday close. Check current hours and the filing fee before setting off."
+      ],
+      [
+        "Know what comes back across the counter",
+        "The packet calls for the application and proposed order with a copy set. The clerk keeps originals and stamps the copies for you. Keep that stamped set together and ask how you’ll receive the court’s decision before ordering another record."
+      ]
+    ],
+    "city": "Gila County, AZ",
+    "verified": "2026-12-12",
+    "source": "https://www.azleg.gov/ars/25/00121.htm",
+    "localSources": [
+      "https://cms3.revize.com/revize/gilaaz/government/courts/clerk_of_the_court/docs/Instructions_and_Information.pdf#page=1",
+      "https://cms3.revize.com/revize/gilaaz/government/courts/clerk_of_the_court/docs/Amend%20Correct%20Marriage%20License%20Packet.pdf#page=10"
+    ],
+    "sourceLabels": [
+      "Arizona Legislature · section 25-121, application affidavit",
+      "Gila County Self-Service Center · correction instructions and filing locations",
+      "Gila County · marriage license correction packet"
+    ]
+  }
+]

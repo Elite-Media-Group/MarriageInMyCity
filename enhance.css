@@ -1,0 +1,70 @@
+.m-trail{max-width:1240px;margin:0 auto;padding:12px 22px;font-size:.94rem;overflow-wrap:anywhere}
+.m-trail a{color:var(--plum);text-decoration:underline}
+.m-panel nav[aria-label=Breadcrumb]{font-size:.94rem;line-height:1.65}
+.m-panel .notice{font-size:1.12rem;color:var(--deep);padding:16px 20px;border-left:4px solid var(--plum);background:var(--blush)}
+.m-panel h2{line-height:1.22}
+.m-panel li a{display:inline-block;padding:4px 0}
+.m-panel ul{padding-left:1.2em}
+.m-panel a.btn.primary,.m-panel a.btn.primary:visited{color:white}
+.m-panel a.btn{text-decoration:none}
+.m-panel [role=status]{margin:8px 0;color:var(--deep)}
+.m-panel select{white-space:normal}
+.m-panel label,.m-card{min-width:0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #175b91;outline-offset:3px}
+:target,:focus{scroll-margin-top:100px}
+.header .nav{gap:12px}
+.wendy-live-launcher #wendy-live-toggle{display:block;position:absolute;inline-size:1px;block-size:1px;clip-path:inset(50%)}
+#wendy-live-toggle:focus-visible+.wendy-live-button{outline:3px solid #175b91}
+.wendy-live-popover{visibility:hidden;max-height:calc(100dvh - 110px);overflow:auto}
+#wendy-live-toggle:checked~.wendy-live-popover{visibility:visible}
+.wendy-live-form input{min-width:0}
+.footer{padding-bottom:110px}
+.footer img{height:auto}
+@media(max-width:1080px){
+  .header .nav{flex-wrap:wrap;height:auto;padding:9px 12px}
+  .header .nav .links{display:flex;order:3;flex-basis:100%;overflow:auto;white-space:nowrap;padding:8px 0}
+  .header .nav .links a{padding:6px}
+  .header{position:static}
+  .nav a.start{margin-left:auto}
+  .m-trail{padding:10px 16px}
+  :target,:focus{scroll-margin-top:16px}
+}
+@media(max-width:540px){
+  .nav .brand img{height:auto;width:clamp(110px,38vw,164px)}
+  .nav a.start{padding:9px 13px;font-size:.9rem}
+  .container,.banner-copy,.editorial-grid>*{min-width:0;overflow-wrap:anywhere}
+  .m-panel h1{font-size:clamp(1.75rem,7.6vw,2.35rem)}
+  .m-panel h2{font-size:1.4rem}
+  .wendy-live-button{padding:6px 12px 6px 6px;font-size:.88rem}
+  .wendy-live-avatar{height:34px;width:34px}
+  .wendy-live-body{max-height:34dvh}
+  .google-search-controls,.zip-search-row{min-width:0;flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Keep copy readable over both light courthouse pictures and dark portraits. */
+.banner .container{width:min(1180px,92%);padding-block:36px}
+.banner:before{background:linear-gradient(90deg,rgba(255,250,247,.99) 0%,rgba(255,250,247,.93) 38%,rgba(255,250,247,.82) 49%,transparent 84%)}
+.banner-copy{max-width:min(520px,48vw)}
+.banner-copy .eyebrow,.hero-copy .eyebrow,.eyebrow{color:#922851}
+.banner h1{font-size:clamp(2.1rem,4.7vw,4rem);line-height:1.04;letter-spacing:-.048em;overflow-wrap:anywhere}
+.btn.primary,.nav .start,.wendy-live-head{background:linear-gradient(125deg,#ad3157,var(--plum));color:#fff}
+.btn{white-space:normal;text-align:center}
+@media(max-width:960px){
+  .banner-copy{max-width:520px}
+  .banner:before{background:linear-gradient(90deg,rgba(255,250,247,.98) 0%,rgba(255,250,247,.90) 57%,rgba(255,250,247,.57) 100%)}
+}
+@media(max-width:600px){
+  .banner .container{width:100%;padding:28px 20px}
+  .banner{min-height:0;grid-template-columns:100%;display:grid}
+  .banner img{position:static;height:clamp(160px,52vw,240px);object-position:center 40%}
+  .banner:before{display:none}
+  .banner{background:var(--blush)}
+  .banner h1{font-size:clamp(1.95rem,8.4vw,2.55rem)}
+  .banner p{font-size:1rem}
+  .banner .actions{gap:12px}
+  .banner .actions a{width:100%}
+  .m-panel input,.m-panel select,.m-panel textarea{min-width:0}
+  .planner-shell,.planner-shell>*{min-width:0;max-width:100%}
+}

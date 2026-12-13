@@ -1,0 +1,451 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-arizona",
+    "city": "Arizona",
+    "title": "How to get married in Arizona with two witnesses and an officiant",
+    "answer": "You can get a license from a superior court clerk in any Arizona county and use it anywhere in the state. Arrange an authorized officiant and at least two witnesses age 18 or older.",
+    "source": "https://www.azleg.gov/ars/25/00121.htm",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00125.htm",
+      "https://www.azleg.gov/ars/25/00123.htm",
+      "https://www.azleg.gov/ars/25/00124.htm",
+      "https://www.coscpinalcountyaz.gov/159/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Arizona § 25-121 · license and expiration",
+      "Arizona § 25-125 · ceremony, witnesses and signatures",
+      "Arizona § 25-123 · signed license and recording",
+      "Arizona § 25-124 · authorized officiants",
+      "Pinal County Clerk · same-day and statewide use"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Can we marry the day we get the license?",
+        "Yes. Have the license in hand before the ceremony. If you’re hoping for a judge that afternoon, ask separately about wedding hours. A clerk can issue a license without anyone being free to perform the ceremony. You have a year from issuance to use it."
+      ],
+      [
+        "If someone from your faith community is leading",
+        "Ask who will perform and sign for the marriage. Arizona recognizes licensed or ordained clergy and includes people authorized to officiate under their religious community’s customs and rules. Its statute also lists judges and justices of the peace. Look at the list together if your ceremony has several leaders."
+      ],
+      [
+        "Invite the witnesses to stay a few minutes",
+        "Both of you, two witnesses and the officiant sign the license. A friend heading straight to the restaurant to meet the caterer might miss that part. Tell the two people you’re counting on where to meet after the vows."
+      ],
+      [
+        "Whose job is the return?",
+        "The person who performed the ceremony must return the signed license to the clerk within 30 days. Before heading out for photos, make sure the officiant has the right return information and knows which county issued your paperwork."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 13,
+      "base": "ab5bd589f8365c2b1ef9391a66f14a9ec829578f",
+      "status": "Arizona added one state, six counties, four cities and one destination. Checked statutes, clerk and court procedures, national park and forest policies. Adult planning guidance only. Recheck seasonal permit conditions before launch. Local build and offline smoke tests passed. 216 pages; 130 new guides; 201 sitemap entries No release, indexing or paid activity.",
+      "next": "014 Washington. Next produce 015 traditions and ceremony resources. Resume remaining jurisdictions printed by the build after 015."
+    }
+  },
+  {
+    "kind": "county",
+    "slug": "county-arizona-maricopa",
+    "city": "Maricopa County, AZ",
+    "title": "Maricopa County marriage licenses online, at a clerk’s office or at a justice court",
+    "answer": "Maricopa’s online license program is for Arizona residents only. In person, the payment you can use depends on which counter issues your license.",
+    "source": "https://www.clerkofcourt.maricopa.gov/records/marriage-licenses-passports/marriage-licenses/",
+    "localSources": [
+      "https://www.justicecourts.maricopa.gov/i-want-to/get-married"
+    ],
+    "sourceLabels": [
+      "Maricopa County Clerk of Superior Court · licenses",
+      "Maricopa County Justice Courts · ceremony locations and scheduling"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "If you’re visiting the Valley",
+        "For an in-person license, go together with valid government photo IDs. The clerk asks for Social Security numbers if you have them. If one of you lives in Arizona and the other is coming from elsewhere, ask the clerk about online eligibility before relying on that option."
+      ],
+      [
+        "Pick the right appointment calendar",
+        "The clerk lists downtown Phoenix and regional locations in northeast Phoenix, Surprise and Mesa. Appointments have priority over walk-ins. Keep the QR code for check-in on your phone or bring a printout. The reservation page doesn’t book the separate municipal or justice court locations."
+      ],
+      [
+        "What the $98 covers",
+        "That’s the license fee. The clerk lists cash, money order and debit or credit cards. At a justice court that actually sells licenses, the clerk specifies money orders only. Check whether your chosen court issues them before buying one."
+      ],
+      [
+        "The copy you may want later",
+        "A certified copy after recording is a separate purchase. The clerk gives two prices depending on whether you supply a business-size stamped envelope addressed to yourself. If you’re about to move, choose the address where you can actually receive it."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "arizona-phoenix",
+    "city": "Phoenix, AZ",
+    "title": "Two Jackson Street addresses for a downtown Phoenix courthouse wedding",
+    "answer": "For a downtown wedding, save 601 W. Jackson for the marriage license and 620 W. Jackson for the Justice Center. The ceremony courts direct couples across the street for licenses.",
+    "source": "https://www.justicecourts.maricopa.gov/i-want-to/get-married",
+    "localSources": [
+      "https://www.clerkofcourt.maricopa.gov/records/marriage-licenses-passports/marriage-licenses/",
+      "https://www.azleg.gov/ars/25/00125.htm"
+    ],
+    "sourceLabels": [
+      "Maricopa County Justice Courts · ceremony locations and scheduling",
+      "Maricopa County Clerk of Superior Court · licenses",
+      "Arizona § 25-125 · ceremony, witnesses and signatures"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Send the witnesses to the right door",
+        "If you’re collecting your license first, tell your two adult witnesses to meet you at 620. Give them the name of the court as well. Have everyone arrive well before 4:30 p.m. for check-in. The Justice Courts say the doors lock at 5, even if the rest of your group is already inside."
+      ],
+      [
+        "Allow the afternoon to run long",
+        "Judges finish court business before weddings. A popular date such as Valentine’s Day can mean a longer wait. If family is meeting you for dinner, choose a place that will let you move the reservation or have a relative who can get the table started."
+      ],
+      [
+        "When north Phoenix would be easier",
+        "The Northeast Regional Court Center at 18380 N. 40th St. houses both a clerk’s office and justice courts. Ask specifically for the clerk to obtain a license. Check with the court you plan to use about an appointment and language preference."
+      ],
+      [
+        "Choose your witnesses with the ride home in mind",
+        "If one person needs to get back for school pickup or a shift, ask someone with a freer afternoon to sign. Let the person on a tight schedule join you for a picture before you go in."
+      ]
+    ],
+    "related": [
+      "county-arizona-maricopa"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-arizona-pinal",
+    "city": "Pinal County, AZ",
+    "title": "A Pinal County license for an Arizona wedding on a tight schedule",
+    "answer": "Pinal County has no waiting period for a marriage license. If the ceremony is already arranged, you can use the license the day it’s issued anywhere in Arizona.",
+    "source": "https://www.coscpinalcountyaz.gov/159/Marriage-Licenses",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00121.htm",
+      "https://www.azleg.gov/ars/25/00123.htm",
+      "https://www.azleg.gov/ars/25/00125.htm",
+      "https://www.coscpinalcountyaz.gov/162/Office-Information"
+    ],
+    "sourceLabels": [
+      "Pinal County Clerk of Superior Court · locations and application",
+      "Arizona § 25-121 · license and expiration",
+      "Arizona § 25-123 · signed license and recording",
+      "Arizona § 25-125 · ceremony, witnesses and signatures",
+      "Pinal County Clerk · office hours and filing cutoffs"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Skip a lunch-hour run to the branch",
+        "In Apache Junction, Casa Grande and the city of Maricopa, the clerk lists filing pauses from 11:30 a.m. to noon and 4 to 4:30 p.m., with a midday office closure from noon to one. Check which days your location is open. At the Apache Junction and Maricopa branches, the posted days are Monday, Wednesday and Friday."
+      ],
+      [
+        "Both names belong on the errand",
+        "The clerk requires both people to be present. Get your proof of age together the evening before. Pinal lists a U.S.-issued photo ID or a passport among the choices. There’s no blood test to schedule."
+      ],
+      [
+        "How to pay in Pinal",
+        "The posted filing fee is $98. The clerk lists cash, personal check, money order, cashier’s check, Visa and Mastercard. If you’re comparing offices in adjoining counties, check the payment list at the one you actually choose."
+      ],
+      [
+        "Where the license goes after the vows",
+        "Tell the officiant which county issued the license, particularly if you’ll marry in a different one. Ask the witnesses to stay for signatures. The officiant has 30 days to make the return to the clerk."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "arizona-tucson",
+    "city": "Tucson, AZ",
+    "title": "Planning a small Tucson wedding with a Pima County justice of the peace",
+    "answer": "Pima County’s Justice Court offers a limited number of weekday ceremonies at no charge. Call 520-724-3505 to ask for a date. Spanish ceremonies are available on request.",
+    "source": "https://www.jp.pima.gov/OnlineWeddingsRequest/",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00121.htm",
+      "https://www.azleg.gov/ars/25/00125.htm"
+    ],
+    "sourceLabels": [
+      "Pima County Consolidated Justice Court · wedding requests",
+      "Arizona § 25-121 · license and expiration",
+      "Arizona § 25-125 · ceremony, witnesses and signatures"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which call should we make first?",
+        "Ask the Justice Court about dates if your week is fixed. The marriage license is a separate errand. The court directs questions about getting one locally to the Superior Court clerk at 520-724-3210. You can also use a valid license from another Arizona county."
+      ],
+      [
+        "Build a list small enough for the room",
+        "There’s a ten-guest limit for weddings during court hours. Tell the scheduler how many children and adults you hope to bring and ask how the two required adult witnesses count. Arrange for an adult to supervise any children during the ceremony and signing."
+      ],
+      [
+        "Let the family know when to meet outside",
+        "The weekday service falls between 8 a.m. and 5 p.m., excluding government holidays. Everyone must be out of the courthouse by five. Pick a spot for a longer round of hugs with relatives who couldn’t fit inside."
+      ],
+      [
+        "If the date falls on a weekend",
+        "The court lists private ceremonies outside the courthouse on weekends and on weekday evenings beginning at five. Ask the justice directly about the location, price and timing. The free weekday program has its own limited calendar."
+      ]
+    ],
+    "related": [
+      "county-arizona-pima"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-arizona-pima",
+    "city": "Pima County, AZ",
+    "title": "Pima County marriage licenses when you can’t both get to the clerk",
+    "answer": "Normally you apply together at the Civil and Family Support Services kiosk. If military service, hospitalization or another special circumstance prevents that, call the marriage clerk at 520-724-3206.",
+    "source": "https://www.cosc.pima.gov/services/civil-and-family-support-services/marriage-licenses/",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00125.htm",
+      "https://www.azleg.gov/ars/25/00123.htm"
+    ],
+    "sourceLabels": [
+      "Pima County Superior Court Clerk · marriage licenses",
+      "Arizona § 25-125 · witnesses and signatures",
+      "Arizona § 25-123 · recording deadline"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What both of you do at the office",
+        "Enter your information at the lobby kiosk, pay the filing fee and sign the affidavit. The clerk strongly encourages identification for each person. You can leave your witnesses out of this visit. You will need two adult witnesses for the ceremony itself."
+      ],
+      [
+        "How the exception works",
+        "Ask whether your situation qualifies for the county’s special process and request the affidavit by mail or email. The person who can’t attend has their signature notarized. The other person brings that document to the office and completes the kiosk entries for both of you."
+      ],
+      [
+        "Where to send the record",
+        "For a Pima license, the person who performed the wedding sends back the signed bottom section within 30 days. The clerk lists Civil and Family Support Services, Room 131A, 110 W. Congress St., Tucson, AZ 85701. Give a visiting officiant those details before they head home."
+      ],
+      [
+        "What you can arrange separately",
+        "There’s no waiting period after issue. If you want a Justice Court wedding, contact the court about a date and guest arrangements. The application visit alone won’t put a ceremony on the calendar."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-arizona-coconino",
+    "city": "Coconino County, AZ",
+    "title": "Flagstaff, Williams or Page for a Coconino County marriage license?",
+    "answer": "Coconino County lists a $98 fee. The Page and Williams justice courts take only a cashier’s check or money order for a marriage license. The Flagstaff clerk also accepts cards.",
+    "source": "https://www.coconino.az.gov/134/Marriage-Licenses",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00121.htm",
+      "https://www.azleg.gov/ars/25/00125.htm"
+    ],
+    "sourceLabels": [
+      "Coconino County Clerk · application locations and payments",
+      "Arizona § 25-121 · license and expiration",
+      "Arizona § 25-125 · witnesses and signatures"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Pick the stop that fits your drive",
+        "If you’re staying in Williams and planning to pay with cash, buy the accepted payment instrument in advance or ask the Flagstaff clerk about going there instead. Confirm the payee before buying a money order. A spare card won’t help at a counter that can’t process it."
+      ],
+      [
+        "Give both applicants a place on the itinerary",
+        "Both people have to appear together. Bring a driver’s license, state ID or passport for each of you. The county asks U.S. citizens for Social Security numbers. Set aside time for this while both of you are in town, before anyone heads out early for photos."
+      ],
+      [
+        "Using the license elsewhere",
+        "You have a year from issuance to marry in Arizona. If you already picked up a valid Arizona license in your home county, a trip to northern Arizona for the wedding doesn’t mean you need to buy another one here."
+      ],
+      [
+        "For the smallest ceremony",
+        "Count two adult witnesses into your plans as well as an authorized officiant. For a permitted outdoor ceremony, ask the site manager how all three fit into the permitted group and parking limits before sending out invitations."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "arizona-flagstaff",
+    "city": "Flagstaff, AZ",
+    "title": "The 4:45 p.m. handoff for a Flagstaff Justice Court wedding",
+    "answer": "Flagstaff Justice Court asks couples to give their marriage license to the court clerk by 4:45 p.m. Tell the clerk if you’ll need help with witnesses.",
+    "source": "https://www.coconino.az.gov/2618/Weddings",
+    "localSources": [
+      "https://www.coconino.az.gov/134/Marriage-Licenses",
+      "https://www.azleg.gov/ars/25/00125.htm"
+    ],
+    "sourceLabels": [
+      "Flagstaff Justice Court · wedding arrangements",
+      "Coconino County Clerk · application locations and payments",
+      "Arizona § 25-125 · witnesses and signatures"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make two stops in the right order",
+        "If you’re applying in Flagstaff, start with the Superior Court clerk for the license. Have it with you before checking in for the Justice Court wedding. If you already have it, skip the licensing errand and verify where to meet the clerk for the ceremony."
+      ],
+      [
+        "Give your witnesses a real arrival time",
+        "Ask two adults to meet before the handoff, so a missed turn won’t leave you looking for a second witness at the last minute. If it’s a trip for two, contact the clerk early about options. Wait for confirmation before you count on anyone being available."
+      ],
+      [
+        "Where are the vows happening?",
+        "The court describes weddings in its courtrooms and also mentions judges conducting weddings outside the courthouse after 5 p.m. Ask about the particular date, fee, meeting point and what happens if weather changes. A time to deliver your license is different from a promise that the ceremony begins then."
+      ],
+      [
+        "If dinner is downtown",
+        "Have one guest handle updates to the restaurant. Pick a place where a late arrival won’t cost the whole party its table and wait for the signatures before heading out."
+      ]
+    ],
+    "related": [
+      "county-arizona-coconino"
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-arizona-yavapai",
+    "city": "Yavapai County, AZ",
+    "title": "Keeping the right half of a Yavapai County marriage license",
+    "answer": "On a Yavapai County license, the top section is yours to keep. The officiant returns the lower section to the Superior Court clerk for recording within 30 days.",
+    "source": "https://courts.yavapaiaz.gov/files/sharedassets/courts/v/2/self-service-center/documents/mla-i.pdf#page=1",
+    "localSources": [
+      "https://courts.yavapaiaz.gov/Departments/Justice-Courts/Weddings",
+      "https://www.azleg.gov/ars/25/00123.htm"
+    ],
+    "sourceLabels": [
+      "Yavapai County Superior Court · license and copy instructions",
+      "Yavapai County Justice Courts · ceremony directory",
+      "Arizona § 25-123 · recording deadline"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Before you put it away",
+        "Read the names on both parts as soon as you get the license. Find the expiration date and give the officiant a moment to look over the instructions. The county calls for the city, date and signatures on both parts. Keep the packet together through the ceremony."
+      ],
+      [
+        "Which court do you want to visit?",
+        "The county’s Justice Courts book weddings by appointment. The Prescott Justice/City Court number is 928-771-3300. For Verde Valley Justice Court call 928-639-5826. Ask about the date and ceremony fee. Bring your license and two witnesses who are at least 18."
+      ],
+      [
+        "If you need a certified record",
+        "The part you keep is a keepsake without certification. Ask whoever needs proof what type they accept before ordering. The clerk describes a certified copy and a certified abstract as separate options. Check which one you paid for and where it will be mailed."
+      ],
+      [
+        "After the wedding",
+        "The county’s sheet gives an expected six weeks after the ceremony for a certified copy. That depends on the paperwork making it back correctly. If there’s a time-sensitive reason you need it, ask the office about recording status before committing to another appointment."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-arizona-navajo",
+    "city": "Navajo County, AZ",
+    "title": "Navajo County marriage licenses in Holbrook and the return address",
+    "answer": "Use 100 E. Code Talkers Drive in Holbrook for your in-person license visit. The county gives a post office box for mailing the signed marriage record back.",
+    "source": "https://www.navajocountyaz.gov/208/MarriageLicenses",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00121.htm",
+      "https://www.azleg.gov/ars/25/00123.htm"
+    ],
+    "sourceLabels": [
+      "Navajo County Clerk · Holbrook license counter and return address",
+      "Arizona § 25-121 · license and expiration",
+      "Arizona § 25-123 · recording deadline"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Before you drive to Holbrook",
+        "The clerk lists weekday hours of 8 a.m. to 5 p.m. outside legal holidays. Both applicants must attend with valid picture ID showing date of birth. Check the expiration dates now, especially if one of you has a birthday just before the wedding."
+      ],
+      [
+        "What you can leave at home",
+        "The $98 fee can be paid with cash, money order, debit or credit. The clerk doesn’t take personal checks. If you’re trying to finish ahead of a weekend drive, confirm the last application time before treating closing time as your arrival deadline."
+      ],
+      [
+        "Make up the return envelope",
+        "For a license issued here, address the envelope to the Clerk of the Superior Court, P.O. Box 668, Holbrook, AZ 86025. Give it to the person performing the ceremony along with the county instructions. The signed bottom section needs to go back within 30 days."
+      ],
+      [
+        "If your plans move",
+        "A license from an Arizona county can be used elsewhere in the state within a year of issue. Keep the issuing office’s return directions with it, even if you end up getting married closer to home."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "arizona-sedona",
+    "city": "Sedona, AZ",
+    "title": "A Sedona wedding at Crescent Moon with 15 people or 16",
+    "answer": "At Crescent Moon, a group of up to 15 books a Small Wedding time slot. From 16 through 50, Forest Service guidance calls for both the ramada and a separate ceremony slot.",
+    "source": "https://www.fs.usda.gov/media/246797#page=1",
+    "localSources": [
+      "https://www.azleg.gov/ars/25/00125.htm"
+    ],
+    "sourceLabels": [
+      "U.S. Forest Service · Crescent Moon wedding policy",
+      "Arizona § 25-125 · witnesses and signatures"
+    ],
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make the list before you click reserve",
+        "Include the two of you, your officiant, the adult witnesses and everyone working with you when you ask the site to confirm the count. One extra person could change the reservation you need. Tell your planner whose names should go on the booking."
+      ],
+      [
+        "Two hours includes the walk back",
+        "For the small wedding without a ramada, everyone has to arrive and leave within the reserved block. That includes the photographer. Pick a last-photo time that leaves enough room to make the return trip at the pace of your slowest guest."
+      ],
+      [
+        "Plan the carpool before the bouquets",
+        "A ceremony time slot includes three reserved parking spaces. The policy says additional vehicles face an entrance charge and depend on open spaces. A ramada reservation has its own parking allowance. Confirm current rules and seasonal times before assigning drivers."
+      ],
+      [
+        "Keep the setup light",
+        "Skip the arch, carpet and rows of rental chairs. The policy makes a small exception for a chair or two for people who need them. Pick flowers people can carry and leave the tossed petals off the exit plan."
+      ]
+    ]
+  },
+  {
+    "kind": "travel",
+    "slug": "grand-canyon-shoshone-point-wedding",
+    "title": "A Grand Canyon wedding at Shoshone Point with a one-mile approach",
+    "answer": "The practical question at Shoshone Point is who can walk a mile on a dirt road and who needs a ride. The park may authorize up to five vehicles at the site.",
+    "sections": [
+      [
+        "Walk the route on paper with your guests",
+        "The public parking area is about a mile from the event area. The terrain is rough, and the path toward the point has uneven steps and exposed drops. Discuss the route with anyone who uses a mobility aid. Ask park staff about site access before telling a guest they’ll be able to ride all the way."
+      ],
+      [
+        "Put your names on the permit",
+        "Grand Canyon National Park issues wedding permits to the people getting married. A planner can help with the details. The park accepts scheduling up to a year in advance and doesn’t expedite last-minute requests. Confirm your date directly with the permit office."
+      ],
+      [
+        "What a longer reservation changes",
+        "Shoshone Point has a maximum six-hour block between May 15 and October 15. Allow time to get everyone in and back out. The park may authorize catering here. Request approval and identify any catering vehicle on the application before signing a food contract."
+      ],
+      [
+        "Keep the cars on one list",
+        "Ask which vehicles may enter, where the others should park and how a shuttle could operate. A vehicle carrying supplies can use up a space you expected to have for family. Leave yourself a ride out after the last box has been packed."
+      ]
+    ],
+    "related": [
+      "state-arizona",
+      "county-arizona-coconino"
+    ],
+    "source": "https://www.nps.gov/grca/getinvolved/getting-married-at-grand-canyon.htm",
+    "sourceLabels": [
+      "National Park Service · Grand Canyon permits and Shoshone Point access"
+    ],
+    "verified": "2026-12-12"
+  }
+]

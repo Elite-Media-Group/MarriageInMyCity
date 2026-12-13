@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "county-north-dakota-morton",
+    "kind": "county",
+    "city": "Morton County, ND",
+    "title": "Will the Morton County recorder marry us the day we pick up our license?",
+    "answer": "No. The recorder in Mandan won’t book a ceremony for the day you purchase the license. If you’d like the recorder to marry you at the courthouse, plan for two visits and expect the office to keep the license between them.",
+    "sections": [
+      [
+        "A lunch break can cover the first visit",
+        "The recorder at 210 Second Avenue NW stays open at noon and asks license applicants to arrive by four. Both of you need valid identification. A ceremony in Morton County is itself a reason you can apply here, even if you live elsewhere."
+      ],
+      [
+        "What to pay when you reserve the time",
+        "The license costs $65. The courthouse ceremony adds $30 at booking. Each fee has its own $3 card charge listed, so ask how the office will process them if paying together. Paying both in cash comes to $95."
+      ],
+      [
+        "The invitation can be a little longer",
+        "You’ll need two witnesses, and Morton says you can bring additional guests. Ask about room capacity when you call 701-667-3305. If the family would be more comfortable gathering somewhere else, ask for the offsite price before setting the location."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.mortonnd.gov/index.asp?SEC=8924ACE3-3334-4902-95A7-7BCCD78F5FF9&Type=B_BASIC",
+    "localSources": [
+      "https://ndlegis.gov/api/cencode/t14c03.pdf#page=2"
+    ],
+    "sourceLabels": [
+      "Morton Recorder · Mandan license and ceremony bookings",
+      "North Dakota Century Code ch. 14-03 · county choice, signatures and filing"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 138,
+      "base": "76c5c81cd2e34010589723b09c69aedf0ed1e294",
+      "status": "Five North Dakota counties. Flagged Richland wording against § 14-03-10, kept Cass and Grand Forks on hold. 492 counties. Local build, metadata, originality, links, XML and offline smoke passed. 1224 pages; 1138 new guides; 1209 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "139 South Dakota, 140 Oklahoma. Eight more distinct counties. Keep all 137 and earlier holds. Keep holds in 132 and earlier records. Correct the older New Mexico $25 claim to $55 before release. Review both XML omissions and inherited pages. No deployment."
+    }
+  },
+  {
+    "slug": "county-north-dakota-ward",
+    "kind": "county",
+    "city": "Ward County, ND",
+    "title": "Which divorce papers will the Ward County recorder keep in Minot?",
+    "answer": "Ward asks for a certified copy of your most recent divorce decree and keeps it with the marriage application. If that’s the only certified copy you have, order another from the court clerk where the divorce took place.",
+    "sections": [
+      [
+        "Before you count back from the wedding",
+        "Check the decree for anything affecting remarriage. North Dakota won’t issue a license contrary to its terms. When you’re ready, Ward counts the purchase date as day one of the 60 days. Mark it that way if you’re fitting the trip around time off."
+      ],
+      [
+        "The office takes cash for this part",
+        "Go together with valid photo IDs and $65 in cash. Ward doesn’t take a check or a credit card for the license. If you want the recorder to perform the ceremony, call 701-857-6413 for a separate appointment."
+      ],
+      [
+        "If you’re back home when you need proof",
+        "Once the original is filed, Ward accepts mailed requests for certified copies. For a new marriage recorded here, include $6 in advance along with your names and the wedding date. If another county issued the license, request the copy there instead."
+      ]
+    ],
+    "related": [],
+    "source": "https://ndlegis.gov/api/cencode/t14c03.pdf#page=2",
+    "localSources": [
+      "https://www.co.ward.nd.us/199/Marriage-License-Requirements",
+      "https://www.co.ward.nd.us/198/1708/Marriage-Ceremonies"
+    ],
+    "sourceLabels": [
+      "North Dakota Century Code ch. 14-03 · county choice, signatures and filing",
+      "Ward County · certified decrees, cash and copies",
+      "Ward County · recorder and municipal ceremony contacts"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-north-dakota-stutsman",
+    "kind": "county",
+    "city": "Stutsman County, ND",
+    "title": "Can we apply in Stutsman County if our parents live in Jamestown and we don’t?",
+    "answer": "Yes, a parent living in Stutsman County can give you a reason to apply there under North Dakota law. It can make sense to handle the license on a family visit even if you’re marrying elsewhere in the state.",
+    "sections": [
+      [
+        "A visit that’s close enough to the wedding",
+        "Stutsman lists no waiting period but gives you 60 days to use the license. A summer reunion might work for an August ceremony. If the wedding moves beyond the window, the office says there’s no refund and you’ll need another license."
+      ],
+      [
+        "What stays in Suite 103",
+        "Both of you apply at 511 Second Avenue SE in Jamestown. If a previous spouse died, Stutsman asks for a certified death certificate. For a divorce, bring the certified decree. The recorder keeps that evidence permanently, so order a spare if you’ll need yours again."
+      ],
+      [
+        "Talk about the middle name on the drive",
+        "The county describes moving your current surname to the middle and taking your spouse’s surname. If keeping your existing middle name matters, discuss the state’s middle name options with the recorder before signing. Have photo IDs, Social Security numbers and $65 cash ready."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.stutsmancounty.gov/departments/recorder/marriage-license-information/",
+    "localSources": [
+      "https://ndlegis.gov/api/cencode/t14c03.pdf#page=2"
+    ],
+    "sourceLabels": [
+      "Stutsman Recorder · Jamestown visit and records retained",
+      "North Dakota Century Code ch. 14-03 · county choice, signatures and filing"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-north-dakota-barnes",
+    "kind": "county",
+    "city": "Barnes County, ND",
+    "title": "Where do we go for a Barnes County marriage license in Valley City?",
+    "answer": "Head to the second floor of the courthouse at 230 Fourth Street NW. The county recorder is in Room 201. That office can perform ceremonies too, so ask about a wedding time separately when you call 701-845-8506.",
+    "sections": [
+      [
+        "When Valley City is the halfway point",
+        "A convenient meeting spot alone doesn’t settle which county can issue your license. If you’re having the ceremony in Barnes County, that qualifies. Otherwise, check the state’s residence and temporary domicile rules for the two of you and your parents before making the trip."
+      ],
+      [
+        "A document to order before coming upstairs",
+        "Barnes attaches a certified divorce decree to the license application if you’ve been divorced. The county also asks for proof of birth date and Social Security number. Ask what evidence to bring for each if your license only shows the date."
+      ],
+      [
+        "Who takes which half home",
+        "After the two witnesses sign, the person marrying you gives you the duplicate right away. The original license and certificate go back to the issuing official within five days of the ceremony. If Barnes issued it, save Room 201 in your officiant’s notes."
+      ]
+    ],
+    "related": [],
+    "source": "https://ndlegis.gov/api/cencode/t14c03.pdf#page=2",
+    "localSources": [
+      "https://www.barnescounty.us/index.php/county-recorder/",
+      "https://www.barnescounty.us/wp-content/uploads/2025/01/Marriage-License.pdf"
+    ],
+    "sourceLabels": [
+      "North Dakota Century Code ch. 14-03 · county choice, signatures and filing",
+      "Barnes County Recorder · Room 201 and ceremonies",
+      "Barnes County · proof to take upstairs"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-north-dakota-richland",
+    "kind": "county",
+    "city": "Richland County, ND",
+    "title": "Can we use a translation app to apply for a Richland County marriage license?",
+    "answer": "The Wahpeton recorder asks applicants who need translation to bring a person to interpret. A device won’t do. Arrange that help before picking your time at 418 Second Avenue North.",
+    "sections": [
+      [
+        "Check the county connection before bringing a third person",
+        "Richland’s summary reads more narrowly than section 14-03-10, which lists a ceremony in the county as one basis for applying there. If the wedding location is your only connection, call 701-642-7800 to resolve that question before arranging an interpreter."
+      ],
+      [
+        "Two kinds of appointment",
+        "For applications, the office strongly recommends a booking in its weekday window of 8:30 to four. To have the recorder perform the ceremony, an appointment is required. Ask whether your interpreter should reserve time for both visits."
+      ],
+      [
+        "What a hundred dollars covers here",
+        "Richland collects $65 for the license and $5 at application for a certified copy mailed after filing. Having the recorder perform the ceremony costs another $30. That’s $100 for the three county items. Keep any cost of interpretation separate."
+      ]
+    ],
+    "related": [],
+    "source": "https://ndlegis.gov/api/cencode/t14c03.pdf#page=2",
+    "localSources": [
+      "https://www.co.richland.nd.us/recorder/"
+    ],
+    "sourceLabels": [
+      "North Dakota Century Code ch. 14-03 · county choice, signatures and filing",
+      "Richland Recorder · translation, office hours and ceremony charges"
+    ],
+    "verified": "2026-12-12"
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "kind": "travel",
+    "slug": "west-seattle-honeymoon-water-taxi",
+    "title": "An afternoon across the water on a Seattle honeymoon",
+    "answer": "From Pier 50 the water taxi takes about 10 to 15 minutes to reach Seacrest Park. That leaves you a lovely choice for a free afternoon together. Stay close to the dock for a waterfront walk or take the shuttle toward Alki.",
+    "sections": [
+      [
+        "If dinner is already booked downtown",
+        "Pull up your actual travel date and look down the column for departures from West Seattle. Pick a boat that leaves time to get from Pier 50 to dinner, then aim for the one before it. If that leaves a short afternoon, keep your walk close to Seacrest and enjoy the view across the water."
+      ],
+      [
+        "If you have the whole evening",
+        "Check the Alki shuttle in both directions and make the beach your second stop. Pick one thing each of you wants to do before heading back. Watching the city from the boat might turn out to be yours, so leave yourselves a crossing while there’s still light."
+      ],
+      [
+        "Send the right pin to your partner",
+        "Use Pier 50 for the downtown meeting and Seacrest Dock for the return. Fares are one way. The waiting area at Pier 50 has an assistance button if either of you needs a hand boarding."
+      ]
+    ],
+    "related": [
+      "washington-seattle",
+      "lake-chelan-stehekin-honeymoon"
+    ],
+    "source": "https://kingcounty.gov/en/dept/metro/travel-options/water-taxi/west-seattle",
+    "localSources": [
+      "https://kingcounty.gov/depts/transportation/water-taxi/colman-dock.aspx"
+    ],
+    "sourceLabels": [
+      "King County Metro · sailing calendar, docks and onward connections",
+      "King County Metro · boarding, accessibility and fares"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 32,
+      "base": "ddf8dedc904a121f93252ad1ce3f00c2a3fc0ffc",
+      "status": "Eight Pacific Northwest honeymoon guides based on US and state parks and county transit sources. Distinguished the published Gorge permit season from future bookings and flagged temporary Ecola changes. Rechecked ferry terminals, walking distances and winter access advice. Local build and offline smoke tests passed. 370 pages; 284 new guides; 355 sitemap entries No release, indexing or paid activity.",
+      "next": "033 Virginia city and county expansion outside Alexandria, Richmond, Arlington and Fairfax. Prioritize Virginia Beach, Norfolk, Chesapeake, Williamsburg, Charlottesville, Albemarle and Loudoun. Then 034 Maryland. Continue to hold Knox and Sevier TN, Montgomery PA, Carson City NV and four MA locations cited in 031 for better primary sources. Separate technical review for 020 exclusions and inherited templates."
+    }
+  },
+  {
+    "kind": "travel",
+    "slug": "lake-chelan-stehekin-honeymoon",
+    "title": "A Stehekin honeymoon starts with a choice of dock on Lake Chelan",
+    "answer": "No outside road reaches Stehekin. Check where your passenger boat actually leaves, then check how you’ll get from Stehekin Landing to the place you’re sleeping. The valley shuttle operates seasonally.",
+    "sections": [
+      [
+        "Which side of the ticket are you reading?",
+        "The park lists a service from Chelan with stops including Fields Point and Lucerne and another from Fields Point to Stehekin. If you’re driving to the ferry, match the return destination to the place you’ll leave the car. Share the boarding location with anyone giving you a lift."
+      ],
+      [
+        "Ask about the last mile before choosing a room",
+        "Have your host mark the lodging on a map in relation to Stehekin Landing. When it runs, the shuttle follows Stehekin Valley Road toward High Bridge. Compare your boat’s arrival with that schedule and ask about a pickup if the times don’t work together."
+      ],
+      [
+        "Try packing for the transfer",
+        "Carry both bags from the front door to the end of the block before deciding to bring the big suitcase. Ask the boat operator about bulky luggage. Put the first evening’s things near the top so you can settle in and head back outside for a look at the lake."
+      ]
+    ],
+    "related": [
+      "west-seattle-honeymoon-water-taxi",
+      "hoh-rain-forest-honeymoon"
+    ],
+    "source": "https://www.nps.gov/noca/planyourvisit/getting-to-stehekin.htm",
+    "localSources": [
+      "https://home.nps.gov/noca/planyourvisit/stehekin-transportation.htm"
+    ],
+    "sourceLabels": [
+      "National Park Service · ferry boarding points for Stehekin",
+      "National Park Service · Stehekin Valley Road shuttle"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "hoh-rain-forest-honeymoon",
+    "title": "Two short walks for a honeymoon in the Hoh Rain Forest",
+    "answer": "Choose the Hall of Mosses for the maple grove or the Spruce Nature Trail for time alongside the water. Both start in the same part of Olympic National Park, so you can decide on a second walk when you finish the first.",
+    "sections": [
+      [
+        "Start at the end of Upper Hoh Road",
+        "Follow Upper Hoh Road off Highway 101 toward the visitor center. Check conditions before the drive and save a trail map. The center has shorter seasons than you might expect. The park lists a closure from January into early March, with limited days in spring and fall."
+      ],
+      [
+        "For the photograph you came for",
+        "The Hall of Mosses loop is eight tenths of a mile. Look up at the maples where moss hangs from the branches. Try giving each other the camera for a few minutes. It’s an easy way to come home with a picture of each of you under the trees."
+      ],
+      [
+        "For the sound of the river",
+        "The 1.2-mile Spruce Nature Trail takes in Taft Creek and the Hoh River, passing through older and younger forest. Pay attention to the trail name at the start. The Hoh River Trail is a separate out-and-back walk that can take you many miles from here."
+      ]
+    ],
+    "related": [
+      "olympic-national-park-wedding",
+      "ecola-cannon-beach-honeymoon"
+    ],
+    "source": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm",
+    "localSources": [],
+    "sourceLabels": [
+      "Olympic National Park · Upper Hoh Road, visitor center and loop walks"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "longmire-paradise-winter-honeymoon",
+    "title": "A winter Mount Rainier honeymoon with a full morning at Longmire",
+    "answer": "Build your winter day around Longmire and leave the drive to Paradise open. The gate closes nightly and a fresh assessment each morning determines whether anyone can go up.",
+    "sections": [
+      [
+        "Start with the car",
+        "Mount Rainier requires vehicles to carry chains from November 1 through May 1, including all-wheel drive. Check the current park rules, weather and roads and discuss equipment with your rental provider before booking. If you can’t meet the conditions, choose another day or outing."
+      ],
+      [
+        "Have somewhere to go while you wait",
+        "Longmire lies about 6½ miles beyond the Nisqually Entrance. The old park headquarters houses a museum and there’s food at the National Park Inn. Check which facilities are open that day. If the road stays closed above Longmire, a slow lunch and a visit to the historic buildings can be the whole point of coming."
+      ],
+      [
+        "If the gate opens late",
+        "Look at the downhill deadline before joining the line. The park can meter cars when the lots at Paradise fill. Its typical winter schedule calls for leaving Paradise by 3:30 p.m. to clear the gate by four. Follow the day’s posting, which can change. Decide together how much time up top would make the drive worthwhile."
+      ]
+    ],
+    "related": [
+      "crater-lake-winter-honeymoon",
+      "state-washington"
+    ],
+    "source": "https://www.nps.gov/mora/planyourvisit/winter-travel.htm",
+    "localSources": [
+      "https://www.nps.gov/mora/planyourvisit/longmire.htm"
+    ],
+    "sourceLabels": [
+      "Mount Rainier National Park · winter gate and chain requirements",
+      "National Park Service · Longmire buildings and services"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "crater-lake-winter-honeymoon",
+    "title": "Will you see Crater Lake on a winter honeymoon?",
+    "answer": "You can reach the park and still miss the lake. Two things need to line up for a view from Rim Village. The last three miles of road have to be open, and the clouds have to lift.",
+    "sections": [
+      [
+        "Take the summer loop off the map",
+        "North Entrance Road, Rim Drive and Pinnacles Road normally close to vehicles November 1, sometimes sooner after snow. Plan around Highway 62 and park headquarters. Check the official road report, traction requirements and weather before you set off. A plowed road may still be icy."
+      ],
+      [
+        "Check the camera after the road report",
+        "The road up from headquarters can close for days or longer after heavy snow. If it’s open, look at the park webcams together. Would you be happy making the trip for snow and a warm drink at Rim Village if that’s all you can see? Check the café hours too."
+      ],
+      [
+        "Give the lake two chances",
+        "If the view is the reason you chose this trip, keep two possible mornings open. Move a leisurely breakfast to the cloudy one. If your route allows only a single visit, make plans for the rest of the day that you’ll enjoy even if you never get a photograph of the water."
+      ]
+    ],
+    "related": [
+      "longmire-paradise-winter-honeymoon",
+      "silver-falls-honeymoon-walk"
+    ],
+    "source": "https://www.nps.gov/crla/planyourvisit/visitingwinter.htm",
+    "localSources": [],
+    "sourceLabels": [
+      "Crater Lake National Park · winter entrances, roads and visibility"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "silver-falls-honeymoon-walk",
+    "title": "Which end of Silver Falls fits your honeymoon morning?",
+    "answer": "Start at South Falls if walking behind a waterfall is the part you’ve been imagining. For a broad compacted path to a viewpoint, look at the North Rim Trail. You can enjoy either end without doing the whole Trail of Ten Falls.",
+    "sections": [
+      [
+        "How much walking feels good today?",
+        "The full loop runs 7.2 miles with about 800 feet of elevation change. There are connectors for shorter trips. Look at the state trail map over breakfast and pick the junction where you’ll decide whether to keep going. If you danced until midnight at the wedding, be generous with the shorter choice."
+      ],
+      [
+        "For the view from behind the water",
+        "South Falls drops 177 feet. Keep a dry layer in the car and give each other time to enjoy the view without trying to take pictures the whole way through. Check advisories before heading down into the canyon."
+      ],
+      [
+        "For a picnic at the north end",
+        "The North Canyon day-use area has tables and an accessible restroom. From there you can reach the one-mile North Rim Trail and its North Falls viewpoint. The park describes a compacted surface at least six feet wide. Check the route against your own access needs, especially if you’re deciding between this start and the North Falls trailhead."
+      ]
+    ],
+    "related": [
+      "multnomah-falls-honeymoon",
+      "state-oregon"
+    ],
+    "source": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=151",
+    "localSources": [],
+    "sourceLabels": [
+      "Oregon State Parks · falls, trailheads and North Canyon facilities"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "ecola-cannon-beach-honeymoon",
+    "title": "Looking back at Cannon Beach from Ecola on your honeymoon",
+    "answer": "For the long view of the shoreline and sea stacks, make the grassy bluff at Ecola your first stop. You can get that view looking south without committing to a hike around Tillamook Head.",
+    "sections": [
+      [
+        "Bring breakfast up from town",
+        "The entrance road curves through Sitka spruce before the view opens up. Bring something easy to eat and save a few minutes for the picnic. Look for the stretch of shore you walked the evening before. Take a picture from here to pair with one from beach level."
+      ],
+      [
+        "If you’d like to get closer to the water",
+        "Check access to Indian Beach that morning. You might spend the rest of the outing watching surfers. If the two of you would rather walk in the forest, check the posted trail notices before choosing a route. A loop drawn on a map can be impossible to complete on the ground."
+      ],
+      [
+        "Why the park notice matters here",
+        "Ecola sits on active landslides. The December 12, 2026 park listing showed the west section of the Clatsop Loop Trail as closed and a temporary change to restroom service at Ecola Point. Recheck both for your dates. If access changes, keeping a second morning free in Cannon Beach gives you another option."
+      ]
+    ],
+    "related": [
+      "hoh-rain-forest-honeymoon",
+      "silver-falls-honeymoon-walk"
+    ],
+    "source": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkid=136",
+    "localSources": [],
+    "sourceLabels": [
+      "Oregon State Parks · Ecola viewpoints and current closure notices"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "kind": "travel",
+    "slug": "multnomah-falls-honeymoon",
+    "title": "The Multnomah Falls turnoff that matters on a Columbia Gorge honeymoon",
+    "answer": "Look at the road number before reserving anything. The timed arrival system at Multnomah Falls has applied to the I-84 Exit 31 approach during busy months. The Historic Columbia River Highway has a different parking arrangement.",
+    "sections": [
+      [
+        "If you see Exit 31 in the directions",
+        "Open the federal booking page for your trip dates. Its published 2026 season ran from May 22 through September 7. Check for a new calendar before using those dates for another summer. The permit covered one private vehicle and its passengers. Parking was still subject to space. The page links to the TripCheck parking camera."
+      ],
+      [
+        "The smaller lot on U.S. 30",
+        "The historic highway brings you to a small paid lot at the falls. The federal listing warns that drivers can’t wait for an opening when the lot fills. If you’d rather spend your time together looking up at the falls, compare the shuttle and transit options listed on the reservation page."
+      ],
+      [
+        "When the water is the big draw",
+        "The falls usually have their strongest flow in winter and spring. If you have flexibility, talk about a spring trip. Keep a towel and dry clothes in the car so you can go straight from a damp morning outside to a comfortable lunch."
+      ]
+    ],
+    "related": [
+      "silver-falls-honeymoon-walk",
+      "state-oregon"
+    ],
+    "source": "https://www.recreation.gov/timed-entry/10089144",
+    "localSources": [],
+    "sourceLabels": [
+      "Recreation.gov · Multnomah Falls arrival routes, parking and permit calendar"
+    ],
+    "verified": "2026-12-12"
+  }
+]

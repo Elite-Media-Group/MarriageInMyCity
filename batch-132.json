@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "county-wyoming-campbell",
+    "kind": "county",
+    "city": "Campbell County, WY",
+    "title": "Can we get a Campbell County marriage license over lunch in Gillette?",
+    "answer": "A noon lunch break won’t work. Campbell requires an appointment and holds none between noon and two. Call 307-682-7285 for a time you can both make. Four is the last appointment of the day.",
+    "sections": [
+      [
+        "Before trading shifts",
+        "Have the county questionnaire open when you compare calendars. If either of you needs to look up when a previous marriage ended, leave enough time to find the exact day before taking time off together. Campbell asks for the date whether the marriage ended by divorce, annulment or death."
+      ],
+      [
+        "What to bring to Gillette",
+        "Fill in both parents’ full legal names and birth states, including your mother’s maiden name on the worksheet. Each of you needs photo ID. Take the completed questionnaire and $30 in cash, by check or by money order."
+      ],
+      [
+        "If the only opening is months ahead of the wedding",
+        "You can use a Campbell license anywhere in Wyoming for one year from issue. If you’re coming back to Gillette for the holidays and marrying elsewhere in Wyoming next summer, that shared weekday could save another trip."
+      ]
+    ],
+    "related": [],
+    "source": "https://campbellcountywy.gov/821/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Campbell Clerk · appointment gaps and questionnaire"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 132,
+      "base": "442da68678212c1a9761f91982e0334e4720a12a",
+      "status": "Two Wyoming counties. Hold conflicting youth instructions and preserve 130 and 131 holds. Goshen official .org fails build gate. Hold. Local build, metadata, originality, links, XML and offline smoke passed. 1192 pages; 1106 new guides; 1177 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "133 New Mexico then 134 Kansas. Revisit Uinta and Sublette for adult application details. Continue toward 500 counties. Nevada deferrals include unreadable Carson City and unverified Pershing. Keep 127 and earlier holds."
+    }
+  },
+  {
+    "slug": "county-wyoming-carbon",
+    "kind": "county",
+    "city": "Carbon County, WY",
+    "title": "Does the Carbon County marriage license really take fifteen minutes in Rawlins?",
+    "answer": "The clerk’s estimate starts once you’ve finished the questionnaire. It covers preparing the application and license. Both of you should reach Suite 217 at 215 W. Buffalo Street by 4:30 p.m.",
+    "sections": [
+      [
+        "Find the right form first",
+        "There are two very different errands on the Carbon County page. Scroll past the certified copy link under fees to the application questionnaire. Bring it completed if you want to spend less time writing at the counter."
+      ],
+      [
+        "Leave room before the last stop in Rawlins",
+        "If one of you is coming in from Saratoga, use the later arrival to plan the visit. Both applicants need to appear with valid photo identification. The clerk prefers government ID and has blank questionnaires if yours stayed at home."
+      ],
+      [
+        "Separate the two charges",
+        "The new license costs $30. The $5 item near the top of the page is a certified copy, limited by the clerk to one per person. If you’ll each need one, ask about separate requests while you’re in Suite 217."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.carboncountywy.gov/946/Marriage-Licenses-Birth-Death-Certificat",
+    "localSources": [],
+    "sourceLabels": [
+      "Carbon County Clerk · Suite 217 and processing time"
+    ],
+    "verified": "2026-12-12"
+  }
+]

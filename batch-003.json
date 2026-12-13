@@ -1,0 +1,193 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-maryland",
+    "city": "Maryland",
+    "title": "Getting married in Maryland across county lines",
+    "answer": "Start with the circuit court clerk where you will exchange vows. Maryland ties the license to the ceremony location, and each jurisdiction sets its own fee.",
+    "source": "https://www.mdcourts.gov/legalhelp/family/marriage",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "What happens if we move the ceremony?",
+        "Imagine booking a ceremony in Annapolis and dinner on the other side of the Chesapeake Bay. The location that matters for the license is where you marry. If your only indoor backup is at the restaurant, check its county now. Ask the clerk about the change before promising that backup to guests. Write both venue addresses on your event schedule."
+      ],
+      [
+        "How soon can we use the license?",
+        "Maryland Courts lists 6 a.m. on the second calendar day after issuance as the ordinary start time unless a court grants an exception. That makes Thursday issuance a potential fit for Saturday. Check the effective time printed on the license before confirming an early service. The license lasts six months from its stated effective date and time."
+      ],
+      [
+        "Choose a service separately",
+        "Ask the courthouse for the ceremony calendar and charge before arranging travel. A clerk who can issue paperwork on a particular day may have no time available to conduct a ceremony then. For a religious service, check who will officiate and agree when to deliver the license. If traveling in, ask the issuing office whether a nonresident application is available in your circumstances."
+      ]
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "base": "cac7e2cbe2f0f7b376417b869cda4b25b76e7b76",
+      "batch": 3,
+      "status": "Eight guides checked against official court and county sources on December 12. Full local build and offline tests passed for 106 pages, 68 search forms, 2,793 HTML links and 237 parsed JSON-LD blocks. No release or indexing claim.",
+      "next": "004 Massachusetts state, Boston, Cambridge and other distinct municipalities. Verify state and municipal sources. Next Illinois then Georgia. Alternate practical nonlegal batches."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "maryland-baltimore",
+    "city": "Baltimore City, MD",
+    "title": "Baltimore City weddings and courthouse ceremony costs",
+    "answer": "Baltimore City’s circuit court lists an $85 cash application fee and a separate $25 cash ceremony fee. Bring a witness aged 18 or older for the court ceremony.",
+    "source": "https://www.baltimorecitycourt.org/clerks-office/land-records-licenses-division/",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Make the cash plan explicit",
+        "Using both court services adds up to $110 before certified copies. The court lists copies at $5.50 each. Ask whether you can request them at the ceremony or need to wait for recording, and confirm how to pay for copies. Give one partner responsibility for the payments and the other the appointment details."
+      ],
+      [
+        "Give your witness a real job",
+        "Choose someone who can arrive before the ceremony and stay through the paperwork. A friend who is also picking up flowers may be late if the order needs adjusting. Identify a backup adult and ask the court what identification everyone should carry. Make sure your confirmation names Baltimore City when sharing directions."
+      ],
+      [
+        "Plan a harbor portrait window",
+        "For an Inner Harbor celebration, agree on the first meeting point with your photographer before you leave court. Ask whether the booking clock starts at the courthouse or at the waterfront. If a winter wind cuts portraits short, a restaurant with a bright entrance can be a useful alternative. Ask for permission before planning a group photograph there."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-baltimore",
+    "city": "Baltimore County, MD",
+    "title": "Baltimore County licenses and civil ceremonies in Towson",
+    "answer": "A Baltimore County license cannot be used in Baltimore City. For a county wedding, the License Division is on the second floor at 401 Bosley Avenue in Towson.",
+    "source": "https://www.mdcourts.gov/clerks/baltimore/licensing",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Check the ceremony boundary",
+        "A restaurant or hotel may use Baltimore in its mailing address. Ask the venue manager for the jurisdiction of the actual room where you plan to marry. Check a second address if you are considering moving the ceremony indoors. Keep that confirmation with the venue agreement so the person visiting the clerk has it available."
+      ],
+      [
+        "Prepare one trip to the counter",
+        "The county lists in-person applications on weekdays from 8:30 a.m. to 4 p.m. One partner may provide information for both. Bring proof of age for each partner, such as copies of government-issued birth certificates. Check the clerk’s full information list together before leaving. The application costs $35."
+      ],
+      [
+        "Reserve the civil service",
+        "Have the license in hand before scheduling the ceremony. Call 410-887-2607 or follow the court’s booking link. The court lists a $25 ceremony charge and a party limit of seven. Ask how staff count the couple, a photographer and children. If your group is larger, give relatives a separate meeting time for pictures after the service."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-anne-arundel",
+    "city": "Anne Arundel County, MD",
+    "title": "Annapolis courthouse weddings in Anne Arundel County",
+    "answer": "The Anne Arundel County Circuit Court charges $55 for a marriage license. The License Department is in Room H101 at 8 Church Circle, Annapolis.",
+    "source": "https://circuitcourt.org/clerk-circuit-court/marriage-licenses?tmpl=component",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Plan the trip to Church Circle",
+        "The court places Room H101 just behind security. Build parking, the walk from your car and screening into your arrival time. One applicant can supply information for both partners. Bring government documentation showing each person’s age. Check the court’s current list of accepted documents if your identification does not clearly show a birth date."
+      ],
+      [
+        "What time should we arrive for vows?",
+        "The court lists Wednesday through Friday appointments for its marriage ceremony room, with a break between noon and 1 p.m. Use the reservation link on the court page and arrive 20 minutes before your slot. Both partners need valid government photo identification at ceremony check-in. Send your guests an arrival time separate from your own."
+      ],
+      [
+        "Connect the courthouse and waterfront",
+        "For portraits near the water, ask your photographer to scout a sheltered alternative within a short walk of Church Circle. A licensed ceremony elsewhere in the county followed by a boat reception can simplify the timetable. If vows will happen aboard a vessel, confirm the proposed location with the clerk before booking. The county limits its license to Anne Arundel."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-howard",
+    "city": "Howard County, MD",
+    "title": "Howard County wedding applications when one partner travels",
+    "answer": "One partner can apply in person for a Howard County marriage license with identification for both partners and the required information. The court lists a $50 fee.",
+    "source": "https://www.mdcourts.gov/clerks/howard/marriage",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Prepare for a single visit",
+        "Read the clerk’s questions aloud to each other before the visit. Check spellings against both identity documents and agree how to handle a missing detail before going to Ellicott City. The clerk asks in-person applicants to complete the application on site. Keep sensitive information out of any notes you are sharing with a planner or vendor."
+      ],
+      [
+        "Can we handle it by mail?",
+        "The clerk provides a nonresident affidavit for eligible applicants who cannot conveniently visit. It accepts money orders only for mailed applications. In person, the office also accepts cash and selected credit cards. Call 410-313-5850 before mailing if one partner lives locally or if a deadline is close. Ask when you should expect the completed license."
+      ],
+      [
+        "Protect the time after court",
+        "The circuit court offers civil ceremonies at 9250 Judicial Way. If you are planning to continue to historic Ellicott City for portraits, send separate destinations to your driver. Arrange a waiting place for guests who would prefer to skip the walk. Ask the photographer how a delayed departure would change the time left for family groups."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-montgomery",
+    "city": "Montgomery County, MD",
+    "title": "Finding the right Montgomery County wedding office",
+    "answer": "Montgomery County’s 311 marriage license page directs couples to the Circuit Court. Use its application link to start and call 311 during business hours for help finding the service.",
+    "source": "https://www3.montgomerycountymd.gov/311/Solutions.aspx?SolutionId=1-A8AK",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Give the clerk the ceremony address",
+        "A ceremony in Bethesda, dinner in Washington and a hotel in Rockville can produce three plausible answers to the question of where you are getting married. Give the clerk the ceremony street address first. Mention any planned room change or alternate location and confirm the jurisdiction before paying a deposit."
+      ],
+      [
+        "Ask for the service you need",
+        "For an upcoming wedding, ask for marriage license applications. If the ceremony has already happened, explain whether you need a certified record or a correction to an existing entry. Keep the application date and the ceremony date separate. Before a courthouse visit, ask about the current appointment process, identification for each partner, payment options and the pickup procedure."
+      ],
+      [
+        "Test the route from the ceremony",
+        "For a small weekday wedding followed by dinner across the District line, try the drive at the hour you expect to leave. Ask the restaurant how it handles late arrivals and designate a relative to make the call. If you choose a house of worship, ask whether the building will be open for guests waiting for transportation."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-washington",
+    "city": "Washington County, MD",
+    "title": "Applying from out of town for a Washington County wedding",
+    "answer": "Washington County, Maryland allows a mail application when neither partner lives in the county and a visit is inconvenient. Check with a qualified official near home before signing.",
+    "source": "https://www.mdcourts.gov/clerks/washington/marriage",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Who can supervise the affidavit?",
+        "The county directs you to a court clerk or comparable official where you live. An out-of-state official may decline, and a notary public alone does not qualify. Read the instructions to the local office when you call. If no one can help, arrange a trip for one partner and bring proof of age for both."
+      ],
+      [
+        "Choose the right payment",
+        "For the mail process, the court specifies a $60 money order or cashier’s check payable to the Clerk of Court. The in-person payment options differ. Before sealing the envelope, confirm the destination with the issuing office and make sure the official has signed the appropriate part. Track delivery separately from license issuance."
+      ],
+      [
+        "Count back from a Saturday ceremony",
+        "The county gives Thursday close of business as the issuance deadline in its example for a Saturday wedding. Mailing the paperwork on Thursday would leave no processing time. Agree on a date to follow up well before travel. Ask your venue to keep a rain location in the same county and check it with the clerk if you are near a state line."
+      ]
+    ]
+  },
+  {
+    "kind": "county",
+    "slug": "county-maryland-cecil",
+    "city": "Cecil County, MD",
+    "title": "Cecil County marriage paperwork after an earlier marriage",
+    "answer": "For a Cecil County wedding, prepare the exact end date, location and manner of ending for each previous marriage. The clerk lists a $30 license fee.",
+    "source": "https://www.mdcourts.gov/clerks/cecil/marriage",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Build a private timeline",
+        "If either of you has been married before, list each prior marriage in order. Check the month, day and year of the divorce or death against the relevant records. Note the state or country where it happened. If a date is uncertain, contact the clerk before traveling. Keep these documents separate from the wedding binder that relatives and vendors use."
+      ],
+      [
+        "Plan for both sets of identification",
+        "The county requests photo identification for both partners and documentation of each person’s age. To avoid a wasted trip, plan to attend together if possible or call ahead to confirm attendance requirements for your circumstances. The office lists weekday application hours from 8:30 a.m. to 3:30 p.m., excluding holidays."
+      ],
+      [
+        "Check a waterfront backup site",
+        "A venue can have a dock, dining room and off-site rain alternative under one booking. Ask which address appears on the agreement for the ceremony itself. A Cecil County license must be used in Cecil County. Have the coordinator identify the precise spot where the officiant would conduct the service if weather forces the group indoors."
+      ]
+    ]
+  }
+]

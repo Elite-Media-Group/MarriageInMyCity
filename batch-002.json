@@ -1,0 +1,148 @@
+[
+  {
+    "kind": "state",
+    "slug": "state-new-jersey",
+    "city": "New Jersey",
+    "title": "New Jersey marriage licenses for residents and visitors",
+    "answer": "If either partner lives in New Jersey, apply in a New Jersey municipality where one of you lives. If neither does, apply in the town where you will marry.",
+    "source": "https://nj.gov/health/vital/registration-vital/marriage-licenses/",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Which address controls the license?",
+        "For residents, the license can be used anywhere in New Jersey. For two visitors, it is limited to the issuing municipality. Suppose you live in Pennsylvania, your partner lives in Delaware and you plan to exchange vows in Princeton before dinner in another town. Princeton is the place to apply. Check the street address of your rain location too. A move across a municipal boundary can change your plans."
+      ],
+      [
+        "What should we take to the registrar?",
+        "Both applicants must be at least 18. Bring identification such as passports, proof of New Jersey residence if applicable, a witness aged 18 or older and the $28 fee. U.S. citizens must provide Social Security numbers directly to the registrar. Keep those numbers out of your planner. Bring certified English translations of foreign-language documents. Leave the signatures blank until the issuing official administers the oath."
+      ],
+      [
+        "When does the clock start?",
+        "The usual 72-hour wait begins when you file with the local registrar. Booking an appointment does not start it. If you file at 2 p.m. on Thursday, those hours run into Sunday. Ask when the office will actually hand over the license before promising a Sunday ceremony. The state treats remarriage separately. Check its instructions if you are already married to each other."
+      ]
+    ],
+    "checkpoint": {
+      "base": "da5fc7d36b0cee5446127908a5d32b097fe0bc98",
+      "batch": 2,
+      "date": "2026-12-12",
+      "status": "Verified December 12 against NJ Health and five municipal sources. Full root HTML build and offline tests passed for 98 pages, 60 search forms, 2535 HTML links and 229 JSON-LD blocks. Includes five before-after pages absent from the original inventory. No merge or deployment. Verify commit via branch history.",
+      "inventory": "Batches 001–002 contain 3 state/district, 7 city, 2 county guides. Existing 5 state and 25 city/borough pages separate. NJ uses municipal registrars. No new county pages for the same intent.",
+      "next": "003: Maryland state, Baltimore City, Baltimore County, Montgomery County and Anne Arundel County. Verify circuit court jurisdictions and distinguish Baltimore City from the county. Check branch tip and all prior batches before drafting."
+    }
+  },
+  {
+    "kind": "city",
+    "slug": "new-jersey-newark",
+    "city": "Newark, NJ",
+    "title": "Planning a Newark wedding with a Marriage Bureau appointment",
+    "answer": "Newark requires an appointment to apply for a marriage license. The Marriage Bureau lists 973-733-3835 and 973-733-3826 for its office in Room B9.",
+    "source": "https://www.newarknj.gov/219/Marriage-License",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Start with the form you can both review",
+        "The city publishes application links and requirements in English and Spanish. Read the requirements together before filling in names. If your witness is helping interpret, ask the bureau ahead of time whether you need a separate interpreter. Save the appointment confirmation where you can find it without searching through wedding email."
+      ],
+      [
+        "Give everyone the full address",
+        "Send your group 920 Mayor Kenneth A Gibson Boulevard, Room B9, Newark, NJ 07102. The bureau lists weekday hours from 8:30 a.m. to 4 p.m. Ask for a specific pickup time, especially if someone needs a second shift off work. A license appointment alone leaves the ceremony time unresolved."
+      ],
+      [
+        "From City Hall to the Ironbound",
+        "If you are meeting family in the Ironbound after a civil ceremony, give the restaurant a contact who can adjust the seating time while you take pictures. For a faith ceremony, ask when your officiant wants the paperwork in hand. In winter, choose an indoor place for guests to wait if the first group arrives early."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-jersey-jersey-city",
+    "city": "Jersey City, NJ",
+    "title": "Jersey City wedding logistics from Grove Street to the waterfront",
+    "answer": "Call 201-547-5150 to schedule a Jersey City marriage license appointment. The clerk lists weekday license service from 8:30 a.m. to 3:30 p.m. at 280 Grove Street.",
+    "source": "https://www.jerseycitynj.gov/CityHall/clerk",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Can we arrive just before four?",
+        "The clerk publishes a 4 p.m. closing time for general office business, but the marriage license window ends half an hour earlier. Use the time given when you book. Ask which entrance to use and when the license will be available for pickup. Give your witness the confirmed meeting point instead of a general City Hall pin."
+      ],
+      [
+        "Keep the ceremony on the right shore",
+        "For a party with guests staying in Manhattan, spell out Jersey City, New Jersey on every invitation. A skyline photo can make the venue location surprisingly ambiguous. If you are traveling in, check the state guide before considering a change of ceremony address. Confirm the room and time directly with the person conducting the service."
+      ],
+      [
+        "Price a wind backup",
+        "Ask a waterfront venue to show you the room available if strong wind rules out amplified vows outdoors. Have the sound vendor quote that room too. Walk from the drop-off point to both entrances with someone who knows the step-free route. Send the shorter route to older guests and anyone arriving with a stroller."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-jersey-princeton",
+    "city": "Princeton, NJ",
+    "title": "Princeton wedding paperwork and a downtown guest plan",
+    "answer": "For a Princeton marriage license, call the municipal registrar at 609-497-7608. The online vital records portal handles certificate requests, a separate step.",
+    "source": "https://princetonnj.gov/491/Vital-Statistics",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Choose the right service",
+        "Before the wedding, use the marriage license instructions on Princeton’s Vital Statistics page. Ask the registrar which dates will work for applying and collecting the license. After the wedding, if you need a certified copy, check that the record is available before you use the certificate request portal. Keep the office contact in your calendar so either partner can follow up."
+      ],
+      [
+        "Protect the midday break",
+        "The office is at Monument Hall, One Monument Drive. Listed weekday hours are 9 a.m. to noon and 1 to 4 p.m., excluding holidays. If your group plans to meet over lunch, reserve a time on one side of that break and confirm it before arranging transport."
+      ],
+      [
+        "Plan around the academic calendar",
+        "If you are considering a downtown reception in spring, compare the date with university events before committing to a hotel block. Ask your photographer to propose a walk that stays on public routes, plus a covered alternative with permission from the property. For a chapel wedding, ask the coordinator when guests can enter and where a shuttle can wait."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-jersey-hoboken",
+    "city": "Hoboken, NJ",
+    "title": "Hoboken wedding paperwork and a short waterfront celebration",
+    "answer": "Hoboken lists a $28 cash payment for a marriage license. The city separately lists a $10 money order for a marriage certificate. Choose the service for your stage.",
+    "source": "https://hobokennj.gov/resources/vital-statistics-and-licensing",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Before you head to the office",
+        "Call the city’s general questions line at 201-420-2000, extension 1630, and ask about application times, pickup arrangements and who should attend. Review the state guide to confirm Hoboken is your issuing town. Put the application fee in a labeled envelope and keep identification with you. Photographing a payment receipt is more useful than storing a copy of an ID in shared wedding notes."
+      ],
+      [
+        "How much photography coverage fits?",
+        "For a small civil wedding followed by a waterfront walk, ask for two timelines. One can start at the ceremony entrance and end with family portraits. A longer option could include the first toast at lunch. Compare how each photographer handles a delayed start and whether walking time counts against the coverage window."
+      ],
+      [
+        "Give guests a seated alternative",
+        "A windy pier can feel much colder than a nearby restaurant. Designate a host to take guests straight to lunch while you finish pictures. Agree on an indoor family portrait location with the restaurant before the day. If your officiant is joining you, confirm who will keep track of the completed documents during the move."
+      ]
+    ]
+  },
+  {
+    "kind": "city",
+    "slug": "new-jersey-atlantic-city",
+    "city": "Atlantic City, NJ",
+    "title": "An Atlantic City wedding beyond the hotel booking",
+    "answer": "Atlantic City’s Vital Statistics Office lists marriage license services at 1301 Bacharach Boulevard, first floor, Suite 105. Call 609-347-5410 before arranging your arrival.",
+    "source": "https://www.acnj.gov/Departments/vital-statistics",
+    "verified": "2026-12-12",
+    "sections": [
+      [
+        "Check the date before reserving the room",
+        "The office lists hours of 9 a.m. to 3 p.m. Use its marriage license application link and ask which weekday you should come in and when you can collect the license. If you both live outside New Jersey, compare the municipality on the ceremony contract with the one on your application. The state guide explains why this matters."
+      ],
+      [
+        "What does the hotel actually coordinate?",
+        "Ask the event manager to identify the person conducting the ceremony, the person setting up the room and the person returning the paperwork. Write down any job still open. For a religious service, confirm that the officiant can arrive early enough for a sound check and has directions to the correct ballroom."
+      ],
+      [
+        "Give the Boardwalk its own time slot",
+        "Schedule portraits around the walk from the room to the Boardwalk, including elevators and a stop to gather relatives. During a busy summer weekend, arrange a meeting point inside the hotel away from the entrance. Ask where the group may take photos indoors if the weather changes and whether permission is needed."
+      ]
+    ]
+  }
+]

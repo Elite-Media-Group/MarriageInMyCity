@@ -1,0 +1,292 @@
+[
+  {
+    "slug": "county-oregon-hood-river",
+    "kind": "county",
+    "title": "Can we pick up a Hood River County marriage license at noon?",
+    "answer": "The county breaks for lunch between the 11:30 a.m. end of morning processing and the 1:05 p.m. restart. Call 541-386-4522 for a weekday appointment. The last afternoon window ends at 3:30.",
+    "related": [],
+    "sections": [
+      [
+        "Plan the drive around the actual appointment",
+        "If you’re coming through Hood River on the way to the wedding, confirm a slot before arranging lunch with family. Morning appointments start at nine. The county asks for photo ID and payment, so keep those with you if someone else is driving the bags ahead."
+      ],
+      [
+        "A question worth settling over breakfast",
+        "The application asks what legal names you plan to use after marriage. Talk that through together. Look up both mothers’ maiden names and your parents’ birthplaces while someone at home can answer a question. If previously divorced, have the final date available."
+      ],
+      [
+        "Check the date beside the fee",
+        "The $50 fee includes a commemorative certificate. A card adds three percent. Submitting online doesn’t remove the usual three-day wait. Read the effective date on the issued license and count the 60 days from there if your plans could shift."
+      ]
+    ],
+    "source": "https://www.hoodrivercounty.gov/marriage",
+    "localSources": [
+      "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html"
+    ],
+    "sourceLabels": [
+      "Hood River County · appointment windows and names on the form",
+      "Oregon Legislature · ORS 106.077 effective date"
+    ],
+    "verified": "2026-12-12",
+    "city": "Hood River County, OR",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 93,
+      "base": "9fce4cc4bc152c54417b35d4e96b1c701501226b",
+      "status": "Five Oregon and four Washington counties. Explicitly distinguished WA county summaries from RCW 26.04.180. Confirm date limits before release. Withheld Whatcom packet fee pending update, linked Thurston to Olympia. OR effective dates checked against ORS 106.077. Local build, originality checks and offline smoke tests passed. 915 pages; 829 new guides; 900 sitemap entries. Draft only. No paid calls, release or search submission.",
+      "next": "094 planning. Check 76 existing, add ten differentiated planning guides. Follow with 095 cities linked to 093, including Newport OR, Hood River, Astoria, Kennewick, Bellingham and Yakima where verified. Retain prior holds 093–091, 089, 087–083, 081–069, 059, 020 and inherited review and search issues."
+    }
+  },
+  {
+    "slug": "county-oregon-lincoln",
+    "kind": "county",
+    "title": "The phone call that finishes a Lincoln County, Oregon license request",
+    "answer": "After submitting the form, get both driver’s license images to the Newport office. Call 541-265-4131 to review the application and pay by card. On this route the clerk sends the marriage license back by mail.",
+    "related": [],
+    "sections": [
+      [
+        "What goes to West Olive Street",
+        "Lincoln accepts the images by fax, mail or hand delivery. The address is 225 West Olive Street, Suite 201, Newport, OR 97365. Use the fax number on the county page if you choose that route. The clerk needs both images before the license can go out."
+      ],
+      [
+        "Save a weekday quarter hour",
+        "The county estimates about 15 minutes for the process and lists issuance from 9 a.m. to 3:45 p.m. on weekdays. The license costs $60. Prefer to do it in person? Book a visit on that same phone number."
+      ],
+      [
+        "Bring up the coast ceremony while you’re connected",
+        "The clerk considers weekend requests as availability allows, including ceremonies at Don Davis Park. Ask about the date during your review. Leave room for both mail delivery and the usual three-day wait. Use the effective date the clerk marks on the license."
+      ]
+    ],
+    "source": "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html",
+    "localSources": [
+      "https://www.co.lincoln.or.us/627/Marriage-License-Ceremony-Information"
+    ],
+    "sourceLabels": [
+      "Oregon Legislature · dates marked on the license",
+      "Lincoln County Clerk · photo ID delivery, telephone review and ceremony requests"
+    ],
+    "verified": "2026-12-12",
+    "city": "Lincoln County, OR"
+  },
+  {
+    "slug": "county-oregon-clatsop",
+    "kind": "county",
+    "title": "Should we use the mail option for a Clatsop County wedding?",
+    "answer": "If you’re traveling from another state, call the clerk about completing the application by mail. If you need to request a waiver of the three-day wait, the county directs you to an in-person appointment.",
+    "related": [],
+    "sections": [
+      [
+        "Call before sending anything",
+        "Reach Clatsop at 503-325-8511. Tell the clerk when you’ll leave home for the Oregon coast, even if the actual ceremony is several days later. Ask which address will work for the return trip and what each of you should do about identification."
+      ],
+      [
+        "When traveling in person makes more sense",
+        "The online application has a Spanish option. After submitting it, book about 20 minutes to finish in person with valid photo ID. You can also ask to complete everything at an appointment if the online step won’t work for you."
+      ],
+      [
+        "Keep the payment step on the calendar",
+        "Clatsop charges a nonrefundable $60 to activate the license. The online form alone won’t do that. Let the clerk confirm the first usable date, especially if you requested a waiver. Oregon counts the 60 days of validity from the effective date."
+      ]
+    ],
+    "source": "https://clatsopcounty.gov/500/Marriage-Licenses",
+    "localSources": [
+      "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html"
+    ],
+    "sourceLabels": [
+      "Clatsop County Clerk · Spanish application, mail instructions and activation",
+      "Oregon Legislature · waiting period and waiver order"
+    ],
+    "verified": "2026-12-12",
+    "city": "Clatsop County, OR"
+  },
+  {
+    "slug": "county-oregon-jackson",
+    "kind": "county",
+    "title": "What does a shorter wait add to a Jackson County, Oregon wedding?",
+    "answer": "Jackson County lists a $38 waiver charge on top of the $67 license. If your request is granted, that brings the two charges to $105 before any card service fee. Compare that with coming in earlier.",
+    "related": [],
+    "sections": [
+      [
+        "Where the online form stops",
+        "Fill all the fields and select Finish. Keep the trip to the clerk on your calendar. You’ll show current photo identification and pay there. If you need a waiver, the request form is available in the office. Wait for an actual decision before asking the officiant to move the vows."
+      ],
+      [
+        "Why the date on the paper matters",
+        "The normal wait is three days. After the effective date you have 60 days to use the license anywhere in Oregon. Jackson County offers neither an extension nor a refund. If you’re still deciding between two weekends, check the later one before purchasing."
+      ],
+      [
+        "Which piece belongs in the frame?",
+        "Keep the decorative certificate as a souvenir. For official proof, Jackson County lists $7.75 for a certified copy once the completed license has been returned after the ceremony. Check that it’s back before making a special trip for the copy."
+      ]
+    ],
+    "source": "https://apps.jacksoncountyor.gov/marriage/Home.aspx",
+    "localSources": [
+      "https://www.oregonlegislature.gov/bills_laws/ors/ors106.html"
+    ],
+    "sourceLabels": [
+      "Jackson County Clerk · application, waiver and copy charges",
+      "Oregon Legislature · written waiver and effective date"
+    ],
+    "verified": "2026-12-12",
+    "city": "Jackson County, OR"
+  },
+  {
+    "slug": "county-oregon-benton",
+    "kind": "county",
+    "title": "Who fits in the Kalapuya building for an Oregon civil wedding?",
+    "answer": "Benton County allows the couple to bring four more people. You’ll need two witnesses, so if two friends are doing that job you have two more invitations to consider.",
+    "related": [],
+    "sections": [
+      [
+        "What if a photographer is coming?",
+        "Ask whether the photographer counts toward the four before you promise both remaining places to relatives. If a friend can take pictures, the county allows cameras and video equipment. A bouquet and simple decorations are welcome. Skip the petal toss."
+      ],
+      [
+        "A ceremony for just the two of you",
+        "If you’re traveling alone together, ask for county witnesses. The published price is $25 each. Two witnesses plus the $117 ceremony and $52 license total $219 before any card fee, waiver or certified copies. Check availability for the specific hour you want."
+      ],
+      [
+        "Make the appointments in order",
+        "Complete the license application online and arrange the visit with both photo IDs. Once you have the license, book the civil ceremony at Kalapuya. Leave three days for the normal wait and check the effective date before locking in the time."
+      ]
+    ],
+    "source": "https://re.bentoncountyor.gov/services/marriage-licenses-and-domestic-partnerships/",
+    "localSources": [
+      "https://re.bentoncountyor.gov/services/civil-ceremonies/"
+    ],
+    "sourceLabels": [
+      "Benton County Oregon · in-person licensing and waiting period",
+      "Benton County · Kalapuya ceremony room, witnesses and costs"
+    ],
+    "verified": "2026-12-12",
+    "city": "Benton County, OR"
+  },
+  {
+    "slug": "county-washington-thurston",
+    "kind": "county",
+    "title": "How late can we walk in for a Thurston County marriage license?",
+    "answer": "Reach the auditor by 4:15 p.m. on a weekday. The office closes at 4:30 and allows up to 15 minutes to process the application. If you still have to fill it in, aim earlier.",
+    "related": [
+      "washington-olympia"
+    ],
+    "sections": [
+      [
+        "Leave the laptop at home if you need to",
+        "Thurston has a computer in the lobby and offers help completing the form. You can also fill it out before visiting. Bring identification for each person with a birth date, photo and signature. The auditor lists $172, payable by cash, check or credit card with a card service charge."
+      ],
+      [
+        "When the papers are in your hands",
+        "The auditor can give you the packet on the first visit. A completed, signed and paid application on the first of the month gives the fourth as the county’s first usable date. Keep that distinction clear when handing the packet to the officiant."
+      ],
+      [
+        "For a wedding close to the deadline",
+        "Thurston describes 60 days after the wait. The state statute measures 60 days from issuance. Ask the auditor to verify the printed expiration against your ceremony date before relying on those last few days."
+      ]
+    ],
+    "source": "https://www.thurstoncountywa.gov/departments/auditor/licensing-services/marriage-licenses",
+    "localSources": [
+      "https://app.leg.wa.gov/rcw/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Thurston County Auditor · lobby application and arrival cutoff",
+      "Washington Legislature · RCW 26.04.180 on use and expiration"
+    ],
+    "verified": "2026-12-12",
+    "city": "Thurston County, WA"
+  },
+  {
+    "slug": "county-washington-benton",
+    "kind": "county",
+    "title": "What do we do with Benton County’s five-digit marriage application code?",
+    "answer": "Bring it to the auditor in Kennewick so the staff can pull up what you entered. For the in-person route, both of you still have to visit with identification. A code on the screen isn’t a license.",
+    "related": [],
+    "sections": [
+      [
+        "Find the first floor on West Okanogan",
+        "Use 7122 West Okanogan Place, Building E120. The counter lists 8:30 a.m. to 4:30 p.m. on weekdays. If you’d rather type the information there, the office has a public terminal. Write down the five digits before leaving the last screen."
+      ],
+      [
+        "What to take to the counter",
+        "The in-person license costs $172 by cash or card. A card adds 2.5 percent, or $4.30 on the license alone. Leave the checkbook at home. Ask about prepaying for certified copies if you want them mailed after the wedding."
+      ],
+      [
+        "Pin down the last usable date",
+        "Benton asks you to finish in person three to 60 days before the ceremony. Its summary counts from validation while Washington law counts expiration from issuance. Ask staff to check the exact wedding day against the issued paperwork before leaving Kennewick."
+      ]
+    ],
+    "source": "https://www.bentoncountywa.gov/government/elected_officials/auditor/licensing/marriage_licensing.php",
+    "localSources": [
+      "https://app.leg.wa.gov/rcw/default.aspx?cite=26.04.180"
+    ],
+    "sourceLabels": [
+      "Benton County Auditor · Kennewick counter, portal and reference number",
+      "Washington Legislature · statutory date limits"
+    ],
+    "verified": "2026-12-12",
+    "city": "Benton County, WA"
+  },
+  {
+    "slug": "county-washington-whatcom",
+    "kind": "county",
+    "title": "Can we sign Whatcom County’s remote marriage packet on different days?",
+    "answer": "Yes. The auditor’s packet lets you have each signature notarized on a different day. Work out how the original will get from the first signer to the second and then to Bellingham.",
+    "related": [],
+    "sections": [
+      [
+        "Keep the bottom section with the original",
+        "Check the application details before either notary visit. Fill in the wedding date and contact information on the return slip. The packet directs the original and slip to Marriages at the Whatcom County Auditor, 311 Grand Avenue, Suite 103, Bellingham, WA 98225."
+      ],
+      [
+        "Decide who answers the payment call",
+        "The form gives you a phone payment option for a card with a convenience charge. A money order or cashier’s check payable to the Whatcom County Auditor works by mail. Personal checks aren’t accepted. Confirm the current amount at 360-778-5100 before mailing."
+      ],
+      [
+        "Will you still be home for the second envelope?",
+        "Choose pickup or mail for the issued packet. Whatcom starts the three-day wait when it processes the application and payment. Its guidance describes validity after that wait, while state law measures expiration from issuance. Ask for both usable dates before traveling."
+      ]
+    ],
+    "source": "https://app.leg.wa.gov/rcw/default.aspx?cite=26.04.180",
+    "localSources": [
+      "https://www.whatcomcounty.us/DocumentCenter/View/50761/Remotemarriagenotarypacketinstructions?bidId=#page=1"
+    ],
+    "sourceLabels": [
+      "Washington Legislature · application date and issuance limits",
+      "Whatcom County Auditor · notary packet and delivery choices"
+    ],
+    "verified": "2026-12-12",
+    "city": "Whatcom County, WA"
+  },
+  {
+    "slug": "county-washington-yakima",
+    "kind": "county",
+    "title": "Can a judge conduct our Yakima wedding in Spanish?",
+    "answer": "Yes. The county’s marriage ceremony page says all its listed judges can perform the service in Spanish. Use the wedding appointment form to request a time and confirm the meeting place with the judge.",
+    "related": [],
+    "sections": [
+      [
+        "Compare Thursday and Friday at 5:15",
+        "The published early evening slots include 5:15 p.m. For that time the listed ceremony charge is $120 Monday through Thursday and $150 Friday. Ask about your location when requesting a quote. The page lists North Town Coffeehouse at 32 North Front Street."
+      ],
+      [
+        "Leave a separate line for the license",
+        "The Yakima auditor lists the license starting at $176. Cards carry an extra fee, and another $4 can get a certified copy mailed automatically. If you start online and finish in the office, bring government photo IDs and arrive together."
+      ],
+      [
+        "Work backward from the appointment",
+        "Yakima gives Wednesday issuance for a Saturday wedding as an example of its three-day wait. For a date near expiration, check with the auditor. The county describes 60 days after waiting, while the Washington statute says 60 days from issue."
+      ]
+    ],
+    "source": "https://app.leg.wa.gov/rcw/default.aspx?cite=26.04.180",
+    "localSources": [
+      "https://www.yakimacounty.us/438/Marriage-Ceremonies",
+      "https://yakimacounty.us/253/Marriage-License"
+    ],
+    "sourceLabels": [
+      "Washington Legislature · RCW 26.04.180 timing",
+      "Yakima County · Spanish ceremonies and judge scheduling",
+      "Yakima County Auditor · application choices and certified copies"
+    ],
+    "verified": "2026-12-12",
+    "city": "Yakima County, WA"
+  }
+]
