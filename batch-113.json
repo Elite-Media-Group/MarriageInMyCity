@@ -1,0 +1,208 @@
+[
+  {
+    "slug": "county-illinois-dupage",
+    "kind": "county",
+    "city": "DuPage County, IL",
+    "title": "Which County Farm Road address should we give our DuPage wedding guests?",
+    "answer": "Send guests to 505 N. County Farm Road in Wheaton for the wedding. The two of you will have been to 421 on the same road for the license.",
+    "sections": [
+      [
+        "Book the court date first",
+        "The circuit clerk starts with a ceremony reservation and collects $10 plus a $5 convenience charge. Settle the day with everyone who needs to be there before paying. DuPage warns that missing the ceremony won’t get you a refund."
+      ],
+      [
+        "Go back online, then go to 421",
+        "Once you have the date, follow the license link on the registration page. Finish that part online, then both visit the County Clerk with identification, proof of age and $35. Check timing with that office at 630-407-5500 before choosing your visit."
+      ],
+      [
+        "Save the camera for Courtroom 2010",
+        "At 505, tell security you’re there for a wedding. Take the elevators on the right to the second floor with your license. Registration opens at 11:30 a.m. and private ceremonies go in arrival order. Ask your friend to photograph the two of you inside the wedding courtroom. Hallway photos aren’t permitted."
+      ]
+    ],
+    "related": [],
+    "source": "https://dupagecircuitclerk.gov/WeddingApp/WeddingRegistration.html",
+    "localSources": [],
+    "sourceLabels": [
+      "DuPage Circuit Clerk · Wheaton wedding registration, license visit and camera policy"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 113,
+      "base": "5fe73d116f8243d63f010c24dc2b534662ee78dd",
+      "status": "Seven Illinois counties. Separated courthouse eligibility, reservations, proof and payment. Recheck LaSalle brochure date and defer Tazewell, Madison, McHenry, Adams and Kendall pending readable current sources. Local build, metadata, originality, links, XML and offline smoke passed. 1073 pages; 987 new guides; 1058 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "114 Indiana then 115 Ohio and 116 Michigan. Recheck county coverage toward 500 and hold older guide revisions for authorized review. Verify recent-divorce timing directly with Cumberland vs Johnston. Exclude legacy youth guidance on Gaston and Forsyth NC pages. Retain Georgia deferrals in 111. Recheck Munsinger group of 12 with city. Recheck Florida printed expiry vs issuance/effective language (110), Lee and Manatee access. Hold Brazoria, Galveston, Nueces, Bell, Lubbock, Carver MN, Racine, Marathon, Sheboygan and Outagamie for accessible final documents.  Keep San Jose, Contra Costa, Sonoma, Blair, Lackawanna, La Paz and Yuma on source hold. Preserve editorial, release and source checks in 096–104, 093–091, 089, 087–083, 081–069, 059 and 020 including WA expiry, NM fee and two XML omissions."
+    }
+  },
+  {
+    "slug": "county-illinois-champaign",
+    "kind": "county",
+    "city": "Champaign County, IL",
+    "title": "Can our whole family come to a Champaign County courthouse wedding?",
+    "answer": "The court welcomes as many guests as you like. Everyone goes through screening, so send relatives to 101 E. Main Street in Urbana early enough for you to be upstairs at 11:30.",
+    "sections": [
+      [
+        "Keep Washington Street for license business",
+        "For the marriage license, contact the County Clerk at 1776 E. Washington Street, 217-384-3720. The other number, 217-384-3707, is for a weekday courthouse wedding appointment. You can also reserve through the court’s online calendar. County holidays are excluded."
+      ],
+      [
+        "Let one person watch the door",
+        "If relatives are bringing wrapped gifts or bags, each item has to go through the X-ray machine. Everyone walks through a metal detector. Ask a sibling to meet late arrivals so you can take the valid license, both photo IDs and $10 cash to Room 327 on the third floor for check-in."
+      ],
+      [
+        "Choose a quiet camera",
+        "The court lets someone record the ceremony on a phone. It also requires phones to stay silent in the building. Have your volunteer try recording with the sound alerts off at home, then check playback together so you know you can hear both voices."
+      ]
+    ],
+    "related": [],
+    "source": "https://champaigncountyil.gov/CircuitCourt/WeddingInfo.php",
+    "localSources": [],
+    "sourceLabels": [
+      "Champaign County Circuit Court · Urbana addresses, Room 327 and guest screening"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-illinois-rock-island",
+    "kind": "county",
+    "city": "Rock Island County, IL",
+    "title": "Which stop on Third Avenue comes first for a Rock Island County wedding?",
+    "answer": "Start on the first floor at 1504 Third Avenue for your license. Once you have it, you can book the judge at 1317 Third Avenue. Don’t try to fit both visits into one afternoon.",
+    "sections": [
+      [
+        "Check which side of the river gets the vows",
+        "A Rock Island County license stays in Rock Island County. If you’re weighing dinner in Davenport and a ceremony here, agree on the ceremony location before applying. Both of you go to the County Building with a valid driver’s license or state ID. The clerk charges $35 and rules out personal checks."
+      ],
+      [
+        "Leave the packet intact",
+        "Plan for the usual overnight wait and call 309-558-3259 for the judge’s calendar once you’ve obtained the license. Resist the urge to pull out just the page that looks important. The court wants the entire packet back with you."
+      ],
+      [
+        "Give your party the earlier time",
+        "Count back fifteen minutes from your appointment for arrival in Suite 304 on the courthouse’s third floor. Have exactly $10 in cash. Tell security you’re with the wedding party and silence phones before going inside. The camera exception here is specific to marriage ceremonies."
+      ]
+    ],
+    "related": [],
+    "source": "https://rockislandcountyil.gov/295/Marriage-Licenses",
+    "localSources": [
+      "https://www.rockislandcountyil.gov/169/Scheduling-Marriage-Ceremonies"
+    ],
+    "sourceLabels": [
+      "Rock Island County Clerk · license limits and overnight wait",
+      "Court Administrator · Third Avenue addresses, courthouse packet and arrival"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-illinois-dekalb",
+    "kind": "county",
+    "city": "DeKalb County, IL",
+    "title": "Can two visitors get married by a judge at the DeKalb County Courthouse?",
+    "answer": "If neither partner lives in DeKalb or Kendall County, the clerk says you don’t qualify for that courthouse ceremony. The county can still issue a license to out-of-state visitors getting married in DeKalb County.",
+    "sections": [
+      [
+        "Put the residence question to the right office",
+        "The clerk flags a courthouse rule effective July 2025. If one of you lives in Kendall County and you’d like a DeKalb judge, call 815-895-7160 to arrange the ceremony. Ask what to bring to establish the qualifying address when you reserve."
+      ],
+      [
+        "Where the Kendall connection ends",
+        "Living in Kendall can help you get on that calendar. A license issued there won’t travel with you to a DeKalb ceremony. Use the clerk in the county where you’ll actually stand together for the vows, even if your reception is back home."
+      ],
+      [
+        "Can a parent get things started?",
+        "A relative with power of attorney still can’t sign for you. Both partners have to sign in the clerk’s presence. The office estimates about twenty minutes for processing. If one partner is flying in later, wait to plan the joint visit until you know that arrival time."
+      ]
+    ],
+    "related": [],
+    "source": "https://dekalbcountyclerkil.gov/marriage-or-civil-union-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "DeKalb County Clerk · application signatures and Administrative Order 25-04"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-illinois-lasalle",
+    "kind": "county",
+    "city": "LaSalle County, IL",
+    "title": "How early should we call for a Friday wedding with a LaSalle County judge?",
+    "answer": "Call 815-434-0786 at least a week ahead. The clerk lists Wednesday and Friday ceremonies. Thursday may still work to pick up a license for Friday, but it’s too late to start arranging the judge.",
+    "sections": [
+      [
+        "Check the actual spot before you settle on Ottawa",
+        "If a park ceremony is still in the running, give the clerk the specific location at 815-434-8202. The office offers help determining the county. A LaSalle license can’t follow you across the county line if you change your mind about the courthouse."
+      ],
+      [
+        "Treat four as the end of the drive",
+        "Both partners should reach 707 E. Etna Road in Ottawa by 4 p.m. on a weekday even though the office stays open until 4:30. Bring proof of age such as a valid passport and budget $35. Allow at least the day before the ceremony for issuance under the ordinary rule."
+      ],
+      [
+        "Order the pair together",
+        "If each of you needs a certified copy, a single written request comes to $23 at the posted rates. The second costs $5 when issued with the first. Include the wedding date and spell both names just as you entered them on the application."
+      ]
+    ],
+    "related": [],
+    "source": "https://lasallecountyil.gov/293/Marriage-License-Information",
+    "localSources": [],
+    "sourceLabels": [
+      "LaSalle County Clerk · judge scheduling, Ottawa counter and same-order copies"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-illinois-kankakee",
+    "kind": "county",
+    "city": "Kankakee County, IL",
+    "title": "Can we use a Kankakee County marriage license the day we pick it up?",
+    "answer": "The clerk starts the 60-day window the following day. If you’re coming into Kankakee for a Monday wedding, set aside a weekday the week before or make an earlier trip.",
+    "sections": [
+      [
+        "Start with the judge’s availability",
+        "Call the Circuit Court at 815-936-5700 if you want a judge to marry you. Once you have a possible date, check it against your travel plans. The County Administration Building at 189 E. Court Street takes license applications Monday through Friday from 8:30 a.m. to 4:30 p.m."
+      ],
+      [
+        "Two people at the counter",
+        "A partner arriving on Sunday misses that Friday errand. Both of you need to be there. Bring proof of age such as a valid driver’s license. If your divorce was a year ago or less, the clerk asks for proof of the decree as well."
+      ],
+      [
+        "Allow for a second copy",
+        "Set aside $60 for the Kankakee license and make sure the vows will be in the county. For a household that will need three certified copies afterward, pencil in another $18. The first costs $10 and the two extras add $4 apiece."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.kankakeecountyclerk.gov/records/marriage-licenses/",
+    "localSources": [],
+    "sourceLabels": [
+      "Kankakee County Clerk · Court Street counter, license dates and circuit court number"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-illinois-jackson",
+    "kind": "county",
+    "city": "Jackson County, IL",
+    "title": "Which Jackson County office gets the $10 courthouse wedding payment?",
+    "answer": "Pay the Circuit Clerk in advance for the judge’s ceremony. The County Clerk handles the $50 license. Booking time with the judge’s administrative secretary is a separate step.",
+    "sections": [
+      [
+        "Write the last four digits beside each errand",
+        "For license questions use 618-687-7360. For the advance ceremony payment use 618-687-7300. Ask to get on the judge’s calendar well ahead of your wedding. You’ll need an appointment even if the two of you plan to come alone."
+      ],
+      [
+        "Look up the county as well as the date",
+        "The online application link is on the County Clerk’s page. For a past divorce, find the month, year, county and state. If a previous spouse died, the office asks for the date of death and the county and state where it happened. That might be somewhere other than your home county."
+      ],
+      [
+        "Finish in person by midafternoon",
+        "Both of you should arrive by 3:30 p.m. with photo ID and Social Security numbers ready. Leave at least one day between applying and the wedding. Take the 60-day validity period into account if you’re making a special trip to Jackson County well ahead of the ceremony."
+      ]
+    ],
+    "related": [],
+    "source": "https://jacksoncounty-il.gov/200/Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Jackson County Clerk · online application, document details and judge arrangements"
+    ],
+    "verified": "2026-12-12"
+  }
+]
