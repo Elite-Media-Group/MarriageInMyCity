@@ -1,0 +1,289 @@
+[
+  {
+    "slug": "congaree-boardwalk-water",
+    "kind": "travel",
+    "title": "Can we count on a full loop at Congaree on our honeymoon?",
+    "answer": "Check the flood report before leaving for the Harry Hampton Visitor Center. Even sections of the boardwalk can go under water. The published 2.6 miles assumes the entire route is passable.",
+    "related": [
+      "charleston-fort-sumter-docks"
+    ],
+    "sections": [
+      [
+        "Read the river report together",
+        "The conditions page links to readings for Cedar Creek and the Congaree River at different points. If you’re unsure which one affects the walk you have in mind, call the visitor center for the status of the boardwalk itself. An old picture of dry planks tells you very little here."
+      ],
+      [
+        "A slow start above the trees’ roots",
+        "The elevated approach drops from a bluff into bottomland forest. Look for the change from pines and oaks to bald cypress and tupelo in the low ground. Pick a bench and spend a few minutes listening before either of you reaches for a camera."
+      ],
+      [
+        "When a section is closed",
+        "Ask staff which stretch is open from the bluff and where you’ll need to turn. If you have to retrace your steps, allow the same time back. Save the full circuit for another visit."
+      ]
+    ],
+    "source": "https://www.nps.gov/cong/planyourvisit/conditions.htm",
+    "localSources": [
+      "https://www.nps.gov/cong/planyourvisit/trail-information.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Congaree conditions and floodplain alerts",
+      "National Park Service · Boardwalk Trail surfaces and mileage"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 100,
+      "base": "f11915a54dedd110eab48ab12fb4b13cca8cbadc",
+      "status": "Nine Southeast honeymoon guides. Checked prior park coverage, travel arithmetic, seasonal schedules and partial Kirby Storter closure. Recheck park alerts and links before release. Local build, originality, XML, metadata, links and offline smoke passed. 981 pages; 895 new guides; 966 sitemap entries. Draft only. No paid activity, deployment or indexing submission.",
+      "next": "101 research California license offices in Alameda, Contra Costa, Marin, Napa, San Mateo, Santa Clara, Santa Cruz, Sonoma and Solano. Then 102 final eight travel. Keep 096–098 source checks and 100 park alerts. Carry forward source and release holds in 093–091, 089, 087–083, 081–069, 059, 020 including WA expiry, NM fee, older copy review and two XML exclusions."
+    }
+  },
+  {
+    "slug": "charleston-fort-sumter-docks",
+    "kind": "travel",
+    "title": "Which Fort Sumter ferry fits a Charleston honeymoon dinner?",
+    "answer": "Look at your dinner address before choosing a departure. Liberty Square is at 340 Concord Street in Charleston. Patriots Point is at 40 Patriots Point Road in Mount Pleasant. Each tour takes about two hours and fifteen minutes.",
+    "related": [
+      "congaree-boardwalk-water"
+    ],
+    "sections": [
+      [
+        "Put the dock on both calendars",
+        "One of you may have booked the harbor trip while the other planned dinner. Read the departure point on the reservation aloud before arranging a ride. Using Fort Sumter as the destination leaves the driver to guess which side you need."
+      ],
+      [
+        "Count backward from the table",
+        "Say you have a six o’clock dinner and want an hour ashore to get ready. Subtracting the tour length from five gives 2:45 as your latest theoretical departure. Look at actual sailings and choose an earlier one for breathing room."
+      ],
+      [
+        "If the flag ceremony matters more",
+        "Visitors on the first and final trips may get to help with the flag. Consider the first boat to protect your evening. Every crossing includes the option of a ranger program, and the ferry still requires tickets even though the fort has no federal entrance charge."
+      ]
+    ],
+    "source": "https://www.nps.gov/fosu/faqs.htm",
+    "localSources": [],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Fort Sumter departure addresses, tour length and ranger programs"
+    ]
+  },
+  {
+    "slug": "macon-ocmulgee-main-trail",
+    "kind": "travel",
+    "title": "Why wait until nine for a honeymoon walk at Ocmulgee Mounds in Macon?",
+    "answer": "The park normally opens at eight, but the Earth Lodge and visitor center open at nine. If the lodge is what brought you here, start with its opening in mind.",
+    "related": [
+      "lookout-mountain-point-park"
+    ],
+    "sections": [
+      [
+        "The half mile is one way",
+        "The Main Trail connects the Earth Lodge, Trading Post site and Great Temple Mound complex. Walking back the same way gives you about a mile in all. The park suggests thirty to ninety minutes for this outing. Leave room at the long end if you enjoy reading together."
+      ],
+      [
+        "Three changes underfoot",
+        "There’s a rise approaching the lodge, another at the railroad bridge and a grassy stretch near the Trading Post. Remember the narrower path down toward the Great Temple Mound parking lot will be uphill on the way back. Stay on the paths and off the mounds."
+      ],
+      [
+        "Breakfast before the lodge",
+        "If you’re already here at eight on a regular opening day, take breakfast to the designated picnic area. That keeps the meal where the park allows it and gives you time to explore the visitor center when it opens."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/main-trail.htm",
+    "localSources": [
+      "https://www.nps.gov/ocmu/planyourvisit/basicinfo.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Ocmulgee Main Trail grade and length",
+      "National Park Service · Earth Lodge hours and designated picnic area"
+    ]
+  },
+  {
+    "slug": "lookout-mountain-point-park",
+    "kind": "travel",
+    "title": "Where should we start a morning together on Lookout Mountain?",
+    "answer": "For the view over Chattanooga from Point Park, plan around the 8:30 a.m. opening of the main gate. A sunrise itinerary can put you at a closed entrance.",
+    "related": [
+      "gatlinburg-roaring-fork-drive"
+    ],
+    "sections": [
+      [
+        "Find the painting first",
+        "Just outside Point Park, the Lookout Mountain Battlefield Visitor Center has a large painting called The Battle Above the Clouds. Spend a few minutes with it before heading to the overlook. Try to pick out the same slopes once you have the city below you."
+      ],
+      [
+        "Follow the paved walk",
+        "Make a circuit together past the monuments. Look for the New York Peace Memorial, the largest in the park. At the point of the mountain, see if you can trace the bend in the river below the Ochs Memorial Observatory."
+      ],
+      [
+        "When clouds hide the river",
+        "Ask whether the Ochs exhibits on photography and Moccasin Bend are open that day. If the view has vanished, those pictures may be the part you remember. The visitor center outside the gate normally closes at five Eastern and observes Christmas and New Year’s Day closures."
+      ]
+    ],
+    "source": "https://www.nps.gov/chch/learn/lookout-mountain.htm",
+    "localSources": [
+      "https://www.nps.gov/chch/planyourvisit/hours.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Point Park overlooks and nearby exhibits",
+      "National Park Service · Main gate and visitor center hours"
+    ]
+  },
+  {
+    "slug": "gatlinburg-roaring-fork-drive",
+    "kind": "travel",
+    "title": "Can we see a waterfall on a Gatlinburg honeymoon without a long hike?",
+    "answer": "Look for the Place of a Thousand Drips on the rock wall near the end of Roaring Fork Motor Nature Trail. You can see it from the road when the seasonal drive is open.",
+    "related": [
+      "cades-cove-honeymoon"
+    ],
+    "sections": [
+      [
+        "The turn at light eight",
+        "Follow Historic Nature Trail Road out of Gatlinburg toward Cherokee Orchard. Pass the second Rainbow Falls parking area and watch for the right turn onto the one-way drive. Check road status first. The narrow 5.5-mile route excludes trailers, buses and motor homes."
+      ],
+      [
+        "Two very different outings",
+        "Rainbow Falls is a moderately strenuous 5.4-mile walk round trip. That’s almost the length of the whole drive. For a gentler morning, explore the Ogle farmstead before entering the loop and keep the roadside waterfall for later."
+      ],
+      [
+        "Let the passenger do the looking",
+        "Parking at the Grotto Falls trailhead can be scarce. Get a parking tag before coming into this area if you plan to stop. Use permitted spaces fully off the road. Ask the passenger to watch for the falls toward the end so the driver can keep an eye on the bends."
+      ]
+    ],
+    "source": "https://www.nps.gov/grsm/planyourvisit/roaringfork.htm",
+    "localSources": [],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Roaring Fork road access, vehicle restrictions and waterfall stops"
+    ]
+  },
+  {
+    "slug": "kill-devil-hills-flight-line",
+    "kind": "travel",
+    "title": "Do we have to climb Big Kill Devil Hill to see where the first flight began?",
+    "answer": "Start on the flat ground at the First Flight Boulder. That’s where the powered flights began. The monument up on the hill marks ground the Wright brothers used for glider tests.",
+    "related": [
+      "ocracoke-hatteras-two-landings"
+    ],
+    "sections": [
+      [
+        "Why two town names turn up",
+        "The brothers called the area Kitty Hawk after the closest town at the time. Today the memorial is in Kill Devil Hills. Save the national memorial in your map so you both head for the same place on a morning away from the beach."
+      ],
+      [
+        "Start with a guess",
+        "Standing by the boulder, each pick a spot where you think the first flight ended. Follow the Flight Line together and see whose guess came closer. It’s a different way to take in the distance before looking back from above."
+      ],
+      [
+        "Decide together about the hill",
+        "The sidewalk is paved but steep enough that the park advises against the climb for manual and powered wheelchair users. At the top, steps lead to the doors. A paved path circles the monument for views without taking those last stairs."
+      ]
+    ],
+    "source": "https://www.nps.gov/wrbr/learn/frequently-asked-questions.htm",
+    "localSources": [
+      "https://www.nps.gov/thingstodo/walk-to-the-monument.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Wright brothers flight sites and local names",
+      "National Park Service · Big Kill Devil Hill path and access limits"
+    ]
+  },
+  {
+    "slug": "abbott-lake-or-sharp-top",
+    "kind": "travel",
+    "title": "Abbott Lake or Sharp Top for a first morning at Peaks of Otter?",
+    "answer": "If you want an easy mile together, take the loop around Abbott Lake. Sharp Top’s mile and a half only gets you to the summit. The park suggests about three hours for the full hike.",
+    "related": [
+      "blue-ridge-parkway-wedding"
+    ],
+    "sections": [
+      [
+        "A walk before checking out",
+        "Abbott Lake takes you through woods and open field with views close to the water. The park marks it accessible. For a couple leaving after breakfast, a single circuit lets you see both sides of the lake without needing a ride back."
+      ],
+      [
+        "When you have the morning free",
+        "The steep climb from the Nature Center across the Parkway from the visitor center accounts for two of those three hours. Add half an hour if you want the Buzzard’s Roost spur. Carry water for the summit, where there’s none to drink."
+      ],
+      [
+        "How close does the bus get?",
+        "The seasonal service can take you to within a quarter mile of the top. Ask about both directions and the remaining climb before choosing a one-way ticket. The park prohibits walking the bus road, so plan the downhill hike on the trail."
+      ]
+    ],
+    "source": "https://www.nps.gov/blri/planyourvisit/peaks-otter-trails.htm",
+    "localSources": [],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Peaks of Otter trail lengths, grades and seasonal bus"
+    ]
+  },
+  {
+    "slug": "royal-palm-two-trails",
+    "kind": "travel",
+    "title": "Two short Everglades walks from one honeymoon stop at Royal Palm",
+    "answer": "Start with Anhinga for open marsh and save Gumbo Limbo for shade. Together the two round trips add up to about 1.2 miles, both starting in the Royal Palm visitor area.",
+    "related": [
+      "big-cypress-boardwalk-choice",
+      "convoy-point-jetty-date"
+    ],
+    "sections": [
+      [
+        "Before you leave the car",
+        "Royal Palm has an unusual parking advisory. Black vultures sometimes damage wipers and weather stripping, especially on winter mornings. Check the park’s vehicle protection guidance when you arrive. There’s a limited supply of tarps with fasteners on site."
+      ],
+      [
+        "Let the marsh take its time",
+        "Anhinga covers eight tenths of a mile over pavement and boardwalk. In winter the lower water can bring fish, turtles and birds into a smaller stretch of the slough. Find a spot out of the way and watch the water before moving on."
+      ],
+      [
+        "A change of light",
+        "Gumbo Limbo adds four tenths of a mile on a paved, wheelchair-accessible path. Switch from looking into the water to looking up among the palms and air plants. If you only have time for one walk and want shade, begin here instead."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+    "localSources": [
+      "https://www.nps.gov/ever/planyourvisit/gumbo-limbo-trail.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Everglades marsh walk and Royal Palm vehicle advisory",
+      "National Park Service · Gumbo Limbo loop and shaded hammock"
+    ]
+  },
+  {
+    "slug": "big-cypress-boardwalk-choice",
+    "kind": "travel",
+    "title": "Which Big Cypress boardwalk should we plan for on a Florida road trip?",
+    "answer": "H.P. Williams offers a short walk beside the water. Kirby Storter’s page still flags partial access after the 2025 fire. Check the latest notice before counting on reaching the far overlook.",
+    "related": [
+      "royal-palm-two-trails"
+    ],
+    "sections": [
+      [
+        "The picture that can fool you",
+        "The virtual walk at Kirby Storter shows the boardwalk before the fire. The full mile out and back crosses sawgrass prairie into cypress and ends at a deeper pool. Ask how much is open now if that pool is the reason you’re stopping along Highway 41."
+      ],
+      [
+        "A smaller stop with lunch",
+        "H.P. Williams has a 200-meter boardwalk with one accessible entry point, picnic tables and a vault toilet. Plan lunch here if one of you is eager to watch birds and the other mostly wants a break from driving."
+      ],
+      [
+        "Give the water a few minutes",
+        "Try looking along the banks for turtles while your partner watches for herons or anhingas. Show each other where you’re looking before moving along the rail. The park lists alligators among the possible sightings, so enjoy the view from the boardwalk and leave room for surprises."
+      ]
+    ],
+    "source": "https://www.nps.gov/bicy/planyourvisit/kirby-storter-roadside-park.htm",
+    "localSources": [
+      "https://www.nps.gov/bicy/planyourvisit/hp-williams-roadside-park.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Kirby Storter fire recovery notice and former route",
+      "National Park Service · H.P. Williams viewing area and picnic facilities"
+    ]
+  }
+]
