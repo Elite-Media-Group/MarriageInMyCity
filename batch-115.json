@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "county-ohio-mahoning",
+    "kind": "county",
+    "city": "Mahoning County, OH",
+    "title": "Can we get a certified Mahoning County marriage record at the library?",
+    "answer": "Yes. Call the Public Library of Youngstown and Mahoning County at 330-744-8636 to find the right location. The court lists $3.50 in cash per certified copy there.",
+    "sections": [
+      [
+        "If you’re already downtown",
+        "You can save the extra trip and fifty cents per copy by going to Probate Court on the first floor at 120 Market Street in Youngstown. The court charges $3 per copy and accepts cash or a credit card with a service charge."
+      ],
+      [
+        "For couples still planning the ceremony",
+        "The library option comes later. For the license you need an in-person appointment at the courthouse. The court recommends scheduling at least a month ahead of the ceremony while keeping issuance inside the 60-day window. Have your date and officiant’s name settled before you book."
+      ],
+      [
+        "Look in both document folders",
+        "Mahoning asks each partner for a certified birth certificate as well as valid photo ID and proof of Social Security number such as a W-2. Check both sets against the full list, including prior marriage documents where applicable. The court says it reschedules incomplete appointments."
+      ]
+    ],
+    "related": [],
+    "source": "https://treasurer.mahoningcountyoh.gov/720/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Mahoning Probate Court · appointment checklist and library copy service"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 115,
+      "base": "b92da0c768a171429294768e6a87c934418f5723",
+      "status": "Seven Ohio county guides. Checked separate judicial lines, advance submission deadlines, copy routes and county-specific payment instructions. Local build, metadata, originality, links, XML and offline smoke passed. 1088 pages; 1002 new guides; 1073 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "116 Michigan then 117 Missouri, 118 Kentucky. Continue toward 500 counties without copying earlier coverage. Hold Medina waiting language and Portage, Warren, Erie, Clermont source access. Retain 114 holds. Recheck Floyd payment conflict and Boone application vs issuance language. Keep Illinois 113 source holds. Verify recent-divorce timing directly with Cumberland vs Johnston. Exclude legacy youth guidance on Gaston and Forsyth NC pages. Retain Georgia deferrals in 111. Recheck Munsinger group of 12 with city. Recheck Florida printed expiry vs issuance/effective language (110), Lee and Manatee access. Hold Brazoria, Galveston, Nueces, Bell, Lubbock, Carver MN, Racine, Marathon, Sheboygan and Outagamie for accessible final documents.  Keep San Jose, Contra Costa, Sonoma, Blair, Lackawanna, La Paz and Yuma on source hold. Preserve editorial, release and source checks in 096–104, 093–091, 089, 087–083, 081–069, 059 and 020 including WA expiry, NM fee and two XML omissions."
+    }
+  },
+  {
+    "slug": "county-ohio-trumbull",
+    "kind": "county",
+    "city": "Trumbull County, OH",
+    "title": "What’s the deadline for a Monday marriage appointment in Trumbull County?",
+    "answer": "On a typical week, get the paperwork to Probate Court before 2 p.m. Friday. The cutoff falls on the preceding business day, so a Friday court holiday moves your deadline earlier.",
+    "sections": [
+      [
+        "Make the call before sending records",
+        "Call 330-675-2521 during business hours for a confirmed appointment. If neither of you lives in Ohio, make sure the vows will be in Trumbull County first. Then use the submission address on the court’s own page. Confirm it directly before sending personal documents."
+      ],
+      [
+        "Do a Thursday review together",
+        "Check the application for the name of the person expected to marry you. Include copies of both birth certificates and both photo IDs along with the completed form. Look at the court’s extra instructions for any previous marriages. Missing the afternoon cutoff can cost you your appointment."
+      ],
+      [
+        "Pack the paperwork a second time",
+        "Both people need to appear with everything they submitted. A copy sent in advance won’t replace the certified divorce or dissolution decree the court expects to see in person. Set aside exactly $44 if paying cash, or allow for a processing charge on a card."
+      ]
+    ],
+    "related": [],
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://www.trumbullprobate.org/marriage"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code 3101.05 · probate jurisdiction and application details",
+      "Trumbull County Probate Court · advance documents, cutoff and originals"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-ohio-licking",
+    "kind": "county",
+    "city": "Licking County, OH",
+    "title": "Which Newark courthouse should we use for a Licking County wedding?",
+    "answer": "Start with the license on the first floor at 1 North Park Place. The ceremony address depends on which judge agrees to marry you. Check the court name before sending directions.",
+    "sections": [
+      [
+        "Missed the online cutoff?",
+        "Call 740-670-5624 for the license appointment. A Tuesday morning visit means getting the online application in by the same time Monday, at least 24 hours ahead. If that window has closed, the court also lets you apply in person at the appointment."
+      ],
+      [
+        "Two numbers for North Park Place",
+        "For a ceremony through the Probate-Juvenile Court, the county lists 740-670-5714. It’s easy to see the same first-floor address on both pages and assume one call covers everything. Ask the judge’s office for a ceremony time separately."
+      ],
+      [
+        "East Main or West Main matters",
+        "The Municipal Court listing sends couples to 40 West Main Street. Several other judges on the county list have offices at 75 East Main. Before anyone parks, have the person who took the reservation confirm the building and room. Give your family that location and keep the license errand on your own calendar."
+      ]
+    ],
+    "related": [],
+    "source": "https://lickingcounty.gov/depts/probate/marriage_license/applying_for_a_marriage_license.htm",
+    "localSources": [
+      "https://lickingcounty.gov/depts/probate/marriage_license/marriage_ceremony_information.htm"
+    ],
+    "sourceLabels": [
+      "Licking County Probate Court · online deadline and in-person option",
+      "Licking County · separate judicial calendars and Newark addresses"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-ohio-miami",
+    "kind": "county",
+    "city": "Miami County, OH",
+    "title": "What do we do with Miami County’s ten-digit marriage tracking number?",
+    "answer": "Save the confirmation page and send it to Probate Court using the email link in the county’s instructions. The court uses that step to schedule your visit together.",
+    "sections": [
+      [
+        "Stay on the page after submitting",
+        "Give the confirmation a moment to appear. Check the details you entered and print the page or take a picture. It contains more than the tracking number, so keep it out of the shared wedding album and check the recipient before emailing it."
+      ],
+      [
+        "When the only computer is at court",
+        "You still need to arrange an appointment by email. Allow an hour if you’ll use the public terminal there. On Fridays the posted opening is 8:30 a.m., half an hour later than Monday through Thursday. Flag any urgent timing issue in your first message."
+      ],
+      [
+        "Decide whether to leave five dollars extra",
+        "The license costs $55, with a $2 convenience charge for card payment. You can prepay $5 for two certified copies. The court mails those once proof of the marriage comes back, so give an address where you’ll be getting mail after the wedding."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.miamicountyohio.gov/marriage-license-procedures/",
+    "localSources": [],
+    "sourceLabels": [
+      "Miami County Probate Court · tracking page, shared terminal and prepayment"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-ohio-lorain",
+    "kind": "county",
+    "city": "Lorain County, OH",
+    "title": "How many divorce records should we bring to Lorain County Probate Court?",
+    "answer": "Lorain wants the details of every previous divorce and a copy of the final decree for the most recent one. Make a separate entry for each case before your appointment in Elyria.",
+    "sections": [
+      [
+        "Start with the case number",
+        "For every divorce, write down the county and state, date of finalization and case number. Two cases in the same county are particularly easy to mix up. Match the date and number on your latest final decree to the last entry on your list."
+      ],
+      [
+        "Use the appointment line",
+        "Call 440-329-5295 to reserve a time together. The court rules out walk-ins. Put the Justice Center at 225 Court Street, Room 611, in your directions. Take valid government photo IDs and have both Social Security numbers available."
+      ],
+      [
+        "Put the cash beside the decree",
+        "Lorain charges $57 in cash. If you’re waiting on a decision about postponing the wedding, keep the 60-day life of the license in mind. Letting it expire means applying and paying that fee again. The court’s $1 certified copy request is for copies of an existing record."
+      ]
+    ],
+    "related": [],
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://probate.loraincounty.com/probate/marriage_licenses.shtml"
+    ],
+    "sourceLabels": [
+      "Ohio law · details for each earlier divorce",
+      "Lorain County Probate Court · Elyria appointments, latest decree and cash fee"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-ohio-richland",
+    "kind": "county",
+    "city": "Richland County, OH",
+    "title": "Who schedules a Mansfield Municipal Court wedding in Richland County?",
+    "answer": "Call 419-755-9615 for the Municipal Court ceremony. For marriage license questions, use 419-774-5586. Make sure the person writing the invitations gets the ceremony location from the first call.",
+    "sections": [
+      [
+        "Make the Park Avenue stop together",
+        "Probate Court lists its office on the second floor at 50 Park Avenue East in Mansfield. Both of you need to appear. Even with a four o’clock closing, the court advises getting there by 3:30. A stop for cash belongs earlier in the afternoon because there’s no ATM on site."
+      ],
+      [
+        "If you just moved to Richland",
+        "A recent W-2 is worth a look. The court lists it as one way to show a Social Security number and also as possible evidence of county residence. If it still shows the old address, pack a current lease or utility bill alongside your ID."
+      ],
+      [
+        "Check the calendar before paying",
+        "The $60 fee is nonrefundable and cards carry a processing charge. You can use the license immediately after issuance. If the Municipal Court date is still up in the air, remember you’ll need to start again if you go beyond 60 days."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.richlandcountyoh.gov/departments/probatecourt/MarriageLicense",
+    "localSources": [],
+    "sourceLabels": [
+      "Richland County Probate Court · Mansfield license office, ID and court phone numbers"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-ohio-fairfield",
+    "kind": "county",
+    "city": "Fairfield County, OH",
+    "title": "Can the judge marry us at the Fairfield County courthouse in Lancaster?",
+    "answer": "Fairfield Probate Court says weddings aren’t performed by its judge or at the courthouse. Arrange who will marry you before you sit down with the license application.",
+    "sections": [
+      [
+        "Put the officiant’s name on your list",
+        "Ohio asks who you expect to perform the ceremony. If both of you live outside Ohio and will apply in Fairfield, settle on a ceremony site within the county too. Complete Fairfield’s online form and then call 740-652-7485 for the appointment."
+      ],
+      [
+        "When your name has changed before",
+        "The clerk asks for a certified judgment entry for a legal name change. If you’re also bringing proof of a previous divorce, check the last decree for certification or a file stamp. Call ahead if the same order covers both matters."
+      ],
+      [
+        "Keep Room 308 for the return envelope",
+        "For two certified copies after the wedding, send $4 and a stamped envelope addressed to yourself to Fairfield County Probate Court, 224 E. Main Street, Room 308, Lancaster, OH 43130. Include both names before marriage, the date of the ceremony and a number where the clerk can reach you."
+      ]
+    ],
+    "related": [],
+    "source": "https://codes.ohio.gov/ohio-revised-code/section-3101.05",
+    "localSources": [
+      "https://www.fairfieldcountyprobate.com/ff-Marriage-License-Information.html"
+    ],
+    "sourceLabels": [
+      "Ohio Revised Code · residence and expected officiant",
+      "Fairfield Probate Court · Lancaster appointments, name records and certified copies"
+    ],
+    "verified": "2026-12-12"
+  }
+]
