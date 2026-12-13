@@ -1,0 +1,270 @@
+[
+  {
+    "slug": "scranton-limited-honeymoon",
+    "kind": "travel",
+    "title": "Can we ride a train in Scranton and still make our honeymoon lunch?",
+    "answer": "Look for a day the Scranton Limited is running. The three-mile loop takes about half an hour. Leave room for boarding in your lunch plans, especially if you’d like seats together.",
+    "related": [
+      "allegheny-portage-engine-house"
+    ],
+    "sections": [
+      [
+        "Buy the ride at the yard",
+        "Short rides are seasonal. Check that day’s operation before you head over. Take a credit or debit card to the information kiosk at Steamtown. A ticket works for the day you buy it, with seats filled in line order."
+      ],
+      [
+        "The view to watch for",
+        "You’ll move through the yards, cross the Lackawanna River and pass the old station hotel on the way to the University of Scranton stop. If you’ve been walking around downtown together, try to pick out a building you passed on foot before the train turns back."
+      ],
+      [
+        "Leave one departure in reserve",
+        "Steamtown suggests lining up fifteen to twenty minutes early. Allow nearly an hour from joining the line to getting back, plus time for tickets and the walk to lunch. Pick an early run so you have another chance if that train fills."
+      ]
+    ],
+    "source": "https://www.nps.gov/stea/planyourvisit/permitsandreservations.htm",
+    "localSources": [
+      "https://www.nps.gov/thingstodo/ride-a-train.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Steamtown ticket desk and boarding policy",
+      "National Park Service · Scranton Limited route"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 97,
+      "base": "b889df35fc8d222feb65bf30d4e2c2cb8a0c2731",
+      "status": "Eight Mid-Atlantic honeymoon outings. Reviewed all 75 previous travel subjects. Avoided archived Scranton departure times, reconciled Sagamore Hill hours conservatively. Check Hampton lift, Hopewell harvest, seasonal tours and repairs again before release. Local build, originality, XML, metadata, links and offline smoke passed. 950 pages; 864 new guides; 935 sitemap entries. Draft only. No paid activity, deployment or indexing submission.",
+      "next": "098 city companions for Pennsylvania. Research Easton, Stroudsburg, Lebanon, Williamsport, Washington, Norristown, Ebensburg and Uniontown. 099 fill 14 planning gaps then travel and county work. Carry forward source and release holds in 093–091, 089, 087–083, 081–069, 059, 020 including WA expiry, NM fee, older copy review and two XML exclusions."
+    }
+  },
+  {
+    "slug": "allegheny-portage-engine-house",
+    "kind": "travel",
+    "title": "Which path gets us to Engine House No. 6 on a Pennsylvania honeymoon?",
+    "answer": "Start at the Allegheny Portage Railroad visitor center for a roughly third-mile walk by boardwalk or old Gallitzin Road. Starting at the picnic area means a half-mile hike through the woods.",
+    "related": [
+      "scranton-limited-honeymoon",
+      "county-pennsylvania-cambria"
+    ],
+    "sections": [
+      [
+        "Let the lunch basket settle it",
+        "If you packed a big lunch, try the wooded approach after eating so the basket can stay behind. If you’d like to see the machinery before lunch, start at the visitor center. There’s no parking beside the engine house or Lemon House for a quick pickup."
+      ],
+      [
+        "Look down through the floor",
+        "The big engine stayed put while a rope moved. Follow the gears and brakes on the reproduction together, then look through the metal floor grating. The original foundations underneath tell you how much room the working building took up compared with today’s shelter."
+      ],
+      [
+        "A Wednesday changes the date",
+        "The engine house, Lemon House and visitor center close on Wednesdays and Thursdays. On a midweek getaway you can still walk the grounds in daylight when weather permits. Save the machinery for a Friday through Tuesday opening and check the holiday exceptions."
+      ]
+    ],
+    "source": "https://www.nps.gov/alpo/planyourvisit/engine-house-6.htm",
+    "localSources": [
+      "https://www.nps.gov/alpo/planyourvisit/hours.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Engine House No. 6 approaches and exhibits",
+      "National Park Service · Allegheny Portage Railroad building days"
+    ]
+  },
+  {
+    "slug": "hyde-park-bard-rock",
+    "kind": "travel",
+    "title": "Should we drive down to Bard Rock before touring Vanderbilt Mansion?",
+    "answer": "On a Hyde Park weekend, start at the Pavilion Visitor Center. The road down to Bard Rock usually closes to cars on weekends, holidays and in winter. Pedestrians can still go during park hours.",
+    "related": [
+      "sagamore-hill-paths"
+    ],
+    "sections": [
+      [
+        "Settle the house tour first",
+        "Mansion entry is by guided tour and the tours start at the visitor center. Bring a credit card to buy tickets there. The park has a main lot beside the Pavilion, so you can hear what’s available before either of you sets off down the road."
+      ],
+      [
+        "A school morning in Hyde Park",
+        "March through October can bring field trips large enough to take up a whole morning. Even a weekend can have a school visit. If the next opening is in the afternoon, ask about walking time to Bard Rock and back while you’re at the desk."
+      ],
+      [
+        "A gate that can change the plan",
+        "High visitation and weather can also stop vehicle access. If walking back up would take the fun out of the day, leave Bard Rock for another visit. Give the mansion your unhurried hour together instead of waiting in the car for the gate to open."
+      ]
+    ],
+    "source": "https://www.nps.gov/vama/planyourvisit/hours.htm",
+    "localSources": [
+      "https://www.nps.gov/vama/faqs.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Vanderbilt Mansion school visits and Bard Rock gate",
+      "National Park Service · Pavilion tickets and guided entry"
+    ]
+  },
+  {
+    "slug": "sagamore-hill-paths",
+    "kind": "travel",
+    "title": "A quiet Long Island honeymoon walk at Sagamore Hill without a house tour",
+    "answer": "You can explore the grounds and beach at Sagamore Hill without buying tickets to Theodore Roosevelt’s home. Choose between the paved paths around the house and a short loop down to the marsh.",
+    "related": [
+      "hyde-park-bard-rock",
+      "montauk-two-parks"
+    ],
+    "sections": [
+      [
+        "What seven tenths of a mile feels like",
+        "The Nature Trail packs some steep grades into that distance. Packed earth through the woods gives way to boardwalk over the marsh and then loose sand and pebbles at the beach. Bring the shoes you’d choose for that last stretch."
+      ],
+      [
+        "When you’d prefer to walk side by side on pavement",
+        "The paths around the Roosevelt home are accessible. The park identifies the Nature Trail separately as inaccessible. If the two of you want a slow conversation with a bench break, start near the house and let the beach be optional."
+      ],
+      [
+        "A picnic with no entry time",
+        "Bring something small to share in the picnic area. The park suggests an hour or two for exploring the grounds. Aim to be back by sunset, since the park’s two visitor pages give different closing times for the grounds."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/enjoy-the-park-grounds.htm",
+    "localSources": [
+      "https://www.nps.gov/sahi/planyourvisit/fees.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Sagamore Hill paths, grades and marsh crossing",
+      "National Park Service · Roosevelt Home entry and grounds access"
+    ]
+  },
+  {
+    "slug": "kenilworth-lotus-morning",
+    "kind": "travel",
+    "title": "Why put Kenilworth Aquatic Gardens before brunch on a D.C. honeymoon?",
+    "answer": "Lotus flowers and water lilies open early and can close in the midday heat. For a late June or July visit, pick the garden first and make brunch the second stop.",
+    "related": [
+      "glen-echo-ballroom"
+    ],
+    "sections": [
+      [
+        "The turn that lands you at the fields",
+        "Use 1550 Anacostia Avenue NE for the Aquatic Gardens. Kenilworth has another entrance about half a mile south at the end of Nannie Helen Burroughs Avenue. That one brings you to the athletic fields. Check the destination before you get out of the car."
+      ],
+      [
+        "A date for two photographers",
+        "The paths between the ponds can be narrow. Agree to take turns stopping for pictures where there’s room to step aside. Have each of you pick a favorite open flower and compare pictures at brunch. One of you may have caught the same bloom from the opposite bank."
+      ],
+      [
+        "If your anniversary falls in winter",
+        "Keep Kenilworth on the list for a different morning. The park singles out October through March for easier bird spotting once the leaves are down. Trade the close-up flower pictures for binoculars and take the boardwalk together."
+      ]
+    ],
+    "source": "https://www.nps.gov/thingstodo/take-a-walk-through-kenilworth-park-and-aquatic-gardens.htm",
+    "localSources": [
+      "https://www.nps.gov/keaq/faqs.htm?fullweb=1"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Kenilworth garden entrances and flower timing",
+      "National Park Service · Bloom season and birding months"
+    ]
+  },
+  {
+    "slug": "glen-echo-ballroom",
+    "kind": "travel",
+    "title": "A second first dance at Glen Echo Park in Maryland",
+    "answer": "The Spanish Ballroom has social dancing throughout the year. Check the particular dance on your date before planning dinner. You can have a winter evening here even when the old carousel is quiet.",
+    "related": [
+      "kenilworth-lotus-morning",
+      "hampton-two-sides"
+    ],
+    "sections": [
+      [
+        "Find a dance you’ll both enjoy",
+        "Try the park event line at 301-634-2222 or open the social dance schedule from the operating hours page. Ask whether the evening includes a lesson and when it starts. If you learned just one song for the wedding, a short lesson together might be the best part of the date."
+      ],
+      [
+        "Arrive in daylight for the old park",
+        "Look for the 1891 Chautauqua Tower and the restored 1921 Dentzel Carousel on the way to the 1933 ballroom. See if you can spot what remains of the Crystal Pool. Just the entrance ruins survive."
+      ],
+      [
+        "A summer ride needs its own time",
+        "The carousel season generally runs May through September. Its hours and maintenance breaks follow a separate schedule from the ballroom. Check both calendars before promising your partner a ride between dinner and the first dance."
+      ]
+    ],
+    "source": "https://www.nps.gov/glec/planyourvisit/hours.htm",
+    "localSources": [
+      "https://www.nps.gov/glec/faqs.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Spanish Ballroom calendar and event line",
+      "National Park Service · Glen Echo carousel season and park architecture"
+    ]
+  },
+  {
+    "slug": "hampton-two-sides",
+    "kind": "travel",
+    "title": "How do we see both sides of Hampton on a Baltimore getaway?",
+    "answer": "Set the mansion tour time first, then leave space for the Farm Side walk. The National Park Service app has separate audio tours for the two sides of Hampton, and the farm has its own parking behind the Mule Barn.",
+    "related": [
+      "glen-echo-ballroom",
+      "county-maryland-baltimore"
+    ],
+    "sections": [
+      [
+        "An eleven or a two?",
+        "The Thursday through Sunday schedule jumps from eleven in the morning to two in the afternoon. If you arrive around noon with a two o’clock reservation, use part of that gap on the farm. Ask at the visitor center how soon you should return for the tour."
+      ],
+      [
+        "Ask about the steps",
+        "Hampton flags a lift outage and three or four entrance steps to the first floor. Check for repairs before booking. The second floor also has an access limitation. Preview the virtual tour together if stairs would rule out the guided visit."
+      ],
+      [
+        "An afternoon finish",
+        "Hampton lists a 4:30 closing for both Farm and Mansion lots. The Visitor Center lot stays open until sunset. If you’d like to linger over an audio walk after a three o’clock tour, choose the lot with the later closing when daylight allows."
+      ]
+    ],
+    "source": "https://www.nps.gov/hamp/planyourvisit/ranger-programs.htm",
+    "localSources": [
+      "https://www.nps.gov/hamp/planyourvisit/hours.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Hampton guided entry, access notice and audio walks",
+      "National Park Service · Mansion, Farm and Visitor Center lots"
+    ]
+  },
+  {
+    "slug": "hopewell-furnace-orchard",
+    "kind": "travel",
+    "title": "Is apple picking a sure thing on a Hopewell Furnace fall getaway?",
+    "answer": "Leave the picking basket at home until Hopewell Furnace posts a harvest update for your year. In 2026 the park announced there would be no picking even though visitors could still see the orchard.",
+    "related": [
+      "scranton-limited-honeymoon",
+      "county-pennsylvania-berks"
+    ],
+    "sections": [
+      [
+        "Plan a walk under the high branches",
+        "Look up at the space under those broad canopies. The orchard was planted to show how tall and widely spaced apple trees could be in the early to middle 1800s. Try picturing a harvest with the fruit all the way up there. Leave the climbing out of it."
+      ],
+      [
+        "An apple tasting for two",
+        "Choose two different apples on the way to the park and save them for a tasting afterward. The orchard preserves more than twenty historic varieties seldom seen on store shelves. See if either of you remembers an apple from childhood that’s hard to find now."
+      ],
+      [
+        "Check the paths as well as the fruit",
+        "A March 2026 windstorm damaged trees, a trail bridge and part of the water system at Hopewell. Read the current conditions before picking a walking route. The orchard’s crop report won’t tell you where repairs are still underway."
+      ]
+    ],
+    "source": "https://www.nps.gov/hofu/planyourvisit/apple-picking.htm",
+    "localSources": [
+      "https://www.nps.gov/hofu/planyourvisit/conditions.htm"
+    ],
+    "verified": "2026-12-12",
+    "sourceLabels": [
+      "National Park Service · Hopewell Furnace harvest notice and orchard history",
+      "National Park Service · Park conditions and storm repairs"
+    ]
+  }
+]
