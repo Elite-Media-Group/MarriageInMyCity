@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "california-oakland",
+    "kind": "city",
+    "title": "Which thirty-day deadline comes first for a wedding in Oakland?",
+    "answer": "Work backward for the Oakland facility and forward for the Alameda County application. Central Reservations wants the rental finalized thirty days before the event. The county gives you thirty days after applying online to complete the in-person license process.",
+    "related": [
+      "county-california-alameda"
+    ],
+    "sections": [
+      [
+        "Start with the room",
+        "For a site handled by Oakland Central Reservations, choose an applicant who is at least 21. Ask cru@oaklandca.gov for a tour before you submit the rental form. Mention the nearest recreation center if you’re unsure whether your park goes through that office."
+      ],
+      [
+        "Leave time for a reply",
+        "Oakland describes an email response within 48 hours with availability, price and any extra permit information. Leave time after that for questions and payment. Sending the request on the thirtieth day leaves no room to finish the reservation."
+      ],
+      [
+        "Then open your work calendars",
+        "Find a day you can both take identification to the clerk and finish before the four o’clock issuance cutoff. Once you know when that trip is possible, you can time the online application without starting the county clock unnecessarily early."
+      ]
+    ],
+    "city": "Oakland, CA",
+    "verified": "2026-12-12",
+    "source": "https://www.oaklandca.gov/Community/Parks-Facilities/Rent-a-Facility-or-Park",
+    "localSources": [
+      "https://auditor.alamedacountyca.gov/clerk-recorder-marriage-services/"
+    ],
+    "sourceLabels": [
+      "Oakland Central Reservations · tours, application and payment",
+      "Alameda County · in-person marriage services"
+    ],
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 103,
+      "base": "c96f837dc7c23412abfdc99adbc9bb8de2c4d315",
+      "status": "Nine California city guides with reciprocal county links. Used Napa Pelusi inventory by displayed building and address despite legacy Fuller Park URL. Hold San Jose for accessible city venue source. Verify current conditions, capacity and reservations before release. Local build, originality, XML, metadata, links and offline smoke passed. 1008 pages; 922 new guides; 993 sitemap entries. Draft only. No paid activity, deployment or indexing submission.",
+      "next": "104 look at county license offices in Arizona outside existing coverage then 105 more cities. San Jose pending stronger municipal citation. Keep Contra Costa, Sonoma, Blair and Lackawanna and checks 096–103. Carry forward source and release holds in 093–091, 089, 087–083, 081–069, 059, 020 including WA expiry, NM fee, older copy review and two XML exclusions."
+    }
+  },
+  {
+    "slug": "california-san-rafael",
+    "kind": "city",
+    "title": "Does a twenty-person welcome picnic at McNears Beach need a reservation?",
+    "answer": "Yes. Marin starts its advance reservation requirement at twenty people. If eighteen guests are meeting the two of you at McNears Beach Park in San Rafael, you’re already there.",
+    "related": [
+      "county-california-marin"
+    ],
+    "sections": [
+      [
+        "Send directions past the street changes",
+        "From Highway 101, take exit 452 east for Central San Rafael. Second Street merges into Third and becomes Point San Pedro Road. Follow it for 3.6 miles to the right turn at 201 Cantera Way. The public lot is at the end."
+      ],
+      [
+        "Make the car count smaller",
+        "Marin can limit parking to control crowding. Pair up guests staying at the same hotel before everyone sets out. Let relatives traveling with pets know that the park excludes dogs and companion animals, with an exception for service animals."
+      ],
+      [
+        "An invitation to play, with a little flexibility",
+        "The tennis courts go to whoever gets there first. Bring rackets if you like, but give everyone the picnic location as the meeting point. For a swimming afternoon, check the county’s seasonal water quality report before telling the kids to pack suits."
+      ]
+    ],
+    "city": "San Rafael, CA",
+    "verified": "2026-12-12",
+    "source": "https://parks.marincounty.gov/parkspreserves/parks/mcnears-beach-park",
+    "localSources": [],
+    "sourceLabels": [
+      "Marin County Parks · McNears group size, access and directions"
+    ]
+  },
+  {
+    "slug": "california-napa",
+    "kind": "city",
+    "title": "Will the Pelusi Building in Napa work for a wedding lunch for eighty?",
+    "answer": "The city lists space for 106 seated at Kennedy Park’s Pelusi Building. Ask to see a layout with the twelve rectangular tables. The six included rounds alone would need to seat more than thirteen people each for a party of eighty.",
+    "related": [
+      "county-california-napa"
+    ],
+    "sections": [
+      [
+        "Take the table measurements with you",
+        "The room is roughly forty feet square. Each rectangle is eight feet long and two and a half feet wide. Sketch the doorways and the path to the patio before arranging tables. Ask whether you can combine the two table styles and whether insurance applies."
+      ],
+      [
+        "What’s missing from the kitchen list",
+        "Napa names a refrigerator, sink and microwave. If your family is imagining trays coming straight from an oven, show them the list before settling the menu. A large barbecue pit and eight picnic tables are outside."
+      ],
+      [
+        "Help guests find the entrance",
+        "Put 2296 Streblow Drive in Kennedy Park on the invitation. Tell drivers to look for parking across from the building at Napa Municipal Golf Course. Choose someone to meet anyone bringing boxes so they can find the right door on the first walk over. If you’re coming from a county ceremony at 1127 First Street, let a relative handle the first delivery."
+      ]
+    ],
+    "city": "Napa, CA",
+    "verified": "2026-12-12",
+    "source": "https://www.napacounty.gov/1327/Marriage-License-Ceremony",
+    "localSources": [
+      "https://www.cityofnapa.org/Facilities/Facility/Details/Fuller-Park-19",
+      "https://www.cityofnapa.org/376/Parks-Facilities-Reservations"
+    ],
+    "sourceLabels": [
+      "Napa County · First Street civil ceremony appointment",
+      "Napa Parks · Pelusi Building measurements and inventory",
+      "City of Napa · indoor rental options and insurance"
+    ]
+  },
+  {
+    "slug": "california-redwood-city",
+    "kind": "city",
+    "title": "Where should our witness park for a Redwood City chapel wedding?",
+    "answer": "Use first-floor visitor parking in the older Government Center structure for a short visit. Send the witness the chapel destination separately. It’s on the first floor at 555 County Center.",
+    "related": [
+      "county-california-san-mateo"
+    ],
+    "sections": [
+      [
+        "Coming south from San Francisco",
+        "The county directs southbound drivers off 101 at Whipple Avenue onto Veterans Boulevard. Continue about six tenths of a mile, turn right on Middlefield Road and make the immediate right for parking. Locate the older garage on the left."
+      ],
+      [
+        "The clock starts in two places",
+        "Pay at the meter near the elevator. The garage has a four-hour visitor limit. Your chapel reservation is much shorter, just thirty minutes from the booked time. Arrange to meet the witness inside 555 before that clock starts."
+      ],
+      [
+        "When lunch could run long",
+        "A ceremony, family pictures and a long lunch might take you past the garage limit. Look into the city garage between Jefferson Avenue and Main Street for a longer stay. You can enter from Marshall or Broadway. Check its posted terms before settling in for lunch."
+      ]
+    ],
+    "city": "Redwood City, CA",
+    "verified": "2026-12-12",
+    "source": "https://smcacre.gov/county-clerk-recorder/civil-wedding-ceremonies",
+    "localSources": [
+      "https://www.smcgov.org/finding-county-center"
+    ],
+    "sourceLabels": [
+      "County Clerk · chapel address and reserved time",
+      "San Mateo County · County Center driving directions and visitor parking"
+    ]
+  },
+  {
+    "slug": "california-santa-cruz",
+    "kind": "city",
+    "title": "What should we check before paying for a Santa Cruz beach wedding spot?",
+    "answer": "Open the city’s rental map for Main and Cowell beaches and compare it with the special event calendar. Santa Cruz collects the fees and deposits when you request a reservation, so settle the location first.",
+    "related": [
+      "county-california-santa-cruz"
+    ],
+    "sections": [
+      [
+        "Give the same map to the person meeting guests",
+        "Trace the walk to the proposed patch of beach with the person greeting relatives. Ask which entrance they would use without your help. If you point to different places, circle the meeting spot on the map before printing directions."
+      ],
+      [
+        "Five days leaves little flexibility",
+        "The city asks for at least five days of lead time. Its cancellation terms give half the fees back with at least thirty days of notice and nothing for later cancellations. A reservation made two weeks out is already inside that last window."
+      ],
+      [
+        "Ask during the right half of the day",
+        "Call 831-420-5270 or visit 323 Church Street on weekdays from nine to four, allowing for the noon to one closure. Ask how a change from Main to Cowell would be handled before counting on it as a fallback."
+      ]
+    ],
+    "city": "Santa Cruz, CA",
+    "verified": "2026-12-12",
+    "source": "https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Events/Reservation-Office-Event-Permits/Private-Events-Reservations",
+    "localSources": [
+      "https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Events/Reservation-Office-Event-Permits"
+    ],
+    "sourceLabels": [
+      "Santa Cruz · beach maps, request methods and cancellation terms",
+      "City reservations · advance booking for private weddings"
+    ]
+  },
+  {
+    "slug": "california-fairfield",
+    "kind": "city",
+    "title": "Where can we take a quiet walk together after a Fairfield wedding?",
+    "answer": "Consider Patwino Worrtla Kodoi Dihi Open Space Park in western Fairfield. A Monday morning works well for a couple staying after a weekend wedding. The county lists Friday through Monday access, so Tuesday changes the plan.",
+    "related": [
+      "county-california-solano"
+    ],
+    "sections": [
+      [
+        "Decide whether to have breakfast first",
+        "From September through April the park opens at nine and closes at five. From May through August the day runs from eight to eight. A winter checkout morning leaves less walking time than you might expect if you want to get back for your bags."
+      ],
+      [
+        "Read the kiosk before setting a turnaround",
+        "Trail closures can change after storms. Look for an open route among the oaks and give yourselves a turnaround time. The park has twelve miles of trails altogether. There’s no need to reach a ridgeline to enjoy a spring morning looking for lupines."
+      ],
+      [
+        "Pack for two walkers",
+        "Bring drinking water and take everything back out with you. The park is for trail use and pets stay home. If your dog came along for the wedding weekend, settle care before heading into Green Valley."
+      ]
+    ],
+    "city": "Fairfield, CA",
+    "verified": "2026-12-12",
+    "source": "https://www.solanocounty.gov/government/resource-management/solano-county-parks/patwino-worrtla-kodoi-dihi-open-space-park",
+    "localSources": [],
+    "sourceLabels": [
+      "Solano County · Patwino Worrtla Kodoi Dihi Open Space Park hours and trails"
+    ]
+  },
+  {
+    "slug": "california-san-luis-obispo",
+    "kind": "city",
+    "title": "Can a last-minute Jack House Gardens wedding include a caterer’s trailer?",
+    "answer": "Ask before booking in San Luis Obispo. The city accepts garden requests as close as ten days ahead, but requests for vendor gate access are due thirty days ahead. A date on the calendar can leave you without vehicle access.",
+    "related": [
+      "county-california-san-luis-obispo"
+    ],
+    "sections": [
+      [
+        "The photo the city wants",
+        "Get pictures and dimensions of the trucks, trailers and equipment from the people actually making the deliveries. Supply driver contact details as well. Access needs approval and only one vendor trailer can park on the side gravel road for an event."
+      ],
+      [
+        "Who brings in the chairs?",
+        "The permit holder handles setting up and taking down tables and chairs. The gate isn’t available for guests to unload event supplies. Have approved vendors coordinate opening with the parks liaison and walk the route yourself before assigning relatives a load of boxes."
+      ],
+      [
+        "If you split the day",
+        "An office wedding followed by a garden gathering takes two arrangements. Book the county civil ceremony by appointment. Name someone who can supervise garden setup while you’re with the county, especially if your delivery needs the approved gate opening."
+      ]
+    ],
+    "city": "San Luis Obispo, CA",
+    "verified": "2026-12-12",
+    "source": "https://www.slocounty.ca.gov/departments/clerk-recorder/all-services/marriage/marriage-licenses",
+    "localSources": [
+      "https://www.slocity.org/home/showpublisheddocument/34498/638271747203230000#page=1"
+    ],
+    "sourceLabels": [
+      "San Luis Obispo County · timeline for an in-office civil ceremony",
+      "City Parks and Recreation · Jack House Gardens setup and vendor gate instructions"
+    ]
+  },
+  {
+    "slug": "california-auburn",
+    "kind": "city",
+    "title": "Can we reserve Hidden Falls in Auburn for a small wedding?",
+    "answer": "Placer County rules out weddings and other special events at Hidden Falls Regional Park. A parking reservation gets you a parking space for a visit. It doesn’t give you a ceremony location.",
+    "related": [
+      "county-california-placer"
+    ],
+    "sections": [
+      [
+        "Move the vows to a different appointment",
+        "Ask the Auburn Clerk-Recorder about its limited weekday ceremonies. The office prefers appointments and asks for at least 24 hours of notice. The walk-in option for getting your license can be easy to mistake for a promise that someone will be available to marry you."
+      ],
+      [
+        "Save the park for a walk for two",
+        "The main entrance is at 7587 Mears Place. Big Hill Preserve has a different entrance at 5349 Bell Road. Look for the right parking option online and use the same entrance address in both phones if you’re arriving separately."
+      ],
+      [
+        "Which morning pass?",
+        "Weekends at Mears Place require parking reservations. The morning half-day window ends at 9:30. If you’d like a leisurely breakfast before walking together, consider a full day instead of trying to be back at the car that early."
+      ]
+    ],
+    "city": "Auburn, CA",
+    "verified": "2026-12-12",
+    "source": "https://www.placer.ca.gov/Faq.aspx?QID=1511",
+    "localSources": [
+      "https://www.placer.ca.gov/1746/Marriage-Licenses"
+    ],
+    "sourceLabels": [
+      "Placer County · Hidden Falls wedding prohibition and entrance reservations",
+      "Placer Clerk-Recorder · Auburn ceremonies and walk-ins"
+    ]
+  },
+  {
+    "slug": "california-placerville",
+    "kind": "city",
+    "title": "Where can the kids stretch their legs after a Placerville civil wedding?",
+    "answer": "Consider a family stop at Lions Park, 3633 Cedar Ravine Road. There’s a tot lot, room to walk and picnic facilities. Call Placerville Recreation at 530-642-5232 before promising a particular table to a group.",
+    "related": [
+      "county-california-el-dorado"
+    ],
+    "sections": [
+      [
+        "Choose the ceremony space together",
+        "El Dorado County posts photos of the Placerville ceremony locations. Look through those with the adult who’ll be taking the kids outside if they need a break. Ask the clerk which exit to use and whether that adult can slip back in."
+      ],
+      [
+        "Make the tot lot the meeting point",
+        "The park covers 24 acres with two softball fields and two tennis courts. A message to meet by the field could scatter the grandparents. Have one adult go straight to the tot lot and stay there while everyone arrives."
+      ],
+      [
+        "Give the older kids an option",
+        "Lions Park also has walking trails and a disc golf course. Ask the older cousins to bring discs if they’d enjoy a round. Agree when to meet back for lunch so someone isn’t walking the whole park with a plate of sandwiches."
+      ]
+    ],
+    "city": "Placerville, CA",
+    "verified": "2026-12-12",
+    "source": "https://www.eldoradocounty.ca.gov/County-Government/County-Departments/Recorder-Clerk/Marriage-License-Ceremonies",
+    "localSources": [
+      "https://www.cityofplacerville.org/maps/location/LionsPark"
+    ],
+    "sourceLabels": [
+      "El Dorado County · Placerville ceremony photos and scheduling",
+      "Placerville Recreation · Lions Park facilities and contact"
+    ]
+  }
+]
