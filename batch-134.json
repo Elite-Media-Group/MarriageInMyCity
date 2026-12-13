@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "county-kansas-riley",
+    "kind": "county",
+    "city": "Riley County, KS",
+    "title": "Where do we get a certified marriage certificate after a Riley County wedding?",
+    "answer": "Riley County points newlyweds to Kansas Vital Statistics. Wait at least two weeks after the ceremony to request your certified copy. If you’re still at the application stage, use the online portal linked from the county page.",
+    "sections": [
+      [
+        "When you picked Riley on the application",
+        "Write down which county actually issued the license. If it was Riley, the Manhattan clerk at 100 Courthouse Plaza is the local contact about the completed paperwork. Call 785-537-6364 to check delivery instructions before leaving town."
+      ],
+      [
+        "Ten days comes before two weeks",
+        "The wait to order proof doesn’t give you extra time to turn in the license. It goes back to the issuing court within ten days of the ceremony. That court forwards the record to the state."
+      ],
+      [
+        "One copy for the move",
+        "If you’re packing up in Manhattan right after the wedding, decide where you want that first copy delivered. The state lists a $20 copy plus $5 processing through iKan, limited to one per order. For two copies, compare the other ordering methods before paying twice."
+      ]
+    ],
+    "related": [
+      "kansas-manhattan"
+    ],
+    "source": "https://www.rileycountyks.gov/1621/Marriage-License",
+    "localSources": [
+      "https://www.rileycountyks.gov/193/Contact-Us",
+      "https://www.8thkscourts.gov/197/Marriage-License-Information",
+      "https://www.kdhe.ks.gov/1194/Marriage-Certificate"
+    ],
+    "sourceLabels": [
+      "Riley County · online application and two-week guidance",
+      "Riley District Court · Manhattan clerk",
+      "Kansas Eighth Judicial District · electronic applications and return",
+      "Kansas Vital Statistics · filing and certified copies"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 134,
+      "base": "6a7e82d3002c735b52dd829e441c455da36a6af5",
+      "status": "Five Kansas counties, 470 total. Hold Douglas fee discrepancy and Wyandotte in-person process for confirmation. Local build, metadata, originality, links, XML and offline smoke passed. 1202 pages; 1116 new guides; 1187 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "135 Wyoming adult follow-up for Uinta and Sublette. 136 Nebraska, 137 Iowa, then the Dakotas and Oklahoma. Choose 30 more distinct counties. Keep holds in 132 and earlier records. Correct the older New Mexico $25 claim to $55 before release. Review both XML omissions and inherited pages. No deployment."
+    }
+  },
+  {
+    "slug": "county-kansas-dickinson",
+    "kind": "county",
+    "city": "Dickinson County, KS",
+    "title": "Three different addresses for a Dickinson County wedding in Abilene",
+    "answer": "The Rose Garden reservation goes to Parks and Recreation on NW Eighth. Apply for the marriage license online. If Dickinson District Court issues it, pay attention to the court’s separate street and mailing addresses in Abilene.",
+    "sections": [
+      [
+        "Start with the gazebo or the fountain",
+        "At Eisenhower Park, tell the person walking you down the aisle which of those two landmarks to aim for. Abilene posts the garden wedding form online and asks you to return it to Parks at 1020 NW Eighth Street."
+      ],
+      [
+        "Leave room between the two reservations",
+        "The garden date can be settled well before it makes sense to apply for a license. Kansas gives you six months from issuance to use it. Allow up to two weeks for the electronic license to arrive."
+      ],
+      [
+        "Where the signed license heads",
+        "Get it back to the issuing court within ten days of the wedding. Dickinson lists PO Box 127, Abilene, KS 67410-0127 for mail and 109 E. First Street for visits. If your packet leaves you unsure which to use, call 785-263-3142 and choose option two."
+      ]
+    ],
+    "related": [],
+    "source": "https://8thkscourts.gov/151/District-Court",
+    "localSources": [
+      "https://www.8thkscourts.gov/197/Marriage-License-Information",
+      "https://www.abilenecityhall.com/860/Weddings"
+    ],
+    "sourceLabels": [
+      "Dickinson District Court · Abilene mail and street addresses",
+      "Kansas Eighth Judicial District · electronic applications and return",
+      "City of Abilene · Rose Garden wedding reservation"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-kansas-saline",
+    "kind": "county",
+    "city": "Saline County, KS",
+    "title": "Who can help with a Saline County marriage license when the application stalls?",
+    "answer": "If the online form itself is frozen, call the Kansas help center at 785-296-5059. The court staff in Salina can answer local filing questions, but they can’t get into the application website for you.",
+    "sections": [
+      [
+        "When an error appears at checkout",
+        "Write down the message you saw and which payment method you selected before calling. You can also reach technical support at 800-452-6727. For a question about what the form is asking, the judicial administration office lists 785-296-2256 for general guidance."
+      ],
+      [
+        "If you’re checking the charge",
+        "Kansas lists an $85.50 license fee. An electronic check adds $1.25 and a debit or credit card adds $2.14. That puts the two totals at $86.75 and $87.64. Check the receipt before starting a second application."
+      ],
+      [
+        "After Saline issues the license",
+        "Save 785-309-5834 and 785-309-5832 for local questions about the signed paperwork. The district court groups marriage licenses with probate in its directory. If staff ask you to come in, Room 306 is on the third floor at 300 W. Ash. Weekday hours end at four."
+      ]
+    ],
+    "related": [],
+    "source": "https://salinecountyks.gov/district-court",
+    "localSources": [
+      "https://www.8thkscourts.gov/197/Marriage-License-Information"
+    ],
+    "sourceLabels": [
+      "Saline District Court · direct lines and Room 306",
+      "Kansas Eighth Judicial District · electronic applications and return"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-kansas-geary",
+    "kind": "county",
+    "city": "Geary County, KS",
+    "title": "We applied in Geary County but married in Manhattan. Where does the license go?",
+    "answer": "If Geary District Court issued it, the completed license goes back to Junction City within ten days after the ceremony. The Kansas county printed on your license matters more here than the address on your invitations.",
+    "sections": [
+      [
+        "One trip you can skip",
+        "Kansas lets you pick the processing county when you apply online. You don’t need to drive from Junction City to Manhattan to get a second license for the ceremony. The one you received works statewide for six months from issue."
+      ],
+      [
+        "Give the right court to the person mailing it",
+        "Geary lists 138 E. Eighth Street, Junction City, KS 66441 for both mail and visits. Pass along the return instructions with the license. For filing questions call 785-762-5221, choose the district court clerk, then marriage license information."
+      ],
+      [
+        "If you’re leaving Kansas right away",
+        "Ask whoever handled the return to let you know when it went out. The court forwards the record to Kansas Vital Statistics. Wait at least two weeks after the wedding before requesting the certificate from the state, even if you’ve already moved."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.8thkscourts.gov/158/District-Court",
+    "localSources": [
+      "https://www.8thkscourts.gov/197/Marriage-License-Information",
+      "https://www.kdhe.ks.gov/1194/Marriage-Certificate"
+    ],
+    "sourceLabels": [
+      "Geary District Court · Junction City clerk and phone menu",
+      "Kansas Eighth Judicial District · electronic applications and return",
+      "Kansas Vital Statistics · filing and certified copies"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-kansas-leavenworth",
+    "kind": "county",
+    "city": "Leavenworth County, KS",
+    "title": "Does a Leavenworth County license cover a wedding across the Missouri River?",
+    "answer": "If your vows are on the Missouri side, don’t plan on a Kansas license. For a ceremony on the Kansas side at Leavenworth’s former Union Depot, use the Kansas online application and make the room reservation separately.",
+    "sections": [
+      [
+        "Where the river shows up in your pictures",
+        "At the Riverfront Community Center, the Riverview Room opens to a patio facing the Missouri. The adjoining Women’s Waiting Room has doors that close for privacy. Ask to see that doorway if you want to stay out of sight until the music starts."
+      ],
+      [
+        "Put two deadlines on the calendar",
+        "The city requires at least four hours of room rental and payment at least 48 hours before the event. Give the license considerably more breathing room. Kansas advises allowing up to two weeks to receive it after applying."
+      ],
+      [
+        "After everyone leaves the depot",
+        "If Leavenworth issued the license, call 913-684-0700 about returning the signed document within ten days. District Court lists Suite 3051 at 601 S. Third Street. To order certified proof later, the county directs you to Kansas Vital Statistics at 785-296-1400."
+      ]
+    ],
+    "related": [],
+    "source": "https://files.leavenworthcounty.gov/departments/district_court/marriage_licenses.php",
+    "localSources": [
+      "https://files.leavenworthcounty.gov/departments/district_court/index.php",
+      "https://www.8thkscourts.gov/197/Marriage-License-Information",
+      "https://www.leavenworthks.gov/parksrec/page/riverfront-community-center"
+    ],
+    "sourceLabels": [
+      "Leavenworth District Court · application and certificate",
+      "District Court · Third Street office",
+      "Kansas Eighth Judicial District · electronic applications and return",
+      "City of Leavenworth · depot rooms and payment terms"
+    ],
+    "verified": "2026-12-12"
+  }
+]
