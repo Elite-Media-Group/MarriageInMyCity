@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "county-new-mexico-bernalillo",
+    "kind": "county",
+    "city": "Bernalillo County, NM",
+    "title": "Who do we call first for a Bernalillo County Metro Court wedding?",
+    "answer": "If your witnesses have one afternoon free in Albuquerque, start with a judge’s calendar. The Metropolitan Court takes advance reservations by phone. The online application linked on its weddings page goes to the county clerk for the license.",
+    "sections": [
+      [
+        "Two calls that lead to different desks",
+        "Try Judge Sánchez’s office at 505-841-8285 or Judge Gunderson’s at 505-938-4223 for a ceremony. Ask for the courtroom and when to arrive. Questions about finishing the Bernalillo County license application go to 505-468-1243."
+      ],
+      [
+        "What the court means by free",
+        "Metro Court charges nothing to marry you. Allow $55 for the New Mexico license itself. If you’ve already picked one up from a different New Mexico county clerk, bring that license along to the appointment."
+      ],
+      [
+        "The message your witnesses need",
+        "Give both witnesses the court address, 401 Lomas Boulevard NW, plus the judge’s name and the room you confirmed. Metro Court expects you to bring your own witnesses, each at least 18. Ask them to meet you before the appointment so you can all find the courtroom together."
+      ]
+    ],
+    "related": [
+      "new-mexico-albuquerque"
+    ],
+    "source": "https://metro.nmcourts.gov/services-programs/weddings/",
+    "localSources": [
+      "https://metro.nmcourts.gov/contact/",
+      "https://www.nmlegis.gov/Sessions/25%20Regular/final/SB0290.pdf",
+      "https://www.losalamosnm.gov/Services/Records-and-Licenses/Get-Licensed/Marriage"
+    ],
+    "sourceLabels": [
+      "Metropolitan Court · judges and clerk application link",
+      "Metro Court · Lomas location",
+      "New Mexico Legislature · license fee",
+      "New Mexico county clerk guidance · two witnesses"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 133,
+      "base": "18fd35d0537776b7e102f0c5716cd3ee6eb797da",
+      "status": "Five New Mexico counties. Confirmed $55 via 2025 SB 290 and Eddy fee schedule. Old Eddy sheet conflicts. Grant asks for return in 30 days versus statewide 90. Flagged both. 465 counties. Local build, metadata, originality, links, XML and offline smoke passed. 1197 pages; 1111 new guides; 1182 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "134 Kansas, 135 Wyoming adult follow-up for Uinta and Sublette, 136 Nebraska, then Iowa and the Dakotas. Choose 35 more distinct counties. Keep holds in 132 and earlier records. Correct the older New Mexico $25 claim to $55 before release. Review both XML omissions and inherited pages. No deployment."
+    }
+  },
+  {
+    "slug": "county-new-mexico-los-alamos",
+    "kind": "county",
+    "city": "Los Alamos County, NM",
+    "title": "Can a Los Alamos County judge marry us at Ashley Pond?",
+    "answer": "Los Alamos Municipal Court offers weddings at Ashley Pond or inside the courthouse. Call 505-662-8025 to arrange the ceremony first. You can bring your own vows or choose a set from the court.",
+    "sections": [
+      [
+        "If the weather turns on the hill",
+        "Ask the court when you need to settle on a location and whether an indoor switch would work for your hour. Give your two witnesses the agreed meeting point before they leave home. A second location on the website doesn’t guarantee a room that afternoon."
+      ],
+      [
+        "Up to Suite 240 for the license",
+        "Submit the online application before going together to 1000 Central Avenue. Bring photo IDs and pay $55 at the office. On a regular weekday, allow about half an hour. The clerk won’t start another license after 4:30 p.m."
+      ],
+      [
+        "Keep the extra sheet with the certificate",
+        "Los Alamos asks for its witness form back with the signed certificate. Give both to the officiant, who’s responsible for getting the certificate back to the issuing clerk within 90 days of the ceremony. Recording here includes one certified copy at no extra cost."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.losalamosnm.gov/Services/Records-and-Licenses/Get-Licensed/Marriage",
+    "localSources": [
+      "https://www.losalamosnm.gov/Government/Departments-offices/Municipal-Court/Weddings"
+    ],
+    "sourceLabels": [
+      "Los Alamos Clerk · Suite 240 and witness form",
+      "Municipal Court · Ashley Pond, indoor vows and booking"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-new-mexico-grant",
+    "kind": "county",
+    "city": "Grant County, NM",
+    "title": "Which Silver City courthouse goes on a Grant County wedding invitation?",
+    "answer": "Check the court name before sending an address. Silver City Municipal Court is at 215 N. Bullard. Magistrate Court is at 1620 E. Pine. Grant County lists both for weddings by appointment, and the clerk issues licenses at a third address.",
+    "sections": [
+      [
+        "A possible one-address wedding",
+        "The probate judge and county clerk share 1400 Highway 180 East. Call the judge at 575-574-0071 to ask about dates and where to meet. If everyone is staying closer to Bullard, the municipal court number is 575-388-4504. For the Pine Street court, try 575-388-3811 instead."
+      ],
+      [
+        "What to take to Highway 180",
+        "Go together for the application form. The clerk lists weekday hours of eight to five and takes $55 by cash, debit or credit. Call 575-574-0042 about a late arrival before fitting pickup between the rehearsal and dinner."
+      ],
+      [
+        "Give the officiant Grant’s shorter timeframe",
+        "Grant asks for the signed license back within 30 days of the ceremony. State recording guidance describes 90 days. Plan around Grant’s earlier request, and call the clerk directly if the first month has already passed."
+      ]
+    ],
+    "related": [],
+    "source": "https://grantcountynm.gov/229/Marriage-License",
+    "localSources": [
+      "https://grantcountynm.gov/m/directory/department?did=24",
+      "https://grantcountynm.gov/BusinessDirectoryII.aspx?lngBusinessCategoryID=24",
+      "https://www.losalamosnm.gov/Services/Records-and-Licenses/Get-Licensed/Marriage"
+    ],
+    "sourceLabels": [
+      "Grant Clerk · applications and local return instructions",
+      "Clerk’s directory · Silver City hours and contact",
+      "Grant County · civil ceremony offices and phone numbers",
+      "New Mexico recording guidance · section 40-1-15"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-new-mexico-eddy",
+    "kind": "county",
+    "city": "Eddy County, NM",
+    "title": "How much cash should we take for an Eddy County marriage license?",
+    "answer": "Take $55. The clerk’s fee schedule and New Mexico’s enacted fee agree. If you printed Eddy County’s marriage checklist and circled $25, that figure is out of date. Keep the sheet for its ID instructions.",
+    "sections": [
+      [
+        "Before making a special trip to Carlsbad",
+        "The clerk lists the administration complex at 325 S. Main in Carlsbad and a suboffice at 602 S. First in Artesia. If Artesia saves you the drive, call 575-746-2541 to check that staff can issue and sign a license there on your date."
+      ],
+      [
+        "When both of you get to the counter",
+        "Plan to appear together with government photo IDs and your Social Security numbers. If you still need someone to marry you, ask for the local ceremony list while you’re there. The clerk doesn’t hold weddings. You’ll need to arrange two witnesses yourselves."
+      ],
+      [
+        "If your copy goes missing",
+        "A misplaced certificate before recording can mean buying another license. Put the original directly into the officiant’s hands for its return to the issuing office within 90 days after the ceremony. Once it’s recorded, Eddy offers certified copies for $2 each."
+      ]
+    ],
+    "related": [],
+    "source": "https://eddycountynm.gov/185/County-Clerk",
+    "localSources": [
+      "https://www.nmlegis.gov/Sessions/25%20Regular/final/SB0290.pdf",
+      "https://eddycountynm.gov/300/Marriage-License",
+      "https://eddycountynm.gov/m/faq?cat=19"
+    ],
+    "sourceLabels": [
+      "Eddy County Clerk · fee schedule and both locations",
+      "New Mexico Legislature · final text of SB 290",
+      "Application checklist · older fee figure, use current schedule",
+      "Eddy County · witnesses and ceremony arrangements"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-new-mexico-lea",
+    "kind": "county",
+    "city": "Lea County, NM",
+    "title": "Can we take a Lea County marriage license across the Texas line?",
+    "answer": "Keep the vows in New Mexico if you buy your license in Lea County. A dinner in Texas can still be part of the weekend. Check which side of the line the ceremony site sits on before you book an officiant.",
+    "sections": [
+      [
+        "If family would like to hear the vows in two languages",
+        "Start with the county’s ceremony list. It identifies bilingual contacts in Hobbs and Lovington and a Hobbs option for Portuguese as well as Spanish and English. Ask which portions can be offered in each language and whether there’s a separate ceremony fee."
+      ],
+      [
+        "A weekday errand after you set the date",
+        "Lea suggests arranging the ceremony before picking up the license. The clerk lists eight to five on weekdays. Take $55 in cash. For adults the ID options include a valid driver’s license or a student ID showing the birth date."
+      ],
+      [
+        "A long engagement and a much shorter return window",
+        "Lea says the license doesn’t expire. Once you marry, the signed paperwork goes back within 90 days. Even if you exchange vows elsewhere in New Mexico, Lea keeps the marriage record for licenses issued here."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.leacounty.gov/186/Marriage-Licenses",
+    "localSources": [
+      "https://www.leacounty.gov/177/Lea-County-Clerk"
+    ],
+    "sourceLabels": [
+      "Lea County · cash, identification and ceremony directory",
+      "County Clerk · where the marriage record stays"
+    ],
+    "verified": "2026-12-12"
+  }
+]
