@@ -42,3 +42,29 @@
   .google-search-controls,.zip-search-row{min-width:0;flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Keep copy readable over both light courthouse pictures and dark portraits. */
+.banner .container{width:min(1180px,92%);padding-block:36px}
+.banner:before{background:linear-gradient(90deg,rgba(255,250,247,.99) 0%,rgba(255,250,247,.93) 38%,rgba(255,250,247,.82) 49%,transparent 84%)}
+.banner-copy{max-width:min(520px,48vw)}
+.banner-copy .eyebrow,.hero-copy .eyebrow,.eyebrow{color:#922851}
+.banner h1{font-size:clamp(2.1rem,4.7vw,4rem);line-height:1.04;letter-spacing:-.048em;overflow-wrap:anywhere}
+.btn.primary,.nav .start,.wendy-live-head{background:linear-gradient(125deg,#ad3157,var(--plum));color:#fff}
+.btn{white-space:normal;text-align:center}
+@media(max-width:960px){
+  .banner-copy{max-width:520px}
+  .banner:before{background:linear-gradient(90deg,rgba(255,250,247,.98) 0%,rgba(255,250,247,.90) 57%,rgba(255,250,247,.57) 100%)}
+}
+@media(max-width:600px){
+  .banner .container{width:100%;padding:28px 20px}
+  .banner{min-height:0;grid-template-columns:100%;display:grid}
+  .banner img{position:static;height:clamp(160px,52vw,240px);object-position:center 40%}
+  .banner:before{display:none}
+  .banner{background:var(--blush)}
+  .banner h1{font-size:clamp(1.95rem,8.4vw,2.55rem)}
+  .banner p{font-size:1rem}
+  .banner .actions{gap:12px}
+  .banner .actions a{width:100%}
+  .m-panel input,.m-panel select,.m-panel textarea{min-width:0}
+  .planner-shell,.planner-shell>*{min-width:0;max-width:100%}
+}

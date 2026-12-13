@@ -148,6 +148,12 @@ put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http:/
 // Use a response header, not a robots crawl block, for Netlify preview contexts.
 if(process.env.CONTEXT && process.env.CONTEXT!=='production')put('_headers','/*\n  X-Robots-Tag: noindex, nofollow\n')
 else rmSync('dist/_headers',{force:true})
+// Inspect the actual static routes at two widths on Netlify PR previews only.
+if(process.env.CONTEXT==='deploy-preview'){
+ const examples=['/','/states','/new-york-staten-island','/guides','/state-new-mexico','/vendor-florists','/my-bridal-blueprint']
+ const frame=(width,height)=>'<section><h2>'+width+' px</h2><nav>'+examples.map(href=>'<a target="view'+width+'" href="'+href+'">'+(href.slice(1)||'Home')+'</a>').join(' · ')+'</nav><iframe title="Preview at '+width+' pixels" name="view'+width+'" width="'+width+'" height="'+height+'" src="/new-york-staten-island"></iframe></section>'
+ put('responsive-review.html','<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Layout review</title><meta name="robots" content="noindex,nofollow"><style>body{display:flex;gap:16px;font:14px system-ui;margin:8px;background:#eee}nav{max-width:350px;min-height:78px}h2{margin:2px}iframe{border:0}</style></head><body>'+frame(360,800)+frame(768,1024)+'</body></html>')
+}else rmSync('dist/responsive-review.html',{force:true})
 put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'sitemap.xml\n')
 put('assets/site.css',get('assets/site.css')+`
 .m-panel{max-width:850px;padding:clamp(18px,4vw,48px);margin:2rem auto;background:white;border:1px solid var(--line);border-radius:24px;box-shadow:var(--soft);overflow-wrap:anywhere}
@@ -285,8 +291,8 @@ function activate(embedded=false){
        const field=el(key==='notes'?'textarea':'input','',el('label',title,card))
        if(key==='quote'){field.type='number';field.min=0;field.step='.01'}
        field.value=row[key]||''
-       field.onchange=()=>{
-         if(!field.reportValidity())return
+       field.oninput=field.onchange=()=>{
+         if(field.validity && !field.validity.valid)return
          const current=list(), target=current.find(x=>x.id===row.id)
          if(target){target[key]=field.value;if(save(saved,current,notice))notice.textContent='Comparison saved.'}
        }

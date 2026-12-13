@@ -6,8 +6,13 @@ import {runInNewContext} from 'node:vm'
 import {createRequire} from 'node:module'
 const read=p=>readFileSync('dist/'+p,'utf8')
 let forms=0,links=0,schemas=0
-const pages=readdirSync('dist').filter(p=>p.endsWith('.html'))
 const sitemap=read('sitemap.xml')
+const pages=readdirSync('dist').filter(p=>p.endsWith('.html'))
+if(process.env.CONTEXT==='deploy-preview'){
+ assert(pages.includes('responsive-review.html') && read('responsive-review.html').includes('noindex,nofollow'))
+ assert(!sitemap.includes('responsive-review') && read('_headers').includes('noindex'))
+ pages.splice(pages.indexOf('responsive-review.html'),1)
+}else assert(!pages.includes('responsive-review.html'))
 for(const p of pages){
  const s=read(p)
  assert.equal((s.match(/rel="canonical"/g)||[]).length,1,p)
@@ -79,7 +84,12 @@ assert(summary.textContent.includes('$749.25'))
 const task=tasks.children[3].children[0];task.checked=true;task.onchange()
 assert(summary.textContent.includes('1 of 6'))
 tasks.replaceChildren();start()
-assert.equal(folder.children.length,4);assert(summary.textContent.includes('1 of 6'))
+assert.equal(folder.children.length,4)
+const savedNote=folder.children.at(-1).children.at(-2).children[0]
+savedNote.value='Test seating'
+savedNote.oninput()
+assert(JSON.parse(cache.get('mimcShortlist2')).some(r=>r.notes==='Test seating'))
+assert(summary.textContent.includes('1 of 6'))
 folder.children.at(-1).children.at(-1).onclick()
 assert.equal(folder.children.length,2)
 console.log('Mocked Places, legacy IDs, duplicate save, reload, removal, budget and progress passed')
