@@ -1,0 +1,75 @@
+[
+  {
+    "slug": "county-wyoming-uinta",
+    "kind": "county",
+    "city": "Uinta County, WY",
+    "title": "Can we get a Uinta County marriage license during Roundhouse setup in Evanston?",
+    "answer": "Leave someone else in charge of the tables for a while. Uinta estimates about half an hour for the application itself. Both of you need to go in person to the county clerk with valid photo IDs.",
+    "sections": [
+      [
+        "Take Ninth Street off the setup schedule",
+        "The clerk is at 225 Ninth Street in the Uinta County Courthouse. Call 307-783-0306 to check the last start time for the day you’re considering. Bring $30 for the license. A certified copy of the certificate is a separate $5 item."
+      ],
+      [
+        "A reason to make an earlier trip",
+        "If you’re in Evanston on a weekday to see the Roundhouse, consider getting the license then. It lasts one year from issue and works anywhere in Wyoming. Check the actual anniversary of that visit against the wedding date before buying it."
+      ],
+      [
+        "A full day just to decorate?",
+        "Evanston prices one extra setup day at half the daily rental rate after a full rental. The city also collects the cleaning and damage deposit at reservation. Ask Facilities at 307-783-6306 to confirm the total before deciding whether that extra decorating day fits."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.uintacountywy.gov/12/Marriage-Licenses",
+    "localSources": [
+      "https://www.uintacountywy.gov/16/County-Clerk-Recorder",
+      "https://www.evanstonwy.org/85/Private-Functions"
+    ],
+    "sourceLabels": [
+      "Uinta County · adult identification, time and fees",
+      "Clerk and Recorder · courthouse contact",
+      "Evanston · private wedding rentals and deposits"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 135,
+      "base": "0767cfe32068bb7ec557845aac39850541c70e82",
+      "status": "Two Wyoming adult application guides, 472 counties. Omitted inconsistent youth rules. Recheck Uinta worksheet link at audit. Local build, metadata, originality, links, XML and offline smoke passed. 1204 pages; 1118 new guides; 1189 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "136 Nebraska, 137 Iowa, 138 South Dakota and North Dakota, then Oklahoma. Choose 28 more distinct counties. Keep holds in 132 and earlier records. Correct the older New Mexico $25 claim to $55 before release. Review both XML omissions and inherited pages. No deployment."
+    }
+  },
+  {
+    "slug": "county-wyoming-sublette",
+    "kind": "county",
+    "city": "Sublette County, WY",
+    "title": "Where can family meet while we get a Sublette County marriage license in Pinedale?",
+    "answer": "Only the two applicants need to apply. You can send family to the gazebo at American Legion Park while you visit the clerk at 21 S. Tyler. Tell anyone driving to the park to look for parking off Madison Avenue.",
+    "sections": [
+      [
+        "Give the group the right side of Pine Street",
+        "American Legion Park sits on the north side of Pine. There’s a paved path, with restrooms accessible from Madison. It makes a useful meeting point if half the family wants a walk and the rest would like to sit at a picnic table."
+      ],
+      [
+        "Questions to settle before you get to Tyler",
+        "You’ll need your parents’ birthplaces as well as your own, your mother’s maiden name, your home address and Social Security number. If a previous marriage ended in divorce or death, look up the date. Sublette lists a $30 license fee."
+      ],
+      [
+        "If everyone’s driving on after lunch",
+        "The clerk posts weekday hours of eight to five. Call 307-367-4372 to check application timing before promising to meet the family at noon. A license issued in Pinedale travels anywhere in Wyoming and lasts one year from issue."
+      ]
+    ],
+    "related": [],
+    "source": "https://sublettecountywy.gov/120/Marriage-Licenses",
+    "localSources": [
+      "https://www.sublettecountywy.gov/96/County-Clerk",
+      "https://www.townofpinedale.us/parks-recreation"
+    ],
+    "sourceLabels": [
+      "Sublette County · adult application information",
+      "County Clerk · South Tyler hours",
+      "Town of Pinedale · American Legion Park access"
+    ],
+    "verified": "2026-12-12"
+  }
+]
