@@ -128,3 +128,17 @@
  .city-choices .local-choice:has(img) span{padding:10px}
  .city-choices .local-choice:has(img):after{display:none}
 }
+
+/* Original art sits alongside the direct answer, ahead of discovery controls. */
+.guide-answer{display:flex;align-items:center;gap:clamp(14px,2vw,22px);border-left:4px solid var(--plum);border-radius:16px;background:var(--blush);padding:16px 18px;margin:18px 0 24px}
+.guide-answer img{width:28%;max-width:185px;height:auto;max-height:172px;border-radius:12px;object-fit:cover;flex-shrink:0}
+.guide-answer img[height="374"],.guide-answer img[src*="/vendor-"]{width:22%;max-width:124px}
+.m-panel .guide-answer .notice{margin:0;flex:1;min-width:0;padding:0;background:none;border:0;line-height:1.55}
+.napa-view{margin:24px 0}
+.napa-view img{width:100%;height:auto;border-radius:16px}
+.napa-view figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
+@media(max-width:610px){
+ .guide-answer{display:block;padding:14px}
+ .m-panel .guide-answer .notice{font-size:1.02rem}
+ .guide-answer img,.guide-answer img[height="374"],.guide-answer img[src*="/vendor-"]{height:auto;width:auto;max-width:100%;max-height:122px;margin:14px auto 0}
+}

@@ -5,7 +5,7 @@ import {readFileSync,readdirSync,existsSync} from 'node:fs'
 import {runInNewContext} from 'node:vm'
 import {createRequire} from 'node:module'
 const read=p=>readFileSync('dist/'+p,'utf8')
-let forms=0,links=0,schemas=0
+let forms=0,links=0,schemas=0,covers=0
 const sitemap=read('sitemap.xml')
 const pages=readdirSync('dist').filter(p=>p.endsWith('.html'))
 if(process.env.CONTEXT==='deploy-preview'){
@@ -15,6 +15,10 @@ if(process.env.CONTEXT==='deploy-preview'){
 }else assert(!pages.includes('responsive-review.html'))
 for(const p of pages){
  const s=read(p)
+ assert(!/src="\/?assets\/(?:engagement-(?:hero|family|intro)|wendy-home-hero)\.png"/.test(s),p)
+ const main=s.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]||''
+ const social=s.match(/property="og:image" content="([^"]+)"/)?.[1]
+ assert(social && s.includes('name="twitter:image" content="'+social+'"'),p)
  assert.equal((s.match(/rel="canonical"/g)||[]).length,1,p)
  assert(s.includes('href="https://marriageinmycity.com/'+(p==='index.html'?'':p.slice(0,-5))+'"'),p)
  for(const [,name] of s.matchAll(/<a\s[^>]*?href="\/([\w-]*)(?=["?#])/g)){
@@ -22,7 +26,14 @@ for(const p of pages){
    assert(existsSync('dist/'+href),p+' -> '+href);links++
  }
  for(const [,json] of s.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)){
-   JSON.parse(json);schemas++
+   for(const article of JSON.parse(json)['@graph'].filter(n=>n['@type']==='Article')){
+     const path=article.image.replace('https://marriageinmycity.com','')
+     assert(path.startsWith('/assets/')&&!/\/(?:logo|avatar-)/.test(path)&&existsSync('dist'+path),p)
+     const lead=main.match(/<img data-guide-art\b[^>]*>/)?.[0]||main.match(/<section class="banner(?: national-banner)?">\s*(<img\b[^>]*>)/)?.[1]
+     assert(lead?.includes('src="'+path+'"'),p+' image must match the visible lead')
+     covers++
+   }
+   schemas++
  }
  if(/data-google-(venue|vendor)-search/.test(s)){
    assert(s.includes('data-search-location')&&s.includes('data-google-helper')&&/data-(vendor|venue)-results/.test(s),p)
@@ -32,7 +43,11 @@ for(const p of pages){
    assert(s.includes('noindex')&&!sitemap.includes('/'+p.slice(0,-5)+'<'))
  }
 }
-console.log({pages:pages.length,forms,links,schemas})
+assert(covers>=1176)
+for(const [p,file] of Object.entries({index:'wendy-home-hero','california-napa':'california-napa-hero','before-i-do':'engagement-hero','engagement-planner':'engagement-intro'})){
+ assert(read(p+'.html').includes('src="/assets/'+file+'.webp"'),p)
+}
+console.log({pages:pages.length,forms,links,schemas,covers})
 const {handler}=createRequire(import.meta.url)('./netlify/functions/google-places.js')
 const request={httpMethod:'POST',body:JSON.stringify({city:'Alexandria, VA',kind:'vendor',style:'Wedding photographers'})}
 process.env.MIMC_ENABLE_PLACES='false'

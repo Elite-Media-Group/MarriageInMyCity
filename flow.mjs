@@ -96,7 +96,7 @@ export function buildFlow({html,byPath,states,jurisdiction,held,shell,end,url}){
    }
    if(!places.length)throw Error('Empty state '+parent)
    places.sort((a,b)=>cityNames.get(a).localeCompare(cityNames.get(b)))
-   const links=places.map(p=>'<a class="local-choice" href="'+p+'">'+(legacy[p.slice(0,-5)]?'<img loading="lazy" src="assets/'+p.slice(0,-5)+'-hero.webp" alt="">':'')+'<span>'+esc(cityNames.get(p).split(',')[0])+'</span></a>').join('')
+   const links=places.map(p=>'<a class="local-choice" href="'+p+'">'+((legacy[p.slice(0,-5)]||p==='california-napa.html')?'<img loading="lazy" src="assets/'+p.slice(0,-5)+'-hero.webp" alt="">':'')+'<span>'+esc(cityNames.get(p).split(',')[0])+'</span></a>').join('')
    inserts.set(parent+'.html','<section class="city-choices" id="cities"><h2>Choose your city in '+esc(state)+'</h2><div class="choice-grid">'+links+'</div><a href="#local-search">Search another city or ZIP</a></section>')
    stateMenu.push('<a href="'+parent+'.html">'+esc(state)+'</a>')
    for(const p of places){
