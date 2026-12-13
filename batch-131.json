@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "county-montana-yellowstone",
+    "kind": "county",
+    "city": "Yellowstone County, MT",
+    "title": "Did our online Yellowstone County marriage application save us a time in Billings?",
+    "answer": "Check for a separate appointment confirmation. Yellowstone offers one link to start the license and another to reserve a visit. If you’ve lost track of the hour, the calendar can look it up by confirmation number.",
+    "sections": [
+      [
+        "When the last person gets off work",
+        "Count from when you can both reach the counter in Billings. The district court won’t start a license after 4:30 p.m. and asks you to allow at least half an hour. A late arrival can mean a longer wait even with a booking."
+      ],
+      [
+        "One question to send home",
+        "Ask each parent where they were born and where they live now. The clerk wants the state or country for birth but the city and state for current residence. For your own birthplace, look up the county too."
+      ],
+      [
+        "What goes in the envelope",
+        "Bring a passport, state ID or driver’s license. If you set aside exactly $53, take it in cash. Yellowstone adds three percent for cards and won’t take a personal check. Keep the confirmation sheet with your IDs for its document reminders."
+      ]
+    ],
+    "related": [
+      "montana-billings"
+    ],
+    "source": "https://www.yellowstonecountymt.gov/clerk_court/marriage.asp",
+    "localSources": [
+      "https://www.yellowstonecountymt.gov/clerk_court/MarriageCalendar.asp"
+    ],
+    "sourceLabels": [
+      "Yellowstone District Court · license checklist",
+      "Clerk’s calendar · reservations and lookup"
+    ],
+    "verified": "2026-12-12",
+    "checkpoint": {
+      "date": "2026-12-12",
+      "batch": 131,
+      "base": "22f0e4aaa534169135cb9355df6592a7ab72f9ea",
+      "status": "Four Montana counties. Hold Lewis and Clark, Park and Carbon MT for fuller sources. Retain Utah holds in 130. Local build, metadata, originality, links, XML and offline smoke passed. 1190 pages; 1104 new guides; 1175 sitemap entries. Draft only. No paid calls, merge, deployment or indexing submission.",
+      "next": "132 Wyoming then 133 New Mexico, 134 Kansas. Continue toward 500 distinct counties. Nevada deferrals include unreadable Carson City and unverified Pershing. Keep 127 and earlier holds."
+    }
+  },
+  {
+    "slug": "county-montana-ravalli",
+    "kind": "county",
+    "city": "Ravalli County, MT",
+    "title": "How early can we pick up a Ravalli County marriage license for a Bitterroot wedding?",
+    "answer": "Work back 180 days from the ceremony. Ravalli starts that clock on the day of issue. For a late summer wedding, a winter trip home to see family can easily be too early.",
+    "sections": [
+      [
+        "A stop in Hamilton before the rehearsal",
+        "Aim to be inside the clerk’s office together well before four. That’s the arrival cutoff for licenses. For two adults, pack valid photo IDs and bring $53 in cash or use a debit or credit card."
+      ],
+      [
+        "Two family names to check",
+        "Ravalli asks for your mother’s middle and maiden names. If you usually write just an initial, make that call before leaving for Hamilton. Each parent’s present city and state belong on the list alongside the state or country of birth."
+      ],
+      [
+        "If the ceremony moves up the valley",
+        "A change of venue across a county line within Montana still works with a Ravalli license. If the wedding is called off altogether, the office asks you to bring or send back the unsigned original. Keep it separate from any keepsake stationery."
+      ]
+    ],
+    "related": [],
+    "source": "https://ravallicounty.gov/261/Marriage-Licenses",
+    "localSources": [],
+    "sourceLabels": [
+      "Ravalli Clerk of Court · adult application and unused licenses"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-montana-lake",
+    "kind": "county",
+    "city": "Lake County, MT",
+    "title": "Where does a Lake County marriage license go after a Flathead Lake wedding?",
+    "answer": "If you picked it up in Polson, send it back to Lake County for recording within 30 days of the wedding. That holds even if the ceremony took place up the lake in Flathead County.",
+    "sections": [
+      [
+        "Follow the paperwork around the lake",
+        "Before everyone heads home, take a look at the issuing county with your officiant. An envelope addressed to the courthouse nearest the reception can send the license in the wrong direction. Ask who will check that it made it back to Polson."
+      ],
+      [
+        "Printing the form at home",
+        "Lake County posts a printable application. Use it to get ready for a weekday trip to the courthouse together. The Clerk of Court sees couples from eight to four. Bring current photo identification and allow $53 in cash for the license."
+      ],
+      [
+        "Can we marry the afternoon we pick it up?",
+        "Yes, once the clerk issues the license you can use it right away. You’ll still need to line up someone to perform the ceremony separately. If you’d sooner come back when family can join you, the license lasts 180 days from issue."
+      ]
+    ],
+    "related": [],
+    "source": "https://www.lakemt.gov/1488/New-Marriage-License",
+    "localSources": [],
+    "sourceLabels": [
+      "Lake County District Court · Polson application and recording"
+    ],
+    "verified": "2026-12-12"
+  },
+  {
+    "slug": "county-montana-beaverhead",
+    "kind": "county",
+    "city": "Beaverhead County, MT",
+    "title": "Why does Beaverhead County list both $53 and $60 for a marriage license?",
+    "answer": "The license costs $53. The extra $7 pays for a certified copy mailed after filing. If you’re heading home from Dillon straight after the wedding, ask about ordering it while you’re there.",
+    "sections": [
+      [
+        "Which courthouse has the last record?",
+        "For a previous marriage, Beaverhead wants proof of how the most recent one ended. The clerk can check a local record. If the divorce or death happened elsewhere, bring the divorce decree or death certificate with you to Dillon."
+      ],
+      [
+        "Ask for the worksheet first",
+        "The district court offers a worksheet in advance. Fill it out together while you have the earlier paperwork in front of you. Leave time for both signatures on the actual application. The clerk needs both before issuing the license."
+      ],
+      [
+        "If you’re paying from out of town",
+        "An out-of-county personal check won’t work here. A card or cash will cover the license and the optional copy. If you opt for mail, double-check which address will still work after the wedding, especially if you’re moving as soon as you get home."
+      ]
+    ],
+    "related": [],
+    "source": "https://beaverheadcountymt.gov/wp-content/uploads/2024/11/MarriageLicenseInfoApplication.pdf#page=1",
+    "localSources": [],
+    "sourceLabels": [
+      "Beaverhead District Court · prior records and copy order"
+    ],
+    "verified": "2026-12-12"
+  }
+]
