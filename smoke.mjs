@@ -1,4 +1,5 @@
 // Offline smoke tests. No network, real credentials or user data.
+import {corrected} from './review.mjs'
 import assert from 'node:assert/strict'
 import {readFileSync,readdirSync,existsSync} from 'node:fs'
 import {runInNewContext} from 'node:vm'
@@ -11,7 +12,8 @@ for(const p of pages){
  const s=read(p)
  assert.equal((s.match(/rel="canonical"/g)||[]).length,1,p)
  assert(s.includes('href="https://marriageinmycity.com/'+(p==='index.html'?'':p.slice(0,-5))+'"'),p)
- for(const [,href] of s.matchAll(/href="([^":#?]+\.html)"/g)){
+ for(const [,name] of s.matchAll(/<a\s[^>]*?href="\/([\w-]*)(?=["?#])/g)){
+   const href=(name||'index')+'.html'
    assert(existsSync('dist/'+href),p+' -> '+href);links++
  }
  for(const [,json] of s.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)){
@@ -39,7 +41,7 @@ globalThis.fetch=async (url,options)=>{
  assert(!/rating|website|phone/i.test(options.headers['X-Goog-FieldMask']))
  return {ok:true,json:async()=>({places:[{id:'ChIJtest123456',displayName:{text:'Fixture only'},formattedAddress:'Private test address'}]})}
 }
-process.env.MIMC_ENABLE_PLACES='true';process.env.GOOGLE_MAPS_API_KEY='test-only'
+process.env.CONTEXT='production';process.env.MIMC_ENABLE_PLACES='true';process.env.GOOGLE_MAPS_API_KEY='test-only'
 class Element {
  children=[];dataset={};value=''
  append(n){this.children.push(n)}
@@ -96,7 +98,7 @@ assert.equal(JSON.parse(cache.get('mimcShortlist2')).filter(r=>r.manual).length,
 console.log('Default outbound Maps and manual shortlist tests passed')
 
 const inputs=readdirSync('.').filter(p=>/^batch-[\w-]+\.json$/.test(p))
-const articles=inputs.flatMap(p=>JSON.parse(readFileSync(p,'utf8')))
+const articles=corrected(inputs.flatMap(p=>JSON.parse(readFileSync(p,'utf8'))))
 const locs=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1])
 const titleSet=new Set(),canonicalSet=new Set(),descSet=new Set()
 assert.equal(locs.length,new Set(locs).size,'duplicate sitemap URL')
@@ -116,11 +118,11 @@ assert(locs.every(loc=>canonicalSet.has(loc)))
 const local=read('states.html'),guides=read('guides.html')
 for(const a of articles){
  const p=a.slug+'.html',s=read(p),index=a.city?local:guides
- assert(index.includes('href="'+p+'"'),p+' missing from index')
+ assert(index.includes('href="/'+a.slug+'"'),p+' missing from index')
  for(const source of [a.source,...a.localSources||[]].filter(Boolean)){
   assert(s.includes('href="'+source.replaceAll('&','&amp;')+'"')&&s.includes(a.verified),p+' citation')
  }
  if(a.city)assert(s.includes('data-google-vendor-search'),p)
- for(const related of a.related||[])assert(s.includes('href="'+related+'.html"'),p+' missing related entry '+related)
+ for(const related of a.related||[])assert(s.includes('href="/'+related+'"'),p+' missing related entry '+related)
 }
 console.log({articles:articles.length,sitemap:locs.length,metadata:canonicalSet.size})

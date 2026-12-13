@@ -1,44 +1,23 @@
-// netlify/functions/indexnow.js
-//
-// Reusable IndexNow submission helper for Marriages In My City.
-//
-// What it does:
-//   Accepts a POST with one or more URLs and submits them to the IndexNow API
-//   (Bing, Yandex, Seznam, etc.) so search engines are notified of new/updated
-//   pages immediately after deployment.
-//
-// Why this is safe to include in this repo:
-//   The IndexNow key is PUBLIC by design - it is served openly at
-//   https://marriageinmycity.com/40653ca279e4493baec2a4873bcff038.txt
-//   so there is no secret to leak. The key below can be overridden with an
-//   INDEXNOW_KEY environment variable if it is ever rotated.
-//
-// Manual fallback (if this function is not deployed/enabled):
-//   curl -X POST https://api.indexnow.org/indexnow \
-//     -H "Content-Type: application/json" \
-//     -d '{"host":"marriageinmycity.com",
-//          "key":"40653ca279e4493baec2a4873bcff038",
-//          "keyLocation":"https://marriageinmycity.com/40653ca279e4493baec2a4873bcff038.txt",
-//          "urlList":["https://marriageinmycity.com/engagement-planner.html"]}'
-
-const HOST = process.env.INDEXNOW_HOST || "marriageinmycity.com";
+// Manual operator endpoint only. Never called by the build, forms or a preview.
+// The public key proves host control. Keep the separate operator token server-side.
+import { timingSafeEqual } from 'node:crypto'
+const HOST = "marriageinmycity.com";
 const KEY = process.env.INDEXNOW_KEY || "40653ca279e4493baec2a4873bcff038";
 const KEY_LOCATION =
   process.env.INDEXNOW_KEY_LOCATION ||
   `https://${HOST}/${KEY}.txt`;
 
 export async function handler(event) {
-  const headers = {
-    "Access-Control-Allow-Origin": "*",
-    "Access-Control-Allow-Headers": "Content-Type",
-    "Access-Control-Allow-Methods": "POST, OPTIONS",
-    "Content-Type": "application/json"
-  };
-
-  if (event.httpMethod === "OPTIONS") {
-    return { statusCode: 200, headers, body: "" };
+  const headers = {"Content-Type":"application/json","Cache-Control":"no-store"}
+  const token=process.env.MIMC_INDEXNOW_TOKEN
+  if(process.env.CONTEXT!=='production'||process.env.MIMC_ENABLE_INDEXNOW!=='true'||!token||token.length<32){
+    return {statusCode:404,headers,body:'{}'}
   }
-
+  const auth=Buffer.from(event.headers?.authorization||'')
+  const expected=Buffer.from('Bearer '+token)
+  if(auth.length!==expected.length||!timingSafeEqual(auth,expected)){
+    return {statusCode:403,headers,body:'{}'}
+  }
   if (event.httpMethod !== "POST") {
     return {
       statusCode: 405,
@@ -60,20 +39,18 @@ export async function handler(event) {
     };
   }
 
-  // Only allow URLs that belong to this host, and cap the batch size.
-  urlList = urlList
-    .filter((u) => typeof u === "string" && u.indexOf(`//${HOST}`) !== -1)
-    .slice(0, 10000);
-
-  if (urlList.length === 0) {
-    return {
-      statusCode: 400,
-      headers,
-      body: JSON.stringify({
-        error: `No valid URLs for host ${HOST}. Provide { "urls": ["https://${HOST}/page.html"] }.`
-      })
-    };
+  // Only exact clean canonical URLs on the live sitemap may be submitted.
+  if(!urlList.length || urlList.length>10000 || !urlList.every(u=>
+      typeof u==='string' && /^https:\/\/marriageinmycity\.com\/[a-z0-9-]*$/.test(u))){
+    return {statusCode:400,headers,body:'{}'}
   }
+  try {
+    const map=await fetch("https://"+HOST+"/sitemap.xml",{redirect:'error',signal:AbortSignal.timeout(5000)})
+    if(!map.ok)throw Error()
+    const entries=new Set([... (await map.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]))
+    urlList=[...new Set(urlList)]
+    if(!urlList.every(u=>entries.has(u)))return {statusCode:400,headers,body:'{}'}
+  }catch{return {statusCode:503,headers,body:'{}'}}
 
   const body = {
     host: HOST,
@@ -84,7 +61,7 @@ export async function handler(event) {
 
   try {
     const res = await fetch("https://api.indexnow.org/indexnow", {
-      method: "POST",
+      method: "POST", signal: AbortSignal.timeout(8000),
       headers: { "Content-Type": "application/json; charset=utf-8" },
       body: JSON.stringify(body)
     });
@@ -93,7 +70,7 @@ export async function handler(event) {
       statusCode: res.ok ? 200 : 502,
       headers,
       body: JSON.stringify({
-        submitted: urlList.length,
+        submitted: res.ok ? urlList.length : 0,
         indexNowStatus: res.status,
         indexNowResponse: text || null
       })

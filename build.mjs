@@ -1,5 +1,6 @@
 // Run node build.mjs in a clean checkout. Netlify publishes dist only.
-import {readFileSync as read,writeFileSync as write,readdirSync,cpSync,mkdirSync,existsSync} from 'node:fs'
+import {rmSync,readFileSync as read,writeFileSync as write,readdirSync,cpSync,mkdirSync,existsSync} from 'node:fs'
+import {corrected,restoreLocal,metadata,interfaceCopy} from './review.mjs'
 import assert from 'node:assert/strict'
 const root='https://marriageinmycity.com/'
 const get=p=>read(p,'utf8')
@@ -15,7 +16,8 @@ function search(city=''){
  return '<section class="container m-panel" data-google-vendor-search><h2>Find local options</h2><label>Category<select>'+categories.map(c=>'<option>'+c+'</option>').join('')+'</select></label><label>City or ZIP<input value="'+esc(city)+'" placeholder="City, state or ZIP"></label><button type="button" class="btn primary" data-search-location>Search Google Maps</button><p data-google-helper>Searching sends your location and category to Google Maps. Only search when ready.</p><div class="m-grid" data-vendor-results></div><a href="my-bridal-blueprint.html#compare">Compare saved options</a></section>'
 }
 const privatePages=['account.html','my-bridal-blueprint.html']
-const articles=files.filter(p=>/^batch-[\w-]+\.json$/.test(p)).sort().flatMap(p=>JSON.parse(get(p)))
+const held=new Set(files.filter(p=>/^(vendor|venue)-[\w-]+\.html$/.test(p)))
+const articles=corrected(files.filter(p=>/^batch-[\w-]+\.json$/.test(p)).sort().flatMap(p=>JSON.parse(get(p))))
 const guide=html['guides.html']
 const shell=guide.slice(guide.indexOf('<body'),guide.indexOf('<main'))
 const end=guide.slice(guide.indexOf('<footer'))
@@ -23,6 +25,7 @@ const url=p=>root+(p==='index.html'?'':p.replace(/\.html$/,''))
 const states='Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|District of Columbia|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming'.split('|')
 const jurisdictions=states.map(name=>name.toLowerCase().replaceAll(' ','-')).sort((a,b)=>b.length-a.length)
 function jurisdiction(slug){
+ if(byPath.has(slug+'.html')&&!geoKinds.includes(byPath.get(slug+'.html').kind))return
  const key=slug.replace(/^(state|county)-/,'')
  return jurisdictions.find(s=>key===s||key.startsWith(s+'-'))
 }
@@ -96,7 +99,7 @@ const directory=states.map(name=>{
 html['states.html']=html['states.html'].replace('</section>','</section><section class="container m-panel m-directory"><h2>Find your state, city or county</h2>'+directory+'</section>')
 for(const [kind,label] of Object.entries(labels)){
  const paths=articles.filter(a=>a.kind===kind).map(a=>a.slug+'.html')
- if(paths.length)append('guides.html','<section class="container m-panel"><h2>'+label+'</h2>'+linksFor(paths)+'</section>')
+ if(paths.length)append('guides.html','<section class="container m-panel m-subject"><h2>'+label+'</h2>'+linksFor(paths)+'</section>')
  for(const p of paths){
    const related=byPath.get(p).related?.map(r=>r+'.html')||[]
    assert(related.every(q=>html[q]&&p!==q),p)
@@ -108,6 +111,12 @@ for(const [p,s] of Object.entries(html)){
    const city=p.startsWith('state-')?p.slice(6,-5).replaceAll('-',' '):p.match(/^(new-york|pennsylvania|california|florida|texas)-(.+)\.html$/)?.slice(1).reverse().join(', ').replaceAll('-',' ')||''
    html[p]=s.replace('</section>','</section>'+search(city))
  }
+}
+const milestones=files.filter(p=>p.startsWith('before-after-')&&p.endsWith('.html')).sort()
+assert.equal(milestones.length,5)
+for(const p of ['guides.html','before-i-do.html',...milestones]){
+ const block='<section class="container m-panel"><h2>Celebrations around the wedding</h2>'+linksFor(milestones.filter(file=>file!==p))+'</section>'
+ append(p,block)
 }
 for(const prefix of ['vendor','venue']){
  const pages=files.filter(p=>p.startsWith(prefix+'-')&&p.endsWith('.html'))
@@ -129,12 +138,16 @@ for(let [p,s] of Object.entries(html)){
  .replaceAll('Show Tiles','Open Google Maps ↗')
  .replace(/<link\b[^>]*rel="canonical"[^>]*>/gi,'')
  .replace('</head>','<link rel="canonical" href="'+url(p)+'"></head>')
- if(/^(vendor|venue)-/.test(p))s=s.replace(/<meta\b[^>]*name="robots"[^>]*>/gi,'').replace('</head>','<meta name="robots" content="noindex,follow"></head>')
+ if(held.has(p))s=s.replace(/<meta\b[^>]*name="robots"[^>]*>/gi,'').replace('</head>','<meta name="robots" content="noindex,follow"></head>')
  if(privatePages.includes(p))s=s.replace(/<meta\b[^>]*name="robots"[^>]*>/gi,'').replace('</head>','<meta name="robots" content="noindex,nofollow"></head>')
- put(p,s)
+ s=restoreLocal(p,s)
+ put(p,metadata(p,byPath.has(p)?s:interfaceCopy(p,s),byPath.get(p),url))
 }
-const listed=Object.keys(html).filter(p=>!privatePages.includes(p)&&!/^vendor-|^venue-/.test(p))
+const listed=Object.keys(html).filter(p=>!privatePages.includes(p)&&!held.has(p))
 put('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+listed.map(p=>'  <url><loc>'+url(p)+'</loc></url>').join('\n')+'\n</urlset>')
+// Use a response header, not a robots crawl block, for Netlify preview contexts.
+if(process.env.CONTEXT && process.env.CONTEXT!=='production')put('_headers','/*\n  X-Robots-Tag: noindex, nofollow\n')
+else rmSync('dist/_headers',{force:true})
 put('robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'sitemap.xml\n')
 put('assets/site.css',get('assets/site.css')+`
 .m-panel{max-width:850px;padding:clamp(18px,4vw,48px);margin:2rem auto;background:white;border:1px solid var(--line);border-radius:24px;box-shadow:var(--soft);overflow-wrap:anywhere}
@@ -154,8 +167,8 @@ put('assets/site.css',get('assets/site.css')+`
 .m-panel button,.google-search-controls button{min-height:44px;cursor:pointer}
 .m-panel .primary,.m-card .primary{background:var(--plum);color:white}
 @media(max-width:1050px){.header .nav{height:auto;flex-wrap:wrap}.header .nav .links{display:flex;order:3;flex-basis:100%;overflow:auto;white-space:nowrap;padding:8px 0}.nav .links a{padding:6px}.header{position:static}.m-panel{width:94%}}
-`)
-const js=get('assets/site.js').replace('var GA_ID', "if(document.querySelector('[data-save-plan]')) return; var GA_ID")
+`+get('enhance.css'))
+const js=get('enhance.js')+';\n'+get('assets/site.js').replace("gtag('config', GA_ID);","gtag('config',GA_ID,{page_location:location.origin+location.pathname,page_referrer:'',allow_google_signals:false,allow_ad_personalization_signals:false});").replace('var GA_ID', "if(!window.mimcMeasure)return; var GA_ID")
 assert(js.includes('const forms =')&&js.includes('const chatForm='))
 put('assets/site.js',js.slice(0,js.indexOf('const forms ='))+'('+activate.toString()+')();\n'+js.slice(js.indexOf('const chatForm=')))
 console.log(Object.keys(html).length,'pages;',articles.length,'new guides;',listed.length,'sitemap entries')
@@ -262,7 +275,7 @@ function activate(embedded=false){
    if(!folder)return
    folder.replaceChildren()
    const rows=list().sort((a,b)=>a.style.localeCompare(b.style))
-   if(!rows.length)el('p','Save a search result to compare options here.',folder)
+   if(!rows.length)el('p','Give a vendor a nickname above to start comparing quotes.',folder)
    let last=''
    rows.forEach((row,i)=>{
      if(last!==row.style){last=row.style;el('h3',last,folder,'m-group')}

@@ -1,6 +1,6 @@
 export async function handler(event) {
   const headers = {
-    "Access-Control-Allow-Origin": "*",
+    "Cache-Control": "no-store",
     "Access-Control-Allow-Headers": "Content-Type",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Content-Type": "application/json"
@@ -15,14 +15,15 @@ export async function handler(event) {
   }
 
   const apiKey = process.env.ANTHROPIC_API_KEY;
-  if (!apiKey) {
+  if (!apiKey || process.env.MIMC_ENABLE_WENDY !== "true" || process.env.CONTEXT !== "production") {
     return {
-      statusCode: 500,
+      statusCode: 503,
       headers,
-      body: JSON.stringify({ error: "Missing ANTHROPIC_API_KEY environment variable." })
+      body: JSON.stringify({ message: "Live chat is unavailable. Open Guides for planning ideas or State Directory for local offices." })
     };
   }
 
+  if((event.body||"").length>8192)return {statusCode:413,headers,body:"{}"};
   let payload = {};
   try {
     payload = JSON.parse(event.body || "{}");
@@ -30,12 +31,10 @@ export async function handler(event) {
     return { statusCode: 400, headers, body: JSON.stringify({ error: "Invalid JSON body." }) };
   }
 
-  const message = String(payload.message || "").trim();
-  const history = Array.isArray(payload.history) ? payload.history.slice(-10) : [];
-  const blueprint = payload.blueprint || {};
-  const pageContext = payload.pageContext || {};
+  const message = String(payload?.message || "").trim();
+  const history = Array.isArray(payload?.history) ? payload.history.slice(-10) : [];
 
-  if (!message) {
+  if (!message || message.length>1800) {
     return { statusCode: 400, headers, body: JSON.stringify({ error: "Message is required." }) };
   }
 
@@ -44,7 +43,7 @@ export async function handler(event) {
     .map((m) => ({ role: m.role, content: String(m.content).slice(0, 1800) }));
 
   const system = `
-You are Wendy, the personal wedding planner for MarriagesInMyCity.com.
+You are Wendy, the personal wedding planner for MarriageInMyCity.com.
 
 You are warm, practical, calm, and organized. You help couples plan weddings locally.
 
@@ -61,21 +60,13 @@ You can help with:
 Important:
 - Do not claim you booked, reserved, confirmed, or submitted anything.
 - For legal/government requirements, tell users to confirm details with the official clerk/county/city source.
-- Make recommendations based on the user's Bridal Blueprint and page context.
-- Keep answers concise and action-oriented.
-- Ask one useful follow-up question when it helps.
-- Avoid saying "AI" unless the user specifically asks how you work.
-
-Current Bridal Blueprint:
-${JSON.stringify(blueprint, null, 2)}
-
-Current page context:
-${JSON.stringify(pageContext, null, 2)}
+- Do not request private notes or personal identifiers. You cannot access or change the saved plan.
+- Keep answers concise. Identify yourself as an AI assistant.
 `;
 
   try {
     const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
+      method: "POST", signal: AbortSignal.timeout(12000),
       headers: {
         "content-type": "application/json",
         "x-api-key": apiKey,
@@ -95,7 +86,7 @@ ${JSON.stringify(pageContext, null, 2)}
       return {
         statusCode: response.status,
         headers,
-        body: JSON.stringify({ error: data?.error?.message || "Anthropic API error.", details: data })
+        body: JSON.stringify({ error: "Live chat is unavailable." })
       };
     }
 
@@ -112,9 +103,9 @@ ${JSON.stringify(pageContext, null, 2)}
     };
   } catch (error) {
     return {
-      statusCode: 500,
+      statusCode: 503,
       headers,
-      body: JSON.stringify({ error: "Unable to reach Wendy right now.", details: error.message })
+      body: JSON.stringify({ error: "Unable to reach Wendy right now." })
     };
   }
 }

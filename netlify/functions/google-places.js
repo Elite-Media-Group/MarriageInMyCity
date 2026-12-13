@@ -3,7 +3,7 @@ exports.handler = async function(event) {
   try {
     const { city, style, kind } = JSON.parse(event.body || '{}');
     if (typeof city !== 'string' || !city.trim() || city.length > 90 || typeof style !== 'string' || !style.trim() || style.length > 100 || !['vendor','venue'].includes(kind)) return { statusCode: 400, body: JSON.stringify({ error: 'Check location and category' }) };
-    const key = process.env.MIMC_ENABLE_PLACES === 'true' && process.env.GOOGLE_MAPS_API_KEY;
+    const key = process.env.CONTEXT === 'production' && process.env.MIMC_ENABLE_PLACES === 'true' && process.env.GOOGLE_MAPS_API_KEY;
     const label = kind === 'vendor' ? 'vendor' : 'venue';
     if (!key) {
       return { statusCode: 200, body: JSON.stringify({ places: [], note: `Set GOOGLE_MAPS_API_KEY in Netlify to enable live Google Places ${label} tiles.` }) };
