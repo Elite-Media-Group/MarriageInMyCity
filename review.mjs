@@ -45,6 +45,7 @@ export function restoreLocal(p,s) {
   const state=p.startsWith('state-')
   const content='<section id="field-report"><h2>'+esc(question)+'</h2><p class="notice">'+esc(answer)+'</p></section>'+
     sections.map(([h,b])=>'<section><h2>'+esc(h)+'</h2><p>'+esc(b)+'</p></section>').join('')+
+    (p==='state-texas.html' ? '<section><h2>Two checks before booking a Texas wedding date</h2><ol><li>Review the <a href="https://guides.sll.texas.gov/marriage-in-texas/marriage-licenses">Texas State Law Library marriage license guide</a> and confirm the application process with the clerk you plan to use.</li><li>Once you have a workable date, compare venues on the same guest count and event hours with the <a href="guide-wedding-budget.html">wedding budget checklist</a>.</li></ol></section>' : '')+
     '<aside class="m-sources"><h2>Official sources</h2><ul>'+sources.map(([title,link])=>
       '<li><a href="'+esc(link)+'">'+esc(title)+'</a></li>').join('')+
     '</ul><p>Checked <time datetime="'+verified+'">'+verified+'</time>. Confirm arrangements with the office before traveling.</p></aside>'
